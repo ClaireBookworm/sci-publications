@@ -1,0 +1,166 @@
+{
+  "title": "In 130 held-out OpenNeuro studies, z-scored global-signal amplitude tracked connectivity within studies but much less between them; in percent of the global mean (post hoc) this gap shrank",
+  "abstract": "After each voxel is z-scored, the amplitude of the fMRI global signal (the mean cortical signal) went together with global connectivity between people of a study, but much less between studies; in a post hoc analysis, the same amplitude in percent of the global mean signal was less study-specific, and its link to connectivity differed less between levels. This matters because pooled analyses, meta-regressions and fMRI foundation models compare such values across studies, and per-voxel z-scoring is common. We used ReadyNeuro, minimally preprocessed OpenNeuro data: 4 people in each of 260 studies, up to 3 runs per person, 10 s trimmed at each run end. A nested random-effects model separated variances, correlations and slopes into three levels: between studies, between people of a study and between runs of a person. We found patterns in 130 discovery studies, registered tests, and ran them unchanged in 130 other studies. Confirmed as registered: the z-unit amplitude correlated with global connectivity (mean correlation of 100 cortical parcels) at r = 0.87 between people but 0.33 between studies (difference CI -0.91 to -0.30; discovery 0.79 vs 0.24). Four registered tests failed because 7 confirmation runs did not hold raw scanner intensities; without them, all registered tests passed (post hoc). Two independent reviews found errors in our first two percent-unit measures. We then defined a robust measure (the global signal in percent of the global mean) after both sets had been seen; the two sets agree. Its study share was 0.27 and 0.24, against 0.45 and 0.50 in z units. Its correlation with connectivity was 0.53 and 0.50 between studies and 0.73 and 0.78 between people. Its slope on log temporal SNR (tSNR, mean signal divided by its standard deviation) was -2.3 to -2.9 within studies, near the -2 expected when all parts of the fluctuation scale together, but -0.8 to -1.0 between studies, where the non-shared noise (for example thermal noise set by the protocol) varies much more. Z-scoring adds about 2 to each such slope, so between studies the z-unit amplitude rises with tSNR (r = 0.66 and 0.75) while within studies it does not. Limitations: one pipeline, 4 people per study (a weak person level), no motion traces, the post hoc status of the percent-unit results, studies that are not fully independent, and a study effect that mixes scanner, protocol, population and task.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "stat.AP"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "BOLD",
+    "global signal",
+    "temporal SNR",
+    "z-scoring",
+    "normalization",
+    "between-study variance",
+    "variance components",
+    "multilevel correlation",
+    "ecological fallacy",
+    "meta-analysis",
+    "harmonization",
+    "functional connectivity",
+    "thermal noise",
+    "OpenNeuro",
+    "ReadyNeuro",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig7_corrected_pairs.png",
+      "caption": "Level correlations (blue: between runs of one person; orange: between people of one study; green: between studies) with 95% study-bootstrap intervals, for the corrected global-signal measures (post hoc). Circles: discovery, 130 studies. Squares: confirmation, 130 other studies, 7 non-raw runs removed. The z-unit amplitude tracks global connectivity much less between studies than within; the percent-of-global-mean amplitude keeps more of this link. tSNR relates to the amplitude with opposite signs between and within studies only in z units."
+    },
+    {
+      "path": "files/figures/fig8_level_slopes.png",
+      "caption": "Level slopes of the log global-signal variance on log tSNR, with 95% intervals (post hoc). In percent units the slope is steep within studies (-2.3 to -2.9) and shallow between studies (-0.8 to -1.0); z-scoring adds about 2 to every slope, which makes the between-study slope positive. Reference lines: 0, tSNR changes only through non-shared noise; -2, all fluctuation parts scale together."
+    },
+    {
+      "path": "files/figures/fig2_key_pairs.png",
+      "caption": "The registered pairs of measures at three levels (circles: discovery; squares: confirmation as registered; diamonds: confirmation without 8 runs with tSNR below 5, an earlier post hoc rule). The percent-unit measure in this figure is the registered approximation; README section 2 explains why the robust measure replaces it."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:8fbbc9bace8b9abf9fbcf6301dd46db4578bc4a7d821dffff6cb8bd89a0c79d0",
+      "reason": "Campaign A5 (the acquisition); this work refines leaf study-variance."
+    },
+    {
+      "target": "sci:sha256:cf2cbc8af3a7d7ebe0d378e5211fbaa5d980a56cff4fa111a3a4c0e32c67f92d",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "We use its recommendation to trim 10 s at each run end. Our independent study shares of common measures (other studies, people and atlas mapping) agree with its ranking; several of our values are 0.10-0.15 lower."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Manifests and shard URL helper."
+    },
+    {
+      "target": "https://openneuro.org",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source studies and BIDS sidecar metadata."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx179",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schaefer-2018 atlas."
+    },
+    {
+      "target": "doi:10.1016/j.media.2023.102789",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SynthSeg labels in the shards."
+    },
+    {
+      "target": "doi:10.1038/s41592-022-01681-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TemplateFlow atlas files."
+    },
+    {
+      "target": "doi:10.1002/9780470316856",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Method-of-moments variance components for nested designs."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.07.057",
+      "reason": "Global-signal amplitude (percent units) and EEG vigilance."
+    },
+    {
+      "target": "doi:10.1002/mrm.1240",
+      "reason": "Physiological noise model of tSNR."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2005.01.007",
+      "reason": "Physiological vs thermal noise by field strength and voxel size."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2006.09.039",
+      "reason": "Voxel volume at which thermal noise equals physiological noise."
+    },
+    {
+      "target": "https://dblp.org/rec/journals/neuroimage/FriedmanGC06.html",
+      "reason": "Friedman and Glover 2006, NeuroImage 33:471: noise-normalized activation differs between scanners with the signal-to-fluctuation-noise ratio."
+    },
+    {
+      "target": "doi:10.1007/s12021-020-09463-x",
+      "reason": "Large inter-site variability of resting fluctuation amplitude and its reduction by rescaling and TR control."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2012.12.019",
+      "reason": "Rescaling of task responses by resting fluctuation amplitude."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2021.117965",
+      "reason": "Multiband noise amplification attenuates FC."
+    },
+    {
+      "target": "doi:10.2307/2983064",
+      "reason": "Spurious correlation of ratios with a shared component."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.10.020",
+      "reason": "Site vs person variance of FC in traveling subjects."
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0184661",
+      "reason": "Image-quality metrics cluster by site."
+    },
+    {
+      "target": "doi:10.1002/hbm.24241",
+      "reason": "ComBat harmonization of FC."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.04.081",
+      "reason": "Standardization of resting-state measures across sites."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.03.035",
+      "reason": "Group, person, task and day components of FC."
+    }
+  ]
+}
