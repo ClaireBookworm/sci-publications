@@ -1,0 +1,186 @@
+{
+  "title": "In 43 multi-echo OpenNeuro studies, rare brain-wide fMRI spikes with an image jump are S0 changes, and rare wide rises and dips scale with echo time like ordinary BOLD fluctuations",
+  "abstract": "Rare fMRI frames in which the whole brain changes at once are of two physical kinds: frames with a sudden jump of the image from one frame to the next are non-BOLD (S0) changes, and wider rises and dips are BOLD-dominated changes with the same physics as ordinary global fluctuations. This matters because such rare frames have a large effect on functional connectivity, and the cause of the rare rises was an open question. We used ReadyNeuro, minimally processed OpenNeuro fMRI that stores each echo of a multi-echo scan as its own run. With two or more echo times (TE), the change of the signal at an event is fitted as A + B*TE: the part that grows with TE is a T2* change (the BOLD effect), the constant part an S0 change (head-motion effects, inflow, gain). b30 is the T2* share of the change at TE = 30 ms (1 = pure BOLD, 0 = pure S0). Rare events are frames where the 100 cortical regions together are further from zero than in 99.5 % of frames of phase-randomised surrogates; wide events are 4 s or more at half height, narrow events 3 s or less; an image jump is a frame-to-frame change (DVARS) at least 3 robust SD above the run median. We pre-registered tests after 13 discovery studies and ran them in 30 other studies (81 people, repetition times 0.4-4.7 s, three vendors). Wide events had a higher b30 than narrow events (21 of 22 and 21 of 24 studies). An independent review found that one pre-registered claim, that wide events are more BOLD than ordinary fluctuations, was a selection effect, and found two bugs; we withdrew the claim, fixed the bugs, and compared real events with surrogate events that passed through the same detection. All narrow events, without selection on DVARS, had b30 0.10 against 0.55 for surrogate narrow events (lower in 18 of 21 confirmation and 10 of 10 discovery studies); narrow events with an image jump had 0.00 (16 of 17 and 8 of 8). Wide rises (b30 0.73 vs 0.69) and dips (0.66 vs 0.69) did not differ from surrogate events in a way that replicated across sets. A lateral-ventricle control gave b30 0.03. In 101 single-echo studies, wide rare events were 1.7 times as frequent as in stationary Gaussian surrogates and narrow events 2.8-3.6 times. Limits: the surrogate comparison was added after the confirmation run; each echo was motion-corrected separately; the TE curve is concave, so absolute b30 depends on the echoes used.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "physics.med-ph"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "BOLD",
+    "multi-echo",
+    "echo time",
+    "T2*",
+    "S0",
+    "global signal",
+    "rare transients",
+    "head motion",
+    "DVARS",
+    "deep breath",
+    "surrogate data",
+    "OpenNeuro",
+    "ReadyNeuro",
+    "pre-registered replication"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_multiecho_v2.png",
+      "caption": "Echo-time dependence of rare brain-wide events against surrogate events. A: confirmation set; cortical signal change at the event peak against echo time, divided by each study's fitted value at 30 ms, for narrow events with an image jump (green) and wide dips and rises (one line per study with at least 3 events). Dashed: pure T2* (BOLD); dotted: pure S0. B: b30, the T2* share of the change at 30 ms, per study, for real events (right, dark) and for surrogate events from joint phase randomisation of all echoes and regions, detected and classified the same way (left, light); grey lines join the same study; black bars are medians; grey ticks are discovery medians of real events. C: event time courses split at every time point into an S0 part (dotted) and a T2* part at 30 ms (solid); median over confirmation studies."
+    },
+    {
+      "path": "files/figures/fig2_census.png",
+      "caption": "Observed number of rare global events divided by the number expected from Gaussian surrogates with the same spectra (blue), from surrogates that also keep a 60-s amplitude envelope (orange; this null is unreliable because the envelope contains the events), and the same after adding 6 synthetic global events per hour (green, positive control, which failed its pre-registered size in confirmation). Error bars: 95 % bootstrap intervals over studies. Left: discovery (64 studies); right: confirmation (37 studies)."
+    },
+    {
+      "path": "files/figures/fig3_physio.png",
+      "caption": "Exploratory physiology pool (20 subjects, 7 studies). A: respiratory variation (z) around the peaks of wide dips, wide rises and narrow events. B: fraction of events with a recorded deep breath (respiratory variation at least 2.5 SD) 5-20 s before the peak, with 95 % bootstrap intervals over subjects; random times as baseline."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bae945760f3c1560cf09a5b1c6f34f1acdaf7d7d5446adc539cdf33dbd8734cc",
+      "reason": "Campaign branch A1 (time within one run) of the ReadyNeuro mission; this work is on the leaf rare-transients."
+    },
+    {
+      "target": "sci:sha256:7ef3d5e0d8a4339e1a9dd1941c71a4d0adccfd44d20044c0f1a23e334e7b141e",
+      "reason": "Root campaign of the ReadyNeuro mission."
+    },
+    {
+      "target": "sci:sha256:61662334c49c953100ca33323d533ecf9572c4977de14d2dae9b65e5a16422dd",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Parallel study on the same leaf: narrow motion-like events, wide dips after deep breaths, wide rises of unknown cause; it proposed multi-echo fMRI to test whether the events are T2* effects. We ran that test in 43 multi-echo studies: wide rises and dips are T2*-dominated like ordinary fluctuations, and image-jump spikes are S0; we also reproduce its deep-breath link in another subject pool."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro code, manifests and shard access."
+    },
+    {
+      "target": "doi:10.7554/eLife.71774",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro, the source of all studies, BIDS sidecars and physio files."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx179",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schaefer 2018 parcellation (100 parcels, 7 networks)."
+    },
+    {
+      "target": "doi:10.1038/s41592-022-01681-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TemplateFlow atlas files."
+    },
+    {
+      "target": "doi:10.1016/j.media.2023.102789",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SynthSeg labels stored in the shards."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.12.028",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Echo-time dependence separates BOLD (T2*) from non-BOLD (S0) signals."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.12.012",
+      "reason": "BOLD fraction of resting fluctuations from multi-echo data."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2009.04.048",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Respiratory variation measure."
+    },
+    {
+      "target": "doi:10.1073/pnas.1720985115",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Single-dataset multi-echo evidence that motion artefacts are S0 and whole-brain respiratory signals are T2*; we find the same split in 43 studies."
+    },
+    {
+      "target": "doi:10.1073/pnas.1909852116",
+      "reason": "Reply on respiration and the global signal."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhaa139",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Event-related appraisal of denoising: motion events versus breath events; we extend the physical split to many studies."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.116234",
+      "reason": "Respiratory measures and missed deep breaths at rest."
+    },
+    {
+      "target": "doi:10.64898/2026.03.19.712948",
+      "reason": "pBOLD: multi-echo measure of BOLD likelihood; global signal and denoising."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.09.038",
+      "reason": "Sources of whole-brain fMRI signals: motion, hardware, respiration."
+    },
+    {
+      "target": "doi:10.1038/s41467-020-18974-9",
+      "reason": "Deep breaths and their fMRI signature."
+    },
+    {
+      "target": "doi:10.1038/s41467-017-02815-3",
+      "reason": "Arousal-related brain-wide co-activation peaks."
+    },
+    {
+      "target": "doi:10.1038/s42003-019-0659-0",
+      "reason": "Sympathetic activity and global fMRI signal changes."
+    },
+    {
+      "target": "doi:10.1038/s41593-025-01945-y",
+      "reason": "Autonomic coupling of the global fMRI signal."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhw265",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Most BOLD dynamics are close to a stationary null; wide rare events here have the TE profile of Gaussian-tail frames."
+    },
+    {
+      "target": "doi:10.1038/s41467-022-29775-7",
+      "relations": [
+        "supports"
+      ],
+      "reason": "High-amplitude frames arise in a Gaussian null; wide rare events here are about 1.7 times above such a null and physically like its frames."
+    },
+    {
+      "target": "doi:10.1073/pnas.2005531117",
+      "reason": "High-amplitude co-fluctuation events drive functional connectivity."
+    }
+  ]
+}
