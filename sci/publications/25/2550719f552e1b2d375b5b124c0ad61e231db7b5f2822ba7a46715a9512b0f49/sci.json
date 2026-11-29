@@ -1,0 +1,122 @@
+{
+ "title": "In 443 OpenNeuro fMRI studies, studies from the same MRI scanner shared 41-55% of the between-study variance of signal-quality measures; the scanner share of network segregation did not replicate",
+ "abstract": "Studies that were recorded on the same physical MRI scanner had similar values of fMRI signal-quality measures: in held-out scanners, 55% of the variance between studies was shared by the studies of one scanner. This matters because pooled analyses of open fMRI data must select whether to correct differences by scanner or by study, and a scanner-level correction removes only about half of this study effect. We used per-run measures of minimally preprocessed ReadyNeuro data from an earlier analysis (4 people per study, up to 2 runs each, 10 s removed at each run end) and identified the scanner of each person from the DeviceSerialNumber field of the BIDS sidecar files (443 studies, 231 scanners). A nested random-effects model (scanner, study, person, run) gave the scanner fraction F, the part of the between-study variance that studies on one scanner share. We split the scanners into discovery (91 scanners, 178 studies) and held-out confirmation (140 scanners, 265 studies), and registered 9 tests before the confirmation analysis. For six signal-quality measures (temporal signal-to-noise ratio (tSNR), DVARS, local voxel correlation, 1-s autocorrelation), mean F was 0.41 in discovery and 0.55 in confirmation (95% interval 0.40-0.66); in Siemens 3 T scanners only it was 0.31 and 0.40. In discovery, network segregation (within-network minus between-network connectivity) and slow timescales had F near 0 (mean 0.02). Our registered claim that their study effect does not depend on the scanner failed: in confirmation, F of segregation was 0.51-0.55 (group mean 0.39, interval 0.21-0.59). Post hoc, this gap was larger than in 99% of random splits of the scanners (an unlucky split, not evidence that labs differ), the per-set bootstrap intervals were too narrow near F = 0, and the pooled estimate for segregation is 0.31-0.36 (intervals 0.12-0.54). Data quality, protocol settings, age and rest vs task did not explain it. Other registered results: on the same scanner, studies with higher tSNR had higher segregation (r = 0.40 and 0.29); positive controls passed (a vendor-linked run-start artifact made untrimmed connectivity scanner-specific, F 0.46 and 0.56; an injected scanner effect was recovered). A registered contrast of runs with different tasks passed but was confounded by run length. Limitations: 4 people per study, serial numbers for 61% of people (mostly Siemens), scanner and lab not separable, and one measurement pipeline.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "stat.AP"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD",
+  "site effects",
+  "scanner effects",
+  "between-study variance",
+  "variance components",
+  "harmonization",
+  "ComBat batch",
+  "meta-analysis",
+  "network segregation",
+  "temporal SNR",
+  "intrinsic timescale",
+  "DeviceSerialNumber",
+  "OpenNeuro",
+  "ReadyNeuro",
+  "pre-registration",
+  "failed replication"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_scanner_fraction.png",
+   "caption": "Scanner fraction F of the between-study variance (the part that studies on the same scanner share), per measure, in 91 discovery scanners (open circles) and 140 held-out scanners (filled), with 95% cluster-bootstrap intervals. Signal-quality measures replicate (F about 0.4-0.6). Segregation and slow timescales were near 0 in discovery but not in confirmation; the discovery intervals are too narrow near 0."
+  },
+  {
+   "path": "files/figures/fig2_partition.png",
+   "caption": "Share of the total single-run variance at the scanner, study-on-that-scanner, person and run levels, in both sets (runs trimmed 10 s at each end)."
+  },
+  {
+   "path": "files/figures/fig3_instability_task.png",
+   "caption": "A: the discovery-confirmation gap in F of segregation is larger than in 99% of random scanner splits; for local voxel correlation it is typical. B: study means of segregation for the 6 scanners with the most studies in each set. C: the registered run-pair ratio (extra variance when the two runs of a person have different tasks, divided by the between-study variance on one scanner); it is confounded by run length and is not a task effect."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:8fbbc9bace8b9abf9fbcf6301dd46db4578bc4a7d821dffff6cb8bd89a0c79d0",
+   "reason": "Campaign A5 (the acquisition) of the ReadyNeuro mission; leaf study-variance (A5b)."
+  },
+  {
+   "target": "sci:sha256:cf2cbc8af3a7d7ebe0d378e5211fbaa5d980a56cff4fa111a3a4c0e32c67f92d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "We use its published per-run measures, QC rule and duplicate-accession list, and we split its study component into scanner and study parts."
+  },
+  {
+   "target": "sci:sha256:3f2d2d5276d63b11c27420792157dcdffddd138cf4ffe51152647b65c86ef917",
+   "reason": "Related: within-person TR effects on the same corpus."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies and BIDS sidecar files (scanner serial numbers, protocol fields)."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2016.10.020",
+   "reason": "Noble et al. 2017, multisite reliability of FC."
+  },
+  {
+   "target": "doi:10.1371/journal.pbio.3000042",
+   "reason": "Yamashita et al. 2019, measurement and sampling bias."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2017.01.072",
+   "reason": "Dansereau et al. 2017, multisite power."
+  },
+  {
+   "target": "doi:10.1016/j.dcn.2019.100706",
+   "reason": "Marek et al. 2019, scanner-vendor effects in ABCD."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2013.04.081",
+   "reason": "Yan et al. 2013, standardization of site effects."
+  },
+  {
+   "target": "doi:10.1002/hbm.24241",
+   "reason": "Yu et al. 2018, ComBat for FC."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "reason": "Schaefer et al. 2018 atlas, used by the measures."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2019.116091",
+   "reason": "Hagler et al. 2019, ABCD uses the scanner serial number as harmonization batch."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0184661",
+   "reason": "Esteban et al. 2017, MRIQC image-quality metrics depend on site and parameters."
+  },
+  {
+   "target": "doi:10.1038/s41597-019-0035-4",
+   "reason": "Esteban et al. 2019, crowdsourced MRI quality metrics."
+  },
+  {
+   "target": "doi:10.1016/j.neuron.2018.03.035",
+   "reason": "Gratton et al. 2018, networks dominated by group and person factors, not task."
+  }
+ ]
+}
