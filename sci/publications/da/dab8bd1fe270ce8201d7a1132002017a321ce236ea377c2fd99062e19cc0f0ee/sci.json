@@ -1,0 +1,149 @@
+{
+ "title": "In 5 held-out fMRI studies of adults aged 20-82, the lag of periventricular white matter behind the cortex shrank by 0.27 s (10%) per decade; 5 discovery studies did not show it",
+ "abstract": "In older adults, the slow BOLD signal of the white matter next to the lateral ventricles follows the cortical signal sooner than in younger adults. In 5 held-out studies, this delay became about 10% shorter per decade of age, and the delays of other white matter, the ventricles and the cortical lag pattern became shorter by about the same fraction. This is important because BOLD lag maps are used as maps of blood arrival and venous drainage, and lag measures of deep white matter are proposed as markers of ageing and hydrocephalus.\n\nWe used ReadyNeuro (minimally preprocessed OpenNeuro fMRI) and only runs with a repetition time of 1 s or less. For each voxel, we measured its lag behind the global signal (the mean of all brain voxels) at 0.01-0.1 Hz. The periventricular lag is the median lag of white matter within 2 mm of the lateral ventricles minus the median lag of the cortex of the same person. We explored 5 discovery studies (44 adults, ages 19-60). Then we pre-registered 10 tests and one positive control, and ran them once on 5 held-out studies (69 adults, ages 20-82, 556 runs).\n\nThe periventricular lag became shorter by 0.27 s per decade (95% CI 0.19 to 0.35; shorter in 5 of 5 studies; two-sided Hartung-Knapp p = 7e-4). It was 2.56 s below age 40 and 1.59 s at 60 and over. The effect stayed with ventricle volume, sex, tSNR, a DVARS motion proxy or coupling strength as covariates, and in rest runs and in task runs alone. After an independent review, we found that the change is proportional: white matter at all distances from the ventricles, the ventricle signal, cerebellar cortex near CSF and the amplitude of the cortical lag pattern all became 8-19% shorter per decade, while deep cerebellum and basal ganglia did not change clearly. Thus the change is not specific to the deep venous region. Arterial transit time gets longer with age, so the change is not explained by arterial arrival.\n\nLimits: the 5 discovery studies did not show the effect (slope -0.05 s per decade; difference p = 0.004), and we do not know why. The proportional result is post hoc. Age and ventricle size are collinear (log ventricle volume reduces the slope to -0.17). There were 12-18 people per study, no motion parameters and no slice-timing correction. The direction for the deep region agrees with two earlier single-cohort studies (Satow et al. 2017; Aso et al. 2020). Pre-registered tests about the size of the cortical lag map failed.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.med-ph"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD lag",
+  "time delay",
+  "aging",
+  "white matter",
+  "lateral ventricles",
+  "venous drainage",
+  "periventricular",
+  "global signal",
+  "ReadyNeuro",
+  "OpenNeuro",
+  "pre-registration",
+  "lifespan",
+  "heterogeneity"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_wm_profile_age.png",
+   "caption": "White-matter BOLD lag behind the cortex (s) against distance from the lateral ventricles. Left: discovery studies (no person aged 60 or over). Middle: held-out confirmation studies, people under 40 (blue) and 60 and over (orange); grey lines are study means. Right: pre-registered age slope per decade at each distance (random-effects pooled over 5 held-out studies, 95% CI)."
+  },
+  {
+   "path": "files/figures/fig4_relative_compression.png",
+   "caption": "Post hoc (after the independent review): the age slope of each lag behind the cortex as a percentage of its mean level under age 40, in the held-out studies (95% CI from a bootstrap of studies and of people within studies). White matter, ventricles, cerebellar cortex near CSF and the cortical pattern shrink by about 10% per decade; the pre-registered periventricular measure (blue) is one instance."
+  },
+  {
+   "path": "files/figures/fig2_forest.png",
+   "caption": "Age slope per decade in each study (grey: discovery; blue: held-out confirmation; diamonds: random-effects pooled). Left: periventricular white matter (pre-registered H5a, passed in confirmation, absent in discovery). Middle: lateral-ventricle signal (secondary). Right: noise-free spread of the cortical lag map (H2; the shaded band is the pre-registered equivalence bound, which the 90% CI did not meet)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+   "reason": "Campaign A2 (place within one brain); leaf fast-lag."
+  },
+  {
+   "target": "sci:sha256:7268eacfa1d004323696e295e783504d54461de5c74311ada55490259ee7791c",
+   "reason": "Campaign A3 (the person): the main test compares people of different ages."
+  },
+  {
+   "target": "sci:sha256:a634fc0ab249502943632302b9458138002d2d3fc6fae144984ea57a04204df7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Published the first test of this leaf; we take its open question (study-to-study size of the lag map and its exploratory age correlation) and test age inside studies. Our within-study cortical results do not explain its between-study age correlation."
+  },
+  {
+   "target": "sci:sha256:f2fd2fa9a69f3efc19247788c40ca1356f7d3041d5920a8218704b5e5efc93ae",
+   "reason": "Lags in seconds depend on the frequency band; we therefore test the age effect in fixed narrow bands."
+  },
+  {
+   "target": "sci:sha256:baa28750b3b39d62f2dc93298b3be56c691d06b479ab76bb313ea46011a16d2a",
+   "reason": "CSF signal timing depends on the band; relevant to the ventricle signal that shares variance with the periventricular effect."
+  },
+  {
+   "target": "sci:sha256:e6d33c73e77cbf35d8e418c51f80f3c897067920a72fb39d694f0a9f7f9c69b8",
+   "reason": "Deep-tissue voxels near CSF are later than voxels far from it; relevant to partial volume near the ventricles."
+  },
+  {
+   "target": "doi:10.3389/fnagi.2017.00387",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Satow et al. 2017: the periventricular region moves upstream (earlier) with age in 81 controls at one site; our pre-registered held-out test agrees in direction."
+  },
+  {
+   "target": "doi:10.1093/brain/awaa125",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Aso et al. 2020: in 225 healthy adults the delay of the deep periventricular cluster diminished with age; we find the same direction in 5 held-out studies, but as part of a proportional shrinkage of all lags."
+  },
+  {
+   "target": "doi:10.1152/jn.00804.2013",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Lag estimation by interpolated cross-covariance."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0222787",
+   "reason": "Venous / deoxyhaemoglobin origin of the BOLD lag structure."
+  },
+  {
+   "target": "doi:10.3389/fnins.2019.00787",
+   "reason": "Review of systemic low-frequency oscillations and lag mapping."
+  },
+  {
+   "target": "doi:10.3389/fneur.2021.633500",
+   "reason": "Earlier small study of hemodynamic lead and lag with age."
+  },
+  {
+   "target": "doi:10.1038/s41598-022-07578-6",
+   "reason": "Global-signal spectrum shifts with age; basis of control H6b, which did not replicate here."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8185881",
+   "reason": "ASL arterial transit time increases with age (HCP-Aging)."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer-2018 parcellation."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro manifests and download tools."
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies."
+  },
+  {
+   "target": "https://www.templateflow.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Atlas files."
+  }
+ ]
+}
