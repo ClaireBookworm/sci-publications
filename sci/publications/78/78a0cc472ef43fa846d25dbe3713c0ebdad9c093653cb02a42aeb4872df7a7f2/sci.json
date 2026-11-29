@@ -1,0 +1,445 @@
+{
+ "title": "In multi-echo fMRI of 30 study groups, deep white-matter BOLD-like signal follows the cortex by 2.3 s and its non-BOLD signal by 0.6 s; a zero-lag, cortex-like part fades within 6 mm of other tissue",
+ "abstract": "In deep white matter, the part of the fMRI signal that comes from blood oxygen (the BOLD-like part) follows the cortex by about 2.3 s, and the part that does not come from blood oxygen follows it by only 0.6 s; near other tissue, a cortex-like part with no delay is mixed in and fades within about 6 mm. This matters because white-matter signals are used as noise regressors and as zero-lag 'white-matter functional connectivity': in deep white matter the zero-lag link to the cortex is about half non-BOLD, the BOLD part is not a partial-volume copy, and masks probably need at least 6 mm erosion.\n\nIn multi-echo fMRI, the signal at several echo times (TE) separates into a TE-dependent part (a change of the decay rate R2*, from deoxyhaemoglobin) and a TE-independent part (a change of S0: inflow, motion, scanner gain). We used ReadyNeuro, minimally preprocessed OpenNeuro fMRI with each echo as a separate run. We split 30 multi-echo study units at random into 10 discovery and 20 confirmation units before we read data, and fixed five tests before we analysed the confirmation units. Depth of a white-matter voxel is its distance to the nearest other tissue. Each depth band was cross-correlated with the cortex of the other hemisphere.\n\nIn the 20 confirmation units (177 people, 325 runs, rest and 28 tasks), the R2* peak lag rose with depth by 0.37 s per mm (95% CI 0.32 to 0.41; 20 of 20 units, 176 of 177 people) to 2.3 s at 6 mm or deeper; the S0 lag was 0.6 s, with a slope of 0.04 s per mm. All five tests passed, including a positive control (cerebellum 1.2 s later); a secondary test about noise regression failed. After an independent review, a post hoc analysis showed that the depth gradient is mostly a mixture: the weight of the zero-lag, cortex-like part fell to 0.5 at 3.8 mm and below 0.15 at 6 mm (deeper with larger voxels in pooled data, rho 0.55, but not significant in confirmation alone), and the residual gradient beyond 6 mm was 0.13 s per mm. S0 and R2* share samples and the slope did not grow with repetition time, so missing slice-timing correction does not explain the delay. Delayed and deeper-is-later white-matter BOLD and a T2*-specific lag structure were reported in single studies; new are the S0/R2* split by depth, the mixture account, and the pre-registered test over 20 held-out study units. Limits: no physiological recordings; 3 T data; rigid alignment; the lag cannot separate arterial, venous and slower-response causes.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.med-ph"
+  }
+ ],
+ "keywords": [
+  "white matter",
+  "BOLD fMRI",
+  "multi-echo fMRI",
+  "R2*",
+  "S0",
+  "haemodynamic delay",
+  "lag",
+  "depth",
+  "partial volume",
+  "nuisance regression",
+  "functional connectivity",
+  "ReadyNeuro",
+  "OpenNeuro",
+  "pre-registration",
+  "cerebrovascular"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_lag_by_depth.png",
+   "caption": "Cross-correlation of white-matter depth bands with the cortex of the other hemisphere for the R2* (BOLD-like) and S0 parts, and the peak lag against depth for each study unit; top discovery, bottom confirmation."
+  },
+  {
+   "path": "files/figures/fig2_coupling_by_depth.png",
+   "caption": "Zero-lag and peak-lag correlation with the cortex, and fluctuation amplitude relative to cortex, against white-matter depth (median over study units)."
+  },
+  {
+   "path": "files/figures/fig4_mixing_depth.png",
+   "caption": "Post hoc: weight of the zero-lag cortical copy in the white-matter R2* curve against depth, and the depth where it falls to 0.5 against native voxel size (one point per study unit)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:00899b37a631a50271120806ef96e3d7f1d8380131579e60ad3b583c28816a6d",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "First version; its README had a garbled reproduction paragraph. Data, code and results are unchanged."
+  },
+  {
+   "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+   "reason": "Campaign A2 (place within one brain); leaf wm-bold."
+  },
+  {
+   "target": "sci:sha256:1779d0f82762c65770356aa7e18bfd5751f5ad415bc092c817e3e702bfacb215",
+   "reason": "Earlier wm-bold paper (local fibre-aligned correlation); our zero-lag S0 finding in deep white matter is relevant to its deep-zone result."
+  },
+  {
+   "target": "sci:sha256:64f2ee27e25087b0e1fea0524cf358323d92883ca1fb97a57c58f2c352e109f2",
+   "reason": "Earlier wm-bold paper (rest vs task deep-WM patterns at zero lag); we show the deep-WM BOLD-like link to cortex is delayed."
+  },
+  {
+   "target": "sci:sha256:d4d2418ec7069deceb71288a0931d3a24d357fb420edf102e974198fabfbb081",
+   "relations": [
+    "uses"
+   ],
+   "reason": "We use its TE table for echoes without a sidecar TE and its range-read approach for ReadyNeuro shards."
+  },
+  {
+   "target": "sci:sha256:3cefc9dc66362b4603e19e64bcc6b4b621613737f000c51fb7572a08bdb0b92e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Strict copy register used to merge accessions that share runs into one study unit."
+  },
+  {
+   "target": "sci:sha256:a634fc0ab249502943632302b9458138002d2d3fc6fae144984ea57a04204df7",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Its cerebellar delay of about 1 s is our positive control; we find 1.2 s in the R2* part."
+  },
+  {
+   "target": "sci:sha256:38b6988108878e72400c484861e772d83f08aa1bfc0f58552c20da3989d575f7",
+   "reason": "Uses deep white matter as a spectral reference; we show deep-WM BOLD-like fluctuations are a delayed signal of one third of cortical amplitude."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro manifests and shard access."
+  },
+  {
+   "target": "doi:10.1016/j.media.2023.102789",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SynthSeg segmentation used for depth."
+  },
+  {
+   "target": "doi:10.1038/s41592-022-01681-2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TemplateFlow templates."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer 2018 atlas."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2011.12.028",
+   "reason": "Multi-echo separation of BOLD and non-BOLD signals."
+  },
+  {
+   "target": "doi:10.1093/texcom/tgaa056",
+   "reason": "Resting-state white-matter HRF lag increases from superficial to deep white matter (Wang et al. 2020)."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0222787",
+   "reason": "Multi-echo lag structure is in the T2* part, not S0 (Aso et al. 2019)."
+  },
+  {
+   "target": "doi:10.1523/JNEUROSCI.3872-16.2017"
+  },
+  {
+   "target": "doi:10.1073/pnas.1711567115"
+  },
+  {
+   "target": "doi:10.1038/s41467-019-09076-2",
+   "reason": "Delayed white-matter haemodynamic response."
+  },
+  {
+   "target": "doi:10.1073/pnas.2103104118"
+  },
+  {
+   "target": "doi:10.1073/pnas.2219666120"
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851671",
+   "reason": "White-matter latency structure at rest (Guo et al. 2022)."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12594490",
+   "reason": "White-matter intrinsic networks (Itkyal et al. 2025)."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928460",
+   "reason": "Systemic low-frequency oscillations by tissue type (Tong et al. 2016)."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3915204",
+   "reason": "White-matter CVR timing (Thomas et al. 2014)."
+  },
+  {
+   "target": "https://archive.ismrm.org/2012/0204.html",
+   "reason": "Deeper white matter has longer CO2/O2 response delays."
+  },
+  {
+   "target": "https://researchinformation.umcutrecht.nl/en/publications/examining-the-regional-and-cerebral-depth-dependent-bold-cerebrov/",
+   "reason": "Depth-dependent CVR at 7 T (Bhogal et al. 2015)."
+  },
+  {
+   "target": "doi:10.1101/2021.09.03.458842",
+   "reason": "Medullary veins and white-matter CVR lag at 7 T (Bhogal et al.)."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7328303",
+   "reason": "Systemic vascular effects in white matter (Özbay et al. 2018)."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002156",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002278",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003499",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003592",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004499",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004627",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004662",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005752",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006045",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006303",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006693",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006948",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007637",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007661",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000254",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000258",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds001491",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003192",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003511",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003643",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003814",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003823",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004516",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005009",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005123",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005354",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005449",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006110",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006131",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006185",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006193",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006926",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007396",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007407",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007908",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds008159",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro study read through ReadyNeuro."
+  }
+ ]
+}
