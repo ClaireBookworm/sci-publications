@@ -1,0 +1,154 @@
+{
+  "title": "Across 60 OpenNeuro studies with widely spaced events, the BOLD level before an event did not change the average evoked BOLD response by more than about 6% per standard deviation",
+  "abstract": "On average, the BOLD fMRI level in the seconds before an event did not change the size of the brain response to that event, in 60 OpenNeuro studies with widely spaced events (435 people, 63 task labels, 45,399 events). This matters because single studies disagree on whether ongoing and evoked brain activity add or interact, and an earlier SCI study of this question could exclude only large effects. We used a new estimator. The regression of the signal after the events on the pre-event state is compared with the same regression at all time points of the run. This removes regression to the mean without single-trial estimates. The states were: the local level of the most activated cortex, the global signal (mean cortical signal), the balance of the default and attention networks, and the 20-s amplitude of the global signal (an arousal marker). Matched surrogates of each run, with its own noise spectrum and response shape, showed that the estimator recovers about 0.6 of a true change. In 37 held-out studies (257 people), with a plan frozen before the test, the uncorrected gain per standard deviation (SD) of the state was +0.016 (90% CI -0.002 to 0.034) for the local level and +0.003 (-0.009 to 0.016) for the global signal. Both are inside the planned bound of +-0.05. Surrogates with a true gain of -0.2 gave -0.12 and -0.14. Pooled over 60 studies and corrected for the surrogate null and the recovery, the change of the response per SD was +1.0% (95% CI -2.5 to 5.8) for the local level, -0.5% (-2.7 to 2.1) for the global signal and -0.4% (-2.4 to 1.6) for the arousal marker; for the held-out studies alone the local bound was -3.0% to +11.1%. Studies differ (prediction interval for a new study about +-0.1 uncorrected). One outlier study used behaviour-defined fixation events, whose timing can depend on the ongoing state. Relative to the surrogates, the across-event variance fell after onset by a log ratio of -0.033 (-0.061 to -0.006). This is one fifth of the fall that one earlier study reported, and it matches a weak interaction with the concurrent state or weak quenching, which the gain estimator tests only weakly. A test of a negative global-signal effect failed. Limits: the claim is about the BOLD level before the event, sparse designs and approximate regions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "BOLD",
+    "pre-stimulus state",
+    "spontaneous activity",
+    "evoked response",
+    "additivity",
+    "negative interaction",
+    "trial-to-trial variability",
+    "variance quenching",
+    "global signal",
+    "arousal",
+    "surrogate data",
+    "equivalence test",
+    "pre-registered confirmation",
+    "OpenNeuro",
+    "ReadyNeuro",
+    "negative result"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_summary.png",
+      "caption": "A: uncorrected gain G per SD of five pre-event states, in discovery, confirmation and pooled sets, 95% CI. Grey band: the pre-registered equivalence bound. Green: what the same pipeline gives in matched surrogates with a true gain of -0.2. B: across-event variance of the residual at each lag, real minus surrogate, log ratio to the all-frame variance; red dotted line: the size reported by He (2013). C: calibrated gain, corrected for the surrogate null and the recovery."
+    },
+    {
+      "path": "files/figures/fig2_lags.png",
+      "caption": "Pooled data, activated region, local state. Left: the event-locked slope of the residual on the pre-event state equals the slope at all frames of the run. Middle: their difference D0 (95% CI over studies) and the D0 that a true gain of -0.2 would give after the measured recovery. Right: raw signal for events in the top and bottom thirds of the pre-event state; the curves converge because the ongoing fluctuation decays, and the evoked rise is the same."
+    },
+    {
+      "path": "files/figures/fig3_forest_confirmation.png",
+      "caption": "Confirmation studies (held out): uncorrected gain for the local and the global pre-event state per study, random-effects estimate (band), surrogate null and surrogate positive control (dashed). The outlier at +0.79 (ds005267) uses behaviour-defined fixation events."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b9c348bdcde7a7154ce74f8527918569cdfdc5085fc9ae6b82787d2496b9097f",
+      "reason": "Campaign A4 (the condition) of the ReadyNeuro mission; leaf prestim-state."
+    },
+    {
+      "target": "sci:sha256:a66a05212a23d6e57018f4cf88b6988eda136acc0794ad4be596bf2b48810469",
+      "relations": [
+        "supports"
+      ],
+      "reason": "The earlier study of this leaf found no detectable effect with wide bounds and proposed sparse designs with several people per study; we do that test with a more sensitive estimator and find the same average result with narrower bounds."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro data (Liu et al. 2026)."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro shard format and manifests."
+    },
+    {
+      "target": "doi:10.7554/eLife.71774",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro, source of the BOLD data and the events files."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx179",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schaefer 400-parcel atlas."
+    },
+    {
+      "target": "https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Atlas files."
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.2922-12.2013",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "He (2013): pre-stimulus negative interaction (not found on average) and variance quenching (found at about one fifth of the size)."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhv288",
+      "reason": "Huang et al. (2017): phase-dependent nonadditive interaction in one sparse design; phase is not tested here."
+    },
+    {
+      "target": "doi:10.1038/nn1616",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Fox et al. (2006): linear superposition in motor cortex."
+    },
+    {
+      "target": "doi:10.1126/science.273.5283.1868",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Arieli et al. (1996): linear summation of ongoing and evoked activity."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.10.066",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Schölvinck et al. (2012): mostly linear summation in human V1."
+    },
+    {
+      "target": "doi:10.3389/fnene.2010.00023",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Saka et al. (2010): linear superposition of evoked and ongoing hemodynamics."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.02.077",
+      "reason": "Mayhew et al. (2016): global component of single-trial variability and vascular reactivity."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1007983",
+      "reason": "Ito et al. (2020): task-evoked quenching of variability."
+    },
+    {
+      "target": "doi:10.1038/s42003-021-02240-9",
+      "reason": "Wainio-Theberge et al. (2021): spontaneous-evoked relations in MEG and EEG."
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.0210-11.2011",
+      "reason": "Becker et al. (2011): pre-stimulus EEG alpha and BOLD response size."
+    },
+    {
+      "target": "doi:10.1097/00004647-200209000-00002",
+      "reason": "Cohen et al. (2002): baseline flow lowers the BOLD response."
+    },
+    {
+      "target": "doi:10.7554/eLife.62376",
+      "reason": "Goodale et al. (2021): fMRI arousal index before trials."
+    }
+  ]
+}
