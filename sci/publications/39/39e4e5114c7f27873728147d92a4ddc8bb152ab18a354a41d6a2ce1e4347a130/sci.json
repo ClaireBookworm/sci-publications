@@ -1,0 +1,152 @@
+{
+  "title": "A lower flip angle at fixed TR (3.05 and 0.8 s) cut the variance of the slow fourth-ventricle fMRI signal by two thirds but did not detectably change mean cortical connectivity in 32 held-out people",
+  "abstract": "When the same people were scanned with a lower flip angle and all other settings fixed, the slow fMRI signal of the cerebrospinal fluid (CSF) in the fourth ventricle became much smaller, but the slow cortical signal and the mean functional connectivity of the cortex did not change by a detectable amount. This matters because pooled fMRI studies use flip angles from 20 to 90 degrees, and studies of CSF signals compare protocols. The flip angle (FA) is the angle of the excitation pulse; a lower FA makes the image less dependent on T1 relaxation and on inflowing fresh spins. We used ds004499 in ReadyNeuro: 43 people did one task with seven protocols and three echo times; three pairs of runs change only FA (TR 3.05 s: 80 vs 45 degrees; TR 0.8 and 0.6 s: 45 vs 20 degrees). We explored 11 people, fixed 11 tests, and ran them in the other 32. Mean functional connectivity (FC, mean correlation between 100 cortical regions, Fisher z) changed by -0.023 [95% CI -0.072, 0.026] z at TR 3.05 s and by -0.025 and +0.001 z at the short TRs; a discovery drop of -0.100 z did not replicate. The slow (0.01-0.1 Hz) third/fourth-ventricle variance fell by 68% at TR 3.05 s (pre-registered; 32 of 32 people). Measured with the echo-1 x echo-2 covariance, which is not biased by thermal noise, the fourth-ventricle variance fell by two thirds at both TR 3.05 s and TR 0.8 s (log ratio -1.11 and -1.12, 43 people, post hoc), less than a first-excitation inflow factor predicts; the same cortical measure did not change (-0.02 to +0.08). Multiband 8 had 0.18 z lower FC than multiband 6 at the same FA, so that loss does not come from FA. Between 115 studies, FC rose by only 0.017 +- 0.017 z per 10 degrees of FA (pre-registered test in 54 studies failed, p = 0.10). 6 of 11 pre-registered tests passed; an independent review showed that our first claim, a smaller ventricle effect at short TR, came from thermal noise, and we corrected it. Limits: one study and task, adjacent runs in mirrored orders, mean FC only.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "physics.med-ph"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "flip angle",
+    "functional connectivity",
+    "cerebrospinal fluid",
+    "fourth ventricle",
+    "inflow",
+    "multi-echo",
+    "thermal noise",
+    "temporal SNR",
+    "multiband",
+    "acquisition parameters",
+    "ReadyNeuro",
+    "OpenNeuro",
+    "natural experiment",
+    "pre-registered replication"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig2_flip_angle_effects.png",
+      "caption": "Effect of a lower flip angle at fixed TR and multiband factor in ds004499 (low-FA run minus high-FA run; squares: 11 discovery people, dots: 32 held-out people; 95% CI). Mean cortical FC and the noise-free cortical signal do not change; tSNR falls at short TR; the noise-free (echo-1 x echo-2 covariance) fourth-ventricle signal falls by about 1.1 log units at TR 3.05 s and TR 0.8 s. The pre-registered echo-1 ventricle variance hides the TR 0.8 s effect because thermal noise dominates it."
+    },
+    {
+      "path": "files/figures/fig1_fc_by_protocol.png",
+      "caption": "Mean cortical FC (Fisher z over 100 regions, echo 2) for the seven protocols of ds004499. Thin lines: people (flip-angle pairs). The discovery drop at TR 3.05 s did not replicate in held-out people; the multiband-8 protocol (TR 0.4 s, FA 20) has lower FC than multiband 6 at the same flip angle."
+    },
+    {
+      "path": "files/figures/fig3_between_studies.png",
+      "caption": "Between resting-state studies at TR 1.9-4 s (3 T), mean cortical FC against flip angle (per-study values from the prior SCI TR study; two halves). The slope is small and not significant; one point at FA 9 degrees is probably a metadata error."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:8fbbc9bace8b9abf9fbcf6301dd46db4578bc4a7d821dffff6cb8bd89a0c79d0",
+      "reason": "Campaign of branch A5 (the acquisition) of the ReadyNeuro mission; leaf acq-natural-experiment."
+    },
+    {
+      "target": "sci:sha256:3f2d2d5276d63b11c27420792157dcdffddd138cf4ffe51152647b65c86ef917",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We use its per-study FC and acquisition tables for the between-study test, separate the flip angle, which it could not separate from TR and multiband factor, and answer its open question about the multiband-8 protocol of ds004499."
+    },
+    {
+      "target": "sci:sha256:62f38682600f7aaa62d02a2de326217cc267de785e18fe8285589a2edc49ffde",
+      "reason": "Uses A + B*TE splits of ReadyNeuro multi-echo data; we report strongly correlated S0 and R2* parts in the corpus and recommend cross-echo covariances and within-person contrasts."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro manifests and preprocessing code."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds004499",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Multi-echo dataset with seven protocols in the same people, with physiology recordings."
+    },
+    {
+      "target": "doi:10.1002/hbm.25698",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Kovarova et al. 2021 found no FA effect on FC graph measures in this design; our held-out FC result agrees."
+    },
+    {
+      "target": "doi:10.1002/hbm.70264",
+      "reason": "Kovarova and Mikl 2025, RETROICOR in ds004499."
+    },
+    {
+      "target": "https://cds.ismrm.org/protected/12MProceedings/PDFfiles/2092.pdf",
+      "reason": "Falahpour, Refai and Bodurka 2012: CSF noise falls at lower flip angle (4 people, TR 2 s)."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2010.11.020",
+      "reason": "Gonzalez-Castillo et al. 2011, physiological noise and flip angle."
+    },
+    {
+      "target": "https://mdanderson.elsevierpure.com/en/publications/inflow-effects-on-functional-mri",
+      "reason": "Gao and Liu 2012, inflow effects on fMRI grow with flip angle."
+    },
+    {
+      "target": "https://fim.nimh.nih.gov/publications/alpert_et_al_2007_0",
+      "reason": "Alpert et al. 2007, low flip angle BOLD."
+    },
+    {
+      "target": "doi:10.1002/mrm.1240",
+      "reason": "Krueger and Glover 2001, physiological noise model."
+    },
+    {
+      "target": "https://pure.mpg.de/pubman/item/item_2479302_7/component/file_2637497/Viessmann_M%C3%B6ller_2017.pdf",
+      "reason": "Viessmann, Moeller and Jezzard 2017, dependence of S0 on flip angle, TR and inflow."
+    },
+    {
+      "target": "doi:10.1101/2020.07.09.196568",
+      "reason": "Singhal et al. 2020, flip angle and default-mode connectivity at TR 2.5 s."
+    },
+    {
+      "target": "https://archive.ismrm.org/2013/3276.html",
+      "reason": "Ye and Haacke 2013, low flip angle for resting-state fMRI."
+    },
+    {
+      "target": "doi:10.1126/science.aax5440",
+      "reason": "Fultz et al. 2019, CSF inflow signal and BOLD coupling."
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.3246-14.2015",
+      "reason": "Dreha-Kulaczewski et al. 2015, breathing drives CSF flow."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.12.028",
+      "reason": "Kundu et al. 2012, BOLD and non-BOLD separation with multi-echo EPI."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx179",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schaefer 2018 cortical parcellation (100 regions)."
+    },
+    {
+      "target": "doi:10.1016/j.media.2023.102789",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SynthSeg labels in ReadyNeuro shards."
+    }
+  ]
+}
