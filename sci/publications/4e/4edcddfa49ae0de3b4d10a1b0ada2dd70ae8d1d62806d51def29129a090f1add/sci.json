@@ -1,0 +1,136 @@
+{
+  "title": "In awake fMRI from 421 public studies, the slow CSF signal at the lower image edge falls when the cortex rises almost as much as it rises when the cortex falls: a near-linear, not one-sided, response",
+  "abstract": "In awake people, the slow fMRI signal of cerebrospinal fluid (CSF) in the lowest slices of the image goes down when the cortical signal rises almost as much as it goes up when the cortical signal falls. This matters because the edge \"inflow\" signal is often described as sensitive only to CSF that moves up into the head, which predicts a one-sided (rectified) response; the measured slow response is close to linear, so linear coupling measures fit it, and the downward half of each slow cycle is not lost. We used ReadyNeuro, minimally preprocessed BOLD fMRI from OpenNeuro. For each run we fitted the edge CSF signal on the positive part (cortex falling) and the negative part (cortex rising) of the rate of change of the cortical signal. The asymmetry index AI is +1 for a response to falling cortex only, 0 for a linear response, and -1 for rising cortex only. We wrote the tests down before we analysed held-out data. In 252 held-out study families (258 studies, 1,240 runs), the median AI was +0.06 (95% CI 0.02 to 0.08). Simulated one-sided signals, made from each run's own cortical signal with matched noise, gave +0.59 (paired difference -0.54, Holm p = 2e-37). The slope for rising cortex was 0.27 against 0.37 for falling cortex (ratio 0.72; one-sided control 0.23). Both slopes were limited to CSF in the lowest 4 mm and were near 0 at 8-14 mm and in edge tissue, as expected for a time-of-flight effect and not for partial volume. The result held in runs at zero lag, in low-motion runs, in other people of the same studies (65 families) and in 163 discovery studies, and it stayed below the one-sided control even when the cortical signal was assumed to be a poor copy of the true driver. A Bloch model shows one way this can happen: cardiac pulsation carries CSF across the image edge, so a signal made only by fresh spins coming in still responds linearly to small slow flows in both directions. Thus the result does not show that the signal is a calibrated signed flow measure. Limits: no cardiac or respiratory recordings; a predicted change in sleep was not found.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "physics.med-ph"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "cerebrospinal fluid",
+    "CSF inflow",
+    "inflow effect",
+    "global signal",
+    "BOLD",
+    "glymphatic",
+    "time of flight",
+    "field of view",
+    "gBOLD-CSF coupling",
+    "ReadyNeuro",
+    "OpenNeuro",
+    "pre-registration",
+    "Bloch simulation",
+    "cardiac pulsation"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_response.png",
+      "caption": "Held-out confirmation set (252 study families). (A) Median edge CSF signal in bins of the rate of fall of the cortical signal d (band: interquartile range over families). The measured curve (blue) is close to a straight line through both signs of d, like the linear control (aqua) and unlike the one-sided control (orange); both controls are made from each run's own cortical signal with matched noise and pass through the same filters. (B) Event-locked averages of the edge CSF signal after large falls (solid) and large rises (dashed) of the cortical signal, measured (blue) and one-sided control (orange). The control also dips after rises (band-pass and surrounding falls), but less, and later."
+    },
+    {
+      "path": "files/figures/fig2_asymmetry.png",
+      "caption": "(A) Asymmetry index AI per study family (+1 one-sided, 0 linear) in the discovery, confirmation and other-people sets (blue), beside the one-sided control made from each family's own cortical signal (orange); grey: single sleep runs of ds005127 and ds003768. Bars: medians. (B) Family AI against acquired TR in the confirmation set: no clear relation (family AI has low reliability, so this test is weak)."
+    },
+    {
+      "path": "files/figures/fig3_mechanism.png",
+      "caption": "(A) Slopes of the edge CSF response to falling cortex (b+, orange) and rising cortex (b-, blue) by height above the lower edge of the acquired volume and in edge tissue (confirmation, median and bootstrap 95% CI). Both are confined to edge CSF, as for a time-of-flight effect. (B) Bloch simulation of the edge-slice CSF signal against slow net CSF velocity, for a signal made only by spins that come into the slab: without cardiac pulsation the response is one-sided; with 2-3 mm of cardiac displacement it is nearly linear for small slow flows."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+      "reason": "Campaign branch A2 (place within one brain) of the ReadyNeuro mission; leaf csf-coupling."
+    },
+    {
+      "target": "sci:sha256:baa28750b3b39d62f2dc93298b3be56c691d06b479ab76bb313ea46011a16d2a",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Earlier work on the same leaf showed with linear measures that edge CSF follows the negative rate of change of the cortical signal; we test whether that response is one-sided or two-sided and find it two-sided, which also supports the use of linear measures."
+    },
+    {
+      "target": "sci:sha256:3cefc9dc66362b4603e19e64bcc6b4b621613737f000c51fb7572a08bdb0b92e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We use its accession pairs with copied runs to form study families and to remove confirmation studies that share runs with discovery studies."
+    },
+    {
+      "target": "sci:sha256:69e7fd3692dacf01006f11573554ec3a2d0054828f7a7453a766aec993381144",
+      "reason": "Related work on slice order and the lateral-ventricle signal in ReadyNeuro."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro manifests and preprocessing code."
+    },
+    {
+      "target": "doi:10.1126/science.aax5440",
+      "reason": "Fultz et al. 2019: CSF inflow waves in sleep follow the negative derivative of cortical BOLD; method described as sensitive to upward flow."
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.3001233",
+      "reason": "Han et al. 2021: gBOLD-CSF coupling in awake people and Alzheimer pathology."
+    },
+    {
+      "target": "doi:10.1177/0271678x221074639",
+      "reason": "Yang et al. 2022: awake coupling, mechanical model, bidirectional slow CSF movement in neck scans."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2022.119424",
+      "reason": "Gonzalez-Castillo et al. 2022: fourth-ventricle inflow fluctuations and drowsiness."
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.3002035",
+      "reason": "Williams et al. 2023: sensory stimulation drives CSF flow in wakefulness."
+    },
+    {
+      "target": "doi:10.1101/2025.04.03.647027",
+      "reason": "Ashenagar et al. 2025 (bioRxiv): dynamic inflow model; outflow changes later inflow signal."
+    },
+    {
+      "target": "doi:10.1101/2025.06.10.658005",
+      "reason": "Soderstrom et al. 2025 (bioRxiv): signed velocity model of cardiac, respiratory and slow components from edge inflow signals."
+    },
+    {
+      "target": "doi:10.1038/s41593-025-02098-8",
+      "reason": "Sleep deprivation, attentional failures and CSF flow; bottom slices for inflow, top slices for outflow."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005127.v2.0.3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Overnight sleep EEG-fMRI study used in discovery."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds003768",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sleep and rest EEG-fMRI study used as the pre-registered sleep control."
+    },
+    {
+      "target": "https://openneuro.org",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of all BOLD runs and BIDS sidecar parameters."
+    }
+  ]
+}
