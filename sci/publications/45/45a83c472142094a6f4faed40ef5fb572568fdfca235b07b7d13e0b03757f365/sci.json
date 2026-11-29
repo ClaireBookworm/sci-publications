@@ -1,0 +1,662 @@
+{
+ "title": "Rest-to-task BOLD amplitude maps were more alike for the same named task than for different tasks across held-out OpenNeuro laboratories, mainly for motor, stop-signal and film tasks",
+ "abstract": "When people do the same named task in different laboratories, the change of slow BOLD signal amplitude across brain regions from rest to task is more alike than for different tasks, but in this sample mainly motor, stop-signal and film tasks carried this similarity. This matters because task effects on ongoing brain signals are usually measured in one study, so it was not known which of them belong to the task and which to the study. We used ReadyNeuro, minimally preprocessed OpenNeuro fMRI, and only the task label of each run. For each person we subtracted rest-run features from task-run features (the fingerprint). The main feature is a relative amplitude map: the 0.01-0.1 Hz amplitude of 115 regions minus the cortical mean. We coded 14 named paradigms that recur across studies and split 126 studies into a discovery half and a confirmation half before analysis; the confirmation tests were pre-registered. In the confirmation half (30 studies, 136 people), two halves of the people of one study gave fingerprints that correlated at r = 0.36. Confirmation fingerprints correlated more with discovery fingerprints of the same paradigm from other laboratories than with other paradigms (+0.12, permutation p = 0.0005; p = 0.002 after corrections for shared laboratories, one duplicated study and runs with duplicated echoes). A map fitted on 28 discovery studies identified the paradigm of 33 held-out units with balanced accuracy 0.25 (chance 0.083, p = 0.009); after the corrections 0.23 (p = 0.038). In a post hoc check without the motor, stop-signal and film units the identification was at chance (p = 0.30). N-back tasks from 8 studies gave reliable fingerprints inside each study but these did not agree between studies (exploratory). The share of the reliable fingerprint that transfers was not determined (0.25, 95% interval -0.26 to 0.65), and a component common to all tasks of a study, seen in discovery, did not replicate. Limitations: up to 6 people per study, task labels only, so evoked responses are included, and few laboratories per paradigm.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD",
+  "task fingerprint",
+  "rest versus task",
+  "reproducibility",
+  "cross-study",
+  "cognitive ontology",
+  "n-back",
+  "stop signal",
+  "ReadyNeuro",
+  "OpenNeuro",
+  "pre-registration",
+  "split-half reliability",
+  "task map"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_partition.png",
+   "caption": "Similarity of rest-referenced amplitude fingerprints by pair type (a) and the shares of the reliable fingerprint that are paradigm-general (P), shared by a study's tasks (Q) or study-specific (R) (b), for discovery, the pre-registered confirmation, and both halves after the post-review corrections. Dots: estimates; lines: 95% multiplicity-weighted lab-group bootstrap intervals."
+  },
+  {
+   "path": "files/figures/fig3_identification.png",
+   "caption": "a: Held-out identification of confirmation study x paradigm units with discovery centroids (pre-registered test C2, as registered). b: Per-paradigm paradigm share P in each half (exploratory, no intervals); brackets give the number of cross-lab pairs."
+  },
+  {
+   "path": "files/figures/fig2_taskmap.png",
+   "caption": "Task map: mean cross-laboratory correlation of half-sample fingerprints between paradigms (both halves pooled). Diagonal: same paradigm in other labs. n: study x paradigm units; t: split-half reliability."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:b9c348bdcde7a7154ce74f8527918569cdfdc5085fc9ae6b82787d2496b9097f",
+   "reason": "Campaign branch A4 (the condition) of the ReadyNeuro mission; leaf task-space."
+  },
+  {
+   "target": "sci:sha256:750d524e3de2923652d327d21598c0f9348b2dfaeaa7806860274f73cc1ce1e1",
+   "reason": "Earlier study on the same leaf (1-3 people per study, family map near chance). We test whether its weak map came from noise; we also replicate its 4-s autocorrelation decrease with an independent pipeline.",
+   "relations": [
+    "supports"
+   ]
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro manifests and shard format."
+  },
+  {
+   "target": "doi:10.7554/eLife.71774",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro (Markiewicz et al. 2021)."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer 2018 parcellation."
+  },
+  {
+   "target": "doi:10.1016/j.media.2023.102789",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SynthSeg segmentation stored in the shards."
+  },
+  {
+   "target": "doi:10.1038/s41592-022-01681-2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TemplateFlow atlas files."
+  },
+  {
+   "target": "doi:10.3389/fninf.2011.00017",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Cognitive Atlas task-concept links."
+  },
+  {
+   "target": "doi:10.1016/j.neuron.2014.05.014",
+   "reason": "Task FC close to rest FC (Cole et al. 2014)."
+  },
+  {
+   "target": "doi:10.1016/j.neuron.2018.03.035",
+   "reason": "Networks dominated by group and individual factors (Gratton et al. 2018)."
+  },
+  {
+   "target": "doi:10.1523/JNEUROSCI.2111-11.2011",
+   "reason": "Task-rest differences in BOLD scale-free dynamics (He 2011)."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1007983",
+   "reason": "Task-evoked quenching of variability (Ito et al. 2020)."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1006565",
+   "reason": "Cross-study decoding of cognitive concepts from activation maps (Varoquaux et al. 2018)."
+  },
+  {
+   "target": "doi:10.1111/j.1467-9280.2009.02460.x",
+   "reason": "Decoding mental states across individuals (Poldrack et al. 2009)."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1008795",
+   "reason": "Representations of cognition across 35 studies improve decoding (Mensch et al. 2021)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2206.11417",
+   "reason": "Self-supervised models on 34 OpenNeuro datasets decode mental states (Thomas, Re & Poldrack 2022)."
+  },
+  {
+   "target": "doi:10.1006/nimg.1998.0360",
+   "reason": "Reproducibility of a working-memory task across four sites (Casey et al. 1998)."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhr099",
+   "reason": "Decoding cognitive states from whole-brain connectivity (Shirer et al. 2012)."
+  },
+  {
+   "target": "doi:10.1101/2024.05.23.595597",
+   "reason": "Two n-back variants are not interchangeable (Tubiolo et al. 2024)."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000030",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000201",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000224",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds001021",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds001553",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002158",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002549",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002643",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002766",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002785",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002790",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002843",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003085",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003404",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003424",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003437",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003452",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003466",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003495",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003548",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003659",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003768",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003798",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003831",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003835",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003849",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004097",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004134",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004169",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004182",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004192",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004469",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004592",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004597",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004636",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004697",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004718",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004892",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005003",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005017",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005073",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005088",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005165",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005226",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005230",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005237",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005270",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005339",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005345",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005346",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005418",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005449",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005454",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005464",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005525",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005581",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005598",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005623",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005850",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005874",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005896",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005901",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005917",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006110",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006148",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006156",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006185",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006303",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006395",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006598",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006683",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006686",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006707",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006731",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006893",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006952",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007036",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007063",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007116",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007182",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007231",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007286",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007388",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007396",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007637",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds008162",
+   "relations": [
+    "uses"
+   ]
+  }
+ ]
+}
