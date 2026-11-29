@@ -1,0 +1,151 @@
+{
+  "title": "In 45 held-out OpenNeuro fMRI studies, the global share of slow cortical BOLD fluctuation fell about 5% per decade of age, also in task runs; sleepiness predicted about a quarter of the fall",
+  "abstract": "Inside fMRI studies, the part of the slow cortical signal that the whole cortex shares becomes smaller with age, by about 5% per decade, in rest and in task runs, while local signal fluctuations do not become smaller. This matters because a large global signal is a sign of drowsiness and young adults are sleepier than older adults; a sleep-deprivation calibration suggests that sleepiness explains only a quarter to a third of the age effect, with wide uncertainty. We used ReadyNeuro, minimally preprocessed BOLD (blood-oxygen-level-dependent) fMRI from OpenNeuro. The global share is the variance of the mean slow (0.01-0.1 Hz) cortical signal divided by the mean variance of single cortical voxels, in 60-s windows; it is close to an amplitude-weighted mean correlation between cortical voxels. We split studies at random into discovery and confirmation sets before we analysed data, and we wrote the tests before we analysed the confirmation set. We computed age effects inside each study and pooled them with random effects. In 45 confirmation studies (1,331 people, age 12-94), the rest global share fell by 4.5% of its mean per decade (pre-registered primary test, z = -3.5; discovery similar but more variable between studies); on a log scale 5.9% (95% CI 3.2-8.4%). It fell by a similar amount in task runs (6.1%; 21 studies with task runs). Local voxel amplitude did not fall (+0.8% per decade). The decline came mostly from a smaller global-signal amplitude, in cortex and cerebrospinal fluid but not in white matter. Two pre-registered drowsiness signatures were weak: the age effect was not larger in rest than in task (but sleep loss was not rest-specific either), and a smaller rise of the share over the run in older people passed narrowly but changed with the estimator. In a sleep-deprivation study (ds000201, 70 people scanned twice), sleep loss raised the global share by 17% (p = 0.005) and each point of rated sleepiness (Karolinska Sleepiness Scale) by 7-10%. Older people were 1 point less sleepy than young people, which predicts 25% (95% interval 6-69%) of the age effect. Post hoc, the young-old gap in that study did not shrink after adjustment for sleepiness or self-reported nodding off. Limits: no physiological, eye or motion recordings; sleepiness rated before the scan; one rest and one task run per person; three large studies carry 43% of the confirmation weight, and the discovery set alone was not robust.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "BOLD",
+    "aging",
+    "lifespan",
+    "global signal",
+    "functional connectivity",
+    "drowsiness",
+    "vigilance",
+    "sleep deprivation",
+    "time in scan",
+    "resting state",
+    "task fMRI",
+    "meta-analysis",
+    "pre-registration",
+    "ReadyNeuro",
+    "OpenNeuro"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_age_effects.png",
+      "caption": "A: within-study age effects per decade (random effects, 95% CI) in discovery (grey) and held-out confirmation studies (blue); orange: rest-level age effect predicted from the sleepiness difference between young and old people, calibrated with sleep deprivation in ds000201 (bootstrap 95% interval). B: confirmation age effect on the ln global share in each 60-s rest window (window 1 = 60-120 s; numbers: studies)."
+    },
+    {
+      "path": "files/figures/fig2_ds000201.png",
+      "caption": "ds000201 sleep deprivation (positive control). A: rest ln global share per person after normal sleep and after sleep deprivation, young and old. B: sleep-deprived minus normal difference per minute of rest. C: the effect in rest, task and their difference."
+    },
+    {
+      "path": "files/figures/fig3_lifespan.png",
+      "caption": "Lifespan curves with a fixed effect per study, relative to age 25 (95% bootstrap bands over studies): rest ln global share (left) falls from about 30 years; ln local voxel amplitude (right) does not fall."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7268eacfa1d004323696e295e783504d54461de5c74311ada55490259ee7791c",
+      "reason": "Campaign A3 (the person), leaf age-dynamics."
+    },
+    {
+      "target": "sci:sha256:38b6988108878e72400c484861e772d83f08aa1bfc0f58552c20da3989d575f7",
+      "reason": "Earlier work on the same leaf (age and the cortical BOLD spectrum); it named drowsiness as a candidate cause of early-adult change, which we test for the global signal."
+    },
+    {
+      "target": "sci:sha256:b0d898c09ad37c8b68885b76065f63dd101489a2d359bdde7787ef77d6294e23",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Our mean/std sanity check reproduces the basal-ganglia tSNR loss with age."
+    },
+    {
+      "target": "sci:sha256:aea35b1e4e8b78ec3fb18ca5e29e688207f4f2aadb0b2f2e317b4712a25533b9",
+      "reason": "Within-run rise of slow BOLD amplitude in rest runs; we test whether it depends on age."
+    },
+    {
+      "target": "sci:sha256:59074be38feadd2e7a34754d97e8025cc6cbbc01653f87da4c7f08ec824d474f",
+      "reason": "Time-in-run changes of the global signal in ReadyNeuro."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro manifests and preprocessing code (commit 997ce2c)."
+    },
+    {
+      "target": "https://openneuro.org",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source studies and participants files."
+    },
+    {
+      "target": "doi:10.1038/s41598-017-09744-7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ds000201 Stockholm Sleepy Brain study; sleep deprivation raised global-signal variability."
+    },
+    {
+      "target": "doi:10.1038/s41593-025-01907-4",
+      "reason": "Lifespan decline of the global mean of the functional connectome in 33,250 people."
+    },
+    {
+      "target": "https://www.sciencedirect.com/science/article/pii/S1053811925004239",
+      "reason": "Same ds000201 cohort: grey-matter-CSF coupling changes after sleep loss mainly in young adults."
+    },
+    {
+      "target": "doi:10.1093/sleep/33.2.211",
+      "reason": "Daytime sleep propensity falls with age."
+    },
+    {
+      "target": "doi:10.1111/j.1532-5415.2009.02303.x",
+      "reason": "Older adults tolerate sleep deprivation better."
+    },
+    {
+      "target": "doi:10.1038/s41598-022-07578-6",
+      "reason": "Global-signal fluctuation falls with age."
+    },
+    {
+      "target": "doi:10.1002/hbm.23653",
+      "reason": "Mean connectivity falls with age and tracks vascular health."
+    },
+    {
+      "target": "doi:10.1111/psyp.13714",
+      "reason": "Vascular factors explain age effects on BOLD variability."
+    },
+    {
+      "target": "doi:10.1038/s41562-024-01908-6",
+      "reason": "Connectivity and systemic low-frequency signal rise over a scan."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2014.03.020",
+      "reason": "Drowsiness in rest fMRI."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.07.057",
+      "reason": "Global-signal amplitude tracks EEG vigilance."
+    },
+    {
+      "target": "doi:10.3389/fnins.2020.00321",
+      "reason": "Vigilance as a confound in rest fMRI."
+    },
+    {
+      "target": "doi:10.1162/imag_a_00101",
+      "reason": "Age associations of global-signal topography."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.116373",
+      "reason": "BOLD variability falls with age without a matching EEG change."
+    },
+    {
+      "target": "doi:10.1101/2025.09.12.675828",
+      "reason": "Age-dependent effect of total sleep deprivation on infra-slow global BOLD activity (preprint)."
+    }
+  ]
+}
