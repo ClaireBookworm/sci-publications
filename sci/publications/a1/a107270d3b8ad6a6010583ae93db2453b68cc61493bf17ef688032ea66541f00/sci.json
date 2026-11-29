@@ -1,0 +1,147 @@
+{
+ "title": "In 186 fMRI studies, larger heads raised thalamic relative to cortical temporal noise, about 60 % in line with the receive-coil profile; men had more noise in most tissues, partly from motion",
+ "abstract": "In people with a larger head, the fMRI signal of the thalamus had more temporal noise relative to the cortex, and in a post hoc test about 60% of this change went with the sensitivity profile of the scanner's receive coil. This matters because groups that differ in head size, such as men and women, can show deep-brain fMRI differences that do not come from the brain. We used ReadyNeuro, minimally preprocessed OpenNeuro fMRI. CV (coefficient of variation) is the temporal standard deviation of a voxel divided by its mean; it is the inverse of temporal SNR. ICV is intracranial volume from each person's T1 segmentation. We compared people within a study and pooled studies with random-effects meta-analysis. We explored 80 studies (2,061 people), wrote the tests down, and ran them once on 186 other studies (6,424 people). Two earlier SCI studies had reported the main head-size pattern; about half of our confirmation people were in their samples, and we report the new half separately. Per SD of ICV, the thalamus-minus-cortex log CV rose by 0.25 SD (95% CI 0.22 to 0.29; 0.25 in people new to the leaf), or 2.9% per 10% ICV. In Siemens studies without prescan normalisation, which divides images by the coil's sensitivity map, larger heads made the thalamus darker relative to the cortex in the mean image (-0.58 SD), and each person's intensity ratio reduced the CV effect by 59% (post hoc). With normalisation the intensity effect was near zero (-0.04) and reduced the CV effect by only 4%, but the CV effect stayed (+0.25). An apparent cortical gain in larger heads disappeared when we adjusted for how much brain the EPI field of view covered. A larger effect with smaller voxels passed its registered test but was not robust. ICV removed the sex difference in the thalamus-to-cortex balance. After ICV, men had about 5% higher CV in cortex, white matter and ventricular CSF; measured head motion explained 21 to 47% of this excess, and the rest remained. All eight registered hypotheses passed. Limitations: coil sensitivity and g-factor maps, respiration, body size and head position were not measured; motion data exist for about 60% of people.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.med-ph"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "temporal SNR",
+  "head size",
+  "intracranial volume",
+  "thalamus",
+  "receive coil",
+  "prescan normalize",
+  "voxel size",
+  "thermal noise",
+  "sex differences",
+  "OpenNeuro",
+  "ReadyNeuro",
+  "pre-registration",
+  "meta-analysis",
+  "anatomy-function"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_tests.png",
+   "caption": "Registered tests, discovery (blue, 80 studies) and confirmation (orange, 186 studies), pooled within-study estimates with 95% CI. A: head-size (ICV) effects on log CV and on thalamus-minus-cortex coupling with the global signal. B: head-size effect on the thalamus-to-cortex mean-image ratio and CV ratio in Siemens studies with and without prescan normalisation. C: male-minus-female log CV after ICV, per tissue, without a motion covariate. D: per-study head-size slopes against acquired voxel volume with weighted meta-regression lines."
+  },
+  {
+   "path": "files/figures/fig2_depth.png",
+   "caption": "Exploratory, confirmation set. A: head-size effect on log CV in pure cortex and pure white matter by depth below the edge of the BOLD mask (the field of view cuts this edge in some people). B: head-size effect per structure; in brackets the median depth below the lateral and top surface of the brain."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:7268eacfa1d004323696e295e783504d54461de5c74311ada55490259ee7791c",
+   "reason": "Campaign of branch A3 (the person) of the ReadyNeuro mission; this work is on leaf anatomy-function."
+  },
+  {
+   "target": "sci:sha256:018b49f02a2e7c564ea4cfc98a57ed1923023fa20b5a02ea65f0c029713b68e4",
+   "relations": [
+    "supports"
+   ],
+   "reason": "We replicate its head-size effect on central versus edge tSNR and its sex result in 186 studies, half of the people new to it; it could not confirm a cortical tSNR gain, and our registered gain disappears once field-of-view coverage is adjusted; we use its published sample list."
+  },
+  {
+   "target": "sci:sha256:6dc2a7dbecca1f8c77f9d5d71d62f8d330ec3e287f50df9040e1e49748359d61",
+   "relations": [
+    "supports"
+   ],
+   "reason": "We replicate its thalamic noise and coupling effects of head size and, weakly, its voxel-size dependence; we add the prescan-normalisation test, the mean-image covariate test and the motion analysis of the sex excess; we use its published sample list."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro data release (Liu et al. 2026)."
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies and BIDS sidecars."
+  },
+  {
+   "target": "doi:10.1016/j.media.2023.102789",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SynthSeg segmentation stored in the shards."
+  },
+  {
+   "target": "doi:10.1016/0197-2456(86)90046-2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DerSimonian-Laird random-effects pooling."
+  },
+  {
+   "target": "doi:10.1002/mrm.20925",
+   "reason": "Array-coil SNR is lowest at the centre of the head."
+  },
+  {
+   "target": "doi:10.1002/mrm.22961",
+   "reason": "Coil fit to head size changes SNR."
+  },
+  {
+   "target": "doi:10.1002/mrm.1240",
+   "reason": "Physiological noise scales with signal; tSNR saturates."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2010.11.084",
+   "reason": "Thermal versus physiological noise with array coils."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2020.117002",
+   "reason": "Head size as a confound in UK Biobank imaging."
+  },
+  {
+   "target": "doi:10.3389/fnins.2021.735290",
+   "reason": "Prescan normalize changes regional tSNR."
+  },
+  {
+   "target": "doi:10.1016/S0730-725X(01)00460-X",
+   "reason": "Haematocrit modulates BOLD signal change."
+  },
+  {
+   "target": "doi:10.1002/brb3.70141",
+   "reason": "Sex differences in grey-matter BOLD variance."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2014.12.006",
+   "reason": "Head motion biases T1 morphometry."
+  },
+  {
+   "target": "doi:10.1038/s41467-020-18974-9",
+   "reason": "Sex-biased breathing bursts change fMRI connectivity."
+  },
+  {
+   "target": "doi:10.1002/jmri.22614",
+   "reason": "Prescan normalisation and coil channels change central tSNR."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0184661",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MRIQC metrics (framewise displacement, T1 cjv) from OpenNeuro derivatives."
+  },
+  {
+   "target": "https://openneuro-derivatives.s3.amazonaws.com/mriqc/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro MRIQC derivative tables."
+  }
+ ]
+}
