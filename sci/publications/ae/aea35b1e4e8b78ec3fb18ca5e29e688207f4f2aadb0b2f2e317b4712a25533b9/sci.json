@@ -1,0 +1,132 @@
+{
+ "title": "In 99 held-out OpenNeuro studies, slow BOLD amplitude rises faster in sensory than in association cortex over rest fMRI runs, unlike a DVARS artifact pattern; task runs show a smaller rise",
+ "abstract": "During resting-state fMRI runs, the amplitude of slow brain signals increases about twice as fast in sensory cortex (visual and somatomotor) as in association cortex (default and control); during task runs this sensory-weighted increase is smaller. This matters because the global-signal increase over rest runs, which earlier multi-study analyses could not separate from head-motion artifacts, has a spatial pattern that the artifact measure DVARS does not have; the pattern is that of drowsiness and of systemic low-frequency blood signals. We used ReadyNeuro, minimally preprocessed BOLD (blood-oxygen-level-dependent) fMRI from OpenNeuro, with one person per study. We cut each run into 60-s windows and computed the amplitude (log standard deviation) of 7 cortical networks. The sensory-minus-association index (SA) is the mean visual and somatomotor amplitude minus the mean default, control and limbic amplitude; a change by the same factor in all regions does not change SA. We found the pattern in 37 discovery studies and wrote down four tests before we analyzed 116 held-out studies (other studies, other people). In 99 held-out studies with rest runs, SA increased by 0.015 log units per minute (SE 0.004; median study 0.010; Holm-corrected p = 0.0002): visual and somatomotor amplitude increased by 3.4-3.5% per minute, default and control amplitude by 1.8% per minute. The increase was in the 0.01-0.1 Hz band (0.018 per minute) and absent above 0.1 Hz. With DVARS (frame-to-frame signal change) in the model, it stayed (0.012 per minute; Holm p = 0.04; 0.021 with a brain-edge signal added), and the DVARS effect was not sensory-weighted. It went away when the global-signal amplitude was in the model, so it is the spatial footprint of the global-signal rise. In 58 held-out studies with task runs, SA increased less (0.004 per minute; rest minus task Holm p = 0.014; paired within 41 studies 0.017, SE 0.005), but in the first 4-6 minutes alone the difference was not significant. In successive rest runs of one session, the next run started at about the previous start level of SA (0.01, against 0.15 if there were no reset; p = 0.002, secondary test). A fourth test, that whole-brain amplitude follows time in run more than session time, failed. Limits: no EEG, eye or motion recordings; one person per study; rigid alignment only.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "time in scan",
+  "drowsiness",
+  "vigilance",
+  "resting state",
+  "task fMRI",
+  "global signal",
+  "sensory-association axis",
+  "head motion",
+  "session time",
+  "ReadyNeuro",
+  "OpenNeuro",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/figs/fig1_network_slopes.png",
+   "caption": "Change of slow-signal amplitude per minute in run for 7 cortical networks, ordered from sensory to association cortex, in discovery studies (left) and held-out studies (right). Rest runs (blue) increase most in visual and somatomotor cortex; task runs (orange) increase by about the same amount in all networks. Points: mean over studies; bars: 95% confidence intervals."
+  },
+  {
+   "path": "files/figs/fig2_sa_and_motion.png",
+   "caption": "A: sensory-minus-association amplitude slope (SA) per study, for rest, task and films, discovery and held-out. Diamonds: mean with 95% confidence interval. B: in rest runs, the pattern over networks of the time effect (blue) and of the DVARS (head-motion) effect (violet), each divided by its mean over networks. The time effect is largest in sensory networks; the DVARS effect is not."
+  },
+  {
+   "path": "files/figs/fig3_across_runs.png",
+   "caption": "Successive rest runs of one session. A: change of the SA index from the start of one rest run to the start of the next; grey: value predicted if the within-run rise did not reset; blue: observed. The observed values are consistent with a restart at each run. B: mean whole-brain amplitude (percent units), global coherence and DVARS in the later minus the earlier rest run."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:bae945760f3c1560cf09a5b1c6f34f1acdaf7d7d5446adc539cdf33dbd8734cc",
+   "reason": "Campaign branch A1 (time within one run) of the ReadyNeuro mission; this work is on its leaf time-in-scan."
+  },
+  {
+   "target": "sci:sha256:59074be38feadd2e7a34754d97e8025cc6cbbc01653f87da4c7f08ec824d474f",
+   "reason": "Earlier study of the same leaf: global-signal amplitude trends over runs were modest, differed between sets of studies and followed DVARS. We test a pattern measure that a uniform motion-driven scaling cannot produce, and its run-reset question."
+  },
+  {
+   "target": "sci:sha256:4839c7e00845a91c0e162d6347fc94c14bfe72653974f79218ebebaf3e1de7d5",
+   "reason": "Confirmed a rise of slow global BOLD amplitude in held-out rest runs but could not separate it from DVARS; we compare the spatial pattern of the time effect with the pattern of the DVARS effect."
+  },
+  {
+   "target": "sci:sha256:291a2c863c4dcc86ea56b31d5214de39e40d1e0ed7dbcbd844a61e3f41e8d5e7",
+   "reason": "An EEG-trained sleep axis rises with time in ReadyNeuro rest runs; related evidence for drowsiness during rest."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro code and manifests."
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies and BOLD JSON sidecars (AcquisitionTime)."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer 2018 parcellation (100 parcels, 7 networks)."
+  },
+  {
+   "target": "doi:10.1038/s41592-022-01681-2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TemplateFlow copy of the Schaefer atlas in MNI152NLin2009cAsym."
+  },
+  {
+   "target": "doi:10.1038/s41467-023-38972-x",
+   "reason": "Li et al. 2023: in HCP rest, the time-elapsed amplitude change follows the sensory-association axis."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2017.07.014",
+   "reason": "Bijsterbosch et al. 2017: sensory and motor amplitude rises toward the end of HCP rest scans."
+  },
+  {
+   "target": "doi:10.1038/s41562-024-01908-6",
+   "reason": "Korponay et al. 2024: connectivity and systemic low-frequency signals grow through scans and across HCP rest runs."
+  },
+  {
+   "target": "doi:10.1371/journal.pbio.3000602",
+   "reason": "Orban et al. 2020: more global-signal fluctuation in the second than the first HCP rest run; time of day."
+  },
+  {
+   "target": "doi:10.1016/j.neuron.2014.03.020",
+   "reason": "Tagliazucchi and Laufs 2014: many people lose wakefulness within minutes of rest scans."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2013.07.057",
+   "reason": "Wong et al. 2013: global-signal amplitude is larger at lower EEG vigilance."
+  },
+  {
+   "target": "doi:10.1016/j.mri.2006.04.018",
+   "reason": "Fukunaga et al. 2006: larger slow fluctuations, most in visual cortex, in early sleep."
+  },
+  {
+   "target": "doi:10.1002/hbm.20428",
+   "reason": "Horovitz et al. 2008: larger BOLD fluctuations in light sleep."
+  },
+  {
+   "target": "doi:10.1038/s41467-017-02815-3",
+   "reason": "Liu et al. 2018: arousal-related global signal events are strongest in sensory cortex."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhaa096",
+   "reason": "Gu et al. 2020: arousal and head motion both change over HCP rest runs."
+  }
+ ]
+}
