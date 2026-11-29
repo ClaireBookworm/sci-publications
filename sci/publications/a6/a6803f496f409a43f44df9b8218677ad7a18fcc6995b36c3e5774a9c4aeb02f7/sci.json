@@ -1,0 +1,163 @@
+{
+  "title": "In EEG-fMRI sleep studies, thalamus and caudate BOLD was lower relative to cortex in sleep in held-out data, but not different from ventricle signals, and a pre-registered drift-free test failed",
+  "abstract": "In EEG-scored sleep, the slow fMRI signal of the thalamus and caudate was lower, relative to the cerebral cortex, than in wakefulness in the same scans, in pooled held-out data; this agrees with earlier single-study reports. This matters because deep arousal regions are proposed as a simple fMRI marker of arousal; here the thalamic change could not be separated from signals of the brain ventricles, which contain only cerebrospinal fluid (CSF), and our primary pre-registered test failed.\n\nWe used ReadyNeuro (minimally preprocessed OpenNeuro BOLD fMRI; BOLD is the blood-oxygen-level-dependent signal) with regions from each person's own segmentation. Sleep stages (N1-N3) came from concurrent EEG. We explored one study (ds003768, 20 people), wrote down the tests, and tested them in two held-out studies (ds007761 and ds005127; 18 people, only 5 of 12 ds005127 people were available).\n\nPrimary test (levels across sleep onsets versus awakenings, which controls slow drift): cortex minus white matter rose in discovery (+0.141%, p 0.0003) but not in pooled held-out data (+0.110%, one-sided p 0.053); the thalamus tests also failed. Secondary test (60-s windows, sleep minus wake, region minus cortex, in SD units): midline thalamus -0.095 (95% CI -0.150 to -0.045), medial thalamus -0.10 and -0.08, caudate -0.076; Holm p 0.003 to 0.006. Exploratory: the lateral and third ventricles changed by similar amounts (thalamus minus lateral ventricle -0.021, CI -0.077 to 0.031); in discovery the cortex rose, in held-out data the deep side fell; time in run was not excluded in discovery.\n\nTiming of deep regions relative to the brain-wide signal showed no confirmed change with sleep, and no region led it. A sleep-restriction study (ds000201) failed its positive control.\n\nLimits: 2 mm voxels, whole structures, 30-s EEG epochs, small held-out sets, a weak motion proxy, no physiology.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "BOLD",
+    "sleep",
+    "EEG-fMRI",
+    "thalamus",
+    "caudate",
+    "arousal",
+    "global signal",
+    "cerebrospinal fluid",
+    "ventricles",
+    "white matter",
+    "pre-registered replication",
+    "ReadyNeuro",
+    "OpenNeuro",
+    "subcortical",
+    "sleep onset"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_sleep_levels.png",
+      "caption": "Slow BOLD level, sleep (N1-N3) minus wake within the same runs (60-s windows), for each region minus the cerebral cortex (left) and minus white matter (right). Blue: discovery (ds003768). Orange: pooled held-out studies (ds007761 and ds005127). Dots are means over people, lines are 95% bootstrap CIs. Registered pairs: midline and medial thalamus minus cortex, caudate minus cortex, hippocampus; all other points are exploratory and uncorrected."
+    },
+    {
+      "path": "files/figures/fig2_transition_levels.png",
+      "caption": "Percent BOLD change around EEG-scored sleep onsets (top) and awakenings (bottom), relative to the 30 s before the transition (grey band), for cerebral cortex, thalamus and white matter. Left: discovery; right: pooled held-out studies. The primary pre-registered test built on these transitions passed in discovery and failed in the pooled held-out data."
+    },
+    {
+      "path": "files/figures/fig3_phase_gain_sleep.png",
+      "caption": "Change of phase (left, degrees; positive means later) and in-phase gain (right) of each region relative to the cortical global signal at 0.017-0.033 Hz, sleep minus wake, mean and 95% CI. Blue: discovery; orange: held out (exploratory). No region became earlier than the global signal in sleep."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+      "reason": "Campaign branch A2 (place within one brain) of the ReadyNeuro mission; leaf subcortical-lead."
+    },
+    {
+      "target": "sci:sha256:c1c90396ecdfb84fe897fac9437a48c62808edd37f491dce50c7e2f5df4954fc",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Prior result on this leaf: whole deep regions do not lead the cortical global signal; our corpus awake baseline agrees and we add EEG-scored state contrasts."
+    },
+    {
+      "target": "sci:sha256:e6d33c73e77cbf35d8e418c51f80f3c897067920a72fb39d694f0a9f7f9c69b8",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Prior result on this leaf: near-CSF deep voxels are late and far voxels do not lead; our exploratory ventricle comparison also points to CSF-adjacent signals as a confound."
+    },
+    {
+      "target": "sci:sha256:59074be38feadd2e7a34754d97e8025cc6cbbc01653f87da4c7f08ec824d474f",
+      "reason": "Related ReadyNeuro test of thalamus-GS coupling over time in run."
+    },
+    {
+      "target": "sci:sha256:291a2c863c4dcc86ea56b31d5214de39e40d1e0ed7dbcbd844a61e3f41e8d5e7",
+      "reason": "Related ReadyNeuro use of ds003768 EEG sleep stages; listed the other EEG-staged studies we used for held-out tests."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus paper."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Corpus repository and manifests."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds003768",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Discovery EEG-fMRI sleep study and its sleep stages."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds007761",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Held-out EEG-fMRI sleep study and its stage labels."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds005127",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Held-out overnight EEG-fMRI study and its sleep scoring."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Held-out sleep-deprivation crossover study."
+    },
+    {
+      "target": "doi:10.1038/s41467-017-02815-3"
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.01.032"
+    },
+    {
+      "target": "doi:10.1093/cercor/bhab064"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2022.119720"
+    },
+    {
+      "target": "doi:10.1038/s41467-022-33010-8",
+      "reason": "Thalamic rise before behavioural awakening in fast fMRI; our 30-s EEG staging at standard TR cannot test second-scale leads."
+    },
+    {
+      "target": "doi:10.7554/eLife.10781"
+    },
+    {
+      "target": "doi:10.1073/pnas.0909710107",
+      "reason": "Thalamic deactivation before cortex at sleep onset (intracranial); our thalamic level result agrees in direction."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.07.057"
+    },
+    {
+      "target": "doi:10.1038/s41598-017-09744-7"
+    },
+    {
+      "target": "doi:10.1038/s42003-019-0659-0"
+    },
+    {
+      "target": "doi:10.1038/s41593-025-01945-y"
+    },
+    {
+      "target": "doi:10.1126/science.aax5440"
+    },
+    {
+      "target": "doi:10.3389/fnins.2019.00787"
+    },
+    {
+      "target": "doi:10.64898/2026.05.26.728061"
+    },
+    {
+      "target": "doi:10.1073/pnas.1520613113",
+      "relations": [
+        "supports"
+      ],
+      "reason": "fMRI arousal template with opposite signs in cortex and thalamus; our held-out thalamus-minus-cortex sleep result agrees."
+    }
+  ]
+}
