@@ -1,0 +1,220 @@
+{
+ "title": "In 87 OpenNeuro task studies, slow trials shifted BOLD responses by a reproducible regional amount: about the full extra reaction time in cerebellum and a quarter to a half of it in visual cortex",
+ "abstract": "When a person responds slowly on a trial, the fMRI (BOLD) response of the cerebellum comes later by about the full extra response time, but the response of visual cortex moves by only a quarter to a half of it, and this regional pattern repeats across studies. This matters because studies often read a timing difference between brain regions as neural order or as vascular delay, but part of each region's timing depends on whether its activity follows the stimulus or the person's response.\n\nWe used ReadyNeuro, minimally preprocessed OpenNeuro fMRI: 87 studies, 176 study-task pairs, 855 people and about 432,000 trials with a reaction time (RT). In each run, we split the trials into a fast half and a slow half and estimated the response of 200 cortical parcels and subcortical regions with a finite impulse response (FIR) model, which assumes no response shape. The RT shift is the time shift between the slow-trial and fast-trial responses divided by the RT difference: 0 means that the response follows the stimulus, and about 1 means that it follows the response. Both halves come from the same run and voxels, so slice timing and vascular delay cancel.\n\nWe pre-registered nine tests on 45 discovery studies and ran them once on 42 held-out studies. The primary test passed: the parcel map of each new study agreed with the frozen discovery map (median Spearman rho 0.24, 36 of 41 studies positive, p = 2e-9). Cerebellar cortex (RT shift 1.65 and 1.39) and dorsal attention cortex shifted more than visual cortex (0.50 and 0.50), and the global (whole-brain) signal shifted with RT (0.97 and 0.83); these passed after Holm correction. Thalamus versus visual cortex passed only without correction, and left versus right motor cortex failed. Post hoc, after regression of the global or white-matter and CSF signals out of every region, the map test and cerebellum versus visual cortex still passed in all twelve combinations of treatment, exclusions and set; visual cortex fell to 0.2-0.3, while cerebellum stayed at 1.3-1.9. So a response-locked brain-wide signal adds part of the shift in every region. Simulations with the real designs gave 0 for stimulus-locked and 1.1 for response-locked activity. The RT-shift map was not the resting vascular lag map (rho -0.19 and -0.17).\n\nLimits: coarse regions after rigid alignment, about 10 people per study, unknown response hand, and no motion or usable physiological data, so the source of the brain-wide signal is unknown.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD",
+  "hemodynamic response",
+  "reaction time",
+  "event-related fMRI",
+  "response locking",
+  "time on task",
+  "thalamus",
+  "cerebellum",
+  "global signal",
+  "OpenNeuro",
+  "ReadyNeuro",
+  "pre-registration",
+  "finite impulse response"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_curves_networks.png",
+   "caption": "Fast-trial and slow-trial group responses (a), RT shift by network and structure (b) and RT-related amplitude gain (c), in discovery (blue) and confirmation (green) studies, as registered."
+  },
+  {
+   "path": "files/figures/fig4_shared_signal_sensitivity.png",
+   "caption": "Post hoc: median RT shift as registered and after regression of white-matter and CSF signals or of the global signal. Cerebellum and thalamus stay response-locked; visual cortex falls to about 0.2-0.3."
+  },
+  {
+   "path": "files/figures/fig2_parcel_maps.png",
+   "caption": "Parcel maps of the RT shift in discovery and confirmation studies, their agreement (rho 0.58) and per-study agreement with the reference map."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:b9c348bdcde7a7154ce74f8527918569cdfdc5085fc9ae6b82787d2496b9097f",
+   "reason": "Campaign A4 (the condition) of the ReadyNeuro mission; leaf event-hrf."
+  },
+  {
+   "target": "sci:sha256:4bed64765da447dcd84182beddac8da44e8607a2303eb7e68da57e77aa12e5d2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "We use its resting lag map for a descriptive comparison and follow its proposed neural-manipulation experiment; our RT-shift map is not that vascular map."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro manifests and shard access."
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies and events files."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer-2018 parcellation."
+  },
+  {
+   "target": "doi:10.1038/s41592-022-01681-2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TemplateFlow atlas files."
+  },
+  {
+   "target": "doi:10.1016/j.media.2023.102789",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SynthSeg segmentation in the shards."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0004257",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Yarkoni et al. 2009: slow trials delay and enlarge BOLD responses in five studies of one lab."
+  },
+  {
+   "target": "doi:10.1038/s41562-023-01760-0",
+   "reason": "Mumford et al. 2024: the response time paradox in fMRI."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2008.07.065",
+   "reason": "Grinband et al. 2008: variable-duration RT models."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2010.12.027",
+   "reason": "Grinband et al. 2011: time on task in dorsal medial frontal cortex."
+  },
+  {
+   "target": "doi:10.1038/nn1727",
+   "reason": "Weissman et al. 2006: attention lapses and slow RT."
+  },
+  {
+   "target": "doi:10.1073/pnas.95.18.10902",
+   "reason": "Menon et al. 1998: latency-resolved fMRI tracks RT."
+  },
+  {
+   "target": "doi:10.1016/S0959-4388(03)00044-8",
+   "reason": "Formisano and Goebel 2003: fMRI mental chronometry."
+  },
+  {
+   "target": "doi:10.1006/nimg.2001.0912",
+   "reason": "Maccotta et al. 2001: stimulus- vs response-locked timing."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2006.05.064",
+   "reason": "Sigman et al. 2007: parsing processing stages with BOLD phase."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2003.11.029",
+   "reason": "Handwerker et al. 2004: HRF variation across regions and people."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2018.02.061",
+   "reason": "Taylor et al. 2018: cortical HRF timing map."
+  },
+  {
+   "target": "doi:10.1177/0271678X251325413",
+   "reason": "Mangini et al. 2025: HRF latency across HCP tasks."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2006.02.048",
+   "reason": "Birn et al. 2006: respiration-related BOLD signals."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2008.09.029",
+   "reason": "Chang et al. 2009: cardiac response function."
+  },
+  {
+   "target": "doi:10.1073/pnas.1317557111",
+   "reason": "de Gee et al. 2014: decision-related pupil dilation."
+  },
+  {
+   "target": "doi:10.3389/fnhum.2010.00231",
+   "reason": "Carp et al. 2010: RT explains congruency effects in medial frontal cortex."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0062405",
+   "reason": "Weissman and Carp 2013: time on task in posterior medial frontal cortex."
+  },
+  {
+   "target": "doi:10.1073/pnas.0337747100",
+   "reason": "Bellgowan et al. 2003: task modulation of BOLD latency and width."
+  },
+  {
+   "target": "doi:10.1006/nimg.2001.0940",
+   "reason": "Henson et al. 2002: detecting latency differences with temporal derivatives."
+  },
+  {
+   "target": "doi:10.1016/j.neuron.2006.11.009",
+   "reason": "Dux et al. 2006: time-resolved fMRI of a processing bottleneck."
+  },
+  {
+   "target": "doi:10.1073/pnas.1121049109",
+   "reason": "Gonzalez-Castillo et al. 2012: time-locked responses with region-specific shapes across the brain."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2009.05.030",
+   "reason": "Birn et al. 2009: task-correlated breathing."
+  },
+  {
+   "target": "doi:10.1002/hbm.22523",
+   "reason": "Huijbers et al. 2014: respiration phase-locks to stimuli."
+  },
+  {
+   "target": "doi:10.1038/s42003-019-0659-0",
+   "reason": "Ozbay et al. 2019: sympathetic activity in the fMRI signal."
+  },
+  {
+   "target": "doi:10.1371/journal.pbio.3000921",
+   "reason": "Roth et al. 2020: arousal-linked task activity in visual cortex."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2016.09.038",
+   "reason": "Power et al. 2017: sources of whole-brain fMRI signals."
+  },
+  {
+   "target": "doi:10.1038/s41467-017-02815-3",
+   "reason": "Liu et al. 2018: arousal contributions in subcortex."
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002785",
+   "reason": "AOMIC PIOP1 physiological recordings used in a post hoc test.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002790",
+   "reason": "AOMIC PIOP2 physiological recordings used in a post hoc test.",
+   "relations": [
+    "uses"
+   ]
+  }
+ ]
+}
