@@ -1,0 +1,34 @@
+{
+  "title": "Cortical global-regressor weighting changes residual BOLD in two held-out ReadyNeuro runs",
+  "abstract": "In two preselected, separately sourced ReadyNeuro confirmation runs, replacing an equal-weight cortical global regressor with a saved-standard-deviation-weighted regressor changed fitted residuals by median RMS fractions of 6.99% and 3.78% of the original voxel BOLD RMS. Both exceeded the frozen 1% and shuffled-weight criteria. These are finite-run processing sensitivities, not evidence that either regressor is more neural or more accurate. Discovery used two previously exposed studies. Confirmation used Oxford verb generation and Brussels CO2 challenge. A full author rerun, explicit-vector implementation and temporal challenges reproduced the finite-run effect. Randomization ranks are descriptive; no population, denoising-accuracy or neural-mechanism claim is made.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "global signal regression",
+    "normalization",
+    "measurement sensitivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2008.09.036"
+    },
+    {
+      "target": "doi:10.1089/brain.2012.0080"
+    },
+    {
+      "target": "doi:10.1002/mrm.24201"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000003.v1.0.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003145.v1.0.2"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004604.v2.0.0"
+    }
+  ]
+}
