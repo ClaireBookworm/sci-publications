@@ -1,0 +1,166 @@
+{
+ "title": "Most rare network-specific fMRI extremes are linked to head motion; orbitofrontal and temporal-pole ones are the most frequent and most often show motion that DVARS misses, in 105 OpenNeuro studies",
+ "abstract": "In minimally preprocessed fMRI, rare frames in which one cortical network deviates strongly from the rest of the cortex nearly always come with a small displacement of the head image, and the most frequent of them are in orbitofrontal cortex and the temporal poles. This matters because these regions form the limbic network of common brain atlases, so analyses of rare frames or co-activation events can report limbic events that are motion artefacts, and about a quarter to a third of these frames carry motion that the usual whole-image check (DVARS) does not show.\n\nWe used ReadyNeuro (OpenNeuro fMRI, 1 s frames, one subject per study). We found the pattern in 63 discovery studies (32 h), registered the tests, and ran them once on a held-out set (31 studies, 3.5 h) and a physio set (14 studies, 6.8 h). An event is a frame more than 4 robust standard deviations from the median of one network's signal minus its global share. The Gaussian null is phase-randomised copies of the same data. Residual displacement is a per-frame fit of the image to the changes that a small rigid head movement would cause.\n\nOrbitofrontal / temporal-pole events were the most frequent network-specific events in every set: 16.8 times the null in the held-out set (95% CI 7.8-42) and 26.7 in the physio set; 34-43 times with 100 surrogates per run (post hoc). Only 0-4% of them had neither a DVARS rise nor a displacement excursion. Post hoc, an upper-brain displacement fit gave 6.5-7.7 robust SD at these events, against 2.8-3.9 in a joint null that keeps all linear coupling (8/8 and 9/9 studies). Every event type was motion-linked, but this type most often showed displacement without a DVARS rise (25-30%). After motion removal, network-specific events were 1.6-2.3 times the null.\n\nLimits: small confirmation sets; registered tests of global events, event width and displacement direction failed; the spatial-pattern test was non-diagnostic; int8 storage clips voxel extremes.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "eess.IV"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD",
+  "rare events",
+  "head motion",
+  "artefact",
+  "orbitofrontal cortex",
+  "temporal pole",
+  "limbic network",
+  "DVARS",
+  "residual displacement",
+  "Gaussian null",
+  "phase randomisation",
+  "default network",
+  "respiration",
+  "ReadyNeuro",
+  "OpenNeuro",
+  "pre-registered replication"
+ ],
+ "display": [
+  {
+   "path": "files/figs/fig1_rates.png",
+   "caption": "Rate of rare events (beyond 4 robust SD) divided by the rate in phase-randomised Gaussian surrogates (100 per run, post hoc), for global rises and dips and for the network-specific signal of each of 7 Schaefer networks (both signs pooled). Blue: all events; orange: events without a DVARS rise; green: events without a DVARS rise or a residual-displacement excursion. Bars: 95% bootstrap CI over studies. Left: discovery (63 studies); right: both confirmation sets pooled (42 studies, post hoc pooling). Figure S1 gives each confirmation set."
+  },
+  {
+   "path": "files/figs/fig2_limbic_discovery.png",
+   "caption": "Orbitofrontal / temporal-pole (Schaefer Limbic) events in discovery. (a) Mean global-regressed parcel pattern, sign-aligned; Gaussian extremes of this signal look alike, so the pattern itself is not evidence of a distinct event. (b) Mean raw frame in 8-mm blocks at the midline. (c) Median and IQR around 393 events of the event signal, the displacement size fitted on voxels more than 20 mm above the brain centre, and DVARS; dashed line: median displacement size of events detected in the joint Gaussian null; dotted line: random frames. (d) Event width against acquired TR. Figure S2 gives the confirmation version."
+  },
+  {
+   "path": "files/figs/fig3_sensitivity.png",
+   "caption": "(a) Positive control (post hoc): fraction of injected hemodynamic events found by the detector, by event size in robust SD of the network-specific signal (detection threshold 4), pooled confirmation runs; blue: default network. (b) Exploratory: motion-free rate ratios in rest and task runs (100 surrogates); the rest/task difference seen in discovery did not replicate."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:bae945760f3c1560cf09a5b1c6f34f1acdaf7d7d5446adc539cdf33dbd8734cc",
+   "reason": "Campaign for tree branch A1 (time within one run), leaf rare-transients."
+  },
+  {
+   "target": "sci:sha256:a642741068840eca7e2d41b520703c07a59e1b72006627d6ec57a2bcd9f1f218",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Its network-level rare-event test was inconclusive. With motion-linked frames removed we also find network-level extremes close to the Gaussian null (about 1-2 times; bound for events above about 5-6 detector SD), and global events above it in discovery."
+  },
+  {
+   "target": "sci:sha256:62f38682600f7aaa62d02a2de326217cc267de785e18fe8285589a2edc49ffde",
+   "relations": [
+    "supports"
+   ],
+   "reason": "It shows narrow rare events with image jumps are non-BOLD (S0) changes; our narrow orbitofrontal/temporal-pole events are likewise motion-linked."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies and respiratory recordings."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer 200-parcel atlas."
+  },
+  {
+   "target": "doi:10.1016/j.media.2023.102789",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SynthSeg segmentation stored in ReadyNeuro."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2013.08.048"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2016.09.038"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2019.116234",
+   "relations": [
+    "supports"
+   ]
+  },
+  {
+   "target": "doi:10.1038/s41467-017-02815-3"
+  },
+  {
+   "target": "doi:10.1002/mrm.1910400108"
+  },
+  {
+   "target": "doi:10.1002/mrm.10145"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2008.09.029",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Respiratory variation (RV) measure."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2017.12.082"
+  },
+  {
+   "target": "doi:10.3389/fphys.2012.00015"
+  },
+  {
+   "target": "doi:10.1073/pnas.2005531117"
+  },
+  {
+   "target": "doi:10.1038/s41467-022-29775-7",
+   "relations": [
+    "supports"
+   ]
+  },
+  {
+   "target": "doi:10.1006/nimg.2001.0746",
+   "reason": "Motion-by-susceptibility interaction, the known mechanism for motion artefacts near orbitofrontal cortex and temporal poles."
+  },
+  {
+   "target": "doi:10.1152/jn.00338.2011",
+   "reason": "Yeo 7-network parcellation; the limbic network is known for low signal."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2022.118904",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Extreme-frame patterns reproduced by stationary nulls."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2022.119476",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Cofluctuation events predicted from static connectivity."
+  }
+ ]
+}
