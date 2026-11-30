@@ -1,0 +1,132 @@
+{
+  "title": "The fMRI dip of the thalamus, ventral diencephalon and brainstem 6-7 s before global signal peaks is larger at rest than in tasks of the same people, in 54 held-out OpenNeuro studies",
+  "abstract": "In the same person, the thalamus, the ventral diencephalon (hypothalamus and nearby nuclei) and the brainstem fall further below the cortex 6-7 s before a brain-wide fMRI peak at rest than during a task. This matters because this pre-peak dip has been read as a sign that arousal centres act before global brain fluctuations; its size changes with brain state, so the lead of a deep region is not a fixed number.\n\nWe used ReadyNeuro, minimally preprocessed BOLD fMRI from OpenNeuro, with each person's own brain segmentation. Global events are peaks of the mean cortical signal (global signal). For each region we averaged the signal around the peaks, fitted a scaled and delayed copy of the cortical curve to the main peak, and took the mean residual 9 to 4 s before the peak (PRE, in standard-deviation units, z). We fixed a study-level split before reading data, found the effect in 57 discovery studies, pre-registered five tests, and confirmed them in 70 other studies (156 people, 88 h).\n\nIn 54 confirmation studies with rest and task runs in the same people (81 people, 129 task labels), the mean PRE of the three structures was 0.094 z lower at rest than in tasks (95% CI 0.057 to 0.133; p = 4e-5). This change was 0.077 z larger than in white matter (p = 0.002), and it was present in each structure. At rest the dip was present in 84% of 64 studies (mean -0.15 z), with a trough 6-7 s before the peak. The main rise of these regions did not lead the cortex; at rest it was 0.37 s later. A planted leading component of 0.2 SD moved PRE by -0.31 z (positive control). Label-shuffle nulls gave 4% false positives. The result held for low-motion runs, other analysis windows, a fixed delay, matched acquisitions and an explicit list of rest labels; it was weaker in fast acquisitions (19 studies, p = 0.17).\n\nLimits: rest versus task also changes task-evoked and autonomic contributions to the global signal, so the state effect is not proven to be neural arousal; breathing and pulse recordings were available for only 13 people; regions are at 2 mm after rigid alignment, without slice-timing correction; the effect also appears in caudate and cerebellum. In a pre-registered extension on new people, eyes closure deepened the dip (10 people, -0.086 z, p = 0.04), but propofol sedation did not change it (13 people, p = 0.39), so a simple rule of lower arousal giving a deeper dip is not supported.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "BOLD",
+    "global signal",
+    "thalamus",
+    "brainstem",
+    "ventral diencephalon",
+    "hypothalamus",
+    "arousal",
+    "brain state",
+    "rest versus task",
+    "event-triggered average",
+    "ReadyNeuro",
+    "OpenNeuro",
+    "pre-registered replication"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_residual_curves.png",
+      "caption": "Region signal minus a scaled, delayed copy of the global-signal curve, around global-signal peaks, in rest runs (blue) and task runs (orange) of the same people. Shaded grey: the PRE window (-9 to -4 s). Top: discovery (16 studies); bottom: confirmation (54 studies). Bands: standard error over studies."
+    },
+    {
+      "path": "files/figures/fig2_state_effect.png",
+      "caption": "Within-person change of the pre-peak dip, rest minus task, per study (dots), with mean and bootstrap 95% CI, for deep grey matter (thalamus, ventral diencephalon, brainstem), white matter and cerebellum. Left: discovery; right: confirmation."
+    },
+    {
+      "path": "files/figures/fig3_raw_eta.png",
+      "caption": "Raw event-triggered averages at rest in the confirmation set (64 studies): cortex (global signal) and deep regions. Right: the same curves scaled to 1 at the peak. Deep regions fall lower than the cortex 6-7 s before the peak and rise later."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+      "reason": "Campaign A2 (place within one brain), leaf subcortical-lead."
+    },
+    {
+      "target": "sci:sha256:c1c90396ecdfb84fe897fac9437a48c62808edd37f491dce50c7e2f5df4954fc",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Whole-region lags of thalamus, brainstem and ventral diencephalon at or after the global signal; it noted the pre-peak dip and an inconclusive rest-minus-task lag test, which we extend with a pre-registered dip test."
+    },
+    {
+      "target": "sci:sha256:e6d33c73e77cbf35d8e418c51f80f3c897067920a72fb39d694f0a9f7f9c69b8",
+      "relations": [
+        "supports"
+      ],
+      "reason": "No deep tissue far from CSF leads the cortex; it noted a dip at rest. Our main-peak delays agree."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://openneuro.org",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source studies, BIDS sidecars and physiological recordings."
+    },
+    {
+      "target": "doi:10.1016/j.media.2023.102789",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SynthSeg segmentation."
+    },
+    {
+      "target": "doi:10.1038/s41467-017-02815-3"
+    },
+    {
+      "target": "doi:10.1093/cercor/bhab064"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2022.119720"
+    },
+    {
+      "target": "doi:10.3389/fnins.2019.00823"
+    },
+    {
+      "target": "doi:10.1126/sciadv.abf2709"
+    },
+    {
+      "target": "doi:10.1073/pnas.1520613113"
+    },
+    {
+      "target": "doi:10.1038/s42003-019-0659-0"
+    },
+    {
+      "target": "doi:10.1038/s41593-025-01945-y"
+    },
+    {
+      "target": "doi:10.1038/s41467-022-33010-8"
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.01.032"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2020.116707"
+    },
+    {
+      "target": "doi:10.3389/fnins.2019.00787"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0222787"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2007.11.059"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2008.09.029"
+    }
+  ]
+}
