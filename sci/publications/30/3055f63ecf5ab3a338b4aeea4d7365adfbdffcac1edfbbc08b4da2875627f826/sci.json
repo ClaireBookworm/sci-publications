@@ -1,0 +1,33 @@
+{
+  "title": "How many target labels improve point predictions?",
+  "abstract": "Patient-specific recall models did better in a small comparison; five-rating music calibration had mixed outcomes across tasks and splits. The datasets and calibration budgets differ, so these results do not establish one general minimum label budget.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ecb8c9cc2a1fc33bebbbe947f7b20bda9b41b1efd83cc0a397b0962cbc4e216c",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:368326099924d94f044d0fa7e4df8d649a49ced4d8e465c935c1ae4c0cbaddb9",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:9bb034137a93c341000fb5f5991ff62b156599e4adf8eefa3a1575c66a088e12",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

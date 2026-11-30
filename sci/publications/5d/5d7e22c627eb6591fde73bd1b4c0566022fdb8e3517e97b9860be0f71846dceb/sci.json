@@ -1,0 +1,29 @@
+{
+  "title": "Can repeated task schedules predict labels in new people?",
+  "abstract": "Schedule metadata alone predicted later trial labels with 99.72% accuracy in the reviewed benchmark. Excluding the test schedule reduced balanced accuracy to chance for that lookup rule; no neural data were used.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ec831109f43a9bbfb717df0862ca33316ec49bee0bb0e9cf13461fa968907b26",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:733489c123245d526f3cd87587b12f370ddafc90ab5ca45176a3221841a383d3",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

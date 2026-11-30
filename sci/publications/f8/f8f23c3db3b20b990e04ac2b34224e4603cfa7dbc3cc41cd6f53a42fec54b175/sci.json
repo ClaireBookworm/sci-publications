@@ -1,0 +1,29 @@
+{
+  "title": "Can target calibration give reliable uncertainty sets for new people?",
+  "abstract": "Person-level calibration improved coverage for saved sleep-stage labels, at the cost of larger prediction sets. A guarantee for new people needs exchangeability; a new site may break that assumption.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ecb8c9cc2a1fc33bebbbe947f7b20bda9b41b1efd83cc0a397b0962cbc4e216c",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:76715e3b64fdf5c32b83da0c07ac18771c4ed14d08b7477d019e3f5484623c16",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

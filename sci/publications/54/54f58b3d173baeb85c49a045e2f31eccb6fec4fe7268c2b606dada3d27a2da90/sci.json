@@ -1,0 +1,29 @@
+{
+  "title": "Can exact electrical calibration distinguish source depths?",
+  "abstract": "Equal-strength sources at different depths produce identical electrical data in the stated spherical construction. The counterexample depends on allowed directional conductivity changes; it is not a human error floor.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.AP"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "inverse problems"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f1e3adfff421852c21a66e29ce91395f4cc1d2b1bbfa5442f31014164485c77c",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:bc29e34f0e137adac72992cd0f3929e251fe18af71af8264f2e3e28695d04872",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

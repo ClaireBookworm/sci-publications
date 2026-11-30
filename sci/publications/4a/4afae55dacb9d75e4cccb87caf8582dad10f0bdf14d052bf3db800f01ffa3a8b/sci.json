@@ -1,0 +1,41 @@
+{
+  "title": "What improves transfer without labeled target examples?",
+  "abstract": "Select or train the model without fitting to target outcomes.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:a6e8196deb4931721f662558cfcd475fd52bbace228c199eb0fba10dc23f1acb",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:320aefb705b04c46d287b8527885b9c5c5c759953f51d37a2730e295ccbe41fa",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:447223002603767f420256b62d14d0fff77eb82b08fe81a608ab808dd3da8379",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:c9bcb7e31331f5a8d3326fd6fa3eaa6ac74e55d0ae99a587adc8cd67c5787a62",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "What is the smallest useful intervention when a model meets a new dataset?",
+  "abstract": "More elaborate features or source selection do not reliably beat simple transfer baselines in the selected studies. Compare interventions at a declared budget. Source-selection questions here use ReadyNeuro; the other branches use the listed physiological benchmarks.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:feedecafd8e007af3d90681a211b326ea28d2104ebd6ef82e1a8e0dfbe4dfe4c",
+      "reason": "Existing parent campaign; this charter develops a narrower question within its scope."
+    },
+    {
+      "target": "sci:sha256:a6e8196deb4931721f662558cfcd475fd52bbace228c199eb0fba10dc23f1acb",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:320aefb705b04c46d287b8527885b9c5c5c759953f51d37a2730e295ccbe41fa",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:447223002603767f420256b62d14d0fff77eb82b08fe81a608ab808dd3da8379",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:c9bcb7e31331f5a8d3326fd6fa3eaa6ac74e55d0ae99a587adc8cd67c5787a62",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:368326099924d94f044d0fa7e4df8d649a49ced4d8e465c935c1ae4c0cbaddb9",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:9bb034137a93c341000fb5f5991ff62b156599e4adf8eefa3a1575c66a088e12",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:76715e3b64fdf5c32b83da0c07ac18771c4ed14d08b7477d019e3f5484623c16",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

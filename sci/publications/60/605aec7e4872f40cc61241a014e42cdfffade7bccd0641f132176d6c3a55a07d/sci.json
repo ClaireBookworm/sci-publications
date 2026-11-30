@@ -1,0 +1,37 @@
+{
+  "title": "Does neural prediction generalize to new people and task schedules?",
+  "abstract": "Shared people and repeated task schedules can make prediction look much stronger than it is. This tree separates evaluation regimes for the reviewed neural prediction benchmarks.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:feedecafd8e007af3d90681a211b326ea28d2104ebd6ef82e1a8e0dfbe4dfe4c",
+      "reason": "Existing parent campaign; this charter develops a narrower question within its scope."
+    },
+    {
+      "target": "sci:sha256:7ba0bee1f809898d24fefdeb839b4d53689a26bcea0ff0429014af5f5ef0c2a9",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:5b3585563dd81da6540efcdf73acb473712efbc2c66d8a2151361e5791453c2e",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:733489c123245d526f3cd87587b12f370ddafc90ab5ca45176a3221841a383d3",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

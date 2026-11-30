@@ -1,0 +1,29 @@
+{
+  "title": "What assumptions make a relative electrode-voltage guarantee useful?",
+  "abstract": "A model can have small whole-scalp error and large relative electrode error when sources nearly cancel. In the reviewed cancellation construction, a source constraint and a positive signal floor give a sufficient route to a relative bound; they are not claimed necessary for every model.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NA"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "inverse problems"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f922a659b51ae6cbf91b3a2e36e005a29bd8e3005ced3114d150aad4107298d4",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:ee789bffa03d4e2f5a4c8223abdb874c91e42e872a35dec302a94648dbe52660",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

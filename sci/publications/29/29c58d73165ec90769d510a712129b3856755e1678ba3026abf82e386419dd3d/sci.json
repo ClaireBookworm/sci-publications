@@ -1,0 +1,29 @@
+{
+  "title": "Which ReadyNeuro source studies help a fixed predictor transfer?",
+  "abstract": "Compare source-selection rules against random selection and all available sources. Scope: the ReadyNeuro source-selection benchmark, with whole studies held out.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:4afae55dacb9d75e4cccb87caf8582dad10f0bdf14d052bf3db800f01ffa3a8b",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:a6e8196deb4931721f662558cfcd475fd52bbace228c199eb0fba10dc23f1acb",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "What should a small target-label budget improve?",
+  "abstract": "Spend the labels on a clearly specified output, with untouched examples left for testing.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:368326099924d94f044d0fa7e4df8d649a49ced4d8e465c935c1ae4c0cbaddb9",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:9bb034137a93c341000fb5f5991ff62b156599e4adf8eefa3a1575c66a088e12",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:76715e3b64fdf5c32b83da0c07ac18771c4ed14d08b7477d019e3f5484623c16",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

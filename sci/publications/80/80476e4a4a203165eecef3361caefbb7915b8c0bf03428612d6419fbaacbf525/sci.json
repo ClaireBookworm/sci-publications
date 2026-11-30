@@ -1,0 +1,29 @@
+{
+  "title": "How do map blur and calibration mismatch limit recovery?",
+  "abstract": "The same study finds substantial bias from spatial averaging; more reference drives need not reduce it. A useful next result would bound recovery error while checking which maps are physically attainable.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.AP"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "inverse problems"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:122ff2a404c988e7de43156b8be65070d3a2a6a93d07ca12f8b8a8da724258c4",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:f667c2cedc3323e404092e31115acc0e559e5ad374c5e6199e6e1c7acb954716",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

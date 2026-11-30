@@ -1,0 +1,25 @@
+{
+  "title": "Can source-only selection preserve ReadyNeuro transfer under a fixed budget?",
+  "abstract": "Proposed test; no result is claimed. Test whether source-side diversity can preserve transfer under a fixed compute budget. Open in this review: use only ReadyNeuro source-side information, then compare against random subsets and all-source training at matched budgets.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:29c58d73165ec90769d510a712129b3856755e1678ba3026abf82e386419dd3d",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Can unlabeled target data improve training-study selection in ReadyNeuro?",
+  "abstract": "In the reviewed brain-imaging study, nearby embeddings helped some small-source comparisons but did not establish the main transfer claim. This branch uses the ReadyNeuro brain-imaging benchmark. Training on all sources did better for rest-versus-task prediction; the published comparison did not equalize total data size.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:29c58d73165ec90769d510a712129b3856755e1678ba3026abf82e386419dd3d",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:7ef3d5e0d8a4339e1a9dd1941c71a4d0adccfd44d20044c0f1a23e334e7b141e",
+      "reason": "Existing parent campaign; this charter develops a narrower question within its scope."
+    },
+    {
+      "target": "sci:sha256:a6e8196deb4931721f662558cfcd475fd52bbace228c199eb0fba10dc23f1acb",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

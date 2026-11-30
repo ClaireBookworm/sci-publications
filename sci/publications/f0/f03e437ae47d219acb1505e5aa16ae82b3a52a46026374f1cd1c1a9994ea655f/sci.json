@@ -1,0 +1,25 @@
+{
+  "title": "Can neural inputs beat task-only baselines on new people and schedules?",
+  "abstract": "Proposed test; no result is claimed. Build a locked test that excludes both shared people and shared schedules. Compare neural inputs with metadata-only and label-shuffle controls; any remaining gain still needs an independent replication.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ec831109f43a9bbfb717df0862ca33316ec49bee0bb0e9cf13461fa968907b26",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    }
+  ]
+}

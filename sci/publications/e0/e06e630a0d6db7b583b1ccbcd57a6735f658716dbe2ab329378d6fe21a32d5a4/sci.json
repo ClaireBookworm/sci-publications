@@ -1,0 +1,33 @@
+{
+  "title": "What do decoder scores mean when training and testing share people?",
+  "abstract": "A good score here can reflect person or recording identity.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:605aec7e4872f40cc61241a014e42cdfffade7bccd0641f132176d6c3a55a07d",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:7ba0bee1f809898d24fefdeb839b4d53689a26bcea0ff0429014af5f5ef0c2a9",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:5b3585563dd81da6540efcdf73acb473712efbc2c66d8a2151361e5791453c2e",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

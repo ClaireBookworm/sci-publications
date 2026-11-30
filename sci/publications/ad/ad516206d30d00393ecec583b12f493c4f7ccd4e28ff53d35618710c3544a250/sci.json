@@ -1,0 +1,29 @@
+{
+  "title": "Can calibration bound absolute voltage error without unique reconstruction?",
+  "abstract": "Electrical calibration plus valid conductivity limits gives a conditional region for predicted voltage error. The reported numerical regions can be broad and are not verified continuum enclosures.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NA"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "inverse problems"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f922a659b51ae6cbf91b3a2e36e005a29bd8e3005ced3114d150aad4107298d4",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:fa0125444e1a6c5b84b61784c7e2ab20afcf71893a03e858517bfdcf0430617c",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

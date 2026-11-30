@@ -1,0 +1,29 @@
+{
+  "title": "Can a decoder predict arbitrary person labels within the same session?",
+  "abstract": "One fixed electroencephalography model scored highly on arbitrary person labels when epochs shared people. Keeping people separate brought shuffled-label performance close to chance.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e06e630a0d6db7b583b1ccbcd57a6735f658716dbe2ab329378d6fe21a32d5a4",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:7ba0bee1f809898d24fefdeb839b4d53689a26bcea0ff0429014af5f5ef0c2a9",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}

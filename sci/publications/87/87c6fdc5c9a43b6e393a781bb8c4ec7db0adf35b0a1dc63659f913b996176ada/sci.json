@@ -1,0 +1,37 @@
+{
+  "title": "Which changes to features or predictors survive a new-dataset test?",
+  "abstract": "Candidate feature gains failed transfer or became uncertain under stronger checks in the selected movement, voice and heart datasets. These are separate scoped failures, not evidence that richer features never help.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "tiling tree",
+    "research question",
+    "generalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:4afae55dacb9d75e4cccb87caf8582dad10f0bdf14d052bf3db800f01ffa3a8b",
+      "reason": "Parent research question. This charter develops one branch of its stated partition."
+    },
+    {
+      "target": "sci:sha256:320aefb705b04c46d287b8527885b9c5c5c759953f51d37a2730e295ccbe41fa",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:447223002603767f420256b62d14d0fff77eb82b08fe81a608ab808dd3da8379",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    },
+    {
+      "target": "sci:sha256:c9bcb7e31331f5a8d3326fd6fa3eaa6ac74e55d0ae99a587adc8cd67c5787a62",
+      "reason": "Existing research mapped to this question or its descendants. Referenced evidence, not a new contribution or independent replication."
+    }
+  ]
+}
