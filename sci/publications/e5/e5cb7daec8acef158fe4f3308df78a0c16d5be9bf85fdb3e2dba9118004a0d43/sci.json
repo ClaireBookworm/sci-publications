@@ -1,0 +1,372 @@
+{
+ "title": "In 21 held-out OpenNeuro fMRI studies, fast BOLD fluctuation amplitude follows breathing depth with no detectable delay and tracks head motion, but it does not improve a slow breathing estimate",
+ "abstract": "The amplitude of fast BOLD fluctuations rises and falls with breathing depth at the same moment, in fMRI studies that were not used to find this, but adding it to a slow breathing estimate does not make that estimate better. This matters because it tells users of public fMRI without recordings what a fast-band amplitude can give, and because the same zero-lag signal can check the clock of shared physiological files.\n\nI used ReadyNeuro (OpenNeuro BOLD stored at 1 sample per second) and the breathing-belt and cardiac recordings of 51 OpenNeuro studies, split by study family into discovery and confirmation sets before any value was read. The measure E is the brain-wide root-mean-square amplitude of the 0.1-0.4 Hz BOLD band over 6 s; it needs no training. Breathing depth (RV) is the 6-s standard deviation of the belt trace. After discovery I froze the measure, five tests and a slow (vascular) ridge estimator.\n\nIn 21 confirmation studies (100 distinct scans, 30 people, repetition time 0.7-3 s), the median per-study correlation of E with RV was 0.18 (17 of 21 positive, p = 0.0001). It peaked at lag 0 s (no delay detectable at 3-s resolution) and had no later negative lobe, unlike the global BOLD signal. E kept a partial correlation with RV with heart rate held constant (0.11, p = 0.003) and with the frozen slow estimate held constant (0.14, p = 0.002). Adding E to the slow estimator did not improve it significantly (+0.006 to +0.013, p = 0.07-0.11). Four of five pre-registered tests passed. The pattern agrees with earlier single-cohort work on deep breaths, motion and DVARS (Lynch et al. 2020); here it is replicated across many studies and scanners.\n\nExploratory: the coupling is carried by events; E correlated with heart rate as much as with RV and was not tuned to the breathing frequency. In 7 studies with fMRIPrep motion estimates, E correlated 0.61 with framewise displacement; the E-RV coupling survived displacement alone but not displacement plus motion derivatives. Because E has no delay, its peak lag against RV estimates the clock offset of a physio file: across 24 studies the lag followed minus the time by which the recording runs past the scan (Spearman -0.77), and a pre-registered check on new people passed (-0.94, 6 studies).\n\nLimits: mostly one person per study; 5 studies with repetition time below 1 s; ReadyNeuro stores no motion parameters, so the motion analysis is exploratory and covers 7 studies.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.med-ph"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD",
+  "respiratory variation",
+  "breathing depth",
+  "heart rate",
+  "head motion",
+  "framewise displacement",
+  "physiological noise",
+  "physio timing",
+  "OpenNeuro",
+  "ReadyNeuro",
+  "pre-registered",
+  "DVARS",
+  "deep breaths"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_lag_profiles.png",
+   "caption": "Mean correlation over 21 confirmation studies between a BOLD measure at t + L and physiology at t. Blue: fast-BOLD envelope E; orange: global BOLD signal. Left: breathing depth (RV); right: heart rate. E peaks at lag 0 and has no later negative (vascular) lobe."
+  },
+  {
+   "path": "files/figures/fig2_per_study.png",
+   "caption": "Per-study medians in the confirmation update run, ordered by acquired TR: r(E, RV) at lag 0, partial r given heart rate, partial r given the frozen slow estimate, and the between-subject null."
+  },
+  {
+   "path": "files/figures/fig5_timing.png",
+   "caption": "Exploratory: the peak lag of r(E(t + L), RV(t)) against the time by which the physio recording runs past the scan. Files that overrun fall near lag = -overrun, so they are aligned at their end; the trigger-timed breath-hold study ds003192 is the exception."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:bae945760f3c1560cf09a5b1c6f34f1acdaf7d7d5446adc539cdf33dbd8734cc",
+   "reason": "Campaign A1 (patterns along time within one run) of the ReadyNeuro mission; leaf physio-from-bold."
+  },
+  {
+   "target": "sci:sha256:a3bd63ea7f351cefe96307cdde3bb6ed452b17f2864f121ff368d3cde92477ac",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Earlier test of this leaf. I take up its child question 5 and use its physio overrun rule as a pre-registered exclusion; my timing result refines its alignment audit."
+  },
+  {
+   "target": "sci:sha256:bf55ca9d78e7f9ced094d4801c4803b1bbdb6e098e54dfd6c9e6836b68c506eb",
+   "reason": "Slow regional BOLD did not separate heart-rate from breathing-depth changes; my fast envelope is also not breathing-specific."
+  },
+  {
+   "target": "sci:sha256:bb10090ee13b58217a1ec3fbf56a50cdf12ade766b0a3b409a74b6542ef1bdd9",
+   "reason": "Breathing rate from the BOLD spectrum in the same corpus; related use of the fast band."
+  },
+  {
+   "target": "sci:sha256:61662334c49c953100ca33323d533ecf9572c4977de14d2dae9b65e5a16422dd",
+   "reason": "Rare global BOLD dips follow deep breaths; candidate link to the zero-lag events in E (child question)."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2c",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.7554/eLife.71774",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro."
+  },
+  {
+   "target": "doi:10.1038/s41592-018-0235-4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "fMRIPrep confounds used in the exploratory motion check."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2008.09.029",
+   "relations": [
+    "uses"
+   ],
+   "reason": "RV definition (6-s standard deviation of the belt)."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2006.02.048"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2007.11.059"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2007.07.037"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2016.09.038"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2019.116234"
+  },
+  {
+   "target": "doi:10.1038/s41593-025-01945-y"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2020.117459"
+  },
+  {
+   "target": "doi:10.1162/IMAG.a.163"
+  },
+  {
+   "target": "doi:10.1002/mrm.30330"
+  },
+  {
+   "target": "doi:10.1162/IMAG.a.1346"
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000030",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000113",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds000210",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds001168",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds001553",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds001740",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds001771",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002547",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002603",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002785",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds002790",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003097",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003192",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003357",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003452",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003465",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003592",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003709",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003823",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds003965",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004213",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004283",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004493",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004499",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004597",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004627",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds004636",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005012",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005341",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005427",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005883",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds005917",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006131",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006550",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006644",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds006926",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007182",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org/datasets/ds007393",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1038/s41467-020-18974-9",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Deep breaths come with head motion, an immediate DVARS and global-signal rise, and a later global trough; this study replicates that pattern across many studies."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2011.10.018",
+   "reason": "DVARS tracks head motion."
+  }
+ ]
+}
