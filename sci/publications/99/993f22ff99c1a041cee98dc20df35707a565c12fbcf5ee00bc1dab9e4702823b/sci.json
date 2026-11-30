@@ -1,0 +1,154 @@
+{
+ "title": "In held-out OpenNeuro fMRI studies, slow BOLD changes coupled to breathing, heart rate or pulse amplitude share most of the cortical delay order of other slow BOLD changes",
+ "abstract": "In the same fMRI runs, the slow BOLD changes that are coupled to breathing, heart rate and finger-pulse amplitude reach the cortical regions in mostly the same time order as the slow BOLD changes that remain after these signals are removed. This matters because BOLD lag maps are read either as blood arrival or as neural propagation; most of the regional timing is common to physiology-coupled and other slow changes, so a lag map says little about its driver. The other changes are not a neural measure and may hold unrecorded CO2 or arousal changes.\n\nWe used ReadyNeuro fMRI (minimally preprocessed OpenNeuro data, 1 frame per second) with the cardiac and breathing recordings of each run. A delay map gives, for 200 cortical parcels, the time shift that aligns the parcel's cross-correlation with a driver signal to the mean of all parcels. The spontaneous map uses the global signal left after a model of the physiological signals is regressed out. Splitting the subjects of each study into two halves removed measurement noise. We found the pattern in 7 discovery studies (61 people), tested pre-registered rules in 17 held-out studies (128 people; repetition time 0.36-2.5 s; rest and task), and ran an addendum on 6 more (35 people).\n\nThe breathing-driven map had the spontaneous order in 19 of 20 held-out units (unit = study and condition; median Spearman 0.43, p = 2e-6). Because each parcel carries the global signal at its own lag, a mismatched recording from another subject also gives rho 0.22. With maps from different subject halves, the own recording exceeded it for heart rate (+0.21, p = 0.002) and pulse amplitude (+0.10, p = 0.023), but only modestly for breathing (+0.07, 17 of 25 units, p = 0.014). The noise-corrected agreement was about 0.8, so the drivers also add their own timing. The physiological signals explained a net 22-32% of the global-signal variance; removing them changed the spontaneous map no more than removing another subject's recording did. Delay sizes were similar: breathing-driven delays were 1.5 times the spontaneous ones in discovery, but 1.21 (pre-registered test failed, p = 0.052) and 0.98 in the held-out sets; after calibration, 1.04-1.20 for breathing and 0.73-0.95 for heart rate, depending on the estimator. Known injected delays were recovered with slopes of 0.92-1.01 (0.92-0.96 for the spontaneous map).\n\nLimits: rigid alignment, no slice-timing correction, partly unverified physio clocks, mostly task runs, few units for delay sizes.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.med-ph"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD lag structure",
+  "physiological noise",
+  "respiration volume",
+  "heart rate",
+  "photoplethysmography",
+  "global signal",
+  "hemodynamic delay",
+  "cerebellum",
+  "ReadyNeuro",
+  "OpenNeuro",
+  "pre-registration",
+  "negative result",
+  "null control"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig4_null_driver.png",
+   "caption": "Held-out units: Spearman correlation of each driver delay map with the spontaneous delay map, for the own physiological recording and for a mismatched recording from another subject of the same study (null). The null is above zero because every parcel carries the global signal at its own lag; the own recording is higher for breathing, heart rate and pulse amplitude."
+  },
+  {
+   "path": "files/figures/fig1_slopes.png",
+   "caption": "Noise-free slope of each driver delay map on the spontaneous map, one dot per study and condition, by set (diamonds = discovery). A slope of 1 means equal delay sizes. The breathing slope of 1.54 in discovery fell to about 1 in the held-out sets; heart-rate slopes stayed below 1 with this estimator."
+  },
+  {
+   "path": "files/figures/fig2_maps.png",
+   "caption": "Mean cortical delay maps over held-out units (200 parcels; red = later than the cortical mean). Left: the spontaneous map and the breathing-driven map in top and side views, same colour scale. Right: parcel scatter of the two maps; grey line = equal delays, black line = least-squares fit."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+   "reason": "Campaign A2 (place within one brain) of the ReadyNeuro mission; leaf fast-lag."
+  },
+  {
+   "target": "sci:sha256:a634fc0ab249502943632302b9458138002d2d3fc6fae144984ea57a04204df7",
+   "reason": "Published the leaf first test (same lag order in 74 held-out studies); we answer its child question fast-lag/vascular-share."
+  },
+  {
+   "target": "sci:sha256:f2fd2fa9a69f3efc19247788c40ca1356f7d3041d5920a8218704b5e5efc93ae",
+   "reason": "Lags shrink with frequency; this motivated our frequency-matched (0.04-0.1 Hz) control."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Physiological recordings and sidecars of the source studies."
+  },
+  {
+   "target": "https://www.templateflow.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer-2018 atlas in MNI152NLin2009cAsym."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1152/jn.00804.2013",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Lag projection method."
+  },
+  {
+   "target": "doi:10.1126/sciadv.abf2709",
+   "relations": [
+    "supports"
+   ]
+  },
+  {
+   "target": "doi:10.1038/s41593-025-01945-y",
+   "relations": [
+    "supports"
+   ]
+  },
+  {
+   "target": "doi:10.1038/s42003-025-08703-7",
+   "relations": [
+    "supports"
+   ]
+  },
+  {
+   "target": "doi:10.1093/cercor/bhab064"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2022.119720"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2009.04.048",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Respiration volume definition."
+  },
+  {
+   "target": "doi:10.3389/fnins.2019.00787"
+  },
+  {
+   "target": "doi:10.3389/fnins.2017.00256"
+  },
+  {
+   "target": "doi:10.3389/fnins.2020.596084"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2023.120120"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2023.120038"
+  },
+  {
+   "target": "doi:10.1089/brain.2020.0910"
+  },
+  {
+   "target": "doi:10.1016/j.neuron.2018.10.010"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2020.116707",
+   "reason": "Resting-state physiological networks; close precedent."
+  }
+ ]
+}
