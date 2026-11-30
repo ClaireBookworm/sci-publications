@@ -1,0 +1,53 @@
+{
+  "title": "Stored-second phase predicts cortical curvature in selected ReadyNeuro runs",
+  "abstract": "In three prospectively held-out ReadyNeuro study runs acquired at TR = 2 seconds, cortical median even/odd squared-second-difference energy ratios were 4.30\u20135.71. Their geometric mean was 4.90, with a conditional study-level 95% t interval 3.44\u20136.99. Two native-TR = 1 controls were near 1. Frozen boundary, clipping, shuffle and simulation checks passed. Exact author reruns reproduced all features. A postconfirmation periodogram-preserving phase-surrogate challenge removed the effect. This is a finite-sample finding about shipped BOLD representation, consistent with temporal interpolation, not a neural oscillation or an isolated causal kernel test.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "curvature",
+    "phase",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:4bc15ded3a6cbd09e4f9fb0b37942b7e572f7871b009574881c715b6911fce03"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.06.078"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "https://arxiv.org/abs/1507.05372v2"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds001339/tree/538b339323d97adfd7da9cdacf02c9b07e0592aa"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds000003/tree/c09053726f9f9cac58b2a1db43a4b6f57d67ccc3"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds004302/tree/ede99930997531ab6482585cd9373a8fc51c9fa3"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds003569/tree/2f812ebb58111556edca978616a5b94ce0f9935a"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds004228/tree/0a200fce38c246e6b1679c82baec4aac5fdfe15f"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds004957/tree/664607f16a6149b1b0a653479e257a315c47b391"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds002979/tree/715934a4fe466b7867f75bb25c7ef2470ad30cee"
+    }
+  ]
+}
