@@ -1,0 +1,163 @@
+{
+ "title": "In 24 held-out OpenNeuro task studies, slow global fMRI signal amplitude increased by 3 to 6% from one run of a task to the next, and measured head motion predicted about a quarter to a half of it",
+ "abstract": "When people do the same task in consecutive fMRI runs, the slow brain-wide signal becomes larger in later runs, and measured head movement predicts only part of this increase. This matters because a larger global signal is often read as a sign of drowsiness, and because the increase changes connectivity and activation estimates in later runs; the earlier ReadyNeuro analyses of time effects had no head-motion data. We used the fMRIPrep confound tables that OpenNeuroDerivatives publishes for OpenNeuro studies. For each run they give the global signal (GS, the mean signal of the brain), white-matter and cerebrospinal-fluid (CSF) signals, and framewise displacement (FD, a measure of head movement between frames). In 60-s windows we measured the amplitude of the slow GS (standard deviation after a 128-s high-pass filter, in percent of the mean). We split studies at random into discovery and held-out sets and wrote the tests before we analysed the held-out set. In 24 held-out task studies (255 people, 763 pairs of consecutive runs of one task), GS amplitude increased by 0.062 log units per run (study-weighted; SE 0.016; Holm-corrected p = 0.0009; positive in 21 of 24 studies), as in discovery (0.063, 12 studies). Weighted by pairs the increase was 0.043; series of two runs had larger steps (0.11) than series of three or more runs (0.030 per run). Head motion also increased (+0.030 log units per run), and the GS change followed the motion change (slope 0.62, SE 0.13 clustered by study). The pre-registered estimate of the part that FD predicts was 30% (95% CI 12-48%); other estimators gave 26-52% (all 36 studies pooled: 44%, CI 24-78%), and up to about 100% if FD measures motion poorly. Under the linear FD model the adjusted increase stayed above zero (0.043, 95% CI 0.021-0.071), and run pairs without a change in FD showed a similar increase (+0.060), but FD cannot exclude all motion effects. A pre-registered censoring test failed, but censoring changed few windows. Inside task runs GS amplitude changed little; inside rest runs it increased by 3.4% per minute (9 studies), 2.4% after censoring. A positive control failed: sleep runs did not have a larger GS than rest runs in an EEG-fMRI sleep study, so the drowsiness reading is not tested. Limits: no physiological or eye recordings; run order from run numbers; up to 12 people per study.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "global signal",
+  "time in scan",
+  "session",
+  "head motion",
+  "framewise displacement",
+  "task fMRI",
+  "resting state",
+  "fMRIPrep confounds",
+  "OpenNeuro",
+  "ReadyNeuro",
+  "pre-registration",
+  "drowsiness",
+  "white matter"
+ ],
+ "display": [
+  {
+   "path": "files/figs/fig1_run_to_run_steps.png",
+   "caption": "A: study-mean step of slow global-signal (GS) amplitude between consecutive runs of one task, discovery (grey, 12 studies) and held-out (blue, 24 studies), with mean and bootstrap 95% CI. B: held-out step after each motion control (censoring of frames with FD > 0.3 mm, adjustment by the fitted FD coupling, pairs without FD change), by series length (two runs against three or more), and the steps of head motion (FD), white-matter and CSF amplitude. C: GS step against FD step for 763 held-out pairs with the study-fixed-effects fit; the line crosses zero FD change at +0.043."
+  },
+  {
+   "path": "files/figs/fig2_within_vs_across_runs.png",
+   "caption": "A: held-out within-run slopes (% per minute) of GS amplitude (raw, FD-censored, with log FD as covariate) and of FD, for rest (9 studies) and task (31 studies) runs. B: GS amplitude in 60-s windows of runs 1, 2 and 3 of the same task (held-out series with 3 or more runs), relative to the run-1 mean; shading is the 95% CI over studies."
+  },
+  {
+   "path": "files/figs/figS1_tissue_exploration.png",
+   "caption": "Exploratory (discovery only). A: within-run slope of slow amplitude by tissue in 17 ReadyNeuro rest studies: grey matter rises, deep white matter does not. B: breath-hold positive control in one person: a systemic CO2 signal doubles grey-matter amplitude but raises deep white-matter amplitude only 1.25x, so the slope contrast in A cannot separate systemic from grey-matter-specific origins."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:bae945760f3c1560cf09a5b1c6f34f1acdaf7d7d5446adc539cdf33dbd8734cc",
+   "reason": "Campaign branch A1 (time within one run); leaf time-in-scan."
+  },
+  {
+   "target": "sci:sha256:aea35b1e4e8b78ec3fb18ca5e29e688207f4f2aadb0b2f2e317b4712a25533b9",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Reports the within-run GS rise in rest and its reset at each new rest run without motion parameters; we confirm the within-run rest rise with measured FD and add the carry-over across task runs."
+  },
+  {
+   "target": "sci:sha256:59074be38feadd2e7a34754d97e8025cc6cbbc01653f87da4c7f08ec824d474f",
+   "reason": "Found that GS trends followed a motion surrogate without censoring; we test this with measured FD."
+  },
+  {
+   "target": "sci:sha256:4839c7e00845a91c0e162d6347fc94c14bfe72653974f79218ebebaf3e1de7d5",
+   "reason": "Slow breathing and heart-rate fluctuations grow over runs; a candidate cause of the motion-independent GS increase."
+  },
+  {
+   "target": "sci:sha256:291a2c863c4dcc86ea56b31d5214de39e40d1e0ed7dbcbd844a61e3f41e8d5e7",
+   "reason": "Related within-run sleep axis in ReadyNeuro rest runs."
+  },
+  {
+   "target": "sci:sha256:b456c830447bb13f27fb618e4dc3480f53227a94b0694343374d20490f6508d0",
+   "reason": "Related: tissue pattern and age effect of the global share."
+  },
+  {
+   "target": "sci:sha256:6cf04d976affb087074a0854154bebc9959fd8dd6dfc29d4ebdaf2216879788c",
+   "reason": "Run-start transient lasts about 4 s; the reason we dropped the onset question."
+  },
+  {
+   "target": "sci:sha256:b83e743be7cbdb4e9816209f27347e1cf244fa66934b7c216b13fe8443d4f9f7",
+   "reason": "Time-of-day effect on GS amplitude in ReadyNeuro (session timing, related)."
+  },
+  {
+   "target": "sci:sha256:c0c6272c0464ff08a2456c3467eb6ff4c9f35df130bee3b53d19430528f05c6a",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Rest after task runs had more slow BOLD power; our run-to-run GS increase in tasks, mostly not explained by motion, fits a session-level increase."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro data (exploratory analyses)."
+  },
+  {
+   "target": "https://openneuro-derivatives.s3.amazonaws.com",
+   "relations": [
+    "uses"
+   ],
+   "reason": "fMRIPrep confound tables of OpenNeuroDerivatives (main data)."
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies and BIDS sidecars."
+  },
+  {
+   "target": "doi:10.7554/eLife.71774",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro resource."
+  },
+  {
+   "target": "doi:10.1038/s41592-018-0235-4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "fMRIPrep, which made the confound tables."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer 2018 parcellation (exploratory ReadyNeuro analysis)."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2013.08.048",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Framewise displacement and censoring."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2017.07.014"
+  },
+  {
+   "target": "doi:10.1371/journal.pbio.3000602"
+  },
+  {
+   "target": "doi:10.1038/s41562-024-01908-6"
+  },
+  {
+   "target": "doi:10.1016/j.dcn.2020.100803"
+  },
+  {
+   "target": "doi:10.1016/j.dcn.2017.01.011"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2016.09.038"
+  },
+  {
+   "target": "doi:10.1093/cercor/bhaa096"
+  },
+  {
+   "target": "doi:10.1038/s41467-017-02815-3"
+  },
+  {
+   "target": "doi:10.1016/j.neuron.2014.03.020"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2013.07.057"
+  }
+ ]
+}
