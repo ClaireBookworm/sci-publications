@@ -1,0 +1,133 @@
+{
+  "title": "In an exploratory TR-matched re-analysis of 96 OpenNeuro fMRI studies, tasks lowered within-salience and raised salience-default coupling versus rest in both halves; no family effect was detected",
+  "abstract": "When people do a task in the MRI scanner, the salience network of the brain couples less within itself and more with the default network, compared with a rest run of the same person, if both runs use the same sampling period. This matters because the change is shared by many kinds of tasks and labs, and because a common sampling-period mismatch between task and rest runs in public data creates much larger false differences. We used ReadyNeuro, minimally preprocessed OpenNeuro BOLD fMRI resampled to 1 s. For each person we computed 110 run-level features (amplitude, autocorrelation, network correlation with and without global-signal regression (GSR), within-region coherence) from one 180-s window and formed task-minus-rest contrasts. A pre-registered test of a 110-feature task axis passed in held-out studies (r = 0.58, d = 0.99, p = 2e-8). An independent review then found that task and rest runs had different sampling periods (TR) in 14 discovery studies. With TR-matched contrasts only (100 people, 96 studies, 82 projects), the composite did not replicate (d = -0.03), because amplitude changes reversed between halves. In this exploratory re-analysis, network coupling after GSR changed in the same way in both halves: discovery split-half d = 0.68; discovery direction on held-out projects d = 0.45, p = 0.006; held-out direction on discovery d = 0.49, p = 0.003. Within-salience coupling fell by 0.06 Fisher z. Shorter autocorrelation and lower within-region coherence were clear in held-out projects (d = -0.50 and -0.54) but not significant in discovery. A second rest run minus the first moved opposite to tasks on the coupling direction. The task family (23 cognitive families coded from metadata) was not detected as a factor (family ANOVA p = 0.14 to 0.91). Limits: the TR-matched analysis was chosen after the confirmation data were seen and needs new confirmation; about one person per study gives low power for family effects; task labels alone cannot separate evoked activity from arousal; head motion was not measured directly.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "task versus rest",
+    "functional connectivity",
+    "autocorrelation",
+    "salience network",
+    "sampling period",
+    "task ontology",
+    "ReadyNeuro",
+    "OpenNeuro",
+    "cross-study replication",
+    "task-space"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_tr_matched.png",
+      "caption": "Task minus rest in the same people, task and rest acquired with the same sampling period: network connectivity change after global-signal regression in discovery and confirmation projects, and per-network change of lag-4 s autocorrelation and within-region coherence (95% CI)."
+    },
+    {
+      "path": "files/figures/fig2_group_replication.png",
+      "caption": "Confirmation effect size on the discovery direction for six pre-defined feature groups and the 110-feature composite, with all contrasts (grey, pre-registered sample) and with sampling-period-matched contrasts only (blue). Only FC after GSR is also supported inside the discovery half."
+    },
+    {
+      "path": "files/figures/fig3_families_tr_matched.png",
+      "caption": "Score of each task family (at least 4 units) on the three feature groups that passed the forward test, both halves pooled, sampling-period matched, with the second-minus-first rest control (green)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b9c348bdcde7a7154ce74f8527918569cdfdc5085fc9ae6b82787d2496b9097f",
+      "reason": "Campaign of branch A4 (the condition); this work is leaf task-space."
+    },
+    {
+      "target": "sci:sha256:7ef3d5e0d8a4339e1a9dd1941c71a4d0adccfd44d20044c0f1a23e334e7b141e",
+      "reason": "Root ReadyNeuro campaign."
+    },
+    {
+      "target": "sci:sha256:85a9fddc006d98aafbcbb0af996f5573082e811dc4c56fde0d7400b05afe798f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We compared our task-family coding with its two-rater paradigm crosswalk (25 of 32 shared labels agree)."
+    },
+    {
+      "target": "sci:sha256:c55c86a67537d40a24acd355ccdfff4670ff1cad650a1c9890b3e1d8d863523f",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Its supervised scores did not give transferable family profiles in new labs; our within-person run statistics also show no reproducible family profile beyond a shared axis."
+    },
+    {
+      "target": "sci:sha256:7304241ca5f2d7941cfdf08975c0f4083cd10df4da625cae4a22ea58206793d3",
+      "reason": "Shows that family effects are not identified when each lab measures one family; our rest anchor gives each unit its own baseline."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "reason": "ReadyNeuro corpus paper (Liu et al. 2026)."
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f",
+      "reason": "ReadyNeuro repository and manifests."
+    },
+    {
+      "target": "https://openneuro.org",
+      "reason": "Source datasets."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2014.05.014",
+      "reason": "Cole et al. 2014: task-general FC changes in one paradigm and HCP."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.03.035",
+      "reason": "Gratton et al. 2018: task effects on FC are small."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2016.09.018",
+      "reason": "Shine et al. 2016: integration during HCP tasks."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1007983",
+      "reason": "Ito et al. 2020: tasks quench variability and correlation."
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.3000733",
+      "reason": "Zhang et al. 2020: global-signal topography in HCP tasks."
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.2111-11.2011",
+      "reason": "He 2011: scale-free BOLD in rest and task."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.07.057",
+      "reason": "Wong et al. 2013: global-signal amplitude and vigilance."
+    },
+    {
+      "target": "doi:10.1162/imag_a_00287",
+      "reason": "Gold et al. 2024: vigilance and FC in rest and task."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.12.002",
+      "reason": "Huijbers et al. 2017: less motion in tasks than rest."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2015.07.069",
+      "reason": "Vanderwal et al. 2015: movies and motion."
+    },
+    {
+      "target": "doi:10.1007/s12021-020-09454-y",
+      "reason": "Bolt et al. 2020: paradigm vs cognitive categories in activation maps."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1006565",
+      "reason": "Varoquaux et al. 2018: held-out studies are harder than held-out people."
+    },
+    {
+      "target": "doi:10.1098/rstb.2013.0526",
+      "reason": "Krienen, Yeo, Buckner 2014: task-specific coupling in 14 states."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx179",
+      "reason": "Schaefer et al. 2018 parcellation."
+    }
+  ]
+}
