@@ -1,0 +1,25 @@
+{
+  "title": "Cortical int8 endpoint codes cluster across spatial blocks in two held-out ReadyNeuro runs",
+  "abstract": "We tested whether extreme stored integer codes in ReadyNeuro BOLD are temporally diffuse. After two discovery runs, we froze a variance ratio that preserves synchrony within 20-mm spatial blocks but removes alignment between blocks. Two accession-disjoint, separately sourced confirmation runs had ratios 81.36 and 33.03 versus the independent-block expectation. Ratios remained 42.41 and 15.00 after removing the first 10% of frames. The top 5% of frames held 66.1% and 35.6% of cortical endpoint samples. A same-author alternative implementation and clean rerun reproduced the result. These are selected-run measurement observations, not estimates of population prevalence, clipping magnitude, neural events, or downstream error.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "quantization",
+    "endpoint occupancy",
+    "measurement audit"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1073/pnas.2005531117"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2022.119476"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.08.048"
+    }
+  ]
+}
