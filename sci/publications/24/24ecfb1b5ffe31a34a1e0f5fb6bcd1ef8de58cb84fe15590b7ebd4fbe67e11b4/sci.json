@@ -1,0 +1,161 @@
+{
+  "title": "In 644 OpenNeuro fMRI studies, the 17 cortical networks were found in 7-94 % of single 10-minute recordings, limbic networks least, and the study explained about 40 % of network-strength variance",
+  "abstract": "How often a canonical cortical network is visible in one person's 10-minute fMRI recording is graded and reproducible across hundreds of unrelated studies, and the study itself explains about 40 % of the variation in network strength. This matters because work that pools public fMRI data must know which network differences come from people and which come from the study. We used minimally preprocessed ReadyNeuro data: 1,266 recordings from 660 OpenNeuro studies with 969 task labels, TR 0.4-3 s and 1.5-7 T scanners. For each recording and each of the 17 Yeo/Schaefer networks, we measured the network contrast: how much more the regions of a network co-vary with each other than with other regions, after we removed the effect of distance. We found the patterns in 273 discovery studies and tested seven pre-registered predictions in 387 other studies; all held. An independent review showed that the pre-registered presence test (a distance-only null) was too lenient, so we added a stricter null that also expects mirror-symmetric (homotopic) coupling and compares each network with rotated copies of its own shape. With this null, presence in single recordings was 92-94 % for the default A/B, salience A and control B networks, 79-85 % for visual, dorsal-attention and control A networks, 33-55 % for somatomotor, default C, salience B, temporal-parietal and control C networks, 16 % for the orbitofrontal limbic network, and 7 % (not above chance) for the temporal-pole limbic network; the order replicated between the sets (rank correlation 0.98). With two people from each of 354 confirmation studies, the study explained 43 % (95 % CI 32-52 %) of the variance of mean network strength; shuffled pairs gave 0 %, and studies with mostly rest data (both sets pooled, 69 pairs) gave 34 % (9-55 %), so a shared task paradigm is not the whole cause. Temporal signal-to-noise ratio, sampling period, motion spikes and anatomical fit predicted strength (R^2 = 0.19), but after their removal the study share was still 35 %; task, vendor, field strength and echo time added little. Local temporal signal-to-noise ratio did not predict limbic contrast. Limits: affine anatomy, no distortion correction, no motion parameters, task responses not removed, one atlas.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.IV"
+    }
+  ],
+  "keywords": [
+    "resting-state networks",
+    "functional connectivity",
+    "fMRI",
+    "OpenNeuro",
+    "ReadyNeuro",
+    "site effects",
+    "limbic network",
+    "spin test",
+    "reproducibility",
+    "variance components",
+    "independent component analysis",
+    "task versus rest"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_networks.png",
+      "caption": "A: Fraction of single 600-s recordings (one person per study) in which each of the 17 Yeo/Schaefer networks is present. Filled dots: strict post-hoc null (homotopy-corrected contrast above the 95th percentile of 200 mirror-symmetric rotations of the same network in the same recording), discovery (blue, 269 studies) and confirmation (orange, 375 studies), 95 % Wilson intervals. Open circles: pre-registered distance-only null, confirmation. B: Variance of the pre-registered network contrast in the confirmation set split into study (shared by two people of the same study), person within study, and noise (two 600-s halves of one recording); 354 studies."
+    },
+    {
+      "path": "files/figures/fig3_predictors.png",
+      "caption": "A: Within-person change of network contrast from rest to task (Cohen dz; 300 s of each; discovery n = 65, confirmation n = 109). Default, somatomotor and peripheral visual coupling fall in both sets; dorsal-attention and control networks are not consistent. B: Standardized effects of recording-level covariates on the mean contrast of the 15 non-limbic networks across studies (one person per study, 95 % CI)."
+    },
+    {
+      "path": "files/figures/fig2_ica_components.png",
+      "caption": "The 20 group ICA components (frozen from discovery) drawn as parcel centroids seen from above, with the share of single recordings in discovery and confirmation whose own ICA contains a match above the distance-only null."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+      "reason": "Campaign A2 (place within one brain) of the ReadyNeuro mission; this paper works on leaf universal-components."
+    },
+    {
+      "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ReadyNeuro corpus (Liu et al. 2026), the data analysed here."
+    },
+    {
+      "target": "https://openneuro.org",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source studies of ReadyNeuro and BIDS sidecar acquisition parameters."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx179",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schaefer et al. 2018, 400-parcel cortical atlas with 7- and 17-network labels."
+    },
+    {
+      "target": "doi:10.1152/jn.00338.2011",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Yeo et al. 2011, the canonical networks whose visibility is measured."
+    },
+    {
+      "target": "doi:10.1073/pnas.0911855107",
+      "reason": "Biswal et al. 2010, cross-site universality of resting-state architecture."
+    },
+    {
+      "target": "doi:10.1073/pnas.0905267106",
+      "reason": "Smith et al. 2009, task co-activation networks match resting networks."
+    },
+    {
+      "target": "doi:10.1002/hbm.26472",
+      "reason": "Iraji et al. 2023, replicable intrinsic networks from 100k resting-state scans."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.116278",
+      "reason": "Grandjean et al. 2020, multi-centre network detection in mice."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2014.05.014",
+      "reason": "Cole et al. 2014, task and rest network architecture."
+    },
+    {
+      "target": "doi:10.1098/rstb.2013.0526",
+      "reason": "Krienen et al. 2014, reconfigurable task-dependent coupling on a stable network architecture."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.03.035",
+      "reason": "Gratton et al. 2018, group and individual factors dominate functional networks."
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.3000042",
+      "reason": "Yamashita et al. 2019, travelling-subject evidence that site measurement bias in connectivity is large."
+    },
+    {
+      "target": "doi:10.1002/hbm.24241",
+      "reason": "Yu et al. 2018, statistical harmonization of site effects in functional connectivity."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.10.020",
+      "reason": "Noble et al. 2017, multisite reliability of functional connectivity."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2011.09.006",
+      "reason": "Power et al. 2011, network assignment that leaves low-signal regions unassigned."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhu239",
+      "reason": "Gordon et al. 2016, parcellation with low-signal regions excluded."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2018.05.070",
+      "reason": "Alexander-Bloch et al. 2018, spin tests for spatial maps."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2021.118052",
+      "reason": "Markello and Misic 2021, comparison of spatial null models."
+    },
+    {
+      "target": "doi:10.1038/s41467-025-58176-9",
+      "reason": "Kong et al. 2025, network correspondence across atlases."
+    },
+    {
+      "target": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11398723/",
+      "reason": "Multi-echo evidence that orbitofrontal and anterior temporal regions join an extended default network."
+    },
+    {
+      "target": "doi:10.1016/j.media.2023.102789",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SynthSeg segmentations provided with ReadyNeuro."
+    },
+    {
+      "target": "doi:10.1038/s41592-022-01681-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TemplateFlow MNI152NLin2009cAsym templates and atlas files."
+    },
+    {
+      "target": "doi:10.3389/fninf.2014.00008",
+      "relations": [
+        "uses"
+      ],
+      "reason": "dipy affine registration."
+    }
+  ]
+}
