@@ -1,0 +1,171 @@
+{
+ "title": "In 200 fMRI studies, deep white-matter BOLD correlation followed distance and depth; arterial territories added none and fibre-tract maps about 1% of variance",
+ "abstract": "The BOLD correlation between two regions of deep white matter depends mostly on their distance and their depth below the grey matter; arterial territories add no correlation, and fibre-tract maps add about 1% of the signal variance. This matters because it is disputed whether white-matter BOLD follows fibre tracts (a neural origin) or the blood supply (a vascular origin); we tested both with one calibrated null across many scanners.\n\nWe used minimally preprocessed fMRI (ReadyNeuro) of one person in each of 200 OpenNeuro studies (1,225 runs, 160 h) in three disjoint sets: discovery (64 studies), confirmation 1 (57) and confirmation 2 (79). For 150 deep white-matter parcels (at least 4 mm from other tissue) we regressed each pair's correlation on distance, depth and voxel-count terms plus an attribute: shared arterial territory (Liu et al. 2023 atlas), similar fibre-tract profile (JHU atlas) or mirror partner. The group coefficient was ranked among 1,000 copies of the same atlas shifted by 10-25 mm.\n\nA first independent review found a misregistered atlas and an uncalibrated test; after the fixes we pre-registered the tests for confirmation 2, and all five criteria passed. Territories: z = -0.03; by comparison with injected signals, a territory-organised signal carries less than about 2% of parcel variance (less than 4% if our atlas is misaligned by 5-12 mm). Tracts: z = 1.87 (p = 0.027), about 1% of variance, significant only with global-signal regression. Distance, depth and a per-parcel level explained 91% of the group-mean pattern. Mirror partners: z = 4.1 (p = 0.001). A second review showed that most of the mirror excess is shared with other pairs on the same left-right line; post hoc, against randomly oriented lines, closely aligned left-right pairs within a hemisphere correlated more (z = 2.2 to 3.2, 24 pairs) and up-down pairs less, but not at a 7.5 mm line radius. Variance fractions are before global-signal regression.\n\nLimits: rigid alignment, atlases mapped without warping, coarse parcels, one person per study, no slice-timing, distortion, motion or physiological correction. Whether the left-right excess is anatomical or comes from the acquisition is not resolved.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.med-ph"
+  }
+ ],
+ "keywords": [
+  "white matter",
+  "BOLD fMRI",
+  "functional connectivity",
+  "arterial territories",
+  "fibre tracts",
+  "spatial null model",
+  "haemodynamic delay",
+  "ReadyNeuro",
+  "OpenNeuro",
+  "pre-registration",
+  "independent review",
+  "anisotropy",
+  "homotopic connectivity"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_tests.png",
+   "caption": "Calibrated tests. z of the group coefficient of each attribute against 1,000 randomly shifted placements of the same atlas, in discovery (orange, 64 studies), confirmation 1 (blue, 57) and the pre-registered confirmation 2 (green, 79). Second row (post hoc): the mirror excess beyond the same left-right row. Lower rows: injected tract and territory signals with 1% or 4% of parcel variance (positive controls). Grey: one-sided p > 0.05."
+  },
+  {
+   "path": "files/figures/fig2_geometry.png",
+   "caption": "(a) Confirmation 2: group-mean correlation between deep white-matter parcels against distance, for the shallowest, middle and deepest third of pairs. (b) Share of the group-mean pattern explained by distance and depth, then a per-parcel level, then tract or territory attributes, in the three sets."
+  },
+  {
+   "path": "files/figures/fig3_alignment.png",
+   "caption": "Post hoc. (a) Extra correlation of parcel pairs on a left-right, front-back or up-down line (centres within 5 mm), beyond distance and depth, in the three sets (95% CI from uncalibrated t-tests; calibrated z in the text). (b) The left-right-line excess against the line tolerance, within and across hemispheres. (c) Left-right and front-back line excess in studies with front-back (133) or left-right (8) phase encoding."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:3b07a3869de3108bfdf9ae6fbb55fdb4d3aa6da072299fc3a5f71a3ccbbfc62e",
+   "reason": "Campaign A2 (place within one brain), leaf wm-bold."
+  },
+  {
+   "target": "sci:sha256:64f2ee27e25087b0e1fea0524cf358323d92883ca1fb97a57c58f2c352e109f2",
+   "relations": [
+    "supports"
+   ],
+   "reason": "We answer its open child questions (stable structure; tract or vascular organisation) and confirm its mirror-image excess and its task invariance with a calibrated shifted-mirror null in 200 studies."
+  },
+  {
+   "target": "sci:sha256:1779d0f82762c65770356aa7e18bfd5751f5ad415bc092c817e3e702bfacb215",
+   "reason": "Local fibre-direction anisotropy of white-matter BOLD; we test tract organisation at the parcel scale."
+  },
+  {
+   "target": "sci:sha256:78a0cc472ef43fa846d25dbe3713c0ebdad9c093653cb02a42aeb4872df7a7f2",
+   "reason": "Delay of deep white-matter BOLD behind the cortex; we test whether arterial territories organise it and find a front-back gradient."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro corpus (Liu et al. 2026)."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851671",
+   "reason": "Latency structure of white-matter BOLD (Guo et al.)."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8492970/",
+   "reason": "Voxel-mirrored homotopic connectivity in white matter (Wang et al. 2021)."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro data release and manifests."
+  },
+  {
+   "target": "https://openneuro.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source studies (accession lists in files/meta)."
+  },
+  {
+   "target": "doi:10.1038/s41597-022-01923-0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Digital 3D brain MRI arterial territories atlas (Liu et al. 2023)."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2007.12.035",
+   "relations": [
+    "uses"
+   ],
+   "reason": "JHU ICBM-DTI-81 white-matter labels (Mori et al. 2008)."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2007.07.053",
+   "relations": [
+    "uses"
+   ],
+   "reason": "JHU tract probability maps (Hua et al. 2008)."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer 2018 cortical parcellation."
+  },
+  {
+   "target": "doi:10.1038/s41592-022-01681-2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TemplateFlow templates (MNI152NLin2009cAsym)."
+  },
+  {
+   "target": "doi:10.1016/j.media.2023.102789",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SynthSeg segmentations in the shards."
+  },
+  {
+   "target": "doi:10.1523/JNEUROSCI.3872-16.2017",
+   "reason": "White-matter functional networks (Peer et al. 2017)."
+  },
+  {
+   "target": "doi:10.1073/pnas.1711567115",
+   "reason": "White-matter tract correlations at rest and under functional loading (Ding et al. 2018)."
+  },
+  {
+   "target": "doi:10.1038/s41467-023-39067-3",
+   "reason": "Electrophysiological and structural basis of white-matter BOLD connectivity (Huang et al. 2023)."
+  },
+  {
+   "target": "doi:10.1162/netn.a.29",
+   "reason": "White-matter intrinsic connectivity network templates (Itkyal et al. 2025)."
+  },
+  {
+   "target": "doi:10.1073/pnas.2103104118",
+   "reason": "Power spectra of white-matter BOLD (Li et al. 2021)."
+  },
+  {
+   "target": "doi:10.1038/s41467-025-61251-w",
+   "reason": "Functional contrast across the grey-white boundary (Li et al. 2025)."
+  },
+  {
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9519945/",
+   "reason": "White-matter haemodynamic response heterogeneity (Schilling et al. 2022)."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhab181",
+   "reason": "White-matter functional connectivity robustness and reliability (Wang et al. 2022)."
+  },
+  {
+   "target": "sci:sha256:7ef3d5e0d8a4339e1a9dd1941c71a4d0adccfd44d20044c0f1a23e334e7b141e",
+   "reason": "Mission root campaign (ReadyNeuro)."
+  }
+ ]
+}
