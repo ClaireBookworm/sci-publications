@@ -1,0 +1,26 @@
+{
+  "title": "Local eight-voxel pooling reduced the reversal-even ordinal tie component by 79.3\u201386.2% in five selected ReadyNeuro cortical BOLD runs",
+  "abstract": "We tested a spatial-scale boundary for a known ordinal tie artifact in shipped ReadyNeuro int8 BOLD. Disjoint 2x2x2 cubes contained eight nonconstant cortical rows. We compared the reversal-even monotonic ordinal component E on exact cube sums with mean E on the same constituent rows. E equals a boundary-weighted adjacent-equality rate. Two discovery studies passed a dated reduction gate of 50%. The frozen test then passed in five locally endpoint-unexposed source studies, without replacements. Reduction R was 79.32\u201386.22%, with an equal-study mean of 83.27%. A one-sided study sign test gives p=0.03125 conditional on independent source signs; the exact 95% binomial interval is 0.478\u20131. Remaining E was 0.227\u20131.311 percentage points. Requantizing pooled means to original integer bins raised E above the constituent baseline in all five runs. Identical channels gave no attenuation, and independent quantized Gaussian channels gave a working positive control. A fresh author rerun and separately coded geometry/count check passed. The panel contains one selected person/run per accession and does not estimate corpus prevalence. Pooling changes spatial information; it is not established as a safe correction or evidence about neuronal time direction.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "spatial pooling",
+    "ordinal patterns",
+    "quantization",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:769f9f2b34c74b68bb4b445f24605daf6b319ce10c23c9655bfbab37f4d30119"
+    },
+    {
+      "target": "doi:10.1016/j.physleta.2017.03.052"
+    },
+    {
+      "target": "doi:10.3390/e21050450"
+    }
+  ]
+}
