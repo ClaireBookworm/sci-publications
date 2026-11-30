@@ -1,0 +1,12 @@
+{
+  "title": "Earlier-index tie handling added 1.54–9.51 percentage points of reversal-even monotonic imbalance in five held-out ReadyNeuro cortical BOLD runs",
+  "abstract": "We measured a known ordinal-analysis artifact in the shipped int8 BOLD representation of ReadyNeuro. A signed three-frame monotonic motif imbalance uses earlier-index tie handling. Its reversal-even part E cannot encode a direction of time. E equals the mean adjacent-equality rate, with half weight at run boundaries. Two discovery studies passed a locally dated practical threshold of 0.25 percentage points. An initial five-study confirmation was incomplete: one selected retained run had only 13 frames. Four exposed outcomes remain exploratory and were not pooled. We then froze an entirely fresh five-study cohort without changing the endpoint, run rule or threshold. All five study means exceeded the threshold: E was 1.54–9.51 percentage points. The one-sided study sign test gives p=0.03125, conditional on independent source studies. The exact two-sided 95% success-probability interval is 0.478–1. All five remained above threshold at lag two and after excluding flat triplets. An author rerun with different block sizes agreed within 2.3e-16. Exhaustive stable-sort checks, an independent equality-count formula and synthetic controls passed. This is a measurement warning for voxelwise ordinal analyses of selected encoded runs. It is not evidence against neural time irreversibility, a test of all ordinal measures, or an estimate for the whole corpus.",
+  "keywords": ["ReadyNeuro", "BOLD fMRI", "ordinal patterns", "ties", "quantization", "time reversal", "measurement"],
+  "citations": [
+    {"target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"},
+    {"target": "doi:10.1016/j.physleta.2017.03.052"},
+    {"target": "doi:10.3390/e20090665"},
+    {"target": "doi:10.1103/PhysRevE.109.054104"},
+    {"target": "doi:10.1038/s42003-022-03505-7"}
+  ]
+}
