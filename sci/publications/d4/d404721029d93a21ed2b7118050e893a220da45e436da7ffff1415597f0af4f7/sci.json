@@ -1,0 +1,25 @@
+{
+  "title": "Endpoint-free cortical rows have lower relative cubic replay error in two held-out ReadyNeuro runs",
+  "abstract": "We tested a fixed row selection rule in the actual ReadyNeuro integer representation. Cubic interpolation of even stored seconds predicted interior odd seconds. A rule excluding cortical rows with any absolute code 127 reduced relative root mean square replay error by 35.58% and 67.19% versus median equal-size random masks in two separately sourced confirmation runs. Both met frozen per-study criteria. The rule retained 71.66% and only 2.04% of cortical rows. In the latter run absolute error fell by only 2.05%, so much of its relative gain came from a changed signal denominator. Same-author alternative implementation and rerun reproduced the result. These are finite-array measurement facts, not neural findings, population estimates or evidence that this is a valid denoising mask.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "quantization",
+    "temporal interpolation",
+    "representation audit"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000149.v1.0.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003454.v1.0.1"
+    }
+  ]
+}
