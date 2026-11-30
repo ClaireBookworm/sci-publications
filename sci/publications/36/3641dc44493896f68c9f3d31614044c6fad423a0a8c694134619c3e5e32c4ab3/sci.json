@@ -1,0 +1,161 @@
+{
+ "title": "Cardiac phase, heart rate and breathing at event onset did not detectably change the cortical BOLD response to spaced task events in OpenNeuro studies with heart and breathing recordings",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  }
+ ],
+ "keywords": [
+  "fMRI",
+  "BOLD",
+  "evoked response",
+  "cardiac cycle",
+  "systole",
+  "respiration",
+  "breathing phase",
+  "heart rate",
+  "physiological state",
+  "pre-stimulus state",
+  "interoception",
+  "equivalence test",
+  "pre-registered confirmation",
+  "OpenNeuro",
+  "ReadyNeuro",
+  "AOMIC",
+  "negative result"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1_effects.png",
+   "caption": "Left: change of the evoked response of the activated cortex per unit of each physiological state at event onset (real minus sham events; 90% CI): timing-verified studies pooled, AOMIC PIOP2 alone (held out), all confirmation studies under the corrected rule, and under the frozen rule (grey). Grey band: planned +-5% margin; dotted: +-10%. Right: the same regressions on sham events alone, the direct effect of physiology on ongoing BOLD (all studies)."
+  },
+  {
+   "path": "files/figures/fig3_forest.png",
+   "caption": "Confirmation studies: per-study effects of cardiac phase, heart rate and breathing amplitude on the evoked response of the activated cortex (95% CI over people, normalised by each study response)."
+  },
+  {
+   "path": "files/figures/fig2_physio_locked.png",
+   "caption": "Heart rate and breathing around real (solid) and sham (dashed) events in sparse designs, mean over studies; descriptive."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:b9c348bdcde7a7154ce74f8527918569cdfdc5085fc9ae6b82787d2496b9097f"
+  },
+  {
+   "target": "sci:sha256:29cf1178ae7c96aed857cd1cd46e2d66f9ec1d07d5ab78ed34633cf8fcdc84b5",
+   "relations": [
+    "supports"
+   ],
+   "reason": "It found no effect of BOLD-defined pre-event states on the evoked response and proposed the physiology split that this paper tests; our result extends its additivity finding to physiological states."
+  },
+  {
+   "target": "sci:sha256:a66a05212a23d6e57018f4cf88b6988eda136acc0794ad4be596bf2b48810469",
+   "reason": "Earlier study of the same leaf with BOLD-defined states."
+  },
+  {
+   "target": "sci:sha256:109174dbd2f96f216b1331925cca6b60e023f304a586d71137832a1db6d12c5d",
+   "reason": "Earlier study of pre-event BOLD state and reaction time; our heart-rate and reaction-time result is a physiological counterpart."
+  },
+  {
+   "target": "https://openreview.net/forum?id=rLMKAJCLc1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ReadyNeuro BOLD data."
+  },
+  {
+   "target": "https://github.com/SophontAI/ReadyNeuro",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.7554/eLife.71774",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenNeuro events and physiological recordings."
+  },
+  {
+   "target": "doi:10.1038/s41597-021-00870-6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "AOMIC PIOP1 and PIOP2, the largest source studies."
+  },
+  {
+   "target": "doi:10.1093/cercor/bhx179",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schaefer-2018 parcellation."
+  },
+  {
+   "target": "https://www.templateflow.org",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Atlas in MNI152NLin2009cAsym 2 mm space."
+  },
+  {
+   "target": "doi:10.1523/JNEUROSCI.3507-13.2014",
+   "reason": "Cardiac-timing claim for fearful faces; our data cannot test its amygdala part."
+  },
+  {
+   "target": "doi:10.1523/JNEUROSCI.3363-08.2009"
+  },
+  {
+   "target": "doi:10.1038/npp.2015.10"
+  },
+  {
+   "target": "doi:10.1073/pnas.1915629117"
+  },
+  {
+   "target": "doi:10.1038/s41562-019-0556-z"
+  },
+  {
+   "target": "doi:10.1523/JNEUROSCI.2586-16.2016"
+  },
+  {
+   "target": "doi:10.1038/s41598-022-06364-8"
+  },
+  {
+   "target": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11978463/"
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2007.11.059",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Breathing amplitude changes ongoing BOLD (sham events)."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2008.09.029"
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0004257",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Reaction time scales the single-event BOLD response; used as the sensitivity control."
+  },
+  {
+   "target": "doi:10.1002/hbm.22523",
+   "reason": "Breathing phase-locks to stimuli in fMRI."
+  },
+  {
+   "target": "doi:10.1093/texcom/tgac038",
+   "reason": "Breathing-timing-dependent task activation in fMRI."
+  },
+  {
+   "target": "https://archive.ismrm.org/2020/3847.html"
+  },
+  {
+   "target": "doi:10.1097/00004647-200209000-00002",
+   "reason": "Baseline vascular state changes the BOLD response size."
+  }
+ ],
+ "abstract": "The state of the heart and of the breathing at the moment of a task event did not detectably change the size of the evoked BOLD fMRI response of the activated cortex, in discovery and in held-out OpenNeuro studies. This matters because small studies report that the cardiac and breathing cycles change how the brain processes a stimulus, and earlier SCI studies found no effect of BOLD-defined states before events. Data: ReadyNeuro BOLD (1-s frames) with OpenNeuro events files and pulse and breathing recordings of 18 studies (249 people, 34 task labels). For each event we measured the cardiac phase (time since the finger-pulse upstroke as a fraction of the beat interval), the breathing phase (relative to the phase of maximum heart rate, so the belt polarity does not matter), and the heart rate and breathing amplitude in the 6 s before onset. The outcome was the single-event amplitude of the 10% most activated cortex. We subtracted the same regression at sham events (shifted copies of the design fitted together with the real events); this removes the direct effects of physiology on the BOLD signal. The physio clock agreed with the scanner triggers in AOMIC and DMCC but not in three smaller studies, so the main results use the verified studies (158-166 people). There, the 90% CIs in % of the response per unit of state were: cardiac phase cosine -6.5 to +2.5 and sine -0.8 to +6.6; heart rate -2.9 to +1.9; breathing amplitude -1.6 to +2.1; breathing phase -15.9 to +5.8 and -6.8 to +3.9. In the held-out AOMIC PIOP2 set (74-79 people) and in the full pre-registered confirmation set (93-108 people) no effect reached p < 0.05 (90% CIs within about -12 to +9%). The pre-registered rule passed all six +-5% equivalence tests, but a review showed that it understates the % scale. The estimator recovers a median 0.81-0.96 of a true effect when the response peaks 5-6 s after onset (lower for earlier peaks). So effects above about 10% are unlikely if the response peaks near 5-6 s, but 5% cannot be excluded. The planned positive control and a planned heart-rate timing test failed, and a discovery effect of breathing amplitude did not replicate. Exploratory: a higher heart rate before an event came with slightly faster responses. Limits: most verified events come from one site (AOMIC), only spaced brief events, finger-pulse timing, and the trial-level amygdala response was too weak to test the cardiac claim for fearful faces."
+}
