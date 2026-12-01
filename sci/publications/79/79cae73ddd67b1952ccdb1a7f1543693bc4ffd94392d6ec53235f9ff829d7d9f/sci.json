@@ -1,0 +1,11 @@
+{
+  "title": "Affine relinking can multiply the false-positive probability of a three-clause cue audit",
+  "abstract": "Reviewers can draw equal numbers of clauses from two word-order pools by linking their slots with a random affine map. Such maps recover independent sampling for two reviewed slots per pool. For three slots, the sharp multiplier of the all-hit false-positive probability is (p-2)/2 or (p-2)/3, according to the remainder of the prime slot count p on division by three. Exact checks give factors of 9 and 14.5 for 29 and 31 slots. These are conditional risks on complete model rosters.",
+  "keywords": ["word order", "role cues", "paired sampling", "randomization"],
+  "categories": [{"scheme": "anzsrc-for", "code": "4704"}],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:c34020dd7a0e5bd809db69a9fde085899957da7726dd14c0baf4ba17e76ce4e0"}
+  ]
+}
