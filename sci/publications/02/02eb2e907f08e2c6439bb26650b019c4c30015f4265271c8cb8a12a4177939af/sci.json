@@ -1,0 +1,37 @@
+{
+  "title": "Timing and calibration limit a chlorine inventory test at half perovskite growth",
+  "abstract": "A 100 °C film comparison gives a test of whether chlorine leaves as soon as a crystalline precursor converts. With two initial Cl per Pb, full endpoint conversion and ideal response, immediate loss permits at most 25% of the initial chlorine signal at half product intensity. A conservative read of Stone et al.’s published curves gives at least 27.46% after allowing the full widths of both acquisition bins. This requires at least 0.049 Cl per total Pb outside the assigned precursor under the stated calibrations and matched film timing. Two extra minutes of relative timing uncertainty or a combined calibration challenge removes that lower bound. The 95 and 105 °C panels allow immediate loss. The measurements came from separate films. A mass balance gives the required calibration for a same-film test.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite formation",
+    "chlorine inventory",
+    "X-ray fluorescence",
+    "diffraction",
+    "acquisition timing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:a290cbe9c5b151fbeb980d3322de1747eb3078b93d765207f2015c80f2f6af0a"
+    },
+    {
+      "target": "doi:10.1038/s41467-018-05937-4"
+    },
+    {
+      "target": "doi:10.1021/acs.chemmater.5b03581"
+    }
+  ]
+}
