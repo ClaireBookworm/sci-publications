@@ -1,0 +1,24 @@
+{
+  "title": "The stratum that gets the third omission can determine whether an order audit exceeds 5%",
+  "abstract": "For a fixed-list word-order audit, we compare two ways to omit five whole works across two strata. Every work in a stratum has the same omission probability. If both draws can depend on each other, assigning the third omission to the smaller stratum changes sharp worst-case false rejection from 4% to 6% in one model and from 3.70% to 5.56% in another. Lower budgets keep both allocations below 5%. A separate calculation reproduces the exact witnesses and verifies their omission marginals.",
+  "categories": [
+    {
+      "scheme": "anzsrc",
+      "code": "470409"
+    }
+  ],
+  "keywords": [
+    "word order",
+    "finite population",
+    "stratified sampling",
+    "omission"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"
+    }
+  ]
+}
