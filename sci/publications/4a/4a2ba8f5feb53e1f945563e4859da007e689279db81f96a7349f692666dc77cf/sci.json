@@ -1,0 +1,7 @@
+{
+  "title": "One prime sample excludes short unit-fraction sums at 5,000 consecutive cutoffs",
+  "abstract": "Let h(n) be the first length at which the consecutive reciprocals from 1/n reach one. For every cutoff from 100000 through 104999, an exact sum needs at least h(n)+2 terms. At this length the final two reciprocals must have reduced numerator greater than 2^10000. At 104030 the lower bound rises to h(n)+3. Two exact computations use the same 2500 primes. A separate family theorem gives at most one candidate last denominator for length h(n)+1 across cutoffs between consecutive squares that satisfy an explicit clearance condition. It requires a sublinear number of sampled primes and a known common multiple or an adjusted reference integer. The pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "490401"}],
+  "keywords": ["Egyptian fractions", "harmonic denominators", "Chinese remainder theorem", "rational reconstruction", "Erdős problem 295"],
+  "citations": [{"target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"}]
+}
