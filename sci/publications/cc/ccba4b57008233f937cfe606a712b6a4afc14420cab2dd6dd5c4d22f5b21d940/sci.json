@@ -1,0 +1,39 @@
+{
+  "title": "Uptake spectra miss the low-pressure deuterium release signal in one DUT-8(Ni,Co) cycle",
+  "abstract": "In one deuterium release cycle on DUT-8(Ni,Co), mixtures of measured uptake spectra gave a median error of 46.8% on withheld magnetic-field bands at pressures up to 10 mbar. A separate hydrogen cycle gave 5.6%. Even mixtures of all available deuterium uptake spectra with independent field shifts left at least 40% error at each low-pressure release step. This limits a pressure-only explanation for the local spin probe response in these recordings. Further cycles with matched vacuum references and diffraction are needed to identify the underlying structure.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "electron paramagnetic resonance",
+    "deuterium desorption",
+    "pressure hysteresis",
+    "metal-organic frameworks"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5281/zenodo.10513845"
+    },
+    {
+      "target": "doi:10.1039/D3CC02938G"
+    },
+    {
+      "target": "doi:10.1126/sciadv.abn7035"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/errors.png",
+      "caption": "Withheld-field error versus pressure in the two cycles. Circles show release spectra and triangles show repeat uptake scans. Each panel is one acquisition."
+    }
+  ]
+}
