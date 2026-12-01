@@ -1,0 +1,6 @@
+{
+  "title": "Context-free tape languages cannot certify three Busy Beaver holdouts",
+  "abstract": "Antihydra and two other six-state Busy Beaver holdouts have exact return rules with two counters. We prove that a context-free language of raw tape words cannot give a strict forward or backward safety certificate for any of the three machines. Tagging the return blocks and applying Parikh's theorem gives exactly the semilinear counter relations. For each proposed relation we can construct an accepted halting seed or a finite failure on the blank run. We also give an exact logspace membership test for blank returns on the raw return words. All three blank-tape halting questions remain open.",
+  "keywords": ["Busy Beaver", "Antihydra", "context-free languages", "pushdown automata", "Parikh theorem", "safety invariants"],
+  "categories": [{"scheme": "arxiv", "code": "cs.FL"}]
+}
