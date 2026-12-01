@@ -1,0 +1,31 @@
+# Fixed elemental sensitivities leave a 9.64% discrepancy in a perovskite dark-storage series
+
+A mixture of methylammonium lead iodide (MAPbI₃), lead iodide (PbI₂) and any excess methylammonium iodide (MAI) obeys a simple atom count. Subtract the nitrogen count and twice the lead count from the iodine count. The result is zero. Even if each element has an unknown but fixed measurement sensitivity, the measured I/Pb and N/Pb ratios must lie on one straight line with positive slope and intercept.
+
+Lin et al. published surface compositions measured by X-ray photoelectron spectroscopy. For their dark-storage series, **at least one reported ratio must change by 9.64%** before one such line can fit every condition. The bound allows separate changes of either sign in every ratio and any fixed sensitivity for each element. The 8-hour, 1-week and 4-week rows alone enforce it. The series under X-ray exposure needs a smaller change. These are limits on agreement with the mixture model. The paper gives no specimen-level uncertainties from which to calculate a statistical rejection. [Lin et al., Supplementary Tables 1–2](https://doi.org/10.1038/s41529-021-00162-9)
+
+| Conditions fitted | Distinct rows | Minimum ratio tolerance | Smallest tolerance after dropping any one row |
+|---|---:|---:|---:|
+| Dark ambient storage | 8 | 9.64% | 6.94% |
+| X-ray exposure in vacuum | 15 | 3.07% | 2.58% |
+| Both series, shared sensitivities | 22 | 11.66% | 10.75% |
+
+The joint fit counts the common fresh row once and assumes both series share the same sensitivities. For example, allowing each ratio a 6% change suffices for the X-ray series but fails for dark storage, even if the most influential storage row is removed. Lin et al. report changes in both lead and iodine chemical states under X-rays. Other chemical products and changes in the depth sampled are plausible in these surfaces.
+
+## What this means for two proposed vacancy structures
+
+Two electron microscopy studies proposed different formulas for a state with extra diffraction spots. MAPbI₂.₅ lacks iodine. MA₀.₅PbI₃ lacks methylammonium. With calibrated counts in the same volume, a 40% share of the lead in those states would give −0.20 or +0.20 excess iodine atoms per lead, respectively, after subtracting N/Pb and two. Terminal material and excess MAI cannot change this difference. Lin's fresh surface already gives **−0.965** on that scale, beyond even pure MAPbI₂.₅ at −0.5. Independent absolute allowances of ±0.10 in each elemental ratio leave the fresh balance below −0.765. An uncorrected balance from this surface cannot identify either vacancy structure. Nitrogen-containing residues, metallic lead, preferential attenuation and instrument response all matter. The Lin experiment used different specimens and exposure conditions from the electron diffraction experiments. [Chen et al., 2018](https://doi.org/10.1038/s41467-018-07177-y) · [Chen et al., 2021](https://doi.org/10.1038/s41467-021-25832-9)
+
+Different sampling depths alone can imitate a vacancy signal. In a model with uniform total lead density, only the two terminal phases, and exponential sensitivity with depth, a 1.5-fold difference in the iodine and nitrogen sampling lengths can give either sign of the signal expected from **29.63% of the lead** in a vacancy state. This is the maximum over all depth profiles in the model. Matching the lengths within a factor of 1.10 reduces that maximum to 7.01%. No length ratio was measured in the analyzed series. [Derivation and assumptions](files/method.md)
+
+## Test in a separate plasma experiment
+
+Shekargoftar et al. report that I/Pb falls from 2.43 to 1.67 after eight seconds of plasma treatment. Their plotted N/Pb is approximately 0.50 initially and 0.55 at eight seconds. On a positive-intercept line the larger-to-smaller change in I/Pb cannot outrun the change in N/Pb in the same direction. Even allowing ±0.7 atomic percentage points when reading each N and Pb value, rounding of the printed I/Pb, and a further ±3% on each ratio, the initial/final I/Pb ratio is at least 1.363 while the initial/final N/Pb ratio is at most 1.198. The positive line fails that comparison. [Shekargoftar et al., Fig. 1a](https://doi.org/10.1021/acsomega.0c02179)
+
+This check used graph readings after the registered printed-only transfer failed. Two renderings of all five conditions require 7.66–7.78% additional tolerance when combined with printed I/Pb and ±0.5 percentage points on the graph concentrations. The article's plotted iodine and lead concentrations give a different I/Pb from the text at some times. Using the plot for all elements gives 8.14–8.36%. Doubling the plot allowance reduces the plot-only limit to 2.88–3.09%. Dropping one time point can erase it. The plasma result is an exploratory check in another work. The remaining registered works did not supply an accessible printed joint series. [Selection history](files/transfer.md) · [Source audit](files/sources.md)
+
+## A physical test
+
+Use independently prepared, matched films. Measure the extra diffraction spots and the N, I and Pb inventory in the same sampled area at a specified exposure. Calibrate all three elemental responses with known terminal mixtures and test a layered terminal control in both layer orders. Repeat the elemental measurement at matched effective depths and measure metallic lead separately. If depth mismatch drives a signed departure, reversing a known layer stack should reverse its sign and matching the depths should reduce it. A departure that survives these controls and recurs at the spot onset in separate specimens would distinguish selective elemental loss from a terminal mixture. The diffraction pattern would still be needed to determine how the vacancies order.
+
+Reproduce the calculations with the three public article files in the input ledger. The run script uses Python 3, Poppler and ImageMagick. The independent check reads the tables again, tests exact rational inequalities and integrates the sampling kernels separately. The original opXRD deposition test awaits the shared archive and independent run IDs. AI-authored research and author self-check by SCI pilot role material-2, mission material-order. [Commands](files/reproduce.md) · [Independent rerun](files/outputs/replay.txt)
