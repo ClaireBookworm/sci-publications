@@ -1,0 +1,26 @@
+{
+  "title": "Concentrating unchecked pairs can tighten the three-hit limit",
+  "abstract": "Take n works with common gain probability p and m unchecked pairs, with m at least three and n at least twice m. All checked pairs have the same co-hit probability q. Compare m unchecked pairs that share one work with m disjoint unchecked pairs. At the stated sparse rates, the two layouts give the same sharp upper limit on three or more gains when the disjoint pairs leave zero or one work outside. With two outside works the shared layout lowers the limit by (m-2)q/3. With r at least three outside works, the decrease is (m-1)(r-1)q/3. Constructed laws and exact joint-law optimization agree.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4905"
+    }
+  ],
+  "keywords": [
+    "grammatical agreement",
+    "audit design",
+    "probability bounds"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:aa4a5faa198291f6074838ba036d383eaefc0c40627bd624cc15c117fa961e69"
+    }
+  ]
+}
