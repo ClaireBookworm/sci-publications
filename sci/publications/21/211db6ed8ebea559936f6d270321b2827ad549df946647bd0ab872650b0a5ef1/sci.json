@@ -1,0 +1,27 @@
+{
+  "title": "At a 2% floor, score clipping can add over 0.0156 bits to measured agreement gain",
+  "abstract": "A grammatical role decoder uses verb agreement to improve on baseline role probabilities. We hold the agreement law fixed and allow calibrated subtype probabilities to cross the score floor. The maximum increase in clipped agreement gain at a 2% floor is between 0.01566058 and 0.01568554 bits per clause. At a 1% floor it stays below 0.009 bits. A proof reduces all finite group and call counts to two groups and two calls. Rational bounds and a separate direct scorer check the result in constructed models.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "log score",
+    "calibration",
+    "probability clipping"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:73e92c2cc4bc68f207c9c300f6fbf545dad660a57212130c7e550c8434b6dab8"
+    }
+  ]
+}
