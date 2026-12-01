@@ -1,0 +1,24 @@
+{
+  "title": "Splitting role-label errors can reverse an agreement comparison",
+  "abstract": "A pooled audit can report false positives and false negatives without identifying their form and agreement cells. We derive exact bounds on a ratio of agreement odds ratios for equal-size cells and small error budgets. In two held-out constructed works, concentrating each error direction in one cell preserved a positive interaction. Splitting the same errors could reverse its sign. An exhaustive check matched the bounds on 5,778 small table-and-budget combinations.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "differential misclassification",
+    "role labels",
+    "sensitivity analysis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    }
+  ]
+}
