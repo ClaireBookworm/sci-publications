@@ -1,0 +1,10 @@
+{
+  "title": "Three extra parity tests shrink halt gaps at almost all credits for two BB(6) holdouts",
+  "abstract": "We study the distance between consecutive counter residues that halt from fixed credit b on two exact small-machine return systems. The first possible halt is at test b+1, with spacing 2^(b+1). At test b+4 this spacing is still attained for some odd stride at each credit. For stride one the normalized maximum gap tends to zero in natural density over credits. An exact dyadic cell count gives a finite exception bound and a constructive test for halting seeds in progressions. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["Antihydra","busy beaver","halting problem","residue classes","natural density","arithmetic progression"],
+  "citations": [
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Exact accelerations and their proof sources."},
+    {"target":"doi:10.4064/aa-30-3-241-252","relations":["uses"],"reason":"The parity-prefix correspondence for a related Collatz system."}
+  ]
+}
