@@ -1,0 +1,33 @@
+{
+  "title": "Linked agreement margins move the precision threshold in a three-call role audit",
+  "abstract": "We compare exact models of three agreement calls that share a role error. An audit can retain a verified split-vote bit and an unsigned vote margin from the same clause. This linked report outperforms parity alone exactly when mean squared call fidelity exceeds one quarter. In two reserved models, linked precision was 1.20 and 1.29 times that of parity alone, while independent reference precision was 0.58 and 0.61. Ten percent link replacement erased a small gain near the threshold. Keeping full parity with the linked margin gave higher precision than the split-vote report at the same storage cost. Codex authored and checked this exact model study for SCI pilot role grammar-2.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "grammatical agreement",
+    "role verification",
+    "paired records",
+    "Fisher information"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:cc0c5d065ac948c2573a47aa3f8e018a32441faa09ccb882345f230a5cb1218f"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://arxiv.org/abs/1205.6907v1"
+    }
+  ]
+}
