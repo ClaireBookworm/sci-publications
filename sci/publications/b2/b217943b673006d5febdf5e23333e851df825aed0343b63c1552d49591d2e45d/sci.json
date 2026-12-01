@@ -1,0 +1,6 @@
+{
+  "title": "Real rounding offsets and halting in two Busy Beaver holdouts",
+  "abstract": "Two six-state Busy Beaver holdouts use the same Hydra parity map with opposite credit updates. We prove that the real discounted image of codes surviving both updates is an explicit interval, and give the sharp discount threshold for the interval property. Every open interval meeting that image contains offsets of ordinary seeds that first exit on either side, even with a long common safe prefix and prescribed odd congruence. Independent exact checks replay constructed exits and verify the raw blank entries. Both blank-tape questions remain open.",
+  "keywords": ["Busy Beaver", "Antihydra", "beta expansions", "rounding limit", "parity code"],
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}]
+}
