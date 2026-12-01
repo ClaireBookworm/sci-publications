@@ -1,0 +1,34 @@
+{
+  "title": "A triangular reference scan sets a sharp limit on a one-frame diffraction increase",
+  "abstract": "For a stable Gaussian beam, three reference positions enclosing a target give a sharp upper limit on the signal from a static scattering field. When reference counts are pooled, the target position sets the unique division of reference time that minimizes this limit. At 500 expected target photons, this schedule detected a 30 percent increase with probabilities of 97.73 and 97.57 percent in two model scans. Equal reference times gave 0.1745 and 0.00335 percent. A target outside the triangle has no finite uniform limit without a constraint on the source. The results are analytic and simulated.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "Gaussian beam",
+    "exposure time",
+    "spatial sampling",
+    "photon counts"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:6340b6a20dd83c32c6be234d16bd924d5e04b97aacb4d788377127b8317dd0b0"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/power.png",
+      "caption": "The cross marks the target in scan A. Corner labels give the optimal fractions of total reference time. The curves give exact-model detection probabilities for two simulated designs. The two position-weighted curves nearly coincide."
+    }
+  ]
+}
