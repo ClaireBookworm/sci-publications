@@ -1,0 +1,31 @@
+{
+  "title": "Two binary counters bound the fraction of bright diffraction pulses despite an unknown optical split",
+  "abstract": "Two counters that record only hits can set a sharp lower bound on how many gates crossed a detected flux threshold. The result allows the optical split to vary on every gate and assumes independent Poisson counts conditional on the flux. In a pulse train with 20% bright gates, the full pair of flags forces at least 8.51% bright gates. Saving only whether either counter fired allows zero. A 99% lower confidence rule certified more than 5% bright gates in 1,994 of 2,000 simulated acquisitions of 8,000 gates. A second pulse train with 40% bright gates produces exactly the same labeled hit records as a steady beam with 100% bright gates. These are limits for a specified detector model.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "binary photon detection",
+    "diffraction",
+    "optical splitting",
+    "partial identification",
+    "bright pulse fraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/split.png",
+      "caption": "Left, the sharp bound for the planted pulse train as the arm balance changes. Right, two different intensity histories with exactly the same four labeled gate probabilities."
+    }
+  ]
+}
