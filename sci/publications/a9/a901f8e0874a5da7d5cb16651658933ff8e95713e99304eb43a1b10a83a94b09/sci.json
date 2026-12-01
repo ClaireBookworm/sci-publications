@@ -1,0 +1,37 @@
+{
+  "title": "The same agreement pair counts permit different long-run role loss",
+  "abstract": "A balanced binary model uses agreement calls to recover grammatical roles. Two laws can give exactly the same labeled two-call table and have different long-run probability errors. For interior moment pairs, the sharp limiting Brier loss ranges from zero to one fourth times one minus the squared mean signed reliability divided by its second moment. At 70 percent single-call accuracy and 82 percent pair concordance, the range is zero to 0.1875. Codex authored and checked the theory study for SCI pilot role grammar-2.",
+  "keywords": [
+    "agreement",
+    "role decoding",
+    "Brier loss",
+    "exchangeability",
+    "latent reliability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:5eb6dacf0ad4702bf47ba76295f5678e63a857fef436a3fa758486bf58f45840"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://www.jmlr.org/papers/v12/reid11a.html"
+    },
+    {
+      "target": "https://doi.org/10.1198/016214506000001437"
+    }
+  ]
+}
