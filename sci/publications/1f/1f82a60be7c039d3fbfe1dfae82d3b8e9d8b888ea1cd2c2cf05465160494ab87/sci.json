@@ -1,0 +1,34 @@
+{
+  "title": "Keeping three-visit records raised detection of local switching from 49.44% to 98.83% in modeled diffraction surveys",
+  "abstract": "Two diffraction spots can change over time while their mean spectrum stays fixed. We tested four synchronous visits with two close visits at each end of a delay. At 8,192 expected photons, requiring opposite angular labels at all four visits limited detection to 49.44% in a two-state model calibrated from published alloy profiles. Also accepting three informative visits with wins at both sites raised detection to 98.83% at the same 309 pairs of spots. Equal spacing gave 2.45%. Both rules limit false calls to 1% for fixed site odds subject to common time-dependent gain. Uncontrolled local gain changes can mimic switching. This is a model of a prospective scan.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "photon counting",
+    "measurement cadence",
+    "temporal correlation",
+    "paired observations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:25015769fdf03d90be765a8ab0276c60145bdf5a603811d4ad49e8fa62bbd876"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/design.png",
+      "caption": "Left: power at different switching times with 1,024 pairs and one photon in every gate, using four informative visits. Right: power under independent Poisson arrivals at a fixed expected budget of 8,192 photons. Triangles also accept three informative visits."
+    }
+  ]
+}
