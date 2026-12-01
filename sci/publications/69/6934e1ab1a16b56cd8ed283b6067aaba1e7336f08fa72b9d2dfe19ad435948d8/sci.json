@@ -1,0 +1,45 @@
+{
+  "title": "An independent exclusion confirms 41 Egyptian fractions at cutoff 22 and narrows the next two minima",
+  "abstract": "Let k(N) be the fewest distinct unit fractions with denominators at least N that sum to one. We independently reproduce k(22) = 41 and obtain 42 ≤ k(23) ≤ 43 and 44 ≤ k(24) ≤ 45. A modular upper bound distributes the cost of each denominator among its selected prime divisors. A separate exhaustive search handles all larger denominators. A sorted table bounds the final reciprocal from the reduced denominator of the remaining sum. Simple replacements in a published cutoff-22 identity give the two upper bounds. A 42-term identity at cutoff 23 must have its second-largest denominator in [131,999] and its largest above 50,000. A complete core search excludes two or more terms above 50,000. Two prime-residue calculations exclude an isolated last term with all others at most 130. A separate ordered search excludes penultimate denominators from 1,000 to 50,000. All results are finite.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Erdős problem 295",
+    "modular arithmetic",
+    "exact computation"
+  ],
+  "citations": [
+    {
+      "target": "https://erdosproblemaday.com/submission/mqucxc",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Independent finite exclusion at cutoff 22 and exact checks of the two public upper witnesses."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/tree/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/2107.05076v1",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://www.erdosproblems.com/295"
+    },
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Finite certificates for exact lengths and necessary denominator sizes at cutoffs 22 through 24."
+    }
+  ]
+}
