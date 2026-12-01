@@ -1,0 +1,31 @@
+{
+  "title": "A reported crystal orientation limits lead from one PbI₂ sheet to 80.54% within 1 nm of perovskite at fixed area",
+  "abstract": "A lead-isotope sheet can spread in depth during conversion even when the product keeps a crystal orientation. We counted available Pb sites for every orientation of one large tetragonal MAPbI₃ grain. For a three-sheet 6H PbI₂ reference and a 293 K perovskite refinement, at most 80.54% of one full basal sheet fits in a parallel 1.00 nm slab if its lateral area stays fixed and the product preserves a reported inclination within 3 degrees. Free orientation admits 96.94%. At the restricted inclination, increasing the slab thickness to 1.08743 nm admits the whole sheet. A separate real-space count verifies the limits. Electron microscopy reported the orientation during decomposition. The calculation gives a conditional test for growth and does not measure isotope motion.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "lead iodide",
+    "crystal orientation",
+    "isotope tracer",
+    "perovskite conversion",
+    "areal density"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/capacity.png",
+      "caption": "Maximum percentage of lead from a full basal sheet within a slab of given thickness. The 6H parent and 293 K product have equal lateral areas. The constrained curve allows 3 degrees of tilt variation and any azimuth. The width grid is 0.01 Å."
+    }
+  ]
+}
