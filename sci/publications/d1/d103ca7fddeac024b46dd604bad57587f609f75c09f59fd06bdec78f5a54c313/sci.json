@@ -1,0 +1,34 @@
+{
+  "title": "Two step readings bound the temperature gap after unequal heating and cooling ramps if the specimen has positive exponential response modes",
+  "abstract": "A furnace can reach the same set point on heating and cooling while the specimen remains at different temperatures. We bound this gap for final ramps of 50 K and 200 K at 50 K/min from equilibrated starts, followed by a two-minute hold. If a calibration step leaves residual fractions of 0.200 and 0.045 after one and two minutes, a positive mixture of exponential response modes allows gaps from 2.674 to 3.986 K. A monotone delay response attains 11.250 K at the same readings. These are sharp model limits for a designed calibration. They give a test of when matched furnace programs can support a phase comparison.",
+  "keywords": [
+    "specimen temperature",
+    "thermal lag",
+    "step response",
+    "in situ diffraction",
+    "thermal history"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    },
+    {
+      "target": "doi:10.1109/81.662698"
+    }
+  ]
+}
