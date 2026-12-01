@@ -1,0 +1,26 @@
+{
+  "title": "One wrong label raises a fixed Russian word-order audit from 20 to 30 labels",
+  "abstract": "In two overlapping Russian word-order reports, a fixed audit can distinguish a subject–verb–object rate gap of at most 2 percentage points from a gap of at least 2.9 points. If one audit label can be wrong, 29 labels give at most 89.92% power at a 5% false-positive rate. A rule with 30 labels reaches 90.83%. The audit can schedule draws from two orders and uses the published order totals and position counts. With exact labels, 20 draws suffice. No clauses were audited.",
+  "keywords": [
+    "word order",
+    "annotation error",
+    "finite population audit"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:c44a2a5a1308b83ce6240deec38fe17dc1aa1b4402859979392c00d0988adb78"
+    }
+  ]
+}
