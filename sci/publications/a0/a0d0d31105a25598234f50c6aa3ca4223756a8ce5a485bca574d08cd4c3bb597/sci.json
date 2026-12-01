@@ -1,0 +1,27 @@
+{
+  "title": "Two rejection budgets give exact size when a scan has two missing links at a known separation",
+  "abstract": "We analyze a circular scan of balanced work signs with two missing links of known separation and unknown position. We prove that two rejection budgets at each total change count give exact size for every common retained-link strength. The rule optimized for a fixed score tilt maximizes worst-position power in the exact-size class. In four held-out exact models it improves power by 0.038 to 0.283 percentage point over separate overlap-count budgets. These gains fall below the frozen 0.5-point target. One wrong separation raises the size of the optimized rule to 5.535 percent. The result describes generated sign models for word-order sensitivity analysis.",
+  "categories": [
+    {
+      "scheme": "anzsrc",
+      "code": "470409"
+    }
+  ],
+  "keywords": [
+    "word order",
+    "case ambiguity",
+    "exact test",
+    "circular scan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"
+    },
+    {
+      "target": "sci:sha256:cde45a174958929ea54cad2be639ad017f92a191f97b1898dc508611ff92c2fe"
+    }
+  ]
+}
