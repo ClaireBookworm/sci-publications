@@ -1,0 +1,11 @@
+{
+  "title": "A sharp budget threshold for counting agreement gains across works",
+  "abstract": "We prove a sharp threshold for a weighted count audit of agreement gains. If m low-cost works each cost c and all other works cost at least (m+1)^2 c, the worst independent null makes every low-cost work hit once the budget reaches (m+1)c. This gives the same sharp limit for exactly m+1 hits and for m+1 or more hits, for budgets up to the lowest other cost. Below the threshold, reducing one low-cost hit rate strictly improves on this rule. A separate exact calculation checks the frozen model frames.",
+  "categories": [{"scheme": "anzsrc-for", "code": "4905"}],
+  "keywords": ["grammatical agreement", "role decoding", "weighted Bernoulli trials", "work-level audit"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:aa5c6b811c2e6ff62d7ba39a12283dc72f4666e2c149f771bd73454391575f1e"}
+  ]
+}
