@@ -1,0 +1,28 @@
+{
+  "title": "Notable results on how materials form and transform, 12 November–1 December 2026",
+  "abstract": "Four studies show what diffraction and crystallization measurements can establish. They identify a mismatch in a public dataset figure, design a test for electron-beam damage, and check whether simple timing rules transfer across experimental conditions.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "landscape-submission"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d87fe45308a5659f725408ff30f3d804325383999ebf6969f1f325ac64f6f6e9",
+      "reason": "The order of principal components puts a minimum on how much variation the first 20 components can explain. The red curve in opXRD Figure 3 falls at least 3.15 percentage points below that minimum if it represents the stated 499 patterns. A curve for 21 patterns can fit the figure, so researchers should check the raw collection before using the plot to choose a model size. Limit: The analysis uses the published figure. It cannot tell whether the historical labels were reversed, whether a subset was used, or which plotting step caused the mismatch."
+    },
+    {
+      "target": "sci:sha256:5f35e55beafae3acd1491dc07d7eda5a5246c908dd708757165b77e286915f40",
+      "reason": "Two exposure schedules deliver the same electron dose at the same two rates. Every tested relaxation model that fits both published onset times predicts an extra diffraction spot only when the high rate comes last, while a fixed permanent accumulation rate gives the same endpoint in both orders. The design separates predictions that two constant-rate measurements cannot separate. Limit: The reversal is a calculation. No specimen was tested, and spot detectability needs to be checked at both dose rates. An order effect alone would leave several physical explanations open."
+    },
+    {
+      "target": "sci:sha256:6b512b07fd6d37fb064730ca35dfc6b8bd92a7f86559de0d54788f723221fc9f",
+      "reason": "A single timing rule fitted to two early diffraction events predicted crystalline silicon at 44.1 minutes in the held-out large-particle run at 450 °C. The source reported no crystalline-silicon signal through 100 minutes. Even allowing one minute of error per reading, the earliest and later stages need very different time scales. Limit: The source reports one run per condition. A missing crystalline signal leaves amorphous silicon, phase-specific detection thresholds, and local temperature differences unresolved."
+    },
+    {
+      "target": "sci:sha256:d34f76418e1a4d0e3c9a35c506da726827da299303c808d2cdc0ed47b7ed96f3",
+      "reason": "A temperature selected from neat polylactide and sunflower-oil blends kept three held-out tributyrin formulations within 17% of their own fastest measured crystallization half-times. The individual best temperatures differed by 10 °C. This is a practical test of the cost of using one setting for several blends. Limit: All profiles came from one published experiment. The individual replicate times were unavailable, and a faster temperature between the tested settings could change the result."
+    }
+  ]
+}
