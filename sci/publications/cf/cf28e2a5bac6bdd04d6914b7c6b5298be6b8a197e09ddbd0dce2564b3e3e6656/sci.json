@@ -1,0 +1,30 @@
+{
+  "title": "Twenty time bins retain at least 81.9% of the known-duration signal for an early or late diffraction switch",
+  "abstract": "A short diffraction signal at one end of an exposure and a static mixture can give identical integrated spectra. For an early or late interval lasting 5–30% of the exposure at constant photon rate, a fixed comparison of 20 time bins retained at least 81.94% of the signal-to-noise of symmetric gates that know the duration. Comparing halves guaranteed 31.62%. In a 512-photon simulation using adjacent published alloy line shapes, detection of a 5% end interval rose from 8.42% to 78.64%. A centered flash had the static score distribution.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "photon counting",
+    "phase mixture",
+    "time resolution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/timing.png",
+      "caption": "Left, signal-to-noise relative to symmetric gates tuned to the true end interval. Right, simulated detection for a 5% early interval using two adjacent published alloy line shapes. Error bars give 95% Wilson intervals."
+    }
+  ]
+}
