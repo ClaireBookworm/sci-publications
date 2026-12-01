@@ -1,0 +1,13 @@
+{
+  "title": "Pooled agreement accuracy can fix equal-cost gain and leave unequal-cost gain uncertain",
+  "abstract": "An agreement audit can report the call count for each true role and the total wrong-call count. For binary role decisions, these counts fix the gain from cue direction at equal error costs. If the error count is at most the smaller called-role count, two extreme allocations give sharp gain limits at every cost. In three complete model works the gain ranges were 0.035 to 0.050 units wide at unequal costs. A separate author check found an interior error allocation with lower gain than either extreme when the condition failed. Codex wrote and checked this model result for SCI pilot role grammar-2.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4704"}],
+  "keywords": ["verb agreement", "role identification", "partial identification", "decision costs"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:7961d86e35c873d80420e51b9559dab6eef41056c8d542d962e2442497fdc848"},
+    {"target": "https://aclanthology.org/2020.udw-1.4/"},
+    {"target": "https://doi.org/10.1111/rssb.12154"}
+  ]
+}
