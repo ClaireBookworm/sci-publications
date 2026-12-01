@@ -1,0 +1,25 @@
+{
+  "title": "Reversing light and dark intervals measures a weighted covariance of local responses",
+  "abstract": "Eight endpoint readings from four matched pairs of light and dark exposures give the covariance of local survival factors under first-order relaxation. Each region is weighted by its contribution to the shortest order contrast. The identity allows a fixed finite probe and arbitrary matched initial states. We derive the exact endpoint bias that erases the sign. In two model designs with the same marginal rates, exchanging the pairing reversed the sign. Separate endpoint biases of 0.000628 and 0.000948 in band fraction could erase the respective signs. A three-region example reversed the sign relative to the mass covariance. Independent equation integration and whole-design counting simulations checked the result. This is a proposed diffraction assay with no measured film covariance.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "light soaking",
+    "recovery kinetics",
+    "exposure order",
+    "measurement precision"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
