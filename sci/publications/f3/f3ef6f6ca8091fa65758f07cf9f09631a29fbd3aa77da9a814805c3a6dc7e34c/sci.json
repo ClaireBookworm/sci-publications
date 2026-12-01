@@ -1,0 +1,31 @@
+{
+  "title": "A half-period shift raised recovery of one-period diffraction pulses from 63% to 85% in a fine-frame model",
+  "abstract": "In a model of a diffraction band, a rectangular pulse lasts one reported period and can begin at any time within an interior period. Each record retains 1000 fine exposures with independent Gaussian noise. Summing them on two grids offset by half a period raised recovery at aligned contrast six from 63.10% to 85.09% across 30,000 held-out records. The paired gain was 21.99 percentage points (95% interval 21.47 to 22.51). Both searches control the chance of a call anywhere on a blank record at 1% or less. The shifted grid collects at least 75% of the signal in one window at every start. Contrast 7.40 is sufficient for 90% recovery at every interior start under this model.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "transient detection",
+    "time binning",
+    "false negatives",
+    "acquisition cadence"
+  ],
+  "display": [
+    {
+      "path": "files/recovery.png",
+      "caption": "Recovery of one-period pulses on the same 30,000 generated fine-frame records. Pulse starts are uniform within an interior coarse period. Both searches have a 1% whole-record false-call bound."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
