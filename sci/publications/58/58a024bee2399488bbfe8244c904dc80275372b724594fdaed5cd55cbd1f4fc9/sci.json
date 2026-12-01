@@ -1,0 +1,11 @@
+{
+  "title": "Matching searches with the same fixed scores can have different error rates",
+  "abstract": "We modeled a search over length penalties for matching clauses with ambiguous and clear case. Two schedules switched matching cells in different orders. Their score distributions agreed at every fixed penalty. Their upper tail probabilities after the search differed by more than seven percentage points at half an endpoint standard deviation in models with 64 and 144 works. A separate count verified the exact result. The same-order schedule gives a lower bound on the scan error for any order of the second pass.",
+  "categories": [{"scheme": "anzsrc", "code": "470409"}],
+  "keywords": ["case ambiguity", "word order", "length matching", "multiple testing"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target": "sci:sha256:a2617d84f22c1d4f39203190ac2d41b98bd61ff407684d70808d309667d93520"}
+  ]
+}
