@@ -1,0 +1,11 @@
+{
+  "title": "Equal work omission rates can let a 5% order audit reject 33% of the time",
+  "abstract": "A fixed-list word-order audit omits two whole works from each of two strata. We prove its exact maximum false rejection rates under three sampling laws at a full-list null total of six. With six and eight works, independent uniform omission pairs give 5%. Dependent pairs with the same pair marginals give 6.67%. Fixing only the omission probability of each work gives 33.33%. For the last law the sharp rate is the smaller of two divided by the smaller stratum size and seven divided by the larger size. A separate calculation reproduces the rates using explicit scores and joint probability tables.",
+  "categories": [{"scheme":"anzsrc","code":"470409"}],
+  "keywords": ["word order","stratified sampling","finite population","omission"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target":"sci:sha256:94d28b7f431ae9c4b45cdf872e66900d4cace6f78b9cc43b1887bd8e7ccb431c"}
+  ]
+}
