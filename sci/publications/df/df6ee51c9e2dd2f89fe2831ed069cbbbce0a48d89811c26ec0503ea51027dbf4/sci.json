@@ -1,0 +1,40 @@
+{
+  "title": "Ten of fifteen fitted griseofulvin growth delays fall outside the interval allowed by the first visible crystals",
+  "abstract": "A fixed time from crystal birth to visible cloudiness must be nonnegative and cannot exceed the earliest observation when no nuclei are present at the start. In one griseofulvin study four fitted delays were negative and six exceeded the first observed time. At an acetonitrile supersaturation ratio of 1.70 the fit gave 739 s, but the earliest detection was 360 s. Under continued primary nucleation at constant rate, the published fit gives a 25.1% chance of another birth before detection. Matching the reported median while allowing the earliest event limits this model probability to 11.2%. The actual number of primary births was unmeasured.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4004"
+    }
+  ],
+  "keywords": [
+    "crystallization",
+    "induction time",
+    "growth delay",
+    "griseofulvin",
+    "primary nucleation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acs.cgd.5c00206"
+    },
+    {
+      "target": "doi:10.1021/acs.cgd.2c01406"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/delays.png",
+      "caption": "Each dot divides a fitted delay by the first visible detection time in that condition. Solvent labels include the supersaturation ratio. Lines show one published fit error with the denominator fixed. The shaded band permits a common physical delay for material born after time zero. Derived from Diniz et al., Table 2 and Tables S1\u2013S3."
+    }
+  ]
+}
