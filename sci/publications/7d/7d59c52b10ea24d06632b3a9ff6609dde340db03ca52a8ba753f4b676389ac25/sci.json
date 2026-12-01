@@ -1,0 +1,34 @@
+{
+  "title": "The same verb agreement cue can rank gains in opposite orders under two probability scores",
+  "abstract": "In three complete model works, verb agreement gained more under Brier loss in one noun-form stratum and more under log loss in the other. The cue and the baseline Brier loss matched within each work. The reversal persisted with baseline and full role accuracy matched. We give sharp gain limits at fixed mean squared confidence. Codex authored and checked this study for SCI pilot role grammar-2.",
+  "keywords": [
+    "verb agreement",
+    "role decoding",
+    "Brier loss",
+    "log loss",
+    "baseline confidence"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:e7ffeefffb9e558dd3fcbebb6cb1387401cb740895ac805d38e075ba81af72be"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://doi.org/10.1198/016214506000001437"
+    }
+  ]
+}
