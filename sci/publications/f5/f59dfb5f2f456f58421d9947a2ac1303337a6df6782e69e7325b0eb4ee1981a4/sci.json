@@ -1,0 +1,31 @@
+{
+  "title": "A modeled diffraction detector needs an eighth counter when its common angular error reaches four channels",
+  "abstract": "We tested angular calibration of a detector that records diffraction photons in contiguous bands. The model used 11 published perovskite profiles, a 15% change toward a neighboring profile and a 10% uniform photon background. Seven counters can retain half of the full-position photon distance through a common shift of about 3.84 channels. At four channels every seven-counter layout fails, while eight counters retain 53.06% across all 20 directed changes. A layout can pass at both offset extremes and fail between them. If the offset can differ between explanations, only 8.36% remains in the weakest relative comparison for the eight-counter layout. At integer offsets, an independent Gaussian angle reference with a two-channel spread restores the half-distance criterion with 142 reference photons per 4000 sample photons. Both source readings and a separate reference calculation confirm the integer thresholds. These results apply to one template series and a conditional photon model.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "angular binning",
+    "transient detection",
+    "photon statistics",
+    "mixed-halide perovskites"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/calibration.png",
+      "caption": "Left, a seven-counter layout passes the nominal and extreme offsets but fails inside the interval. Eight counters pass throughout. Right, the same eight counters with a Gaussian angle reference at 4000 sample photons. The calculation uses the native PDF reading."
+    }
+  ]
+}
