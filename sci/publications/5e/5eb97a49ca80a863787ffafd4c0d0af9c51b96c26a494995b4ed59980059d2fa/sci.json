@@ -1,0 +1,110 @@
+{
+  "title": "In one monkey, a power law fits the first 8-22 eigenvalues of motor cortex spike-band power better than an exponential in 97% of sessions, because of one or two leading modes. Human test inconclusive",
+  "abstract": "Question (campaign leaf A1): within one session, does a power law describe the covariance eigenspectrum of motor cortex activity better than an exponential decay? Method: a cross-validated lag-1 (20 ms) covariance spectrum, which removes noise that is independent across bins, limited to eigenvalues more than 2 standard errors above zero; power-law and exponential fits compared by held-out log-likelihood. The test was pre-registered after 12 discovery sessions. Data: LINK (DANDI 001201; one macaque, 96-channel Utah arrays in M1, 300 held-out sessions over 3.5 years) and FALCON H1 (DANDI 000954; one human, about 150 threshold-crossing channels, 13 days). Pre-registered results: for monkey spike-band power without re-referencing, the power law was better by at least 0.05 nats per held-out eigenvalue in 272 of 279 valid sessions (97%, 95% CI 95-99%) over ranks 1 to about 11; the criterion passed for this dataset. The human test was inconclusive (7 of 13 days valid, 8 needed; 5 of 7 favoured the power law), so the overall pre-registered claim, which needed both datasets, was not confirmed. Without the largest mode the monkey result fell to 69%, below the criterion. Post hoc: the largest mode is nearly uniform across channels (median cosine 0.94) and holds about 70% of the spectrum. After per-array common-average referencing of z-scored channels the result fell to 80% (67% in a reviewer's implementation) and ranks 2 and above leaned exponential; with referencing of raw channels before z-scoring it stayed at 98%. Where the first mode is smaller, the second mode is large. One or two dominant leading modes on a purely exponential tail, and covariance models without spatial structure, also pass the test; internal reviewers showed that a two-mode null reproduces the sessions with a smaller first mode, and that beyond rank 2 the data show no preference. Thus the test does not separate the data from one or two leading modes on an exponential tail in any subset; the result describes the step from the leading modes to the rest, not a scale-free code. Exploratory: monkey threshold crossings showed no preference (38% power law; 94 of 278 sessions valid); the fitted slope showed no trend over 3.5 years. Limits: about one decade of rank, one animal, one person, multi-unit signals, internal reviews only.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320904"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "eigenspectrum",
+    "power law",
+    "cross-validated PCA",
+    "dimensionality",
+    "Utah array",
+    "spike-band power",
+    "threshold crossings",
+    "brain-computer interface",
+    "pre-registration",
+    "LINK",
+    "FALCON"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_example_spectra.png",
+      "caption": "Cross-validated, noise-cancelled eigenspectra for a typical held-out monkey session (spike-band power) and a human day (threshold crossings), with power-law and exponential fits over the reliable ranks. The grey line is the zero-lag spectrum, where independent noise fills a floor."
+    },
+    {
+      "path": "files/figures/fig2_dll_by_unit.png",
+      "caption": "Held-out log-likelihood difference (power law minus exponential) per unit. Dashed line: the pre-registered +0.05 nats criterion."
+    },
+    {
+      "path": "files/figures/fig4_posthoc_rank1_null.png",
+      "caption": "Post hoc: per-session power-law preference against the size of the first mode, for the data and for a simulated single dominant mode on an exponential tail. Sessions with a smaller first mode have a large second mode; a two-mode null (not shown) reproduces them, so this plot is not evidence of a power-law bulk."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700",
+      "reason": "Campaign branch A (geometry); this work addresses leaf A1."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "reason": "BrainGate 20-year study that motivates the campaign; its summary tables have no channel-by-time data, so they were not analysed here."
+    },
+    {
+      "target": "doi:10.1101/2025.07.02.25330310"
+    },
+    {
+      "target": "doi:10.48324/dandi.001201/0.261026.1912",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001201",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.52202/085713-4642",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41586-019-1346-5",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "reason": "BrainGate raw release; not downloadable by scripts here, not analysed."
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Decoding SNR by feature (context for the SBP/threshold-crossing contrast)."
+    },
+    {
+      "target": "doi:10.1073/pnas.2506535122",
+      "reason": "Limits of power-law eigenspectrum estimates."
+    },
+    {
+      "target": "doi:10.1523/ENEURO.0085-16.2016",
+      "reason": "Condition-invariant signal: a possible neural source of the nearly uniform first mode."
+    }
+  ]
+}
