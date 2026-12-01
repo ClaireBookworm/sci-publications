@@ -1,0 +1,13 @@
+{
+  "title": "Affine integer quantifiers do not give a safety invariant for Antihydra",
+  "abstract": "We prove that a formula with arbitrary integer quantifiers and polynomial counter coefficients has polynomially bounded onset and period on fixed-credit slices if its auxiliary variables occur jointly affinely. The proof bounds witnesses, separates digits by carries, and controls the coefficient types in Cooper elimination. Every fixed-credit progression contains a halting seed for Antihydra and a second BB(6) holdout, while an infinite blank-tape run grows past any such onset. This excludes an invariant language and leaves both halting questions open. A floor-division predicate outside the language has a superpolynomial least period.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["Antihydra","busy beaver","Presburger arithmetic","quantifier elimination","safety invariant","eventual periodicity"],
+  "citations": [
+    {"target":"doi:10.1007/s00153-017-0593-0","relations":["uses"],"reason":"Bounds quantifiers over the ring of polynomial parameter functions."},
+    {"target":"doi:10.19086/da.1254","relations":["uses"],"reason":"One-parameter periodicity and base-parameter digit method."},
+    {"target":"doi:10.1002/malq.201800068","reason":"Related complexity results for several parameters."},
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Published acceleration framework and verified machine reductions."},
+    {"target":"https://wiki.bbchallenge.org/wiki/Antihydra","relations":["uses"],"reason":"Published blank entry and two-counter rules."}
+  ]
+}
