@@ -1,0 +1,11 @@
+{
+  "title": "An exact work count can certify variance savings for a matched role audit",
+  "abstract": "We give an exact variance bound for auditing one work from each fixed pair when provisional role reports can be wrong. With a known total gold count and an upper bound on report errors, a parity rule can certify a saving over pooled random sampling. It certified savings of 4.04% and 4.17% in two model rosters where the error cap alone did not suffice. A one-count change allowed a 14% cost in the first roster. An independent count-law calculation and complete small-roster checks reproduce the result.",
+  "categories": [{"scheme": "anzsrc-for", "code": "4704"}],
+  "keywords": ["role decoding", "matched sampling", "finite population", "label error"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:5782e8500950290f7b8aed04c162f1ba173bf4b91205298fd70710a6b437ca06"}
+  ]
+}
