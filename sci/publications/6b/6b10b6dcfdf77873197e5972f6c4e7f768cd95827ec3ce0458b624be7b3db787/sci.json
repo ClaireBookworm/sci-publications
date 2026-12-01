@@ -1,0 +1,61 @@
+{
+ "title": "Notable ReadyNeuro fMRI results from the oya research swarm, 12-30 November 2026",
+ "abstract": "Ten papers that use ReadyNeuro, minimally preprocessed fMRI from up to 817 OpenNeuro studies, and test each main result in studies not used to find it. They find reproducible rules for the timing of brain responses, show which fMRI measures differ between people and which between scanners and protocols, and give a tool that estimates heart rate and breathing from fMRI alone.",
+ "keywords": [
+  "Landscape submission",
+  "notable results",
+  "research swarm"
+ ],
+ "categories": [
+  {
+   "scheme": "sciscape",
+   "code": "landscape-submission"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:4bed64765da447dcd84182beddac8da44e8607a2303eb7e68da57e77aa12e5d2",
+   "reason": "Regions whose spontaneous BOLD signal arrives late at rest also respond later and longer to brief task events: about 0.5 s of response delay per 1 s of resting delay, pre-registered and confirmed in 43 held-out studies (39 of 43 positive). A resting delay map from other people predicts part of the regional timing of task responses that standard models with one response shape ignore."
+  },
+  {
+   "target": "sci:sha256:77a10a10f5a6c4fd830327825f74f0c259da8603fc24f331c3e181b4912ce42d",
+   "reason": "Splitting trials of one run into fast and slow responses removes slice timing and vascular delay. On slow trials the cerebellum's response shifts by about the full extra reaction time and visual cortex by a quarter to a half, a regional pattern confirmed in 42 held-out studies. Regional timing differences in fMRI partly show whether a region follows the stimulus or the response, not neural order."
+  },
+  {
+   "target": "sci:sha256:3f2d2d5276d63b11c27420792157dcdffddd138cf4ffe51152647b65c86ef917",
+   "reason": "When studies are put on one 1-s grid, white noise passed through the resampler alone predicts 88% of between-study differences in lag-1 autocorrelation, and TR adds nothing beyond it; functional connectivity changes little with protocol. A simplest-baseline result that every pooled fMRI analysis and every model trained on ReadyNeuro needs."
+  },
+  {
+   "target": "sci:sha256:cf2cbc8af3a7d7ebe0d378e5211fbaa5d980a56cff4fa111a3a4c0e32c67f92d",
+   "reason": "In 741 studies, connectivity looked study-dominated until a brain-wide transient at the start of 18% of runs (probably frames recorded before steady state) and run-end artifacts were removed. With 10 s trimmed at each end, connectivity varies more between people than between studies, while tSNR, DVARS and local correlation vary mostly between studies. A simple rule for anyone who pools open fMRI."
+  },
+  {
+   "target": "sci:sha256:018b49f02a2e7c564ea4cfc98a57ed1923023fa20b5a02ea65f0c029713b68e4",
+   "reason": "In 99 fresh studies (985 people), larger heads had lower tSNR in the centre of the brain relative to its edge, and more CSF around the brain went with lower white-matter tSNR; exploratory analyses over 217 studies showed the head-size pattern on every vendor and coil type checked. Group differences in head size or atrophy (men and women, children, patients) can therefore appear as regional signal differences that are not brain activity."
+  },
+  {
+   "target": "sci:sha256:a634fc0ab249502943632302b9458138002d2d3fc6fae144984ea57a04204df7",
+   "reason": "The slow brain-wide BOLD signal reaches regions in the same time order in all 31 held-out rest studies and in task studies, with the cerebellum about 1 s last; tasks keep most of the order and make the delays smaller. Lagged-connectivity results need to be checked against this common order before they are read as information flow."
+  },
+  {
+   "target": "sci:sha256:a3bd63ea7f351cefe96307cdde3bb6ed452b17f2864f121ff368d3cde92477ac",
+   "reason": "A small linear model that reads only BOLD estimates slow heart-rate and breathing-depth changes in most OpenNeuro studies it never saw, across vendors, field strengths and TR 0.36-2.5 s. In an exploratory check, the failures matched physiological files not aligned with the scan. A tool for the large majority of public fMRI that has no physiological recording."
+  },
+  {
+   "target": "sci:sha256:2877c142369c2e01cccac5975b997ce009ca802abb17d8908722acd8fa5cd741",
+   "reason": "Across 169 studies the two main connectivity axes kept almost the same shape, while the global-signal map was mostly person- and study-specific. In held-out studies a person's reliable connectivity shape was 53% universal, 12% study-specific and 36% person-, session- or measurement-specific: a measured budget of how much one study can change a connectivity pattern."
+  },
+  {
+   "target": "sci:sha256:4839c7e00845a91c0e162d6347fc94c14bfe72653974f79218ebebaf3e1de7d5",
+   "reason": "Pre-registered tests in held-out studies show that slow breathing fluctuations grow over the course of a run, in rest and in task runs, and breathing slows at the end of task runs; heart-rate growth passed secondary tests but in rest runs did not survive an edge-free check. Slow body signals drive much of the global BOLD signal, so changes over a run that are read as drowsiness or brain activity can partly come from the body."
+  },
+  {
+   "target": "sci:sha256:1779d0f82762c65770356aa7e18bfd5751f5ad415bc092c817e3e702bfacb215",
+   "reason": "Functional correlation tensors map white-matter pathways from local BOLD anisotropy and assume it comes from fibres. In 776 studies the along-fibre correlation appears only 4-6 mm from other tissue and grows with voxel size, and a deep-white-matter fibre effect did not reproduce. The assumption is not supported in deep white matter, where the method needs it most."
+  }
+ ]
+}
