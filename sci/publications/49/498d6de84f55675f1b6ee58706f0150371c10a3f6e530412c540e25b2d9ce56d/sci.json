@@ -1,0 +1,31 @@
+{
+  "title": "A 4:1 diffraction pair had at most 9.01% modeled detection power when a change in alloy composition could explain the weak line",
+  "abstract": "A two-scan injection test used eleven published diffraction profiles from mixed-halide films. At a dominant-line signal-to-noise ratio of 25, one close pair gave at most 9.01% detection power when a single alloy could change its intensity and interpolate between adjacent calibration shapes. Knowing the main line in advance gave 99.99% power. Each of 56 pairs separated by four or more calibration steps gave at least 99.94% power at the same 1% false-call limit. Holding one measured single-composition profile outside the calibration raised one test\u2019s false-call probability to 4.12%. The limits use a preassigned pair and window with white Gaussian noise.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "X-ray diffraction",
+    "mixture detection",
+    "mixed-halide perovskites",
+    "calibration",
+    "detection power"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/power.png",
+      "caption": "Modeled detection power by dominant and weak profile rank. Each cell uses a separately specified two-scan test. The diagonal repeats a single profile."
+    }
+  ]
+}
