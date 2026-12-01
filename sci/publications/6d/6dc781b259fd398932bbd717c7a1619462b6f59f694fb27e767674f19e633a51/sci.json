@@ -1,0 +1,31 @@
+{
+  "title": "Seven angular counters retain half the photon separation for 20 weak changes in a mixed-halide diffraction model",
+  "abstract": "We tested how many fixed angular bands preserve evidence for a short change in a diffraction line. We used 11 published mixed-halide perovskite profiles on a 501-channel grid. Each injection moved 15% of line photons to a neighboring profile with 10% uniform background. Seven contiguous counters were necessary and sufficient to retain half the full photon-position Bhattacharyya distance for all 20 directed changes. One layout retained at least 52.42%. Eleven counters placed at peak midpoints retained only 47.65% in the weakest direction. Two independent searches confirmed the seven-counter minimum. A change in background, injection strength or angular calibration could break the guarantee. The result concerns a conditional counting model based on one published series.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "angular binning",
+    "transient detection",
+    "photon statistics",
+    "mixed-halide perovskites"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/bands.png",
+      "caption": "Worst retained photon distance over 20 directed changes. Moving counter boundaries away from peak midpoints can recover the target with fewer bands. A common angle shift can lose it again."
+    }
+  ]
+}
