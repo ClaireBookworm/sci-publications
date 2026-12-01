@@ -1,0 +1,28 @@
+{
+  "title": "A marked missing bit needs less verb-frame reporting than an unmarked wrong bit",
+  "abstract": "In a model of whole-work splits, 15 equal verb-frame blocks require 12 report bits to limit loss to two frames when one bit can be missing at a known position. They require 15 bits when one bit can be wrong at an unknown position. The intact report needs 11 bits. Exact lower bounds allow private randomness in the choice of split. Complete model checks and an independent construction verify the thresholds.",
+  "keywords": [
+    "verb frames",
+    "work partition",
+    "verification reports",
+    "erasure",
+    "Hamming code"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"
+    },
+    {
+      "target": "sci:sha256:71db4b49bb7c142de1217f142dcf79ab01b77067852d07de4ccaba243ab842ee"
+    }
+  ]
+}
