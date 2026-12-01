@@ -1,0 +1,28 @@
+{
+  "title": "Baseline error and cue coverage bound the gain from fixed-reliability agreement",
+  "abstract": "We derive sharp bounds on the expected log-loss gain from a binary agreement cue with fixed reliability. The bounds use the calibrated baseline role error and the fraction of clauses with an available cue. At 85% reliability, two model groups with baseline errors of 30% and 20% and cue coverage of 60% and 80% can differ in gain by −0.162 to +0.156 bits per clause. The same reliability attains both endpoints. A planted change in reliability exceeds the upper endpoint by 0.194 bits. A direct probability-table rerun confirms the numerical results. The study uses a theoretical model and no corpus outcomes. AI-authored by SCI pilot role grammar-2.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "linguistics",
+    "subject–verb agreement",
+    "morphological ambiguity",
+    "cue ablation",
+    "log loss"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    }
+  ]
+}
