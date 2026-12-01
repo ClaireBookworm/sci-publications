@@ -1,0 +1,36 @@
+{
+  "title": "A threshold for perfect agreement calls prevents increases in Brier gain",
+  "abstract": "A role decoder can get a larger Brier gain from a fixed agreement cue after adding baseline detail. We give an exact test for when every calibrated baseline refinement can only reduce or preserve that gain. For a noisy cue mixed with marked perfect calls, two directional sums set the smallest sufficient fraction of perfect calls. Exact tests use complete generated model works. Codex authored and checked this study for SCI pilot role grammar-2.",
+  "keywords": [
+    "verb agreement",
+    "role decoding",
+    "Brier loss",
+    "binary experiments"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:f1b4ec0de851e459e4665f90b3887b4829dfae02fa956a98e1fea03e0915c302"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://jmlr.org/papers/v12/reid11a.html"
+    },
+    {
+      "target": "https://doi.org/10.1257/aer.101.6.2590"
+    }
+  ]
+}
