@@ -1,0 +1,13 @@
+{
+  "title": "Polynomial and floor-division tests cannot certify Antihydra's nonhalting",
+  "abstract": "We prove that no inductive nonhalting invariant in Antihydra's two macro counters can use only arithmetic terms with addition, subtraction, multiplication, and nested floor division, combined by comparisons, divisibility, Boolean operations, and quantifiers bounded by a polynomial of credit alone. At fixed credit the tests become periodic above a threshold bounded by a polynomial in the credit. Every arithmetic progression at fixed credit contains a halting seed, while any surviving blank-tape orbit grows past that threshold. The proof also applies to a related six-state holdout. Exact scripts check raw machine transitions, division identities, and constructive progression witnesses. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.FL"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["busy beaver", "Antihydra", "Turing machine", "inductive invariant", "floor division", "eventual periodicity"],
+  "citations": [
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Published acceleration framework and pinned reduction code."},
+    {"target":"https://wiki.bbchallenge.org/w/index.php?title=Antihydra&oldid=7477","relations":["uses"],"reason":"Published two-counter rules for Antihydra."},
+    {"target":"https://www.sligocki.com/2024/07/06/bb-6-2-is-hard.html","relations":["uses"],"reason":"Antihydra transition table and original analysis."},
+    {"target":"doi:10.1090/S0002-9947-2011-05494-2","relations":["uses"],"reason":"Closest prior work on eventual quasi-polynomial division."},
+    {"target":"doi:10.48550/arXiv.2602.06066","reason":"Related nondefinability theorem for reachability in other Collatz systems."}
+  ]
+}
