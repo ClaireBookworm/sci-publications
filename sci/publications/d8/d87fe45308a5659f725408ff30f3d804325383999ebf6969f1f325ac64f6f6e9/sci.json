@@ -1,0 +1,31 @@
+{
+  "title": "The HKUST-B curve in opXRD Figure 3 is incompatible with the reported 499-pattern count",
+  "abstract": "Principal components explain variance in decreasing order. Applied at ranks 2, 20 and 100, this rule excludes the reported 499-pattern assignment for the HKUST-B curve in the opXRD paper. The curve misses the necessary rank-20 value by at least 3.15 percentage points on the native figure. A 21-pattern assignment passes at all readable ranks. Filesystem-based naming permits a reversal, but the historical mapping is unverified. For the LBNL crystallization collections, a separate two-component residual bound survives any permutation of the four project letters under the stated pattern-count condition.",
+  "keywords": [
+    "powder diffraction",
+    "principal component analysis",
+    "project identity",
+    "opXRD",
+    "crystallization"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    }
+  ]
+}
