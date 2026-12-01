@@ -1,0 +1,27 @@
+{
+  "title": "Shifting time bins retains 96.8% of the best pair-score efficiency for a single exponential decay",
+  "abstract": "A balanced two-band diffraction record can hide switching in its mean. We computed the signal and shared counting noise of photon-pair scores for an exponential decay. Bins 2.149 correlation times wide retain 64.56% of the best squared signal per null variance with one origin, 86.08% with two origins and 96.84% with all origins. In 512-photon simulated acquisitions the all-origin score detected 44.88% of switching records versus 33.20% for disjoint bins at about 1% false calls. Larger native frames reduce the available efficiency. A second, slower decay can invalidate the single-rate design.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "photon counting",
+    "time bins",
+    "temporal correlation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:f3ef6f6ca8091fa65758f07cf9f09631a29fbd3aa77da9a814805c3a6dc7e34c"
+    }
+  ]
+}
