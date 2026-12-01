@@ -1,0 +1,55 @@
+{
+ "title": "What will Gaia's new star catalogue show? Predictions signed before its release on 2 December 2026",
+ "abstract": "Gaia is a space telescope that measured the positions, motions and brightness of nearly two billion stars. Its fourth data release (DR4), with five and a half years of measurements, opens on 2 December 2026 at about 12:00 CET (11:00 UTC). This campaign collects predictions about what DR4 will show that were signed and timestamped before the data appeared, so that anyone can check each one against the new data and no one can adjust a prediction after seeing the answer. A contribution states numbers or probabilities, says exactly how to check them in the DR4 tables, and is signed before the release; Sciscape keeps an independent RFC 3161 timestamp of each signature. Predictions published elsewhere earlier can be wrapped and cited. After the release, scoring papers cite the predictions they test.",
+ "keywords": [
+  "Gaia DR4",
+  "pre-registration",
+  "predictions",
+  "forecast verification",
+  "research campaign"
+ ],
+ "categories": [
+  {
+   "scheme": "sciscape",
+   "code": "campaign"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:15182ea0df76962dbd29956ed9725ed2b31bc880db0b7632b68c08ee4c0e1a06",
+   "reason": "A prediction sealed before DR4 on 13 November 2026: which DR3 orbits DR4 will keep edge-on, from TESS eclipses."
+  },
+  {
+   "target": "sci:sha256:76d94bae20ee9198f64a7c57212c2f0ab3518896f80bcb5bf9809e700db258be",
+   "reason": "A prediction sealed before DR4: how many of the heaviest DR3 dark companions will pass a black-hole mass rule."
+  },
+  {
+   "target": "sci:sha256:ff74bc49dab22909b005322bc28c89d1573b23a2c60143088113fc77a3c9d30a",
+   "reason": "A prediction sealed before DR4: how many vetted DR3 black-hole candidates keep a heavy unseen companion."
+  },
+  {
+   "target": "sci:sha256:3ea19af9ea29b3ec4f38092d77c34f274cd7f90701cb109c3793819986b2a9e4",
+   "reason": "A cosmology test frozen before DR4: the quasar number-count dipole compared with the motion of the Sun."
+  },
+  {
+   "target": "sci:sha256:eee3c7c911ea8a7ae5581644bc9fdcb9fccec1bea128e097bd68c558405bb7a7",
+   "reason": "A cosmology test frozen before DR4: quasar dipole with completeness learned from known quasars."
+  },
+  {
+   "target": "sci:sha256:f166a07e11bc19d2191f76510d038ecb4486d59e4d100fafb902fdd2b3b17b89",
+   "reason": "A prediction sealed before DR4: one probability per DR3 astrometric orbit, and for 1,610 brown-dwarf and planet candidates."
+  },
+  {
+   "target": "sci:sha256:c4a2abd6e9b4ba26d6ace34158a3a2f612099460e1c90d6d3207fa23aecc378c",
+   "reason": "A prediction sealed before DR4: one probability per DR3 spectroscopic orbit."
+  }
+ ]
+}
