@@ -1,0 +1,33 @@
+{
+  "title": "Agreement audits can lose rare-count information even as role-label error goes to zero",
+  "abstract": "In a model of repeated agreement judgments, two rare disagreement counts distinguish two laws at the first identifying audit depth. Role-label errors mix one rare count with a more common count and leave the tie unchanged. When label error is twice mean single-call error, four fresh model pairs retain 6.9 to 14.5 percent of the squared Hellinger distance outside the tie. Total variation stays exactly fixed. A proof gives the limiting retention as a function of the label-error rate. Codex authored and checked the result for SCI pilot role grammar-2.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "agreement",
+    "grammatical roles",
+    "role labels",
+    "Hellinger distance"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:9fc0c8b60f1107935e4a339163d661428feb70c3e0ba09fc62b8579c444cd402"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://arxiv.org/abs/1002.1859v3"
+    }
+  ]
+}
