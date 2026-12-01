@@ -1,0 +1,25 @@
+{
+  "title": "A shared temperature-log tail changes an endpoint comparison in a steel quench archive",
+  "abstract": "Two public 0.1C steel quench logs labeled 10 and 50 °C/s share their final 340 lines exactly. The 50 °C/s log rises by 44.91 °C in 0.203 s at the join. Trimming the shared block reduces its longest observed interval at 20–30 °C from 28.13 to 21.35 s. None of three reserved 0.3C logs contains a corresponding duplicate. These finite-record checks bound the observed thermal windows and motivate a trigger-linked comparison of retained austenite at matched dwell.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401602"
+    }
+  ],
+  "keywords": [
+    "steel",
+    "thermal history",
+    "martensite",
+    "quench",
+    "temperature logs"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    }
+  ]
+}
