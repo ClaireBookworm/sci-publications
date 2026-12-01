@@ -1,0 +1,30 @@
+{
+  "title": "One 10 ms delay gives uniform angular coverage at three spin-coating speeds",
+  "abstract": "At steady speeds of 1000, 3000 and 4000 rpm, six 10 ms exposures recover the full-turn mean of any stable angular response when their starts are 0, 100, 200, 310, 410 and 510 ms. Regular 100 ms starts leave half the angles unseen at the first two speeds. The extra 10 ms is minimal for six exposures with at least 100 ms between starts. At 3000 rpm, a 1% speed error can again hide an 18-degree spot. The speeds come from a perovskite film study. Live times and signals here are modeled.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "spin coating",
+    "diffraction",
+    "angular coverage",
+    "exposure timing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/coverage.png",
+      "caption": "Number of rectangular live windows that visit each motor angle. One delayed start gap removes the unvisited sectors at 1000 and 3000 rpm."
+    }
+  ]
+}
