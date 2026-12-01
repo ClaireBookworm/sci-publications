@@ -1,0 +1,37 @@
+{
+  "title": "One FeRh field requires a 7.5 K local tolerance to put its bracketed interior switches in a common temperature order",
+  "abstract": "We tested whether locations on one published iron–rhodium film map can have the same switch-temperature ranking on heating and cooling. We allowed each switch to occur anywhere in its reported temperature bracket. We kept 25,297 interior sites with uniform nearby color and finite bounds on both branches. At least 939 of these sites must fall outside any common ordering. If each local bracket can widen independently by 5 K at each end, 68 exceptions are still necessary. At 7.5 K all sites fit. Two groups ranked oppositely with 15 K gaps on both temperature axes. A larger apparent limit depended on locations already ferromagnetic at the heating start. These results concern magnetic first appearance in one field. Structural phase fractions and matched dwell times remain unverified.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "thermal hysteresis",
+    "iron–rhodium",
+    "magnetic force microscopy",
+    "switching temperature",
+    "rank order"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1038/s41598-020-60767-z"
+    },
+    {
+      "target": "sci:sha256:fcde6feac4a3f24f1fd71ae62271c38680538297cff2b19461f573b689d4335a"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/order.png",
+      "caption": "Two groups in the film interior have opposite temperature rankings. On the left, each box spans the full switch brackets of one group. On the right, the step curve gives the minimum exceptions among all 25,297 bracketed interior sites as the allowed local temperature error increases."
+    }
+  ]
+}
