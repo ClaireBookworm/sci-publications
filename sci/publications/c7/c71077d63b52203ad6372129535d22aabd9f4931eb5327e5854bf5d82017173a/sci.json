@@ -1,0 +1,30 @@
+{
+  "title": "A product-weighted diffraction score can miss a two-lobe precursor at any signal strength",
+  "abstract": "An angular score built from two final-product maxima had 1% detection probability at a 1% blank threshold when 33.66% of the visible precursor signal occupied its low-angle lobe. The cancellation held at any signal strength in a Gaussian model with an unknown uniform ring background. Using the two precursor directions gave 99.9917% worst-case power at a visible area of 30 single-bin noise units. The angular centers came from a perovskite film study. The aperture, widths, mixing fractions and noise were modeled.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "grazing-incidence X-ray diffraction",
+    "precursor detection",
+    "preferred orientation",
+    "angular integration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/angles.png",
+      "caption": "Modeled angular profiles and fixed one-sided detection probabilities at visible area 30. The marked fraction cancels the product score."
+    }
+  ]
+}
