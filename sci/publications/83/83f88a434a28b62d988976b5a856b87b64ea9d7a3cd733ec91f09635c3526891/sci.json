@@ -1,0 +1,10 @@
+{
+  "title": "Choosing a third context clause can improve role prediction by up to 25 points",
+  "abstract": "A resolved role in a nearby clause can help identify the subject of an ambiguous clause. We compare choosing these clauses in advance with choosing them after earlier role calls. In a binary model with equal call costs and common participant-swap symmetry, adaptive choice gives no gain at two calls. At three calls the gain is at most half the error rate of the first pair and at most 25 percentage points. These limits can be attained. Two frozen models have the same complete pairwise role tables and 70 percent fixed accuracy. Only one gives an adaptive gain, from 70 to 90 percent. Independent exact counts reproduce the result. The calculation shows why a corpus test of adaptive context selection needs complete linked role groups.",
+  "categories": [{"scheme":"anzsrc","code":"470409"}],
+  "keywords": ["grammatical roles", "discourse context", "adaptive acquisition", "sharp limits"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:1435c52f7f864dff36a27938e5734c5985007c108fe8cae808cca81d5d6bd578"}
+  ]
+}
