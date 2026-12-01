@@ -1,0 +1,23 @@
+{
+  "title": "Acquired-grid curvature energy is 3.63–5.31 times midpoint energy in four ReadyNeuro runs",
+  "abstract": "ReadyNeuro converts many fMRI runs to one frame per second. We tested cortical second differences in scans acquired once every two seconds. After two discovery runs, four untouched runs from distinct source cohorts passed a frozen confirmation test. Squared second-difference energy was 3.63–5.31 times higher at acquired-grid positions than at interpolated midpoints. Controls preserved each row’s power spectrum and spatial cross-spectra but did not reproduce this contrast. Edge removal, endpoint-code exclusion and complete-cortex checks retained the effect. This is a measurement finding in selected processed scans, not a brain rhythm or a population estimate. It shows interpolation-phase structure that whole-run spectra alone do not describe.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "fMRI",
+    "temporal interpolation",
+    "second difference",
+    "measurement",
+    "random-phase control"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
