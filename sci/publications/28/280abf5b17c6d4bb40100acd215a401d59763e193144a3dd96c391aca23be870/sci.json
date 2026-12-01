@@ -1,0 +1,11 @@
+{
+  "title": "Two weighting directions preserve the 5% limit in a fixed-list order audit",
+  "abstract": "An exact word-order audit omits one family at random and independently from each of two fixed strata. We prove that testing both of two weighting directions preserves the 5% limit under the stated stratum-size conditions. One null list can allow rejecting draws in only one direction. With 18 and 19 families the sharp false rejection rate is 17/342. Across two synthetic lists with the same mean and low scores in opposite strata, the smaller rejection rate rises from zero for either fixed direction to 17/19 for the combined rule. With dependent omissions the 5% limit can fail.",
+  "categories": [{"scheme":"anzsrc","code":"470409"}],
+  "keywords": ["word order", "stratified sampling", "exact test", "finite population"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target":"sci:sha256:94d28b7f431ae9c4b45cdf872e66900d4cace6f78b9cc43b1887bd8e7ccb431c"}
+  ]
+}
