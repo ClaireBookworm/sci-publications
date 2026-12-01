@@ -1,0 +1,11 @@
+{
+  "title": "Searching length penalties raises false positives in a model of clause matching",
+  "abstract": "We matched model clauses with ambiguous case to clauses with clear case. We searched from absolute to squared gaps in clause length for the strongest subject-first contrast. Under a fair-label null, applying a one-penalty 5% cutoff after the search rejected in 35.84% and 38.31% of cases with 100 and 256 matching cells. Accounting for the full search gave exact rejection rates below 5% in both settings.",
+  "categories": [{"scheme": "anzsrc", "code": "470409"}],
+  "keywords": ["case ambiguity", "subject-first order", "length matching", "selective inference"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target": "sci:sha256:635c793b24af226b185357d3cdf43453cfe0f513cac630f7aba613adc6e5a8b9"}
+  ]
+}
