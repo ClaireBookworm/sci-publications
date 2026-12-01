@@ -1,0 +1,34 @@
+{
+  "title": "At a fixed 512-photon budget, 32 diffraction spots detected a modeled 5% pure-spot population in 77% of surveys",
+  "abstract": "Different spots can contain different pure phases yet give the same expected pooled diffraction spectrum as a uniform mixture. We tested how to divide 512 detected photons across independent spots. Using two angular labels derived from adjacent published alloy profiles, 32 spots with 16 photons each gave 77.22% detection at a 1% false-call limit. Eight spots allowed at most 34.32% power for any valid test. With two photons per spot, even a test given the mean static fraction could reach at most 16.75% on the binary labels. The intermediate allocation gave 64.65% power with a different graphical background. These are model limits for a prospective spot survey.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "photon counting",
+    "spatial heterogeneity",
+    "phase segregation",
+    "sampling design"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:498d6de84f55675f1b6ee58706f0150371c10a3f6e530412c540e25b2d9ce56d"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/design.png",
+      "caption": "Detection versus the number of independent spots at 512 photons. The lines show the registered two-label rule. Triangles are upper bounds for any valid test on the adjacent-pair binary labels at eight spots or two photons per spot."
+    }
+  ]
+}
