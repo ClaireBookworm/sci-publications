@@ -1,0 +1,31 @@
+{
+  "title": "One moving diffraction line needs a speed budget of 5/3 of the line separation to cancel a doublet harmonic at twofold yield variation",
+  "abstract": "Two equal lines at a known separation cancel one angular Fourier component. We derived the least speed limit times exposure duration that lets one line mimic this cancellation. With uninterrupted exposure, a fixed line shape and at most twofold variation in photon yield, the threshold is five thirds of the separation. A numerical search allowed the line to stop or reverse and recovered the threshold. Below it, a finite-count test detected 94.85% of simulated equal doublets and 0.60% of 45:55 doublets in 2,048-photon exposures. A shutter gap covering the middle quarter of the exposure allowed cancellation at a smaller travel budget. These limits specify the timing and yield controls needed to test for peak motion.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "line splitting",
+    "motion blur",
+    "perovskites",
+    "exposure time"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/threshold.png",
+      "caption": "Least speed limit times exposure duration, in units of the separation of equal lines, that can erase their chosen angular harmonic. The line shape is fixed and collection is continuous."
+    }
+  ]
+}
