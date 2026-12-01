@@ -1,0 +1,11 @@
+{
+  "title": "An order audit that omits three works can have a risk jump between half steps",
+  "abstract": "A word-order audit of fixed whole works omits three works in each of two strata. Each work in a stratum has the same chance of omission, and the two omitted sets may depend on each other. The exact maximum false rejection rate jumps at a null score budget of 28/3 in two tested designs. Just above that budget the rates are 50% and 33.33%, at least 1.79 and 1.19 percentage points above the respective upper bounds at budget 9. A separate enumeration checks explicit work scores and omission laws. The conclusion applies to the specified audit rule and score bounds.",
+  "categories": [{"scheme":"anzsrc","code":"470409"}],
+  "keywords": ["word order", "finite population", "stratified sampling", "omission"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target":"sci:sha256:94d28b7f431ae9c4b45cdf872e66900d4cace6f78b9cc43b1887bd8e7ccb431c"}
+  ]
+}
