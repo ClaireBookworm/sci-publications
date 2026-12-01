@@ -1,0 +1,34 @@
+{
+  "title": "Alternating equal-width shutters exclude a shared single precursor pulse at \u00b10.02 reading error in a ten-frame design",
+  "abstract": "For a shared single-rise, single-fall precursor trace, two high readings from equal-width rectangular shutters force an intervening reading to be high. In a ten-frame design with intervening reference readings of 0.50 and a calibrated zero-to-one intensity range, an absolute error allowance of 0.02 limits the true target mean to 0.568. A reported mean of 0.60 requires at least 0.58. The sharp error boundary over unknown common durations is 1/38. Removing one interior reference can admit a single pulse. This is an acquisition-design result with no experimental holdout.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "precursor kinetics",
+    "exposure time",
+    "unimodality",
+    "measurement uncertainty"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.3389/fenrg.2021.749604"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    }
+  ]
+}
