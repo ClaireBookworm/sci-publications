@@ -1,0 +1,31 @@
+{
+  "title": "An exterior diffraction band limits a shifted tetragonal 004 contribution to 56.1% of the middle signal at 335 K in one lead iodide perovskite powder",
+  "abstract": "A common dilation can shift either member of a tetragonal diffraction doublet onto a candidate cubic line. Its partner must then appear in an exterior window. We tested the right-side prediction in a published 335 K MAPbI3 powder trace. The 220 partner window has at most 0.2803 times the middle-window area under a two-pixel center allowance, including occluded columns and lattice reading errors. If each shifted 004 retains a 220 profile with at least half its area and the same translated shape, at most 56.1% of the middle signal can have that origin. Foreground curves obscure the opposite companion. A four-pixel center allowance removes the constraint. A separate powder table failed to resolve the required bands. The measurement limits one diffraction explanation and gives no phase fraction.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "methylammonium lead iodide",
+    "tetragonal doublet",
+    "phase coexistence",
+    "peak assignment"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/companion.png",
+      "caption": "Digitized 335 K profile. The middle and two exterior windows are shaded. The dotted curve gives an upper height in columns obscured by foreground traces. The right exterior band is visible."
+    }
+  ]
+}
