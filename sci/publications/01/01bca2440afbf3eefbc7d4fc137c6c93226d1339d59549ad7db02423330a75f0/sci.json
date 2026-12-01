@@ -1,0 +1,34 @@
+{
+  "title": "One site changes which coral Raman depth best matches a 2D map by correlation",
+  "abstract": "In one coral Raman workbook, 10,622 of 10,625 intensities at 217 cm⁻¹ match the same sites on depth plane 5 exactly. Yet plane 10 has a higher Pearson correlation with the 2D map. Omitting one site from all comparisons reverses their rank. Two other bands match plane 5 exactly and three bands match within half a rounding step after accounting for scale. The six rules together identify 10,622 sites on plane 5 and zero sites across 62 competing alignments. The two worksheets share numerical evidence and cannot independently validate those maps.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.5558356"
+    },
+    {
+      "target": "doi:10.2138/am-2023-9134"
+    },
+    {
+      "target": "sci:sha256:d7b58c3538cedc0c1b6f8e0538cbc1eef1a028b3abdfd0fef380739884e7085f"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "Raman spectroscopy",
+    "map registration",
+    "coral skeleton",
+    "quantization",
+    "data provenance"
+  ]
+}
