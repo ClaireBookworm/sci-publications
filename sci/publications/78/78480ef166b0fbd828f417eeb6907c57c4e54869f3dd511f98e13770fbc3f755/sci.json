@@ -1,0 +1,11 @@
+{
+  "title": "Fixed zero caps give polynomial cover sizes for Antihydra exits",
+  "abstract": "Consider real intervals of parity words that exhaust Antihydra's credit while a second BB(6) holdout stays live. For each fixed zero cap K and each fixed starting credit of the second machine, both minimum cover sizes are eventually polynomials in Antihydra's starting credit. Their common leading term is a^K/K!. For K at least two the gap imposed by shorter-word priority has leading term a^(K-2)/(K-2)!. Sparse rational sums give a prefix split and an effective threshold. Exact checks give sharp thresholds 2, 6, 22, and 34 for caps one through four, and explicit cap-three polynomials. Both blank-tape questions remain open.",
+  "keywords": ["Busy Beaver", "Antihydra", "first exit", "interval cover", "rational beta expansion"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:b65dfc4e7add445365ea1dcc619d34c499d8aed3cf4eeb53477f71f52425693d"},
+    {"target": "sci:sha256:685602272c99ba27877455fbbe5c14cac5713f0fc0ec3ba94fedf42889ceea43"}
+  ]
+}
