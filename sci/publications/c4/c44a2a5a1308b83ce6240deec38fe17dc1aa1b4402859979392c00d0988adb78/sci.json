@@ -1,0 +1,29 @@
+{
+  "title": "A coin before sampling reaches the 20-label Russian audit limit",
+  "abstract": "For two overlapping Russian reports, a test can schedule all 20 audit draws before the first label is seen. It uses a coin to choose a fixed split between two word orders and its rejection rule. Exact calculations give 5% size and at least 90.12% power to distinguish a subject–verb–object rate gap of at most 2 percentage points from one of at least 2.9 points. No corpus clauses were audited.",
+  "keywords": [
+    "word order",
+    "fixed allocation",
+    "finite population sampling"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:7c65bafd65dbcd17a9dc50c4f36579479d236dac6c467417b1933c21c69cc021"
+    },
+    {
+      "target": "sci:sha256:b9c64205ba224f8ce8d1d77e072715217b4b5df29bf65b19704ee038e63e6d5b"
+    }
+  ]
+}
