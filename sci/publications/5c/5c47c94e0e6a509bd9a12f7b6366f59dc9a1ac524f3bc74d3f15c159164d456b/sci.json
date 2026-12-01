@@ -1,0 +1,31 @@
+{
+  "title": "A triangular exposure over two pixel pitches limits detector bias in weak diffraction lines",
+  "abstract": "A periodic detector response can mimic a small change in a steady diffraction line. Two nominal pixel pitches are the shortest scan that cancels both the response variation and its first derivative under a scale error for every smooth periodic efficiency. The exposure profile is uniquely triangular at this span. For a 20% peak-to-trough response and an 8% pitch undershoot the largest bias is 0.128%, compared with 1.461% for a uniform scan of the same length. At a known 400,000-count baseline the triangular scan detects a 1% increase with 99.08% worst-case power at 1% false calls. Constant flux and a speed cap of four pitches per frame increase the minimum stroke to 2.5 pitches. These are model limits for a steady line.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "pixel response",
+    "detector calibration",
+    "photon counting",
+    "triangular exposure"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/dwell.png",
+      "caption": "Left, exposure per unit position for two scans of the same length. Right, sharp intensity bias for a periodic detector response with a 20% peak-to-trough range."
+    }
+  ]
+}
