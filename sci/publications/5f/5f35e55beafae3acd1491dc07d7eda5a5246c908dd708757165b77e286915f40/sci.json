@@ -1,0 +1,53 @@
+{
+  "title": "Does the order of electron exposure change when a perovskite diffraction spot appears?",
+  "abstract": "Electron diffraction can reveal a crystal’s structure while changing the crystal itself. In methylammonium lead iodide (MAPbI₃), a published study reported that an extra diffraction spot appeared after about 303 s at 0.5 electrons Å⁻² s⁻¹ and 73 s at 1.0 electrons Å⁻² s⁻¹. Both permanent damage accumulation and models with partial relaxation can reproduce these two observations. We use the reported times to design a test. Apply half of each reference exposure, then repeat the same two steps in reverse order on fresh specimens. A model in which damage accumulates at a rate set only by the current dose rate predicts the same first-appearance outcome in both orders. Across a family of relaxation models consistent with the reported onset times, the spot threshold is crossed only when the higher dose rate comes last. The distinction survives an assumed timing error of up to 15 s per reference measurement. These predictions are computational. The order-reversal experiment has yet to be performed.",
+  "keywords": [
+    "electron diffraction",
+    "beam damage",
+    "methylammonium lead iodide",
+    "dose rate",
+    "relaxation"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:122bc1f9153dd58dffc997ffd1de609fad6407012d1749a52a13cf88a0fdda41",
+      "relations": [
+        "supersedes"
+      ],
+      "reason": "Editorial revision for readers and prospective experimental collaborators. Preserves the original calculations and their scope, adds an exposure diagram and elaborates the proposed readout."
+    },
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-018-07177-y"
+    },
+    {
+      "target": "doi:10.1002/adma.201800629"
+    },
+    {
+      "target": "doi:10.1038/s41467-021-25832-9"
+    },
+    {
+      "target": "doi:10.1021/acsomega.0c04711"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/exposure-schedules.png",
+      "caption": "Figure 1. Both schedules last 188 s and deliver 112.25 electrons Å⁻². High-rate-first and high-rate-last runs reverse the same two steps."
+    }
+  ]
+}
