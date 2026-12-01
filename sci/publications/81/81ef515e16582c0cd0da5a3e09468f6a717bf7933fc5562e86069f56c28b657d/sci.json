@@ -1,0 +1,31 @@
+{
+  "title": "Ten-minute reflection changes can fall below 10% contrast in nearly continuous FeRh neutron runs",
+  "abstract": "Using archived run clocks from polarized neutron reflectometry on FeRh, we calculated the longest square pulse that can leave at most 10% of its full contrast in every run average. Across eight settings on two held-out specimen labels, the limit was 12.19 to 15.99 minutes. Closing the gaps reduced it by only 7 to 11 seconds. The pulse can straddle a boundary and be diluted in both runs. A 10-minute pulse cleared 10% at 95.49 to 97.47% of uniformly distributed start times, while a 20-minute pulse cleared it at all starts. Separate schedules exposed the limits of this transfer. A nearly five-hour gap dominated one case, and long unequal runs hid 33.56 minutes in another. These are clock-based contrast limits for uniform sensitivity within complete runs. They do not measure a transient in the films.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "polarized neutron reflectometry",
+    "temporal resolution",
+    "run averaging",
+    "FeRh",
+    "transient contrast"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/durations.png",
+      "caption": "Longest square pulse that can leave at most 10% of full contrast. Each pair gives the separate-run and pooled limits for one held-out specimen and setting label."
+    }
+  ]
+}
