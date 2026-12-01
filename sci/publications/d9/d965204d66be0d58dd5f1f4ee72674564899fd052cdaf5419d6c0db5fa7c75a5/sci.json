@@ -1,0 +1,24 @@
+{
+  "title": "Blank frames five exposures from a diffraction dip can resolve two flashes that closer or farther blanks miss",
+  "abstract": "Two signal-free frames can constrain background drift around a diffraction dip. With equal signal areas h on either side of a dark frame, symmetric blank spacing L, absolute reading error e and background second differences bounded by k, the five readings exclude every single-peaked signal exactly when h exceeds 4e + 2e/L + kL. At e=0.025 and k=0.002, a height of 0.123 is distinguishable with blanks five exposures away on each side. Blanks two or ten exposures away allow a single-peaked explanation. A proof and separate optimization establish this conditional design limit.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "blank frames",
+    "background curvature",
+    "time resolution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
