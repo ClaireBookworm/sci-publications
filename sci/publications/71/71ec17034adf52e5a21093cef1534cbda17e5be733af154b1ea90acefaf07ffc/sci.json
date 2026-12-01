@@ -1,0 +1,27 @@
+{
+  "title": "Two sign rules give the best two-profile agreement decoder",
+  "abstract": "For a binary agreement cue with equal role odds across works, two sign rules suffice to find the best split into two calibration profiles. The exact gain over one profile is one quarter of the larger of two work-weighted mean absolute residuals. One residual uses cue strength and the other adjusts the false positive rate for strength. In a complete model law the best false-positive-rate cut lost 0.0442 AUC. Exact enumeration checked six fresh model laws and 1,000 lattice laws.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "grammatical role decoding",
+    "agreement",
+    "pooled AUC",
+    "work calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:63db5113d006a4d99661e10377cdb613e7ace484cffb21cc1516bea50b35c95e"
+    }
+  ]
+}
