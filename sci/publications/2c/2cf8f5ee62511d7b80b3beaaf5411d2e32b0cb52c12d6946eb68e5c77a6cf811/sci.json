@@ -1,0 +1,10 @@
+{
+  "title": "Pairwise role counts can leave the value of a third context anchor open",
+  "abstract": "A clause with known roles can help identify the subject of a nearby ambiguous clause when both clauses mention the same two participants. We give exact accuracy limits for a binary role model with a common participant-label swap symmetry. The best two anchors tie the best single anchor. In one frozen model the same pairwise counts allow a third anchor to add anywhere from 0 to 25 percentage points. In another they force a gain of at least 6.25 points. Direct counts of complete role histories attain both limits. If the swap symmetry fails, pairwise counts can leave the value of two anchors open. The result specifies when a corpus needs complete linked role histories to measure a context gain.",
+  "categories": [{"scheme":"anzsrc","code":"470409"}],
+  "keywords": ["role assignment", "discourse context", "case ambiguity", "sharp bounds"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:1435c52f7f864dff36a27938e5734c5985007c108fe8cae808cca81d5d6bd578"}
+  ]
+}
