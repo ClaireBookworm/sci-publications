@@ -1,0 +1,27 @@
+{
+  "title": "A coded 11-bit report halves the worst-case verb-frame loss in 15 model blocks",
+  "abstract": "A planner splits whole works into two sets and wants each verb frame in both. A verifier can see full support and send a fixed-size report. In 15 equal model blocks, an 11-bit Hamming code report guarantees a loss of at most two frames. The best linear report at the same budget loses four in the worst case in expectation. We prove both bounds and verify them on complete constructed panels.",
+  "keywords": [
+    "verb frames",
+    "work partition",
+    "verification reports",
+    "Hamming code"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"
+    },
+    {
+      "target": "sci:sha256:40fa15fbc5c285d41790c1193335407fb98e93ff12e17a6a87d6afbf11fcfc00"
+    }
+  ]
+}
