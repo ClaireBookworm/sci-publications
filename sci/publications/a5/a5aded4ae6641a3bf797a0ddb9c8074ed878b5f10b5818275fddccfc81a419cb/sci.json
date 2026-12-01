@@ -1,0 +1,11 @@
+{
+  "title": "Limits of aligned binary cells in two BB(6) credit-descent tests",
+  "abstract": "We test a proposed reduction in the number of free middle bits needed to force a halt or credit drop in two exact BB(6) return systems. For low precisions 1 through 3, and in two guard cases at precision 4, a shared-lift potential certificate proves that no finite uniform deadline works for the smaller aligned cells. Exact parity enumeration gives the coverage at several deadlines for precisions 8 and 32, with positive coverage up to three extra earns throughout the finite range 10 through 256. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["Antihydra","busy beaver","halting problem","inductive invariant","binary digits","credit descent"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Exact return reductions and their proof sources."},
+    {"target":"doi:10.4064/aa-30-3-241-252","relations":["uses"],"reason":"Parity-prefix equivalence for the related Collatz system."}
+  ]
+}
