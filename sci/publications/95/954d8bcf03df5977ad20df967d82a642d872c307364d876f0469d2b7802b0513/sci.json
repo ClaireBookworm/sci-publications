@@ -1,0 +1,32 @@
+{
+  "title": "Two diffraction bands in one FAPbI₃ film give a hot-hold signal at least 11.5% below a cooling scan",
+  "abstract": "In a published FAPbI₃ film anneal at 170 °C, no fixed positive weighting of the fitted perovskite and PbI₂ peak areas makes the weighted sum constant across two selected hot scans and a cooling scan. At least one hot sum is 11.5% below the cooling sum under the standard graphical allowances, or 1.0% under doubled allowances. Two earlier scans together constrain the unknown gains. Interpreting the shortfall as unaccounted lead requires a closed illuminated inventory and a fixed response for each phase. A forward model with changing response reproduces the three central readings with only two phases. Two exact solvers agree on all 4,096 registered numerical designs. The physical comparison is retrospective and covers one film.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "lead iodide",
+    "diffraction",
+    "phase inventory",
+    "thermal annealing",
+    "calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/ncomms14075"
+    }
+  ]
+}
