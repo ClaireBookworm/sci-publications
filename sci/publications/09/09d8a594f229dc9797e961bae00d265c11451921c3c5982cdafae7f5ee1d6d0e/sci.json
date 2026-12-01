@@ -1,0 +1,31 @@
+{
+  "title": "Hydrostatic phase-boundary data limit a constant pressure response in methylammonium lead iodide to less than 0.017 K per atmosphere",
+  "abstract": "A hydrostatic single-crystal study and a separate evacuation experiment constrain a proposed common mechanical response of the tetragonal-to-cubic transition. Nine published hydrostatic points span 0.026 to 0.239 GPa. All constant slopes compatible with full-marker reading boxes predict less than 0.0084 K per atmosphere. Doubling the boxes gives less than 0.017 K, over 2,400 times smaller than the reported vacuum shift of about 40 K. Even a quadratic through the doubled reading boxes can give at most 0.143 K over a one-atmosphere swing. The comparison leaves a strongly nonlinear response below the measured pressure range unresolved.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "hydrostatic pressure",
+    "methylammonium lead iodide",
+    "phase boundary",
+    "vacuum",
+    "tetragonal transition"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/pressure.png",
+      "caption": "Gesi phase-boundary readings before the junction, with doubled reading boxes. Triangles give conservative upper limits for a one-atmosphere swing. The circle shows the approximate shift reported in a separate evacuation experiment. The vertical scale on the right is logarithmic."
+    }
+  ]
+}
