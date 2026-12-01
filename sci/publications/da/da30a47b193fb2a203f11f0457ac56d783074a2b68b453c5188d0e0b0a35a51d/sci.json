@@ -1,0 +1,111 @@
+{
+  "title": "In 1 monkey, spike-band power decoded finger velocity better than -4.5 RMS threshold crossings at 4-96 electrodes, and random electrode loss made the R² gain smaller, not larger",
+  "abstract": "Question: within a session, does spike-band power (SBP) carry more decodable movement information than threshold crossings (TX) at each electrode count, and does the SBP advantage grow when electrodes are lost? Data: LINK (DANDI 001201; Monkey N, 96-channel Utah array, 312 recordings over 3.4 years, hand control; SBP and TX at -4.5 RMS given), FALCON M2 (DANDI 000953; same monkey; SBP and TX calculated by us from 30 kHz broadband, 7 runs), and BrainGate full-array decoding SNR and yield summaries (Hahn et al. 2026). FALCON H1 and M1 contain no SBP or broadband. Method: ridge decoding of 2-D finger velocity (180 ms history; the pre-registration text said 300 ms, a disclosed error; 300 ms gives the same results), blocked 5-fold cross-validation, 20 paired random electrode subsets at 4-96 electrodes, loss emulation, and natural loss over years; predictions pre-registered from 104 discovery sessions and tested on 208 held-out sessions. Results: SBP decoded better than TX at every count (R² 0.261 vs 0.190 at 96, 0.085 vs 0.049 at 16). The absolute advantage became smaller with random loss: A(16)-A(96) = -0.034 [-0.038, -0.031], negative in 92% of sessions, so the hypothesis that it grows failed; this is largely expected because both R² go to zero at few electrodes. The relative question stays open: the logit-scale advantage was larger at 16 than at 96 electrodes, but post hoc one SBP electrode equalled about 1.7-1.9 TX electrodes from 4 to 32. Sessions with fewer TX-active channels had a larger full-array SBP advantage (Spearman -0.27 [-0.39, -0.13]); with control for time it was about half as strong, and post hoc it could not be separated from the general decrease of SBP amplitude. M2 replicated the count pattern against the rig's TX (6/7 and 7/7 runs). Exploratory: in these 7 runs over 10 days, TX at -3.0 x our own RMS estimate (not the rig scale) almost matched SBP. In BrainGate, SBP beat each array's best fixed threshold (chosen without the test session) in 70% of sessions (post hoc). The pre-registered human natural-loss prediction failed: pooled within-array rho -0.14 [-0.22, -0.06], but this came from one array (T6); 4 of 5 held-out arrays went in the direction opposite to the monkey. Scope: one animal for the per-count test; offline linear decoder; TX at -4.5 RMS in LINK.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "brain-computer interface",
+    "Utah array",
+    "motor cortex",
+    "spike-band power",
+    "threshold crossings",
+    "electrode loss",
+    "electrode subsampling",
+    "neural decoding",
+    "LINK dataset",
+    "FALCON benchmark",
+    "BrainGate",
+    "pre-registered",
+    "finger decoding"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_link_counts.png",
+      "caption": "LINK, 208 held-out sessions: (a) held-out R² of finger velocity for SBP and TX (-4.5 RMS) against the number of random electrodes; (b) absolute SBP advantage; (c) logit-scale advantage. Mean and 95% session-bootstrap CI."
+    },
+    {
+      "path": "files/figures/fig2_m2_thresholds.png",
+      "caption": "FALCON M2 (same monkey, 7 runs over 10 days), features calculated from broadband: SBP against the rig's TX and TX at three thresholds based on our own RMS estimate (not the rig scale). Exploratory: at -3.0 x our RMS, TX almost matches SBP at every electrode count."
+    },
+    {
+      "path": "files/figures/fig3_natural_loss.png",
+      "caption": "(a) LINK: full-array SBP advantage against the number of TX-active channels per session (session-keyed). (b) BrainGate: per-array Spearman rho between the log SBP/TX decoding-SNR ratio and spiking electrodes; the pre-registered held-out prediction (orange) failed: only T6 is negative."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BrainGate 20-year Utah-array study; source of decoding SNR and yield summaries"
+    },
+    {
+      "target": "doi:10.1101/2025.07.02.25330310",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Preprint of the BrainGate array study"
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper/tree/93beb76b4329f0e3d5b3fd5ffba9be1c7cfa2834",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Per-session summary CSVs and code for dSNR and yield (pinned commit); includes the authors own SBP-vs-threshold comparison (Extended Data Fig. 5 code) and T6-excluded yield fit"
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "reason": "Raw BrainGate release (not downloaded; summaries used instead)"
+    },
+    {
+      "target": "doi:10.48324/dandi.001201/0.261026.1912",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LINK dataset (Temmar et al.), SBP, TX and finger kinematics"
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000953",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON M2 broadband recordings (draft version; asset IDs in files/derived/m2_assets.json)"
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "reason": "FALCON H1, inspected; no SBP or broadband"
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000941",
+      "reason": "FALCON M1, inspected; no SBP or broadband"
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "reason": "FALCON benchmark paper"
+    },
+    {
+      "target": "doi:10.1038/s41551-020-0591-0",
+      "reason": "Nason et al. 2020: spiking-band power definition and SBP vs TX in BMIs"
+    },
+    {
+      "target": "sci:sha256:c7226c34f2ad67057d5810134f736dc4d10e3132e28e38a902f65a499203d9ad",
+      "reason": "Related campaign result: SBP tuning more stable than TX tuning in LINK"
+    },
+    {
+      "target": "doi:10.1088/1741-2560/12/1/016009",
+      "reason": "Christie et al. 2015: effect of threshold choice and spike sorting on TX-based BMI decoding"
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
