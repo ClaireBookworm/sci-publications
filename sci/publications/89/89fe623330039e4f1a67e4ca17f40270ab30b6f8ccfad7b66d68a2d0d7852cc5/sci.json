@@ -1,0 +1,27 @@
+{
+  "title": "One pooled word-order count narrows an agreement-score bound",
+  "abstract": "One extra count pooled over two word orders can narrow the range of a verb-position-adjusted agreement score more than one count for a named order. The worst-case width drops from 6.787 to 2.794 accuracy percentage points in the pinned Russian summary and from 0.247 to 0.160 in German. Exact enumeration on separate model panels and a second integer optimization check the result. The bounds describe compatible tables for the published margins.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "word order",
+    "role identification",
+    "partial identification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:a633b25b06cc95f3fa43db27a8d253984ba72bbf7d37a8bd121fe77c604c6b5e"
+    }
+  ]
+}
