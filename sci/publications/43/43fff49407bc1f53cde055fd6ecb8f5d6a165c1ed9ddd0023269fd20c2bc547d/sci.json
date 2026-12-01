@@ -1,0 +1,22 @@
+{
+  "title": "Short Egyptian fraction sums force large continued-fraction digits at nearby squares",
+  "abstract": "Let h(n) be the shortest consecutive block starting at denominator n whose reciprocal sum reaches one. If k(n)-h(n) stays bounded, a large positive even-indexed continued-fraction digit must occur in the harmonic surplus at each nearby reference cutoff. At the preceding square r it suffices to inspect digits following convergents of denominator at most exp(sqrt(r)(log r)^2). Two exact implementations show k(178) is at least 308 and k(27134) is at least 46627. The square 27225 certifies k(n) at least h(n)+3 for all 330 integers from 27061 through 27390. Any 46627-term identity at 27134 must put its last three denominators in three disjoint size ranges. The unrestricted pointwise divergence remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "continued fractions",
+    "rational approximation",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    }
+  ]
+}
