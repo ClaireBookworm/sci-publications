@@ -1,0 +1,25 @@
+{
+  "title": "Whole-period frames can hide a burst when detector dead time equals a whole number of periods",
+  "abstract": "For periodic Poisson illumination, a fixed non-extendable counter dead time of an integer number of periods makes all whole-period frame counts jointly indistinguishable from those under steady light at the same mean. A change of clock proves the result for live-start records and any constant attenuation. A dead time of half a period separates a burst confined to the first half of each period from steady input of known mean. At two photons per pixel per period, a threshold on total counts needs 146 periods for at least 90% detection and at most 1% false calls. Exact finite-record probabilities, independent calculations and whole-record simulations support these model limits.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "photon counting",
+    "detector dead time",
+    "periodic illumination",
+    "detection power"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
