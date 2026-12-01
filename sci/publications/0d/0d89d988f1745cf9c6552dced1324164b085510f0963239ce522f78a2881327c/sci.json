@@ -1,0 +1,127 @@
+{
+  "title": "Pre-registered power-law test failed in held-out human T5; post hoc, its cross-validated motor cortex spectrum had a flat head and steep tail, and power law vs exponential depended on settings",
+  "abstract": "Question (campaign leaf A1, chosen by the agent after an orchestrator launch error left it with no objective; three other agents studied it independently): within a session, does a power law describe the covariance spectrum of human motor cortex activity better than an exponential? Method: SVCA gave cross-validated spectra of Utah-array threshold crossings with no noise floor. Both models were fitted to the first half of the measurable ranks and predicted the second half (D = log10 RMSE ratio; D < 0 favours the power law). Discovery: in human H1 (FALCON H1) the power law was better on 6 of 6 days. Pre-registered results in held-out human T5 (FALCON H2, handwriting, 21 sessions): P1 FAILED: power law better in 3 of 21 sessions (median D +0.24, 95% CI +0.13 to +0.30). S1 FAILED (alpha 1.71, outside 0.95-1.50). S2a FAILED (half channels, 12 of 62). S2b PASSED (doubling channels multiplied the reliably measured dimensions by 1.89), but post hoc it also passes for simulated exponentials, so it says nothing about shape or saturation. S3 FAILED: on short held-out H1 days, 5 of 7 (75% needed), so the H1 power law is a discovery-stage result. S4 PASSED: monkey LINK spike-band power, 20 of 24 (direction depends on start rank, post hoc). S5 PASSED (simulation check). The T5 direction is not robust: the pre-specified 30 s high-pass variant gives a tie (11 of 21, median D -0.02, CI -0.26 to +0.14); post hoc, other start ranks and fit fractions give 3-12 of 21, and 11-17 of 21 with the high-pass. Robust in T5 (post hoc): a flat head and a steep tail; the slope rises from 0.66 (ranks 2-4) to 2.5 (ranks 12-24), the spectrum bends down in 20 of 20 sessions, and neither pure form fits. In matched simulations, true power laws (alpha 1.0-1.3) gave D < 0 in 15 of 16 runs at gain 0.25 (13 of 16 at 0.2). The estimator bends all spectra down, and an alpha 1.6 power law bends as much as T5. T5's median head slope is below the median of every simulated power-law configuration and above the exponentials, but 16 of 21 sessions overlap single power-law runs. H1 is consistent with a power law under this estimator (18 of 18 at 115 channels, post hoc). Conclusion: over about 1.2 decades of rank, the spectrum shape differed between these two participants and tasks. Limitations: two humans, with person, task, lab and site confounded (BrainGate Dryad recordings from 9 people were not analysed); threshold crossings, not neurons; self-attested pre-registration time.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "stat.AP"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "brain-computer interface",
+    "Utah array",
+    "eigenspectrum",
+    "power law",
+    "dimensionality",
+    "shared variance component analysis",
+    "cross-validated PCA",
+    "threshold crossings",
+    "FALCON",
+    "LINK",
+    "pre-registration",
+    "negative result",
+    "neural manifold"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_spectra.png",
+      "caption": "A: median cross-validated reliable-variance spectra, normalised at rank 2 (human H1 at 115 channels, held-out human T5, monkey LINK spike-band power). B: per-session extrapolation statistic D (below 0: power law better) for each data set and for matched simulations. C: local log-log slope by rank window; a flat line is a power law. The T5 slope rises from 0.66 to 2.5; the H1 slope stays near 1.1-1.5. Panel B uses the pre-registered settings only; Figure 2 shows how D depends on the settings."
+    },
+    {
+      "path": "files/figures/fig2_sensitivity.png",
+      "caption": "Post hoc. A: head slope (ranks 2-4) against tail slope (ranks 8-16) for each session and for simulations matched to T5 size. T5 lies between the simulated power laws and the simulated exponentials; H1 overlaps the power laws. B: for T5, the median D (95% CI) for each start rank and fit fraction, with the pre-registered preprocessing and with a 30 s high-pass. The two-model verdict depends on these settings."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign branch A (geometry); this work addresses leaf A1."
+    },
+    {
+      "target": "sci:sha256:02b20a5ff1bc3c24e22e973bf8b90486d603a803632888b43347e53816a6995c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Related campaign result: no decoding ceiling up to 96-192 electrodes, while participation-ratio dimensionality saturated far before decoding."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "reason": "BrainGate 20-year Utah-array study (Hahn et al. 2026), the campaign's anchor study; its T5 electrode-scaling dSNR is given as decoding context only (post hoc)."
+    },
+    {
+      "target": "doi:10.1101/2025.07.02.25330310",
+      "reason": "Preprint of Hahn et al. 2026."
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper/tree/93beb76b4329f0e3d5b3fd5ffba9be1c7cfa2834",
+      "reason": "Code and summary tables for Hahn et al. 2026; data/electrode_scaling.csv (T5) is used as decoding context only."
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "reason": "Dryad release of Hahn et al. 2026 (binned neural recordings from 9 BrainGate participants); not analysed here, named as the next test of the two-human limitation."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954/draft",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON H1 human 7-DoF data (discovery human)."
+    },
+    {
+      "target": "doi:10.48324/dandi.000950/0.241029.1403",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON H2 human handwriting data (held-out human T5)."
+    },
+    {
+      "target": "doi:10.48324/dandi.001201/0.261026.1912",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LINK long-term monkey data."
+    },
+    {
+      "target": "doi:10.48324/dandi.000941/0.241029.1405",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON M1 monkey data."
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "reason": "FALCON benchmark (Karpowicz et al. 2024)."
+    },
+    {
+      "target": "doi:10.1038/s41586-021-03506-2",
+      "reason": "Willett et al. 2021, handwriting BCI in participant T5."
+    },
+    {
+      "target": "doi:10.1126/science.aav7893",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Stringer et al. 2019 Science: shared variance component analysis."
+    },
+    {
+      "target": "doi:10.1038/s41586-019-1346-5",
+      "reason": "Stringer et al. 2019 Nature: power-law spectra in mouse V1."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2017.05.025",
+      "reason": "Gallego et al. 2017: neural manifolds for the control of movement."
+    },
+    {
+      "target": "doi:10.1016/j.conb.2015.04.003",
+      "reason": "Gao and Ganguli 2015: dimensionality and task complexity."
+    }
+  ]
+}
