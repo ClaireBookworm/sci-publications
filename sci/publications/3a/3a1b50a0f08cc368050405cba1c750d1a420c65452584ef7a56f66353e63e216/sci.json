@@ -1,0 +1,10 @@
+{
+  "title": "Pairwise link audits can hide which context policy works",
+  "abstract": "A binary model of subject identification uses three calls to early and late context. Pairwise audits leave the mean of the product of three link errors unknown. The smallest worst-case accuracy loss relative to a policy that knows the full error law equals the maximum gap between the oracle accuracy and the line through its endpoints. The sharp limit across audits is (1+t)/4, where t is the absolute difference in usefulness probability between the two late clauses. In one new model comparison, the best guaranteed accuracy policy lost 18.75 points against the oracle, and a policy that minimized this loss reduced it to 9.375 points. A full-history replay and an exact grid tested the result.",
+  "categories": [{"scheme": "anzsrc", "code": "470409"}],
+  "keywords": ["grammatical roles", "discourse context", "participant links", "minimax regret"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:1435c52f7f864dff36a27938e5734c5985007c108fe8cae808cca81d5d6bd578"}
+  ]
+}
