@@ -1,0 +1,37 @@
+{
+  "title": "A 1.5 µm ridge over 5 µm puts at least 24.28% of a conformal skin outside a 15° tilt cone",
+  "abstract": "A wrinkle with a measured height and width constrains the share of crystal planes that must tilt if they follow its surface. For a straight ridge 1.5 µm above both ends and 5 µm wide, at least 24.28% of its true area must tilt by more than 15°. This bound allows arbitrarily steep walls. It rises to 30.40% if wall tilt cannot exceed 70°. A matched diffraction measurement can use the bound if a selected pole follows the surface and corrected signal is uniform per unit true area. Under these assumptions a 5% upper limit on the diffraction tail would limit the conformal layer to 20.59% of the signal. Published mixed-halide film dimensions motivate the test. The values are geometric predictions.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "surface wrinkling",
+    "crystal orientation",
+    "atomic force microscopy",
+    "perovskite",
+    "diffraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-025-57010-6"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/ridges.png",
+      "caption": "Two complete model profiles on the same scale. Orange marks surface tilt greater than 15 degrees. The lower profile attains the sharp fraction when the steepest wall is 70 degrees."
+    }
+  ]
+}
