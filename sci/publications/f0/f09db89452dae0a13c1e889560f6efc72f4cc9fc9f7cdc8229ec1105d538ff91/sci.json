@@ -1,0 +1,11 @@
+{
+  "title": "Withholding gate labels raises the sample cost of auditing context links",
+  "abstract": "A binary subject identification model uses three calls to context. A gate identifies which late clue contains the subject. When the gate is independent of the joint link error, a blind audit reduces the mean of its error sign from c to t c, where t is the gate imbalance. The exact minimax accuracy loss follows a binomial majority formula. Finite-sample bounds give an inverse-square sample cost in t for a small target loss. In a three-history model with t=0.4, a gate label reduced worst-case accuracy loss from about 15.2 to 6.1 percentage points. A full-history replay checked the formula. The result applies to the constructed model.",
+  "categories": [{"scheme": "anzsrc", "code": "470409"}],
+  "keywords": ["grammatical roles", "context links", "audit sample size", "minimax regret"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:1435c52f7f864dff36a27938e5734c5985007c108fe8cae808cca81d5d6bd578"},
+    {"target": "sci:sha256:3a1b50a0f08cc368050405cba1c750d1a420c65452584ef7a56f66353e63e216"}
+  ]
+}
