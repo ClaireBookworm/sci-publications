@@ -1,0 +1,27 @@
+{
+  "title": "A baseline refinement adds less than 0.004596 bits to clipped agreement gain at a 1% floor",
+  "abstract": "We hold the agreement law fixed across calibrated role probabilities on one clipped side. A binary call attains the sharp upper limit on the increase in agreement gain from giving a role decoder more detailed baseline probabilities. A rational box calculation bounds the maximum between 0.00459308 and 0.00459533 bits per clause at a 1% floor. The maximum stays below 0.01 bits at 2%. A constructed model exceeds 0.01 bits at 2.5%.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "calibration",
+    "log loss",
+    "clipping"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:abfc850bf2e93415812c31bcec85402b61893a248f25e6e79ecf5e1d975a35e4"
+    }
+  ]
+}
