@@ -1,0 +1,37 @@
+{
+  "title": "Coarse Raman linewidth patterns agree across two lasers in three calcite maps",
+  "abstract": "In a barnacle shell map, the best red–blue correlation of Raman linewidth contrast was 0.039 at fine scale and 0.883 at coarse scale over 625 integer translations. Giving each of 16 shell regions its own translation kept every fine correlation below 0.147. All regions recovered a displaced common fine texture. A calcite fragment and a seeded powder also showed stronger coarse agreement. These finite map bounds separate spatial scales that give similar linewidth patterns under both lasers from those that require a repeat measurement.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/jrs.70059"
+    },
+    {
+      "target": "doi:10.5281/zenodo.17033032"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "Raman spectroscopy",
+    "linewidth",
+    "calcite",
+    "spatial resolution",
+    "image registration"
+  ],
+  "display": [
+    {
+      "path": "files/tiles.png",
+      "caption": "Best red–blue linewidth correlation for each of 16 shell regions. Each region and scale can select its own displacement."
+    }
+  ]
+}
