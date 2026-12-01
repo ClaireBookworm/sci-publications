@@ -1,0 +1,34 @@
+{
+  "title": "A single-spacing reference resolves a copper diffraction ambiguity with fewer photons",
+  "abstract": "Two copper wavelengths and two lattice spacings can give nearly identical diffraction profiles when their relative intensities are exchanged. Using published copper line shapes at matched peak offsets, any film-only test in two specified designs needs at least 82,621 and 32,039 photons for 90% power at 1% false calls. A single-spacing reference with the same spectrum exceeds 94% power with 2500 photons in both designs at 5 eV added Gaussian blur. The budgets assume known line shapes and two candidate weight assignments.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "copper diffraction",
+    "source doublet",
+    "lattice spacing",
+    "photon budget",
+    "line shape"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:6d82ede0a3a26e61b216f2163e72069af9e70b60aa157fc111af14e4cd109893"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/doublet.png",
+      "caption": "Swapping the source and specimen area ratios between 0.45 and 0.55 gives nearly overlapping film profiles. The single-spacing reference separates the two source weightings. Its threshold is the midpoint between the fitted copper peak tops."
+    }
+  ]
+}
