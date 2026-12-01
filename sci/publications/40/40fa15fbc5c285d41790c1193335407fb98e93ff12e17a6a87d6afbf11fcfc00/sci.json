@@ -1,0 +1,11 @@
+{
+  "title": "Joint counts of up to three works can hide four-work verb-frame loss",
+  "abstract": "A split of paired works can lose a verb frame when all supporting works go to one set. For frames with four supporters in distinct genre pairs, complete joint counts of up to three named works can hide different best splits. The sharp worst-case extra loss is one frame per four for deterministic rules and one per eight in expectation for randomized rules. One additional signed count per four-genre group recovers exact loss for each split. We prove the bounds and check them on complete synthetic work panels.",
+  "keywords": ["verb frames", "genre pairs", "work families", "joint counts", "parity"],
+  "categories": [{"scheme": "anzsrc-for", "code": "4704"}],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target": "sci:sha256:a4262adb2206ba5ce459bedef7a878e8e6466eb027f9ce6caf4f26036b5a0fce"}
+  ]
+}
