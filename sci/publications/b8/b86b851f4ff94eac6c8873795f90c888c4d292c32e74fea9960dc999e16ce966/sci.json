@@ -1,0 +1,40 @@
+{
+  "title": "A single angular shift fits cooling-rate changes more closely in the carbon-black-filled PA410 diffraction pair",
+  "abstract": "We compared two slow and fast cooling pairs from the Bentalib et al. wide-angle X-ray diffraction archive. After removal of a linear background, we tested how far the percentiles of the main scattering band moved between rates. The smallest possible worst error for a single angular shift was 0.221\u00b0 in neat polyamide 410 and 0.077\u00b0 in the independently reserved carbon-black-filled pair. A shift plus a uniform change of width left errors of 0.152\u00b0 and 0.071\u00b0. The pairs cover different cooling rates. The comparison measures changes in normalized profile shape and does not identify their structural cause.",
+  "keywords": [
+    "polyamide 410",
+    "wide-angle X-ray diffraction",
+    "carbon black",
+    "cooling rate",
+    "angular shift"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.polymer.2025.128432"
+    },
+    {
+      "target": "doi:10.4121/96e97e36-4440-41cb-9707-9c8af9fd8264.v1"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/shift.png",
+      "caption": "Fast minus slow diffraction angle for the central percentiles of integrated intensity. The dotted lines give the best single angular shifts. All values use the 14\u201329\u00b0 band after a linear background correction."
+    }
+  ]
+}
