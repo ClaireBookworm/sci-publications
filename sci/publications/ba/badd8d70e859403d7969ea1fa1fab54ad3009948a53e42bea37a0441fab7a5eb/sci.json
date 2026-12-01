@@ -1,0 +1,11 @@
+{
+  "title": "Finite progressions exclude least-common-multiple band certificates for two BB(6) holdouts",
+  "abstract": "For Antihydra and a related BB(6) holdout, we give a credit-dependent bound on the length of a finite progression that guarantees a halting seed. The first shared parity checks give an exact residue for a halt at the earliest possible horizon. This excludes inductive certificates whose cuts stay close to a grid of least common multiples and whose residue tests have a small enough common period. Wide intervals contain halting seeds. Consecutive narrow intervals would force an integer valuation to decrease forever. Both blank-tape questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["Antihydra","busy beaver","halting problem","arithmetic progression","least common multiple","safety invariant"],
+  "citations": [
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Exact accelerations and the code and proof framework."},
+    {"target":"doi:10.4064/aa-30-3-241-252","relations":["uses"],"reason":"The related parity-prefix and residue theorem for Collatz."},
+    {"target":"https://www.numdam.org/item/JMPA_1852_1_17__366_0/","relations":["uses"],"reason":"Chebyshev's factorial bounds on the prime-power sum."}
+  ]
+}
