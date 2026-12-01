@@ -1,0 +1,114 @@
+{
+  "title": "Signed before Gaia DR4: a probability for each of the 186,905 Gaia DR3 spectroscopic orbits that DR4 reproduces its period; mean 0.62",
+  "abstract": "We predict, for each of the 186,905 Gaia DR3 spectroscopic-only binary orbits (gaiadr3.nss_two_body_orbit, solution types SB1, SB1C, SB2, SB2C), the probability that Gaia DR4 gives an orbit with the same period (within 20 percent or 3 sigma); the mean prediction is 0.62, and this set was signed and timestamped before the public release of Gaia DR4 on 2 December 2026. A forecast made before the data exist cannot be fitted to the data, so its score after the release is an honest test of what DR3 alone tells about a false spectroscopic orbit. The probability is a logistic model on DR3 columns (significance K/sigma_K, number of RV transits, period windows at the 62.97 d precession period, 1 yr, half a year, daily aliases, periods below 1 d and above the DR3 span, eccentricity against the short-period envelope, robust RV amplitude over 2K, goodness of fit, efficiency, grvs_mag, minimum companion mass) with hand-set prior coefficients written before the fit and moved only as far as 718 DESI DR1 soft labels justify, times a hand-set factor of at most 0.85 (mean 0.75) for what the DR4 pipeline does with a real orbit. Sealed statements, checked by the sealed scorer after the release: the reproduced fraction of R is between 0.50 and 0.72; it is below 0.50 for significance 5 to 10 and above 0.65 for significance 20 or more; it is below 0.50 for periods above 1038 d and for periods below 1 d; it is below 0.40 for the 12,454 orbits of R (12,397 of them SB1) with minimum companion mass below 0.08 solar masses (for a 1 solar-mass primary) and period below 20 d, where our mean prediction is 0.32; the model beats a constant baseline (0.66) and a significance-rule baseline on Brier score and log loss. The outcome definition, the matching rules, the scoring script with tests, both baselines and the predictions are frozen in this publication; their SHA-256 digests are in the main text.",
+  "keywords": [
+    "Gaia DR3",
+    "Gaia DR4",
+    "spectroscopic binaries",
+    "SB1",
+    "SB2",
+    "radial velocity orbits",
+    "spurious orbits",
+    "preregistration",
+    "sealed predictions",
+    "forecast scoring",
+    "Brier score"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:dadb286e361edb0d28937adc31b14191582e803b0997f2aae253587bc48cb7d2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DESI DR1 test of Gaia DR3 orbits; its per-star posteriors for 718 informative SB1 stars are the labels used to fit the model, and its class fractions set the prior base rate."
+    },
+    {
+      "target": "sci:sha256:f6d85cf79a267f1c80c68ec780ef13b26a93a806d6e38f38bc20faca2c4932c7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS eclipse-like dips at the Gaia-predicted conjunction of DR3 SB1 orbits (116 matches, about 47 expected by chance); these 116 sources of R are used as a check of the model and as labelled members."
+    },
+    {
+      "target": "sci:sha256:6f161c27d2634f79ebb5ea01b9c2db2790530c62e7c30b011705cdad01041e0d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Fewer than 10 percent of DR3 SB1 orbits with minimum companion mass below 0.08 solar masses are real; sets the prior on the low-mass short-period flag."
+    },
+    {
+      "target": "sci:sha256:be44296e576666e16eee60eb46d7ed9988006cb8fa86ff89aef7a169b6946693",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Under 1 to 6 percent of DR3 SB1 orbits at 0.25 to 0.5 d are real for dwarf hosts with low-mass companions; sets the prior on the short-period flags."
+    },
+    {
+      "target": "sci:sha256:d57ede30e514369ac650d3ec09f73996d2292c6037da34fe5cc0254e2ea71fda",
+      "reason": "TESS transits at DR3 conjunction times show that most short-period low-mass SB1 orbits are not genuine low-mass companions."
+    },
+    {
+      "target": "sci:sha256:cf13397941396a462bec02126b0d220614fcaf2eadf4193bc505a4b6ea221548",
+      "reason": "TESS shows transits for only 8 of about 1,258 expected DR3 SB1 brown-dwarf candidates."
+    },
+    {
+      "target": "sci:sha256:d7f07e996c29719eb46ed2f2b50487a1b50b97e0068c1d0d233254f317c5f782",
+      "reason": "Fewer than 7 percent of Roche-allowed DR3 SB1 orbits with M2 sin i below 80 Jupiter masses around dwarfs are real."
+    },
+    {
+      "target": "sci:sha256:01619f7b535f8ab0c6bfdbfb1e92f591282226850396d5878118072c608d4a78",
+      "reason": "At least 27 percent of DR3 SB1 orbits of 13 to 80 Jupiter-mass companions at 0.5 to 20 d are not real."
+    },
+    {
+      "target": "sci:sha256:dd865fb0fe9055c98a3460d9be2bbf502e8b89f6a76ac3e6eb991affe46753d7",
+      "reason": "For DR3 SB1 orbits of known eclipsing binaries with the same period, Gaia conjunction times have errors 1.45 times too small and only 2.8 percent are gross outliers."
+    },
+    {
+      "target": "sci:sha256:b20a8b70388c84a19fac7ed47cd8ca33af00fb81140d9b2e2e9b92b4d6acb3d2",
+      "reason": "Gaia SB1 semi-amplitudes agree with seven published RV orbits of transiting companions."
+    },
+    {
+      "target": "sci:sha256:76d94bae20ee9198f64a7c57212c2f0ab3518896f80bcb5bf9809e700db258be",
+      "reason": "Pre-registered Gaia DR4 black-hole test; same sealed-forecast method, applied to companion masses of about a hundred vetted dark-companion candidates (scored from 1,243 candidates, including masses from DR3 SB1 orbits), not to the periods of all spectroscopic orbits."
+    },
+    {
+      "target": "sci:sha256:ff74bc49dab22909b005322bc28c89d1573b23a2c60143088113fc77a3c9d30a",
+      "reason": "Gaia DR4 forecast for 98 vetted DR3 black-hole candidates; same method, different set and outcome."
+    },
+    {
+      "target": "sci:sha256:15182ea0df76962dbd29956ed9725ed2b31bc880db0b7632b68c08ee4c0e1a06",
+      "reason": "Signed before DR4: TESS eclipses predict which DR3 astrometric orbits DR4 keeps edge-on; same pre-registration method, astrometric orbits only."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202450600",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 spectroscopic binary-star orbital solutions, the SB1 processing chain (Gosset et al. 2025, A&A); source of the DR3 filters, the known spurious periods, and the external period-agreement rates used for the priors."
+    },
+    {
+      "target": "doi:10.1093/mnras/stac2928",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia spectroscopic orbits validated with LAMOST and GALAH radial velocities (Bashi et al. 2022, MNRAS 517, 3888); source of the 10 to 20 percent inconsistency rate and of the robustness features."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243782",
+      "reason": "Gaia DR3 non-single-star overview (Gaia Collaboration, Arenou et al. 2023, A&A 674, A34); defines the DR3 orbit tables used here."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202244161",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Holl et al. 2023 (A&A 674, A10); its list of DR3 astrometric orbits that agree with the Gaia spectroscopic orbit gives 64 check labels in R."
+    }
+  ]
+}
