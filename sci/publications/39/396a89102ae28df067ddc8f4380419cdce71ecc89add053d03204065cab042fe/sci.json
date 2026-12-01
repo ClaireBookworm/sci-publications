@@ -1,0 +1,25 @@
+{
+  "title": "Two diffraction probe widths identify the width of a Gaussian fading footprint under a common local dose response",
+  "abstract": "Two Gaussian read beams with different widths can measure the variance of a Gaussian damage footprint without fitting the local fading law. Weighting the two diffraction series by exchanged spatial and temporal dose distributions gives an exact zero at the true variance ratio. For a decreasing local response, the sign locates that ratio. Deterministic bounds for 32 complete frames separated ratios of 1.6 and 2.4 from a footprint that followed the write beam in two model designs. A sublinear local damage rate can give the same curves at fixed flux. The estimate describes an effective footprint, and the physical mechanism needs a second flux setting.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "beam damage",
+    "dose response",
+    "Gaussian beam",
+    "measurement design"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
