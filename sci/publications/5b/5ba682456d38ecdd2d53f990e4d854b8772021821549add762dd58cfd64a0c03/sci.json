@@ -1,0 +1,30 @@
+{
+  "title": "Counting some clauses twice can shorten an error-correcting order report",
+  "abstract": "An order report with a known grand total needs nine distinct ordinary count fields to recover verb-position totals after two field errors. Exact checks show that the minimum drops to eight, seven and six when one, two or three fields can count some clauses twice. Six fields is the lower bound under this rule. The checks use all integer count tables for the main guarantee and constructed complete panels for replay.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "word order",
+    "verb position",
+    "weighted counts",
+    "error correction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:bb4a0fcffc7b05366cd194f92a689608b7b345e264230df76703a649c11fd7d9"
+    },
+    {
+      "target": "sci:sha256:04ea16b9d460254ec7c338ccb0b57ad82fc0f9beba364d719ed48162b253bed4"
+    }
+  ]
+}
