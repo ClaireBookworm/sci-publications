@@ -1,0 +1,27 @@
+{
+  "title": "Quotas need 20 labels and pooled sampling needs 51 in two Russian word-order reports",
+  "abstract": "Exact quota sampling needs 20 verified labels to detect a specified Russian subject–verb–object rate gap with at least 90% probability and at most 5% false positives. A simple random sample from the same two word orders needs 51 labels with order tags or 103 if the test receives only a total hit count. The calculations agree on two overlapping published reports and use exact sampling probabilities. No clauses were newly audited.",
+  "keywords": [
+    "word order",
+    "morphological cues",
+    "finite population audit",
+    "stratified sampling"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:8cc5f118261856e882e9f36f34f41b944652f254337f1ad905ef5c03b4d3f63b"
+    }
+  ]
+}
