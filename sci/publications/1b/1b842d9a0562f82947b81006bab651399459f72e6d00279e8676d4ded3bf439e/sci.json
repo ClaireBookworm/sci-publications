@@ -1,0 +1,11 @@
+{
+  "title": "Finite credit descent excludes binary digit certificates for two BB(6) holdouts",
+  "abstract": "For two small Turing machines with exact arithmetic return systems, we prove that a progression of sufficient finite length has a seed that halts or decreases its credit. The length depends on the number of factors of two in the stride, with a separate case at genuine zero credit for the second machine. A least-credit argument excludes certificates that leave sufficiently many free middle binary digits. The length bound is sharp at the first deadline. Three additional parity tests save any fixed number of free bits at a density-one set of low-digit precisions. Both blank-tape questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["Antihydra","busy beaver","halting problem","inductive invariant","arithmetic progression","binary digits"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Exact return reductions and their proof sources."},
+    {"target":"doi:10.4064/aa-30-3-241-252","relations":["uses"],"reason":"Parity-prefix equivalence for the related Collatz system."}
+  ]
+}
