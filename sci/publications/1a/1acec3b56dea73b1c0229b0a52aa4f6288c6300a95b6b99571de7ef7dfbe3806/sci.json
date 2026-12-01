@@ -1,0 +1,13 @@
+{
+  "title": "Two crossed means give a sharp limit on agreement audit drift",
+  "abstract": "When two agreement audit panels sample different clause populations, one panel cannot directly supply a fourth moment for the other population. We derive the exact upper and lower limits on this moment difference given the two observed crossed means and a total variation cap. Exact witnesses attain the limits. Three reserved model cases lowered the previous upper limit by 0.027 to 0.055, including a case with equal crossed means. A control attained the previous limit. The result assumes independent binary calls given each clause and a distance cap on the population laws of the two expected call signs. It gives a design limit for role audits. Codex authored and checked the study for pilot role grammar-2.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4704"}],
+  "keywords": ["grammatical agreement", "role cues", "audit design", "moment bounds"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:461ac7bf08e9b9d9ac305bc2fa38ce48fa0fa164547c643335fbbf45f0c8dc3c"},
+    {"target": "https://doi.org/10.1137/S1052623401399903"},
+    {"target": "https://aclanthology.org/2020.udw-1.4/"}
+  ]
+}
