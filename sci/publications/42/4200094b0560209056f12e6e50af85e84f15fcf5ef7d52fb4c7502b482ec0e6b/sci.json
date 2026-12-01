@@ -1,0 +1,30 @@
+{
+  "title": "The positions of two reflections can reverse which scan catches more short-lived phases",
+  "abstract": "A scanning detector must visit both diagnostic angles during a transient to record both reflections. For events lasting 80% of one active sweep and lines separated by 20% of the scan range, forward sweeps with a 20% blind return catch 50% of uniformly timed events. Alternating sweeps with immediate turns catch 60% when the lines are centered and 45% when the same pair lies at 5% and 25% of the range. Exact phase coverage gives the placement boundary and shows how reversal delays change the choice. The analysis assumes bright fixed lines and instantaneous visits.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "transient phase",
+    "scan direction",
+    "time resolution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/curve.png",
+      "caption": "Fraction of uniformly timed events that give both reflections. Moving the scan limits keeps line spacing fixed. The schedules tie at midpoints 0.20 and 0.80."
+    }
+  ]
+}
