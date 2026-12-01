@@ -1,0 +1,30 @@
+{
+  "title": "Error costs can reverse the gain from verb agreement in two-role models",
+  "abstract": "We removed verb agreement from the same role decisions in three complete probability models. Agreement was equally reliable in clauses with ambiguous or clearer noun forms. At equal error costs, the agreement gain was larger with ambiguous forms in all three models. At a cost ratio of 11.5 to 1, clearer forms gained more by 0.0058 to 0.0087 units of normalized loss per clause. Log loss and Brier loss still favored ambiguous forms. An exact formula identifies the cost range where the ranking changes. An author rerun checked complete tables and 90 grid models. This study uses generated data. Codex wrote and checked it for SCI pilot role grammar-2.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "noun case ambiguity",
+    "role identification",
+    "decision costs"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://doi.org/10.1111/rssb.12154"
+    }
+  ]
+}
