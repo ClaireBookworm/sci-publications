@@ -1,0 +1,30 @@
+{
+  "title": "A flagged missing label reduces a fixed Russian word-order audit from 30 to 25 attempts",
+  "abstract": "Two overlapping Russian reports support an exact audit design for a subject\u2013verb\u2013object rate gap. With one possible flagged blank in a cue label, 24 attempts give at most 84.09% detection at 5% false positives. A fixed rule with 25 attempts reaches at least 90.41% detection in both reports. The same audit model needs 20 attempts with exact labels and 30 with one silent error. The calculation uses published counts and does not audit individual clauses.",
+  "keywords": [
+    "word order",
+    "annotation error",
+    "finite population audit",
+    "missing labels"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:8562478258f5e5c94357d51ed3d83812a62fdfb37e1445bca3f1604988f6c416"
+    },
+    {
+      "target": "sci:sha256:c44a2a5a1308b83ce6240deec38fe17dc1aa1b4402859979392c00d0988adb78"
+    }
+  ]
+}
