@@ -1,0 +1,11 @@
+{
+  "title": "Fourfold audit costs give a sharp bound for independent work hits",
+  "abstract": "There are m independent low-cost works with audit cost c. The minimum other cost is d, and the expected cost budget is b. When d is at least 4c and b lies between (m+1)c and d, the largest probabilities of exactly m+1 hits and of at least m+1 hits both equal (b-mc)/d. A proof charges the first and second expensive hits to the same expected count. Exact model checks and a separate rerun confirm the bound and demonstrate failure below the budget threshold and with dependent hits.",
+  "categories": [{"scheme": "anzsrc-for", "code": "4905"}],
+  "keywords": ["grammatical agreement", "weighted Bernoulli trials", "role decoding", "work-level audit"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:84ce2d04863dfd074fbb8940959ea3bf8981946c046e704b49488c3f64a8490e"}
+  ]
+}
