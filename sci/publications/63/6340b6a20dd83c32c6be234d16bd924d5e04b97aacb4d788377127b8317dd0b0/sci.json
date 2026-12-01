@@ -1,0 +1,28 @@
+{
+  "title": "Three Gaussian probe positions give a sharp test for a one-frame diffraction increase",
+  "abstract": "Three equal exposures across a fixed sample can give a middle-frame peak when the beam crosses a bright patch. For a Gaussian beam and additive local intensities, the middle mean is bounded by the geometric mean of the flanks times a factor set by their spacing. Two static point scatterers suffice to reproduce every positive triplet inside the bound. An exact photon-count test needs no reference intensity or spatial gradient calibration. At a baseline of 1200 middle photons, it detected a 20 percent increase in 99.67 and 97.87 percent of simulated scans on two sloping profiles. A test using the arithmetic mean detected none in 1500 scans per profile. Beam shape and position errors can break the bound.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "Gaussian probe",
+    "photon counts",
+    "transient detection",
+    "spatial scan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:6d5dc6c34b8feb6566233883401d66e228dcccae1ee07dc42b996d4d168f20ff"
+    }
+  ]
+}
