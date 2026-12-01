@@ -1,0 +1,33 @@
+{
+  "title": "Two endpoint nitrogen positions underpredict the peak displacement variance in a spin-crossover crystal",
+  "abstract": "Shahed et al. reported a maximum in nitrogen displacement variance during gradual spin crossover. We tested whether the measured cold and warm positions could produce that width in a monoclinic iron complex. A held test for spread perpendicular to the shift missed its threshold at all six sites. Two sites exceeded a separate variance limit in the iron frame, but this interval result depended on the reference frame. An exploratory crystal-frame bound at 210 K gave a different limit. One thiocyanate nitrogen had variance 0.146 \u00c5\u00b2 along b against a maximum of 0.1180 \u00c5\u00b2 from the endpoint widths and separation at any mixture fraction. To reach the observed width with those endpoint variances, the two positions would need to be at least 0.559 \u00c5 apart. The measured endpoint range was 0.436 \u00c5 in this crystal.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "spin crossover",
+    "atomic displacement parameters",
+    "single-crystal diffraction",
+    "static disorder"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1107/S2052520623005814"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/variance.png",
+      "caption": "The N002 displacement variance exceeds the endpoint-mixture cap near 210 K. Shading marks the prespecified scoring interval. The dashed line allows three reported standard uncertainties in each input."
+    }
+  ]
+}
