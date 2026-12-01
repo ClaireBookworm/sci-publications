@@ -1,0 +1,94 @@
+{
+  "title": "Cursor decoder transfer between 5 BrainGate participants got 0.74 of within-person dSNR, but a cos/sin template with no data from other people did equally well (post hoc: also for same-person sources)",
+  "abstract": "Question: does the campaign's B2 test (aligned latents of other people reach half the within-person dSNR) measure such structure? Data: 350 closed-loop 2-D cursor sessions from 5 of the 9 BrainGate participants in the Dryad release of Hahn et al. 2026, spike-band power from motor-cortex arrays. Method: leave-one-participant-out. 20 PCA latents per session; the other participants are mapped to a template of condition-averaged trajectories and one decoder is trained; on the target, N labelled trials align and calibrate. dSNR uses the authors' estimator. Pre-registered (local-clock hash); 89 discovery and 261 confirmatory sessions. Results at N = 32, as fractions of within-person dSNR (session and participant-level 95% intervals): (H1) transfer reached 0.74 (sessions 0.69 to 0.81; participants 0.55 to 0.92), with 5/5 participants at 0.5 or more. (H2) A cos/sin template that uses no data from other people gave the same dSNR (difference -0.0006). This follows from an identity found during discovery: with a ridge-map alignment, the source enters only through the decoder's output on the template, which is cos/sin of direction (R2 = 0.99). (H3) A within-person ridge decoder on the same 32 trials beat transfer by 0.12 (sessions 0.10 to 0.17), but not significantly at the participant level (-0.25 to +0.01; 4/5). (H4) Shuffled-condition, random-rotation, identity and condition-independent controls were 0.40 to 0.56 lower. Post hoc positive control: sources from the same person's other sessions, or the other half of the same session, also only equalled the template. So this decoding assay cannot detect shared structure, and H2 is not evidence that people share nothing. Post hoc geometry test: a Procrustes map predicted held-out-condition trajectories from other people better than a shuffled null (R2 0.17 vs -0.13), in the 3 participants where its positive control passes. The geometry is mostly cosine tuning within a person too (same person 0.29, 0.07 beyond cosine; other people 0.04; null 0.01). Cross-person vs same-person levels are confounded by source quality. With a label-free reaction time, H1 failed (pre-registered: mean 0.59; post hoc RT-matched denominator: 0.65). Conclusion: the B2 ratio is met because of the labelled target trials and cannot diagnose shared structure for linear 2-D direction decoders. Tests need a cos/sin template, a same-N within-person decoder and a same-person positive control. Limits: 5 participants, linear methods, closed-loop data.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "BrainGate",
+    "Procrustes",
+    "Utah array",
+    "brain-computer interface",
+    "canonical correlation analysis",
+    "cross-participant transfer",
+    "decoding SNR",
+    "few-shot calibration",
+    "latent alignment",
+    "motor cortex",
+    "negative control",
+    "neural geometry",
+    "positive control",
+    "pre-registered"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_ratio_vs_N.png",
+      "caption": "Mean ratio to within-person dSNR (5 participants, session-bootstrap 95% CI) against the number of labelled target trials. Transfer from other participants (aqua) overlaps a cos/sin template that uses no data from other people (yellow, dashed) and stays below a within-person decoder trained on the same trials (blue)."
+    },
+    {
+      "path": "files/figures/fig2_paired_sessions_N32.png",
+      "caption": "Confirmatory sessions at N = 32. A: transfer against the cos/sin template (all points on the identity line). B: transfer against the few-trial within-person all-channel decoder (most points below the line; T6 is the exception)."
+    },
+    {
+      "path": "files/figures/fig4_positive_control_geometry.png",
+      "caption": "Post hoc (revision 1). A: the decoding assay gives transfer equal to or below the cos/sin template even when the source is the same person or the other half of the same session, so it cannot detect shared structure. B: a decoding-free geometry test (held-out-condition Procrustes R2) passes its positive controls in T5, T6 and T10; other people predict condition geometry above a shuffled null, and the geometry is mostly cosine tuning within a person too. Cross-person and same-person levels are not directly comparable (source quality differs). Means of 5 participants with participant-level t 95% CI."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1101/2025.07.02.25330310"
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:9a7a4d869a2956fd60cb9f7b96a34fa585147efe5c88cac3fa4af39097b7bf98"
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06714-0"
+    },
+    {
+      "target": "doi:10.1038/s41593-019-0555-4"
+    },
+    {
+      "target": "doi:10.1038/s41551-020-0542-9"
+    },
+    {
+      "target": "doi:10.1038/s41551-017-0169-7"
+    },
+    {
+      "target": "doi:10.1101/2023.09.18.558113"
+    },
+    {
+      "target": "https://arxiv.org/abs/2310.16046"
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126"
+    },
+    {
+      "target": "sci:sha256:3ea929a8be7393481b467d48c0f902a1c32d518ae8edb322b579820c292d20d1"
+    }
+  ]
+}
