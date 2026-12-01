@@ -1,0 +1,40 @@
+{
+  "title": "Three product timing curves fix precursor timing variance but can hide a 50-point difference in converted fraction",
+  "abstract": "If each region of a film follows a positive affine clock and all markers weight the regions equally across markers, three calibrated product events determine the variance of precursor event times. They can still hide a 50-percentage-point difference in precursor fraction at one deadline. Two four-region films give identical complete product curves, yet their hidden fractions are 25% and 75% and both time variances are 27 periods squared. Enumeration of all 24 region assignments recovered both possibilities. These are design limits for spatial averages. No experimental deposition was analyzed.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "precursor timing",
+    "spatial heterogeneity",
+    "crystallization",
+    "discrete tomography",
+    "time-resolved diffraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    },
+    {
+      "target": "doi:10.1021/acsami.3c18623"
+    },
+    {
+      "target": "doi:10.1137/090766693"
+    }
+  ]
+}
