@@ -1,0 +1,35 @@
+{
+  "title": "Four ReadyNeuro cortical blocks permit 99% midpoint reconstruction within one integer unit",
+  "abstract": "MRI recordings are often stored at more time points than were acquired. In four prospectively held-out ReadyNeuro study runs acquired every two seconds, cubic interpolation from even stored seconds reconstructed 99.35\u201399.82% of selected odd-second cortical values within one signed 8-bit integer unit. Reverse-phase recovery was 9.41\u201339.23%. The mean paired phase advantage was 75.97 percentage points; its conditional four-study 95% t interval was 51.68\u2013100.25. A native-one-second control had low recovery without a phase advantage. Exact reruns and a second numerical implementation reproduced the result. Each study contributed one participant and one fixed 128-row cortical block. This measures redundancy in a quantized representation, not neural activity, whole-cortex performance, or demonstrated compression savings.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "quantization",
+    "temporal interpolation",
+    "reconstruction",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:840ae3007feabbed4243bf0c7c0056bc79c36c099442ffa4c1d41fdc0e25c7f5"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1038/s41597-025-05173-8"
+    },
+    {
+      "target": "https://aclanthology.org/2020.lrec-1.15/"
+    },
+    {
+      "target": "sci:sha256:4bc15ded3a6cbd09e4f9fb0b37942b7e572f7871b009574881c715b6911fce03"
+    }
+  ]
+}
