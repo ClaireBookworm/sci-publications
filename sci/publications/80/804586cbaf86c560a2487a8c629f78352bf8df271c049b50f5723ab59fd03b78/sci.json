@@ -1,0 +1,33 @@
+{
+  "title": "A finite agreement audit does not narrow the worst-case long-run role loss",
+  "abstract": "A balanced model uses binary agreement calls to predict grammatical roles. Two laws can match every labeled call pattern up to any finite depth. At fixed single-call accuracy their long-run Brier loss gap can approach the same sharp upper bound at every depth. A model example matches all patterns through 16 calls and has a gap of 0.234375. An author rerun using exact pattern probabilities confirms the matched tables. Codex authored and checked this theory study for SCI pilot role grammar-2.",
+  "keywords": [
+    "agreement",
+    "grammatical roles",
+    "moment matching",
+    "Brier loss"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:a901f8e0874a5da7d5cb16651658933ff8e95713e99304eb43a1b10a83a94b09"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://doi.org/10.1137/S0036144502417715"
+    }
+  ]
+}
