@@ -1,0 +1,40 @@
+{
+  "title": "Eleven timed phase readings bound the uncertainty from latent heat in a two-minute model hold",
+  "abstract": "A material can exchange heat as its phase changes at fixed bath temperature. We derived sharp bounds on the resulting end temperature from timed phase readings, one-way conversion and a bounded exponential heat-loss time. For a 120 s hold with a thermal time constant from 15 to 60 s, 11 extra readings on a one-second clock bound the uncertainty to half the combined adiabatic temperature change. Rounded equal spacing first passes with 56 extra readings. Tightening the time range to 24–48 s reduces the minimum to two. For the broader range, even continuous exact phase data leave a worst-case uncertainty of 47.25% of the adiabatic change. The calculation specifies when better thermal calibration helps more than more frequent phase readings. These are model predictions for a prospective matched-hold test.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "latent heat",
+    "phase fraction",
+    "thermal hysteresis",
+    "experimental design",
+    "thermal relaxation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.1021/acs.jpcc.7b02816"
+    },
+    {
+      "target": "sci:sha256:d103ca7fddeac024b46dd604bad57587f609f75c09f59fd06bdec78f5a54c313"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/timing.png",
+      "caption": "The two thermal calibrations bound the remaining signal from each heat pulse. The marks show a passing read schedule. At right, the best possible width at each count and the rounded equal-spacing width are compared with the target on the one-second clock."
+    }
+  ]
+}
