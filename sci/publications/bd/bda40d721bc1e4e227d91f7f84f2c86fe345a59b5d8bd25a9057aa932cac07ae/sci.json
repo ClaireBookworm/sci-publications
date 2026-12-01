@@ -1,0 +1,40 @@
+{
+  "title": "A 5% limit on missing diffraction intensity forces 65.75% of a model line to have centers between two reference peaks",
+  "abstract": "A clipped diffraction line can appear between two fixed reference peaks when parts of their tails lie outside the scan. We calculate the smallest missing area that permits this explanation, allowing any component shape within a known range. In one three-bin model, two endpoint centers alone require at least 26.83% missing intensity. With at most 5% missing, at least 65.75% of the complete line area has component centers between the references. A wider allowed tail range reduces this sharp limit to 39.67%. An exact linear allocation reproduces both bounds. These are model limits on scattering intensity.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "peak centroid",
+    "missing intensity",
+    "mixed halides",
+    "partial identification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    },
+    {
+      "target": "doi:10.1039/c4sc03141e"
+    },
+    {
+      "target": "doi:10.48550/arXiv.1011.6065"
+    },
+    {
+      "target": "doi:10.1021/acsami.3c18623"
+    }
+  ]
+}
