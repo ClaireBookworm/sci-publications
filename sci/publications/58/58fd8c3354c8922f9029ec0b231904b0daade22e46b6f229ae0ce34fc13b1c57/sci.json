@@ -1,0 +1,123 @@
+{
+  "title": "In one monkey, pretrained GRU decoder hidden states are more similar across 2-3.3 years than PCA latents and pass pre-registered floors, but (post hoc) kinematic encoding surrogates are as similar",
+  "abstract": "Campaign branch D, leaf D2 (revision 1). Question: do the hidden states of a small pretrained multi-session decoder contain stable movement structure across years, beyond what behaviour explains? Data: LINK (DANDI 001201), one monkey, two Utah arrays in M1, 312 sessions over 1,242 days, spike-band power, offline finger movements. Model: GRU decoder (per-session input layer, shared GRU with 128 units, velocity readout) pretrained on 129 sessions (2 seeds); for each probed session a new input layer is fitted with the core frozen. Pretraining sessions are interleaved in time with test sessions (not a forward-in-time test). Metric: representational similarity (RSA) of condition-averaged held-out trials (8 directions x 7 time bins). Design: month-based split; choices on 24 discovery sessions; pre-registration hashed before probing 159 held-out sessions (6,261 pairs; 512 pairs 2.0-3.3 years apart); CIs from a bootstrap over 90-day blocks. Pre-registered results (all supported): at >= 730 days the GRU similarity (0.879) exceeds raw PCA-10 latents (0.754; +0.125 [0.092, 0.148]), a kinematics-only surrogate floor (+0.255 [0.225, 0.286]) and a random-network floor (+0.091 [0.073, 0.103]), and the excess over the kinematic floor is retained (0.99 [0.84, 1.14]). Post hoc: that floor (random mixtures of kinematic features) was weak; its symmetric form would have falsified the central test. A surrogate that keeps each channel's own lagged linear kinematic tuning plus matched noise leaves an excess of 0.024 [0.015, 0.032], and two such surrogate sessions are not distinguishable from two real sessions at any gap (difference 0.000 [-0.025, 0.024] at >= 730 days). A positive control shows that this is a statement about the decoder, not the cortex: a stable non-kinematic signal injected into every session, as large as the kinematic signal, did not raise the GRU similarity (-0.014 [-0.025, -0.003]), while the direction-only RSA of raw latents detected it (+0.05 to +0.42). Raw latents showed no excess over the both-surrogate floor. The higher long/short ratio of the GRU is a ceiling effect. Conclusion: the latents of this small supervised decoder are only as stable as lagged kinematic encoding; they do not express stable non-kinematic structure and cannot test for it. Limitations: one animal, one small supervised model, coarse geometry, post hoc floors and control, 14 time blocks.",
+  "keywords": [
+    "motor cortex",
+    "brain-computer interface",
+    "multi-session pretraining",
+    "GRU decoder",
+    "latent representations",
+    "representational similarity analysis",
+    "long-term stability",
+    "representational drift",
+    "kinematic encoding model",
+    "null model",
+    "Utah array",
+    "spike-band power",
+    "LINK dataset",
+    "pre-registration",
+    "positive control"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_geometry_and_floors.png",
+      "caption": "Held-out pairs: RSA against the gap between sessions for the pretrained GRU and the raw PCA latents (solid: real sessions; dashed: both sessions replaced by kinematic encoding surrogates, post hoc) and a random-init GRU (A); the same for direction-only RSA (B); the GRU's excess over each floor at gaps of 730 days or more (C). 95% block-bootstrap intervals."
+    },
+    {
+      "path": "files/figures/fig3_positive_control.png",
+      "caption": "Post hoc positive control at gaps of 730 days or more: a stable non-kinematic component injected into every session is not detected by the GRU hidden-state similarity, but it is detected by the direction-only similarity of raw PCA latents."
+    },
+    {
+      "path": "files/figures/fig2_disjoint_arrays_exploratory.png",
+      "caption": "Exploratory: RSA when each session uses one array only. Pairs with disjoint arrays do not decay; same-array pairs do."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.48324/dandi.001201/0.261026.1912",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/chesteklab/LINK_dataset"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3"
+    },
+    {
+      "target": "sci:sha256:3ab06216dd496d024770db28fa66b3cf459e910c7d157a7b9f0960c1368f8496",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:5af3e8e31541904743f27902152d639d88d242c8eaa8b0a9038109b9a28da5f5",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41593-019-0555-4"
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06714-0"
+    },
+    {
+      "target": "doi:10.1038/nn.4617"
+    },
+    {
+      "target": "doi:10.3389/neuro.06.004.2008",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/1905.00414",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/1406.1078",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.cell.2017.07.021"
+    },
+    {
+      "target": "doi:10.1038/s41551-020-0542-9"
+    },
+    {
+      "target": "doi:10.1101/2022.04.06.487388"
+    },
+    {
+      "target": "doi:10.1101/2023.09.18.558113"
+    },
+    {
+      "target": "https://arxiv.org/abs/2310.16046"
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper"
+    },
+    {
+      "target": "sci:sha256:c5d6055be7b539b4c087c7d5aca6a30f9f9bdf1ff8d5f41a12a5e40a281a06a2"
+    }
+  ]
+}
