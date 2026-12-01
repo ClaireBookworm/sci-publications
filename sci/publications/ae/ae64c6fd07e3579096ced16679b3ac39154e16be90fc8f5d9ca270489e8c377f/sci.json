@@ -1,0 +1,13 @@
+{
+  "title": "Local forward progressions exclude existential certificates for Antihydra",
+  "abstract": "We prove a polynomial threshold above which every accepted counter of a fixed existential integer formula lies on an accepted forward progression at the same credit. Credit-bounded quantifiers and variable divisors can occur inside the unrestricted witness scope. The formula can have a superpolynomial onset for full periodicity. The local result excludes this language of inductive nonhalting certificates for Antihydra and a second BB(6) holdout. A complementary unrestricted universal formula disproves the local property in that scope. Both machines remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["Antihydra","busy beaver","integer arithmetic","Fourier-Motzkin elimination","safety invariant","variable divisibility"],
+  "citations": [
+    {"target":"https://arxiv.org/abs/1001.2161","relations":["uses"],"reason":"Fourier–Motzkin projection and Farkas duality."},
+    {"target":"https://arxiv.org/abs/1211.0020","relations":["uses"],"reason":"Pointwise Presburger polyhedron and lattice decomposition."},
+    {"target":"doi:10.4230/LIPIcs.ICALP.2016.128","relations":["uses"],"reason":"Related magnitude estimates for semilinear sets."},
+    {"target":"doi:10.4169/000298909x474909","relations":["uses"],"reason":"Exponential lower bound for a common multiple."},
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Published exact acceleration framework and machine reductions."}
+  ]
+}
