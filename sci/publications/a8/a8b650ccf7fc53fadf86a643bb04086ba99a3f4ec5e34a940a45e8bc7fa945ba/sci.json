@@ -1,0 +1,30 @@
+{
+  "title": "A beam offset of 0.383 film radius minimizes the worst error for one radial front. A ring favors the center.",
+  "abstract": "In a model of a circular film with a full-length line beam, a single offset reduces the worst bias in phase area fraction from 25.00 to 14.64 percentage points for any monotone radial distribution. A phase confined to an annulus reverses the choice. Centering then minimizes worst error at 25.00 points, while the offset permits 29.29 points. Calculations with two published beam footprints on an assumed 8 mm disk retained the single-front gain. The wider beam reduced the ring penalty to 0.81 points. These are spatial sampling bounds for a normalized linear signal.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "grazing-incidence diffraction",
+    "beam footprint",
+    "phase fraction",
+    "radial growth"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/chord.png",
+      "caption": "The radial step error and its extrema determine the preferred beam position on a circular film. Points mark the best single offset for each class of phase pattern in the line-beam limit."
+    }
+  ]
+}
