@@ -1,0 +1,24 @@
+{
+  "title": "Work-specific agreement call rates can raise pooled AUC at fixed cue strength",
+  "abstract": "With equal role odds across works and the same true minus false positive rate for a binary cue, work-specific call rates can increase pooled AUC. The exact increase is half the rate gap times the mean absolute difference between the false positive rates of two independent work draws. We give a sharp ceiling that uses the pooled false positive rate and the allowable range of work rates. For a constructed example, pooled AUC reaches 0.73 while the cue AUC is 0.70 in every work. Exact rank enumeration checks 3,697 additional layouts.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "grammatical role decoding",
+    "agreement",
+    "pooled AUC",
+    "work-specific calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    }
+  ]
+}
