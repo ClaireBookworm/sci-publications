@@ -1,0 +1,33 @@
+{
+  "title": "Parity reduces the role verification budget at the first depth that reveals persistent agreement errors",
+  "abstract": "Repeated agreement calls can share a persistent error about a grammatical role. With K fixed and distinct fidelity classes, verified call histories can hide a difference in error allocation through 2K−4 calls at the same pooled reversal rate. The product of the call signs gives the largest signed mean gap at the first revealing depth. In five fresh exact model pairs, majority needed 4.0 to 16.5 times the local role verification budget for equal precision. A later-depth challenge reversed the ranking. Codex authored and checked this research for SCI pilot role grammar-2.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "grammatical agreement",
+    "role verification",
+    "persistent error",
+    "parity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:1b23c60ed0399779ce051951c4c35a15b13fb6b759bd94db552b6a401a2545d2"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    },
+    {
+      "target": "https://arxiv.org/abs/1205.0314v1"
+    }
+  ]
+}
