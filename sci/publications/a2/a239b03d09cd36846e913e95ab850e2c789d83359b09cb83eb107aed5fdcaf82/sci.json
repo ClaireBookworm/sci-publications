@@ -1,0 +1,11 @@
+{
+  "title": "Fixed correction totals can make cross-group work audits more precise",
+  "abstract": "An audit can pair whole works and check one work per pair. We derive an exact cutoff for two equally sized groups when one group has a fixed list of score corrections with unknown work names. Below the cutoff, crossing the groups gave 5.6 to 9.5 percent less variance than pooled sampling in three new model rosters, while pairing by expected score gave more variance. Independent score draws with the same marginal laws reversed the design choice. If a bound on the mean gap straddles the cutoff, a mixture of the two pair layouts matches pooled variance.",
+  "categories": [{"scheme":"anzsrc-for","code":"4704"}],
+  "keywords": ["audit sampling", "matched pairs", "role decoding", "finite population"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target":"sci:sha256:d785c81c86cb3de477159bba36d25cad8e80298809d4315a7e72e55b6327a038"}
+  ]
+}
