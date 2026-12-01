@@ -1,0 +1,31 @@
+{
+  "title": "Product scattering precedes a surviving precursor signal by at least 256 seconds in a perovskite film at 78 °C",
+  "abstract": "In published diffraction data for one methylammonium lead iodide film made from dimethylformamide at 78 °C, a product reading precedes a later precursor reading by at least 256 s. The bound allows four pixels of reading error and a full 14.2 s frame interval at each end. Under a one-way local conversion model it gives a minimum range of switch times across the illuminated film. Reversible or parallel routes can also give the two signals. No absolute intensity calibration or same-frame pairing is required.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "time-resolved diffraction",
+    "precursor",
+    "conversion time",
+    "measurement limits"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/markers.png",
+      "caption": "The marked 78 °C readings give an early product signal and a later precursor signal in the same DMF film. Adapted from Figure 2B of Shargaieva et al. (2021), CC BY 4.0."
+    }
+  ]
+}
