@@ -1,0 +1,11 @@
+{
+  "title": "A pooled test can reject too often after stratified work sampling",
+  "abstract": "Consider a finite list of source works in two equal groups, with one work omitted at random from each group. Each work supplies one difference between subject-first rates. We give the exact worst-case lower-tail probability of the sample mean. It is at least the pooled two-omission tail and at most 2 minus the inverse group size times that tail. The upper factor is sharp. Two frozen synthetic cases give actual false rejection rates of 6.25% and 8.00% under a pooled 5% rule. The study gives no Icelandic estimate.",
+  "categories": [{"scheme":"anzsrc","code":"470409"}],
+  "keywords": ["word order", "sampling without replacement", "stratified sampling", "finite population"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target":"sci:sha256:6b63195be8fc64e5149d76b16b551c4569061d2d32a9b10e0340f41e48b7e24e"}
+  ]
+}
