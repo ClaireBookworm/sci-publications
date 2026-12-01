@@ -1,0 +1,34 @@
+{
+  "title": "A light-soaked perovskite profile requires different angular shifts of its two measured endpoint shapes",
+  "abstract": "In a published six-hour illumination series on FA0.83Cs0.17Pb(Br0.4I0.6)3, a mixture of the first and last diffraction profiles fails on an intermediate 220 profile if both share one angular shift. At fixed total intensity, the minimum shift difference lies between 0.073 and 0.077 degrees in a fine reading of the figure. Even with free nonnegative intensity scales, the final-profile shift must exceed the initial-profile shift by at least 0.016 degrees. This bound permits absolute shifts up to 0.20 degrees and a pointwise allowance of 0.01 normalized intensity unit beyond each plotted stroke. Doubling that allowance admits a common shift. Separate integration verifies the sign. The measurement concerns one published film and gives a calibration target for distinguishing evolving line shapes from a change of phase fractions.",
+  "keywords": [
+    "halide segregation",
+    "X-ray diffraction",
+    "light soaking",
+    "endpoint mixtures",
+    "peak drift"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/trajectory.png",
+      "caption": "Mean counts in 0.05-degree bands of the 220 reflection during illumination. The dashed curve uses independently shifted endpoint copies at fixed total scale. Derived from Knight et al., CC BY."
+    }
+  ]
+}
