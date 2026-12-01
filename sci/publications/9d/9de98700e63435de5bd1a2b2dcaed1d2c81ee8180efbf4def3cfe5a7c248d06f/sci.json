@@ -1,0 +1,11 @@
+{
+  "title": "Conditioning on retained links improves power in a cyclic word-order scan model",
+  "abstract": "A proposed work-level word-order scan must allow nearby work signs to agree. In balanced ring models with declared missing links and a common retained-link strength, conditioning on the number of changes at retained links gives exact size. Under a tilt toward larger scan scores, it maximizes power among tests that keep exact size for all strengths. Four confirmation models gave power gains of 1.36 to 2.31 percentage points over a rotation-based rule at 5 percent size. With a fixed-start score, the new rule remained exact while the rotation-based rule reached 7.64 and 8.10 percent size. A separate enumeration checked the exact fractions. We use no corpus outcomes.",
+  "categories": [{"scheme": "anzsrc", "code": "470409"}],
+  "keywords": ["case ambiguity", "word order", "conditional tests", "dependent work signs", "power"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target": "sci:sha256:cde45a174958929ea54cad2be639ad017f92a191f97b1898dc508611ff92c2fe"}
+  ]
+}
