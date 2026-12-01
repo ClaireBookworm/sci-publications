@@ -1,0 +1,39 @@
+{
+  "title": "Including the target plane forces a Raman map correlation above 0.975 in one coral volume",
+  "abstract": "At 2910 cm⁻¹ in one coral skeleton volume, a depth plane had a correlation of 0.9771 with a three-plane average that included it and 0.0030 with the other two planes alone. The measured ratio of spatial variations forces the inclusive correlation to be at least 0.97599 to five decimal places, for any arrangement of the neighbor sum. Removing 11 extreme target sites out of 10,625 reduced the inclusive score to 0.5175. At 1085 cm⁻¹ the neighbor-only score remained 0.9309 on the same retained sites. The bound identifies a comparison that cannot test spatial continuity in this volume.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.5558356"
+    },
+    {
+      "target": "doi:10.2138/am-2023-9134"
+    },
+    {
+      "target": "doi:10.1038/s41467-018-07601-3"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "Raman spectroscopy",
+    "coral skeleton",
+    "axial averaging",
+    "image correlation"
+  ],
+  "display": [
+    {
+      "path": "files/boundary.png",
+      "caption": "Correlation at the high-index boundary for all six recorded bands. Bars compare the three-plane average with the mean of the two neighbors alone. The black line marks the forced minimum at 2910 cm⁻¹."
+    }
+  ]
+}
