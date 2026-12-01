@@ -1,0 +1,14 @@
+{
+  "title": "Affine integer formulas with floor division cannot certify Antihydra",
+  "abstract": "We prove a polynomial bound on the onset of fixed-credit periodicity for integer formulas with arbitrary quantifiers, affine witness expressions, and nested floor division by counter-only terms. The period may grow faster than any polynomial. The onset bound excludes this certificate language for the exact macro states of Antihydra and a second BB(6) holdout. A bounded auxiliary divisor within the scope of an unrestricted witness permits a superpolynomial onset. Both machines remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["Antihydra","busy beaver","floor division","parametric Presburger arithmetic","safety invariant","eventual periodicity"],
+  "citations": [
+    {"target":"doi:10.1090/S0002-9947-2011-05494-2","relations":["uses"],"reason":"Quasi-polynomial division and residue refinement."},
+    {"target":"doi:10.1007/s00153-017-0593-0","relations":["uses"],"reason":"Syntactic bounded quantification over integer coefficient functions."},
+    {"target":"doi:10.19086/da.1254","relations":["uses"],"reason":"Base-parameter digit reduction for affine formulas."},
+    {"target":"doi:10.4169/000298909x474909","relations":["uses"],"reason":"Exponential lower bound on the least common multiple of an initial interval."},
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Published verified acceleration framework and machine reductions."},
+    {"target":"https://wiki.bbchallenge.org/wiki/Antihydra","relations":["uses"],"reason":"Published blank-tape entry and credit rule."}
+  ]
+}
