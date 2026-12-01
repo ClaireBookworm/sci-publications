@@ -1,0 +1,11 @@
+{
+  "title": "Two tail cutoffs can require different orders in a search over clause lengths",
+  "abstract": "We tested a length-penalty search that matches clauses with ambiguous and clear case. The null model uses one fair sign per work. When one work has more weight than all others combined, the order of the light works that gives the largest upper tail can change with the cutoff. In four exact tests every fixed order missed one of two pointwise maxima by at least 4.69 to 6.25 percentage points. With two unequal light works, the opposing tail gaps are exactly 12.5 points. Independent score calculations and literal clause matching checked the counts.",
+  "categories": [{"scheme": "anzsrc", "code": "470409"}],
+  "keywords": ["case ambiguity", "word order", "length matching", "null tail"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target": "sci:sha256:2c72e8f7a2e8d8cff44849641750e310f2e304288d4b64b0bf32b5404bb9662a"}
+  ]
+}
