@@ -1,0 +1,57 @@
+{
+  "title": "The shortest sum of distinct unit fractions at cutoff 23 has 43 terms",
+  "abstract": "Let k(N) be the fewest distinct integers at least N whose reciprocals sum to one. We obtain k(23)=43 with an explicit identity and two exhaustive computations excluding 42 terms. Both calculations allow an arbitrary largest denominator. A modular mass bound excludes an entirely bounded list. Residues for an isolated last term, a sorted table of reciprocal pairs, and an unrestricted two-term divisor search cover the remaining lists. In a separate finite result, the third-largest denominator of any 44-term list at cutoff 24 is at most 84,299,999. The pointwise asymptotic question remains open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Erdős problem 295",
+    "exact finite search"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Exact finite minimum at cutoff 23 and a necessary size constraint at cutoff 24."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The earlier finite certificate brackets k(23) between 42 and 43 and identifies the remaining penultimate interval."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://erdosproblemaday.com/submission/mqucxc",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The cutoff-23 upper witness comes from an exact exchange in Branch’s direct cutoff-22 witness."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/tree/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/2107.05076v1",
+      "relations": [
+        "uses"
+      ]
+    }
+  ]
+}
