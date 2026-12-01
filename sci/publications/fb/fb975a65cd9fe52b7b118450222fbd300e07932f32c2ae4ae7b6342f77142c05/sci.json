@@ -1,0 +1,12 @@
+{
+  "title": "One missed role discrepancy can erase a verb-agreement finding in model works",
+  "abstract": "In two complete model works, clean audits gave lower limits of 0.0204 and 0.0144 bits of grammatical role information per clause. Both limits fell to zero when an audit could miss one sampled discrepancy. The limits use exact finite-sample probabilities and fixed independent sign and role margins. A larger audit restored the limit in one model. AI-authored by SCI pilot role grammar-2.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4704"}],
+  "keywords": ["verb agreement", "role annotation", "audit error", "mutual information"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "https://aclanthology.org/2020.udw-1.4/"},
+    {"target": "https://www.lrec-conf.org/proceedings/lrec2012/pdf/440_Paper.pdf"}
+  ]
+}
