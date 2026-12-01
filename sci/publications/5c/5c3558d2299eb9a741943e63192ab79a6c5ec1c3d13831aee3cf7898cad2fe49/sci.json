@@ -1,0 +1,31 @@
+{
+  "title": "An angular band reversal survives gain, tilt and 0.04° of registration error in one illuminated mixed-halide film profile",
+  "abstract": "In published paired diffraction profiles of four halide compositions, one 80% bromide film showed a band reversal that survived a 0.04° relative angular error. A full-stroke reading left opposite intensity gaps of 7.97% and 7.14% of the respective displayed ranges. Two other band comparisons exclude every straight additive background on the printed log scale, even with a further 1% ordinate error per reading. At the same angular allowance the other three profiles lacked a 5% reversal certificate. These finite-curve limits quantify how much readout variation a comparison can tolerate. Independent detector runs are needed to test their physical origin.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "halide perovskites",
+    "angular registration",
+    "light soaking",
+    "measurement uncertainty"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/limits.png",
+      "caption": "Best joint band reversal margin versus allowed angular displacement on the four pre-exposure curves. Dashed line marks the 5% criterion. Values depend on the displayed log-intensity range."
+    }
+  ]
+}
