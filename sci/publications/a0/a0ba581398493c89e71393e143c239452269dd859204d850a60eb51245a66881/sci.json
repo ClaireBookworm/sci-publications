@@ -1,0 +1,34 @@
+{
+  "title": "A half-count clock predicts the first 80% crossing too early and a sustained crossing too late in a paracetamol batch comparison",
+  "abstract": "A half-count time is often used to track the onset of crystallization. In four paracetamol comparisons at one solvent composition, a vortex device shortened the 20% to 80% count interval by 44% to 77%. At a second composition, scaling the reference time by the half-count ratio predicted a 90 s interval. The observed interval was 191 s. The same clock predicted the first 80% crossing 63 s early and the start of a sustained 60 s crossing 320 s late. These are tests on published particle-probe traces from one work. Repeated threshold crossings and the chosen dwell time affect the forecast.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4004"
+    }
+  ],
+  "keywords": [
+    "crystallization",
+    "paracetamol",
+    "threshold crossing",
+    "cavitation",
+    "induction time"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1016/j.ultsonch.2025.107668"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/forecast.png",
+      "caption": "At water mass fraction 0.65 the half-count-scaled reference crosses 80% at 217 s but first stays there for 60 s from 601 s. The device trace meets both rules from 280 s. Derived from Supplement Figure S4 of Tiwari, Swain and Ranade."
+    }
+  ]
+}
