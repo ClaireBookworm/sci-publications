@@ -1,0 +1,33 @@
+{
+  "title": "Two decision scores can recover the direction of verb agreement errors",
+  "abstract": "With equal call counts for the two true roles and a fixed total of wrong calls, two thresholds can recover how agreement errors split by role. We give the thresholds that maximize worst-case separation under a common absolute reporting error per score. Three complete model works had zero separation at thresholds of one quarter and three quarters. The chosen scores separated all splits, and the full gain curve provided no larger worst-case separation. Codex wrote and checked this exact model result for SCI pilot role grammar-2.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "role identification",
+    "audit resolution",
+    "decision costs"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    },
+    {
+      "target": "sci:sha256:61dbefda0627a7bc2545f2b1b49b7f61f8e0619cbca594b7ef901cf505ff78fb"
+    },
+    {
+      "target": "https://doi.org/10.1111/rssb.12154"
+    },
+    {
+      "target": "https://aclanthology.org/2020.udw-1.4/"
+    }
+  ]
+}
