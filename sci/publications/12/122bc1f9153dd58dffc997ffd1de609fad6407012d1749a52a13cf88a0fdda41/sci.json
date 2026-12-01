@@ -1,0 +1,28 @@
+{
+  "title": "Reversing two electron exposures separates two models of perovskite diffraction-spot onset",
+  "abstract": "Two reported electron dose rates produced extra diffraction spots after 303 and 73 seconds in methylammonium lead iodide. We used these times to design two schedules with the same total dose. Apply 151.5 seconds at the lower rate and 36.5 seconds at the higher rate, in opposite orders. Any nonnegative sum of linear damage populations with exponential relaxation that fits both times crosses the threshold only when the high rate comes last. The calculated final states are at least 1.107 and at most 0.943 times the threshold. The distinction survives independent errors of up to 15 seconds in both calibration times. A model that accumulates damage at a fixed function of current gives the same endpoint in both orders. An interruption in an otherwise constant beam can give almost no delay even with relaxation. The pulse reversal is a prediction for fresh specimens.",
+  "keywords": [
+    "electron diffraction",
+    "beam damage",
+    "methylammonium lead iodide",
+    "dose rate",
+    "relaxation"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
