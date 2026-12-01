@@ -1,0 +1,25 @@
+{
+  "title": "Mean products differ from Pearson correlations by more than 0.01 in two held-out ReadyNeuro cortical samples",
+  "abstract": "We checked whether final decoded ReadyNeuro values can be treated as exactly z-scored when computing cortical connectivity. In two separately sourced confirmation runs, the mean absolute difference between temporal mean products and Pearson correlations was 0.01231 and 0.01518 across all pairs of 512 fixed cortical rows. Both exceeded the frozen 0.01 threshold. A random 1024-row check gave 0.01328 and 0.01441. Centering alone did not remove the error. Normalizing the actual decoded rows restored the known product identity. This is a finite-array representation audit, not a population or neural-mechanism finding. It does not show that existing users compute connectivity incorrectly.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "functional connectivity",
+    "standardization",
+    "representation audit"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1073/pnas.2005531117"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003569.v1.0.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds006601.v1.0.0"
+    }
+  ]
+}
