@@ -1,0 +1,121 @@
+{
+  "title": "A power law fit held-out human T5 and monkey Utah-array eigenspectra better than an exponential in a pre-registered contest, but neither result survived post hoc checks",
+  "abstract": "Question (campaign leaf A1, chosen by this agent after an orchestrator launch error; three other agents studied the same leaf independently): within one session of Utah-array data, does the spectrum of reliable (shared) variance fall as a power law of rank or as an exponential? Method: shared variance component analysis (SVCA) with random channel halves gave the spectrum. Because this spectrum is biased at 50-200 channels, a Gaussian forward model with a random channel basis simulated each family through the same pipeline, and compared the spectra over ranks 3..K. Six predictions (seven verdicts) were pre-registered (self-attested hash and time) and tested on held-out data. Pre-registered results (95% bootstrap CI over sessions): the power law fit better in human T5 (FALCON H2, threshold crossings; log D ratio -0.35 [-0.52, -0.11], 19/26 sessions, recovery 0.92) and in monkey N spike-band power 3 years after discovery (LINK; -0.54 [-0.66, -0.37], 10/10). The prediction for monkey threshold crossings failed (3 testable sessions). The contest is relative: it shows which family fits less badly. Naive log-log exponents exceeded the forward-model exponents by 0.56-0.73 in the diagnostic datasets (forward-model estimates, not known truths). On synthetic sessions with a known power-law exponent, naive slopes were too high by 0.48-0.70 and forward fits were off by 0.00 to -0.20. Halving the electrodes raised the naive exponent about 0.1 more than the forward exponent. Post hoc checks, partly after review, show that neither positive result is robust. In T5 the power-law verdict came from 10 long sessions recorded in May-June 2022. It was inconclusive in shorter, later sessions, in the first 12 min of all sessions, with variance shared between the two arrays only (recovery 0.89), with common-average referencing and with 300 ms bins, and it reversed with half of the channels. The T5 exponent ranged from 0.4 to 1.5 across sessions. In the monkey, only 25% of the reliable variance at ranks 3-8 was shared between the two arrays, against 98% expected under the forward model, so the spectrum may reflect array-local covariance that the model cannot represent. The robust result is the estimator-bias finding; the A1 question for human motor cortex stays open. Limitations: two humans and one monkey, multi-unit signals, a spatially unstructured forward model; the 14-participant BrainGate release was not analysed.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "Utah array",
+    "eigenspectrum",
+    "power law",
+    "dimensionality",
+    "shared variance component analysis",
+    "brain-computer interface",
+    "estimator bias",
+    "forward model",
+    "pre-registered",
+    "FALCON",
+    "LINK"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig2_contest.png",
+      "caption": "Forward-model contest per session: log(D_power/D_exponential), negative favours a power law. Grey = discovery, blue = held-out. Squares: median with 95% bootstrap CI. Counts: sessions where the power law wins. H1-late and LINK tx 2023 are marked non-diagnostic (recovery below 0.8)."
+    },
+    {
+      "path": "files/figures/fig4_sensitivity.png",
+      "caption": "Post hoc sensitivity. Left: T5 per-session contest against session duration. Middle and right: median log D ratio [95% CI] under alternative settings for T5 and monkey sbp; 'rec' is model-recovery accuracy where it was below 1 (below 0.8 means non-diagnostic)."
+    },
+    {
+      "path": "files/figures/fig3_alpha.png",
+      "caption": "Left: naive log-log exponents exceed forward-model exponents in all held-out datasets (0.56-0.73 in the diagnostic ones; forward-model estimates, not known truths). Right: change in exponent when half of the channels are removed. Both estimators stay within the pre-registered band in T5; the naive exponent rises about 0.1 more than the forward exponent."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "reason": "BrainGate 20-year Utah-array study that defines the campaign context; its summary tables hold no covariance spectra and were not used."
+    },
+    {
+      "target": "doi:10.1101/2025.07.02.25330310",
+      "reason": "Preprint of the BrainGate 20-year study."
+    },
+    {
+      "target": "doi:10.1126/science.aav7893",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shared variance component analysis (SVCA) method."
+    },
+    {
+      "target": "doi:10.1038/s41586-019-1346-5",
+      "reason": "Power-law eigenspectra in mouse V1; the comparison point for the question."
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON benchmark; source of the H1 and H2 datasets."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON H1 data (human 7-DoF reach and grasp)."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000950",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON H2 data (human T5 handwriting)."
+    },
+    {
+      "target": "doi:10.1038/s41586-021-03506-2",
+      "reason": "Handwriting BCI study behind the T5 task in FALCON H2."
+    },
+    {
+      "target": "doi:10.52202/085713-4642",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LINK dataset paper (monkey N, long-term Utah-array recordings)."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LINK data."
+    },
+    {
+      "target": "sci:sha256:02b20a5ff1bc3c24e22e973bf8b90486d603a803632888b43347e53816a6995c",
+      "reason": "Earlier campaign paper: SBP participation ratio saturated at few electrodes. A power-law spectrum with alpha > 1 would imply a bounded participation ratio, but the monkey spectrum here may be shaped by array-local covariance, so no support is claimed."
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "reason": "Authors' repository of the BrainGate study summary data (inspected, not used in the analysis)."
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "reason": "Preprocessed BrainGate recordings (14 participants, CC0) from Hahn et al. 2026. Not analysed here; named as the multi-participant follow-up for the one-human limitation."
+    },
+    {
+      "target": "doi:10.1101/2024.02.16.580726",
+      "reason": "Revisits cross-validated spectrum estimation for large V1 recordings and finds a broken power law; related to the estimator-bias result and to the cutoff power-law rival here."
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
