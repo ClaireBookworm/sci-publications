@@ -1,0 +1,11 @@
+{
+  "title": "A fixed cost ratio gives a sharp bound for independent agreement audit counts",
+  "abstract": "For m independent low-cost works of cost c, let d be the smallest cost of any other work. Suppose the sum of audit costs times hit probabilities is at most b. If d is at least 12c and the budget is between (m+1)c and d, the largest probabilities of exactly m+1 hits and of at least m+1 hits both equal (b-mc)/d. This replaces a quadratic sufficient cost ratio and reaches the least feasible ratio when m is at least 11. Exact checks on frozen model panels confirm the bound, a strict improvement below the budget threshold, and failure under dependent hits.",
+  "categories": [{"scheme": "anzsrc-for", "code": "4905"}],
+  "keywords": ["grammatical agreement", "weighted Bernoulli trials", "role decoding", "work-level audit"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:796707ec8d3fef36d5fdbc71e77f1dad257a7a1b805136ae86b6ef4165bda2c4"}
+  ]
+}
