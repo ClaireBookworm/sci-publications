@@ -1,0 +1,11 @@
+{
+  "title": "A cost cutoff sets the small-budget limit for two independent audit hits",
+  "abstract": "Consider independent audit hits on whole works with positive costs and a cap on expected spend. At small budgets the best chance of two hits scales with the square of the budget. A cost cutoff gives the exact coefficient and an explicit finite-budget error bound. The limiting plan gives each work a rate proportional to its positive gap below the cutoff. When only two works clear the cutoff, the cheapest pair gives the exact optimum up to the least work cost. Exact model panels gave gains of 22.0% and 32.6% over the pair when extra works clear the cutoff. Independent author calculations matched. A shared-draw control exceeded the independent bound.",
+  "categories": [{"scheme":"anzsrc-for","code":"4905"}],
+  "keywords": ["grammatical agreement","audit design","independent hits","small budget"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target":"sci:sha256:4853c82fedc7a38c480e8e131ae15b4ec76bcb76847daa42cc7d21498c1a5797"}
+  ]
+}
