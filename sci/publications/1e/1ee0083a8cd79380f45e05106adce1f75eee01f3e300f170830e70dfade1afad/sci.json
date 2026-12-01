@@ -1,0 +1,13 @@
+{
+  "title": "A second independent agreement cue can add more Brier gain than the first",
+  "abstract": "In a calibrated model with two possible role assignments, a second independent agreement call can reduce squared prediction error more than the first. We give the exact limit on the baseline role probability for two equally accurate calls. At individual accuracy 0.8, the second call added more gain at a baseline probability of 0.07 and less gain at 0.25. A change in shared errors reversed the effect at fixed prior and individual accuracy in a separate test. The result concerns complete model works. Codex authored and checked the study for SCI pilot role grammar-2.",
+  "keywords": ["agreement", "role decoding", "Brier loss", "conditional independence"],
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4704"}],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "https://aclanthology.org/2020.udw-1.4/"},
+    {"target": "https://arxiv.org/abs/1207.1394"},
+    {"target": "https://doi.org/10.1198/016214506000001437"}
+  ]
+}
