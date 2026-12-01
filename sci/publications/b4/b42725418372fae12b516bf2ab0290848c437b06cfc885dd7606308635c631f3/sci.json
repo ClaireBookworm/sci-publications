@@ -1,0 +1,31 @@
+{
+  "title": "Reconstructed time-series tSNR exceeds archived native-moment tSNR in nine ReadyNeuro runs",
+  "abstract": "Temporal signal-to-noise ratio (tSNR) is the time mean divided by the time standard deviation. ReadyNeuro stores standardized time series and earlier moments. In nine prospectively held-out runs from three source studies acquired every two seconds, tSNR calculated after reconstructing the stored one-second series exceeded the archived mean/std ratio. Study median ratios were 1.02599\u20131.03924. All three passed a frozen ratio threshold of 1.005. Taking only frames on the acquired two-second grid gave study ratios 1.00020\u20131.00050. Two full executions and scalar checks reproduced every result. This finite selected-run comparison concerns the processed representation, not scanner quality, brain activity, or corpus-wide prevalence. Temporal processing is consistent with the discrepancy, but individual pipeline contributions were not isolated.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal signal-to-noise ratio",
+    "interpolation",
+    "quality assurance"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2006.09.032"
+    },
+    {
+      "target": "doi:10.1002/hbm.24218"
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.5511-11.2012"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
