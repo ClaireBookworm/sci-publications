@@ -1,0 +1,24 @@
+{
+  "title": "One error direction sets the agreement audit threshold for moderate label errors",
+  "abstract": "A role-label audit can report total disagreement without reporting its split between false positives and false negatives. We derive the minimum pooled error that erases the order of two verb-agreement odds ratios under a common error channel. When each directional rate is at most one half, a pure error channel gives the exact threshold. Seven constructed holdouts and direct odds calculations check the result. A mixed channel beats the pure threshold by 0.577 percentage points in one example above the cap.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "role labels",
+    "misclassification",
+    "sensitivity analysis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    }
+  ]
+}
