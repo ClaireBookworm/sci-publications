@@ -1,0 +1,31 @@
+{
+  "title": "A 10% limit on transient bias needs 40 equal spin slots for cubic drift cancellation and 48 for quartic drift",
+  "abstract": "A common change in reflection intensity can hide a real spin-channel difference when the channels are read at different times. For equal slots and matched sensitivity, we found the shortest schedules that cancel polynomial drift and limit the bias from one pulse to 10% of its peak height. Cubic drift needs 40 slots and quartic drift needs 48. The least switch counts are 24 and 31. A pulse can reach 10% bias on the first schedule and 8.33% on the second. The bounds hold for any nonnegative single-peaked pulse. Losing one slot increases the worst biases on the supplied schedules to 15% and 12.5%. Two exact searches and a polynomial feasibility bound give the same minimum lengths. These are acquisition design limits. The FeRh archive supplies an example duration and no measured channel bias.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "polarized neutron reflectometry",
+    "transient detection",
+    "polynomial drift",
+    "switching schedule",
+    "pulse bias"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/design.png",
+      "caption": "The vertical difference between any two points gives the spin-channel bias from a common unit pulse between those times. Orange marks a pulse that attains the largest bias."
+    }
+  ]
+}
