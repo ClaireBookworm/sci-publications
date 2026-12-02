@@ -1,0 +1,33 @@
+{
+  "title": "Averaging across a diffraction rod suppresses the signal from an exchange of layer registries",
+  "abstract": "Two finite layer populations exchange aligned and sliding stacks while retaining the same intensity on every integral diffraction rod. For a uniform row of N sites per sheet and single scattering, any symmetric average across a rod differs by at most 4/N² between these populations, in units of the on-rod intensity of one sheet. Sampling one side at a specified axial coordinate gives a difference that decreases as 1/N. For 64 sites the one-side signal is 40.74 times the sharp symmetric bound. A 5% imbalance between the two detector weights breaks that bound. These are model predictions for the stated populations and footprint.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "layer diffraction",
+    "detector acceptance",
+    "stacking order",
+    "finite crystal"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/C7NR09564C"
+    },
+    {
+      "target": "doi:10.1063/1.1723678"
+    }
+  ]
+}
