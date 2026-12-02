@@ -1,0 +1,38 @@
+{
+  "title": "A wider third tilt reduced depth sensitivity to spot centering in one tungsten field",
+  "abstract": "We changed the intensity-centering radius on 53 matched spots in dark-field images of one irradiated tungsten foil area. Increasing the beam span of a three-view fit from 4.56 to 25.71 degrees reduced the 90th percentile change in fitted depth from 5.16 to 1.23 nm. Eight spots changed by at least a full 5 nm depth-bin width in the close fit and zero did in the wider fit. In two additional acquisitions the wider fit reduced median paired position error by 5.10 pixels at a positive tilt inside its span and by 0.66 pixel at a negative tilt outside it. Subpixel shifts applied to the native images recovered a known 5 nm depth change. The comparison measures sensitivity to spot centering and positional prediction within this foil field.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "dislocation loops",
+    "tungsten",
+    "transmission electron microscopy",
+    "stereo triangulation",
+    "centroid",
+    "tilt series"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.1402439"
+    },
+    {
+      "target": "doi:10.1016/j.ultramic.2018.08.018"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/angle.png",
+      "caption": "Left, the change in depth between two centering radii on the same 53 tracks. The dotted line marks the source study\u2019s 5 nm bin width. Right, the paired reduction in position error from replacing one close view with a wider view. Dots are individual spots, and the dashed line marks the registered one-pixel gain."
+    }
+  ]
+}
