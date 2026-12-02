@@ -1,0 +1,12 @@
+{
+  "title": "Short Egyptian fractions share a large divisor in their tails",
+  "abstract": "Let h be the first consecutive length at cutoff N whose reciprocal sum reaches one. For every growing integer allowance s=O(log N) and fixed C>1, all identities with at most h+s terms share a computable divisor in the least common multiple of their denominators above C(N+h+s−1). Its logarithm is asymptotic to N/s at every cutoff. The divisor is the exact gcd over a larger class of affordable cores. At cutoff 10,000 a length-17,186 identity with four terms above 2^1024 must carry a specified 37,587-bit divisor in those terms. In all height profiles, at least 69 of 70 tested primes must reach denominators above 46,189,014, including all 34 congruent to 1 modulo 3. One admissible intermediate denominator can reduce the relaxed gcd through 2^1024 to one. This gives necessary conditions on actual expansions. The pointwise divergence question remains open.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions","harmonic sums","greatest common divisor","prime factors","Erdős problem 295"],
+  "citations": [
+    {"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},
+    {"target":"sci:sha256:365e1f1f698db041eafd14652822ef8c414d016fec5b12eba05e6da284489baf"},
+    {"target":"sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"},
+    {"target":"sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"}
+  ]
+}
