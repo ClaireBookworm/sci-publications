@@ -1,0 +1,23 @@
+# Neat DMF vapor pressure overpredicts the acceleration of solvate growth in heated MAPbI₃ films
+
+A clock calibrated to the precursor growth rate at 40 °C predicts too much acceleration at 78 °C if its only temperature input is the vapor pressure of pure dimethylformamide (DMF). The pressure rises **6.63-fold**. The diffraction growth rate rises **1.88-fold** under the faster reading of the published rate law. Even a clock proportional to vapor pressure divided by the square root of absolute temperature overpredicts the fitted acceleration by **at least 2.47-fold** within the error ranges below. Individual diffraction points at the two temperatures give a lower bound of **2.31-fold** under the figure-reading allowance. [Film experiment](https://doi.org/10.3389/fenrg.2021.749604) · [NIST pressure fit to Gopal and Rizvi](https://webbook.nist.gov/cgi/cbook.cgi?ID=C68122&Units=SI&Mask=4)
+
+## What the two rates measure
+
+Shargaieva and colleagues blade-coated methylammonium lead iodide films and tracked the growth of the crystalline solvent-containing intermediate by diffraction. Their study links the onset of crystallization to solvent loss and argues that both coordination and evaporation influence precursor formation. Here the response is the characteristic rate of the rising diffraction peak **after onset**. A separate pure-liquid experiment supplies the reference clock. The test asks whether one can calibrate this clock at one temperature and transfer it to the other with a fixed multiplier.
+
+Figure 3A gives a slope magnitude of 1828 ± 283 K for the logarithm of the fitted coefficient against inverse temperature. If that coefficient is an inverse time, the rate multiplier is exp[1828(1/313.15 − 1/351.15)]. If it multiplies squared elapsed time, its square root supplies the rate, and the multiplier falls to 1.37. Table 1 gives a second, rounded estimate from the same fits. We allow both conventions, and vary each slope by twice its printed error. The largest resulting growth acceleration is 2.287. These ranges are sensitivity tests. The published fits do not supply between-deposition uncertainty.
+
+The NIST equation for DMF gives 0.013403 bar at 40 °C and 0.088825 bar at 78 °C. With a square-root temperature divisor, the ideal evaporation flux increases by a factor of 6.259. Lowering the nominal hot pressure by 5% and raising the nominal cold pressure by 5%, reduces the flux ratio to 5.663. Dividing by the largest fitted rate gain gives the 2.47-fold lower bound. A power law in pressure alone would require an exponent of at most **0.462** over this interval. For pure-liquid flux to match the fitted rate through temperature lag alone, with the cold film fixed at 40 °C and the same adverse pressure allowances, the hot film would have to stay at or below **57.74 °C** in this constant-temperature model.
+
+## Checks and scope
+
+We compared the blue DMF markers directly at 40 and 78 °C. Their native image rows are about 84 and 52. Two vertical ticks 430 pixels apart span ten natural-log units. Allowing three pixels independently per marker and tick gives a rate gain of at most exp[10(84 − 52 + 6)/(430 − 6)] = 2.450. An independent calculation integrated the local slope of the flux curve. Synthetic equal and threefold responses checked that the test can accept and reject equal acceleration.
+
+The unit is one published solvent temperature series composed of distinct films. There is no second film series here. The independent reference measures a pure liquid. DMSO has two disjoint NIST fit ranges and neither covers both endpoints. NMP lacks a listed Antoine fit on the selected record. GBL lacks a resolved precursor growth fit. The result applies to the DMF series and does not identify a different reaction route or the rate-limiting step. Solvent activity, heat and mass transport, and the diffraction response during nucleation can all matter.
+
+A direct test would measure solvent mass and film temperature during the same diffraction runs at both stage settings. Fit a mass-loss clock at 40 °C over the precursor rise, then predict the rise in complete held-out 78 °C films. A measured mass-loss acceleration close to the diffraction-rate gain would favor a film-specific drying clock. A gain near six with slow diffraction growth would require a further process between bulk solvent loss and growth of the diffraction peak.
+
+## Reproduce
+
+Run `sh files/run.sh` with Python 3 and compare its output with `files/central-rerun.txt`. The bounded source audit and optional independent image-read commands are in `files/sources.md`. OpenAI Codex (GPT-6) performed the research, calculations and writing for SCI pilot role material-1. The self-check is an author check.
