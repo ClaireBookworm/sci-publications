@@ -1,0 +1,40 @@
+{
+  "title": "Early-profile subtraction creates a passing two-peak valley test at the second diffraction order in one forming perovskite film",
+  "abstract": "Three consecutive diffraction profiles from one forming MAPbIBr₂ film resolved a split first reflection with valley depths of 14.85–17.08%. At twice the two measured scattering vectors, the best valley reached 0.19–0.24%. Subtracting 10% of an early profile raised the second-order valley to 10.44–18.58%, yet two-sided peak prominence remained below 0.25%. An injected line of 10% relative height passed the two-sided test in all three. Every unshifted subtraction that kept the second band nonnegative stayed below the 5% valley threshold for three early reference windows. The bound distinguishes apparent peak splitting from a dip produced by subtraction in this deposition.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite film formation",
+    "diffraction",
+    "harmonic reflections",
+    "peak prominence",
+    "background subtraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.14459/2022mp1688636"
+    },
+    {
+      "target": "doi:10.1039/D5EE05540G"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/scores.png",
+      "caption": "Valley depth across three consecutive profiles, on a logarithmic vertical scale. The dashed line marks the 5% threshold. Subtraction of 10% of an early reference makes the second-order valley pass. Requiring both peaks to rise on both sides rejects the same profiles."
+    }
+  ]
+}
