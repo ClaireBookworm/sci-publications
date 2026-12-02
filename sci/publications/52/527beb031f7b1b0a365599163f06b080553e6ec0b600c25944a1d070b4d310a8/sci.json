@@ -1,0 +1,43 @@
+{
+  "title": "Crystal speed and bulk conversion imply a tenfold smaller growth distance in a cellulose-filled polypropylene at 135 \u00b0C",
+  "abstract": "At 135 \u00b0C, neat polypropylene took 21.65 min to release the middle 60% of its crystallization heat. A formulation with bacterial cellulose and grafted polypropylene took 4.45 min, although its measured crystal growth speed was half as large. The ratio of speed times duration was 0.102, with a reading range of 0.033 to 0.275. An independent extraction from the same figures gave 0.100. A change of start time and the measured change in growth speed cannot together reproduce the two curves. The optical sheets and calorimeter pans were separate samples.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polypropylene",
+    "spherulite growth",
+    "bacterial cellulose",
+    "bulk crystallization",
+    "calorimetry"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.3390/polym10111284"
+    },
+    {
+      "target": "doi:10.1098/rsos.202250"
+    },
+    {
+      "target": "doi:10.5061/dryad.dv41ns1wx"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/distance.png",
+      "caption": "Distance ratios at 135 \u00b0C. The common spatial conversion model predicts one. Midpoint bars cover both table columns and the plotted midpoint. The 20\u201380% interval removes any constant delay."
+    }
+  ]
+}
