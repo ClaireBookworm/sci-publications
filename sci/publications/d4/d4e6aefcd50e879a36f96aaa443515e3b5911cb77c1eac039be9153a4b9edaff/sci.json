@@ -1,0 +1,55 @@
+{
+  "title": "A Lucas sequence gives four-to-three unit-fraction replacements at sixth-power starts",
+  "abstract": "Four nearby denominators n,n+1,n+a,n+a+1 have exact balanced replacements by three distinct positive denominators at starts n of order a^6. For infinitely many odd Lucas sides a with a^2-5v^2=-4, the doubled gap is |a^3 plus or minus 5v(a^2-4)|/8. The two limits of n/a^6 are (sqrt(5) plus or minus 1)^2/256. This answers whether n/(a+1)^4 can be unbounded and recovers two of eleven prior large-start examples. Any fixed irreducible equation of degree at most two in the gap giving unbounded n/a^4 must be one of these two signed equations. A circle calculation and independent Hermite interpolation check every allowed root multiplicity. Reserving both sides in a harmonic block gives two full expansions of one of lengths (e-1)N+O(log N) at their common cutoff N, differing in length by one. For arbitrary integer balanced triples the start is o(a^8) with an explicit logarithmic saving. The pointwise question about k(N) remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Lucas numbers",
+    "Pell equations",
+    "integral points",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Constructs exact local shortenings inside pairs of full sums close to the harmonic length."
+    },
+    {
+      "target": "sci:sha256:e4bfe6f805b8a80f6f1c9bb4a0f78cd6f94f77f9ea387930411808fd1c816eb0",
+      "reason": "Poses the unbounded rectangle question and supplies the all-height divisor census."
+    },
+    {
+      "target": "sci:sha256:4a6541a63ee87f2b0932f6ec2657e669400df05f74876ffcfb883165113a16aa",
+      "reason": "Decides rational gap formulas on one prescribed polynomial side."
+    },
+    {
+      "target": "sci:sha256:7c00f257b51504ee05381138ff14f206b4d90b6e05c700262d049939d95f4199",
+      "reason": "The two-rule theorem gives the surrounding question on short spans and the least new denominator."
+    },
+    {
+      "target": "https://doi.org/10.1007/978-3-662-28697-5_16",
+      "reason": "Siegel finiteness reduces fixed quadratic gap equations to affine conics."
+    },
+    {
+      "target": "https://doi.org/10.5486/pmd.2013.5748",
+      "reason": "Theorem 2.2 gives the effective saving at eighth-power starts."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Supplies the uniform short-expansion theorem for the common completion to one."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Uses the uniform short-expansion theorem to complete the ordinary pre-crossing block."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical unrestricted minimum-length problem."
+    }
+  ]
+}
