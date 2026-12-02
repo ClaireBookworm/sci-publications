@@ -1,0 +1,45 @@
+{
+  "title": "A late scattering peak predicted an early peak 24 to 33 frames too soon in two milk-fat cooling programs",
+  "abstract": "Adding sucrose ester advanced the early part of a late scattering peak in milk fat and lengthened its growth interval. Using the late peak to fit a time shift and scale predicted an earlier peak 32.62 and 24.24 frames too soon during fast and slow cooling to 20 °C. A shift alone missed by 2.18 and 0.42 frames. The limit applies to the two measured peak signals and complete program pairs.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.3390/foods13091372"
+    },
+    {
+      "target": "doi:10.5281/zenodo.10879185"
+    },
+    {
+      "target": "doi:10.1016/j.foodres.2024.115243"
+    },
+    {
+      "target": "doi:10.5281/zenodo.12795818"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "milk fat",
+    "lamellar spacing",
+    "crystallization kinetics",
+    "small-angle X-ray scattering"
+  ],
+  "display": [
+    {
+      "path": "files/clocks.png",
+      "caption": "Each point pairs a measured time in neat milk fat with its time after ester addition. The time shift and scale use only the late 25% and 75% points. Their extrapolation falls below the measured early half-rise in both programs."
+    }
+  ]
+}
