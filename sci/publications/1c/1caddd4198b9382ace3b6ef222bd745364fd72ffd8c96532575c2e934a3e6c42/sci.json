@@ -1,0 +1,40 @@
+{
+  "title": "A single temperature shift misses the cooling response of neon-irradiated FeRh by at least 8 K under fixed magnetic baselines",
+  "abstract": "At 1 T and a cooling rate of 2 K/min, FeRh irradiated with 1.7 \u00d7 10\u00b9\u00b3 Ne ions/cm\u00b2 reached 20% of its observed magnetization rise 108.7 K below the untreated reference. At 80% the shift was 78.3 K. A single shift misses at least one crossing by 15.2 K at the plotted centers, or at least 8.4 K under the stated constant-baseline and graph error allowances. Independent bitmap readings recovered the 30 K difference. Allowing temperature-dependent magnetic baselines weakens the limit. The result concerns a swept magnetic signal. It does not measure an equilibrated structural phase fraction.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "FeRh",
+    "ion irradiation",
+    "magnetic phase transition",
+    "cooling",
+    "thermal hysteresis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevMaterials.1.065402"
+    },
+    {
+      "target": "doi:10.1039/D2TC04014J"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/cooling-shifts.png",
+      "caption": "Temperature shifts at three levels of the observed cooling rise for 1.7 \u00d7 10\u00b9\u00b3 Ne/cm\u00b2. Bars give deterministic readout and constant-baseline sensitivity limits."
+    }
+  ]
+}
