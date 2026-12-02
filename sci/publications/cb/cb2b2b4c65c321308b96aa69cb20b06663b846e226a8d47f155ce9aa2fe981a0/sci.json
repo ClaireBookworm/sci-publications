@@ -1,0 +1,14 @@
+{
+  "title": "Fixed integer translates cannot repeat the five-member Antihydra gap-three branch",
+  "abstract": "Consider five guards using either of two exact Busy Beaver parity rules. Their counters start at integer bases plus a common odd multiple of one 2-adic offset. When the initial counts of credits modulo three are a rotation of (0,4,1), joint infinite survival is decidable over offsets. Two exact checks find six marked three-test blocks for each map assignment. Every such block transfers credit four to a new member. A common normalization makes the four non-anchor corrections sum to 46. This gives a finite bound on repeat count at fixed integer differences and rules out nonempty survival of measure zero in this count class. Over varying families exactly 6 to the power m difference residues admit m retained blocks. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "busy beaver", "credit walk", "2-adic survival", "integer translates"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:eb4a38a18cd74a0723709137ce2b2f9d55c77e48e9e8f3fe57e48b1209a02e24", "reason":"Five-member theorem, three-vector table, horizon filter and short returns."},
+    {"target":"sci:sha256:02d5b33fc6033df92723891372e76861e4968b8ef7775dd51ee4e873639961b7", "reason":"Certificate equivalence and rational period-six control."},
+    {"target":"doi:10.48550/arXiv.2610.22603", "reason":"Machine reductions and formal proof sources."},
+    {"target":"doi:10.4153/cjm-1996-060-x", "reason":"Primary parity coding precedent."},
+    {"target":"doi:10.4064/aa-30-3-241-252", "reason":"Primary finite parity sequence precedent."}
+  ]
+}
