@@ -1,0 +1,40 @@
+{
+  "title": "Diffraction and local coordination require different endpoint weights in recovered magnesium aluminosilicate glass",
+  "abstract": "A single 61% compressed-endpoint weight fits six processed neutron diffraction bands in two magnesium isotope glasses recovered from 8.2 GPa. The worst band error is 4.20% of the recovered intensity range. With continuous independent endpoint wavevector scales from 0.90 to 1.10 and unit gain, every weight at or below 49% exceeds 5% error in at least one band. Retaining the two endpoint Mg\u2013O environments would allow at most 41.15% compressed material after doubling each quoted coordination error. Every weight in that interval exceeds 6.5% diffraction error. This finite-record bound tests whether a profile weight measures a structural population. A first-peak prediction on the held Mg-25 measured series missed both higher bands. The six-band bound uses the back-Fourier profiles and was developed on both series.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.15125/bath-01238"
+    },
+    {
+      "target": "doi:10.1063/5.0189392"
+    }
+  ],
+  "keywords": [
+    "magnesium aluminosilicate",
+    "neutron diffraction",
+    "pressure recovery",
+    "coordination number",
+    "endpoint mixture"
+  ],
+  "display": [
+    {
+      "path": "files/coordination.png",
+      "caption": "One diffraction weight fits six processed bands. Lower weights compatible with Mg coordination fail the three-band criterion across the two glasses."
+    }
+  ]
+}
