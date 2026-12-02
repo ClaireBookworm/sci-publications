@@ -1,0 +1,46 @@
+{
+  "title": "Seven of eight early-freezing drops repeated, yet a fixed freezing order required 1.65 \u00b0C of error",
+  "abstract": "In two matched freeze cycles of a 33-drop mercuric iodide suspension, seven of the first eight drops to freeze repeated. Independent labels would give 1.94 repeats on average. A common ordering of all drops requires a temperature error allowance of at least 1.65 \u00b0C per reading. Three disjoint pairs reverse order beyond a \u00b10.5 \u00b0C allowance. In a separate 68-drop array, the minimum allowances for a fixed ordering across five cycles were 3.05 \u00b0C and 3.40 \u00b0C at two warm limits. Those two estimates refer to the published plot. Changes of the nucleating sites, random freezing times and drop-specific measurement errors remain possible.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "ice nucleation",
+    "mercuric iodide",
+    "refreezing",
+    "freezing order",
+    "measurement error"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5194/acp-21-2551-2021"
+    },
+    {
+      "target": "doi:10.15786/20.500.11919/7165"
+    },
+    {
+      "target": "doi:10.5194/acp-8-5017-2008"
+    },
+    {
+      "target": "doi:10.5194/acp-17-3525-2017"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/freezing.png",
+      "caption": "Each line follows one drop between two cooling runs after a +8 \u00b0C hold. Green marks the seven drops in both early groups. Drops 17 and 22 reverse order. Source: Gabor Vali, MERCIODPREACT v1.0, experiment C."
+    }
+  ]
+}
