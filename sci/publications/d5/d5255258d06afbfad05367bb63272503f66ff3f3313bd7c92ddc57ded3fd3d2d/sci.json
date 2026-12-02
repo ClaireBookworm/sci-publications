@@ -1,0 +1,43 @@
+{
+  "title": "A graded FeRh nanopillar gives a 307 mΩ conversion scale and a subnanometer equivalent for a 4 mΩ pulse signal at 404 K",
+  "abstract": "A published experiment used a 30 mΩ full conversion scale to infer an 8 nm shift of a magnetic phase boundary. We recovered the scale from the heating and cooling curves of the same 300 nm wide FeRh pillar. At 404 K the resistance gap is 58.25 mΩ and the inferred ferromagnetic fraction gap is 0.18984. Their ratio gives 306.81 mΩ for complete conversion at fixed temperature. It stays between 306 and 313 mΩ over 400–460 K. The 4 mΩ half-difference between opposite pulses corresponds to 0.65 or 0.78 nm under the two reported layer thicknesses. This calculation checks the published electrical calibration. A local temperature difference between pulse readouts could also contribute to the signal.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "FeRh",
+    "phase boundary displacement",
+    "resistance hysteresis",
+    "spin injection",
+    "thermal calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/5.0038950"
+    },
+    {
+      "target": "doi:10.1557/s43578-026-01830-9"
+    },
+    {
+      "target": "doi:10.1103/PhysRevMaterials.8.084411"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/calibration.png",
+      "caption": "Each point pairs the resistance and phase-fraction gaps between heating and cooling at one temperature. The slope gives the resistance scale for full conversion. The gold point marks the 404 K pulse temperature."
+    }
+  ]
+}
