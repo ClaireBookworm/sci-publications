@@ -1,0 +1,34 @@
+{
+  "title": "Two FeRh transmission runs contain fixed clock intervals required by a two-hour hold at 115 \u00b0C",
+  "abstract": "The published FeRh neutron protocol specifies a two-hour wait before measurement at each rising temperature. All seven marked increases in one POLREF investigation leave enough elapsed time. For two increases from 65 to 115 \u00b0C on different specimen labels, any continuous two-hour hold between the bounding sample exposures must contain a fixed part of a neutron transmission run. The required intervals last 37 min 22 s and 10 min 21 s. Allowing each clock boundary to change by one minute leaves 35 min 22 s and 8 min 21 s. These predictions identify two temperature logs to check. They require the stated exposure selection and specimen continuity. No specimen temperatures or phase fractions were measured in this study.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "FeRh",
+    "neutron reflectometry",
+    "thermal history",
+    "temperature equilibration",
+    "acquisition time"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/5.0032130"
+    },
+    {
+      "target": "doi:10.5286/ISIS.E.RB1910304-1"
+    }
+  ]
+}
