@@ -1,0 +1,34 @@
+{
+  "title": "The whole-crystal switching time needs an offset to align two local cooling fronts in a spin-crossover crystal",
+  "abstract": "Doubling the cooling rate from 5 to 10 K/min halved the reported whole-crystal switching time. Two boundary positions in one selected region give a separate timing test. Applying the whole-crystal time ratio to the local motion requires at least 7.54 seconds of offset on the fast-run clock under stated digitization and rounding allowances. A 10-second offset allows one increasing path through all the cooling marker boxes. A direct reading on the coarser time axis gives a 3.77-second lower limit. Synchronized imaging on independent crystals could distinguish delayed boundary arrival from the choice of plot origin.",
+  "keywords": [
+    "spin crossover",
+    "interface motion",
+    "cooling rate",
+    "thermal hysteresis",
+    "optical microscopy"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1016/j.cplett.2021.138442"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/cooling.png",
+      "caption": "Boundary positions in one region on the fast-run time scale. A 10-second offset permits one common increasing path through the marker boxes."
+    }
+  ]
+}
