@@ -1,0 +1,42 @@
+{
+  "title": "Shifted endpoint peaks miss part of an intermediate diffraction profile in one illuminated perovskite film",
+  "abstract": "In a six-hour illumination series on an FA/Cs lead iodide–bromide film, the initial and final (220) diffraction peaks underpredict an intermediate angular band. After fitting two separate bands, the middle-band shortfall exceeds 0.112 of the initial peak height. The bound permits arbitrary nonnegative amplitudes, independent angular shifts up to 0.010 degrees and a further height error of 0.010 per reading. It remains positive at 0.025 degrees. One Gaussian with a different center and width reproduces all three intermediate means. The result separates a change in peak shape from evidence for an additional phase.",
+  "keywords": [
+    "in situ X-ray diffraction",
+    "halide segregation",
+    "perovskite",
+    "diffraction line shape"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figure.png",
+      "caption": "The outer bands constrain mixtures of the start and end peaks. The mean in the middle band exceeds their upper bound on one intermediate trace. Normalized (220) profiles derived from Knight et al., Fig. 1d, CC BY."
+    }
+  ]
+}
