@@ -1,0 +1,40 @@
+{
+  "title": "Three thermal measurements distinguish the reported La\u2013Ce glass diameters up to a 10.5 K error boundary",
+  "abstract": "In nine mixed La\u2013Ce alloys measured by Li and colleagues, a common reading of three thermal landmarks first becomes compatible with rod diameters more than a factor of 2.25 apart at \u00b110.5 K per landmark. The two reported diameters are 6 and 15 mm. At that reading no single forecast can be within a factor of 1.5 of both. The threshold rises to 12.5 K when both rods must have been injection cast. Four literature comparisons in the same table lower the full-table threshold to 5.5 K. These finite-table limits quantify sensitivity to allowed measurement errors and leave actual instrument precision open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "bulk metallic glass",
+    "critical casting diameter",
+    "calorimetry",
+    "measurement uncertainty",
+    "glass-forming ability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.actamat.2007.02.026"
+    },
+    {
+      "target": "doi:10.5281/zenodo.22848120"
+    },
+    {
+      "target": "doi:10.1590/1980-5373-mr-2019-0078"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/curve.png",
+      "caption": "Each step marks a newly compatible pair of alloys. The vertical axis gives the smallest worst-case diameter error factor that any prediction rule can attain on the published table."
+    }
+  ]
+}
