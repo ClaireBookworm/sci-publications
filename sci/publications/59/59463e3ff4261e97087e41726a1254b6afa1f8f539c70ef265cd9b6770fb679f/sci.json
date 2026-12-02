@@ -1,0 +1,50 @@
+{
+  "title": "Arbitrarily small transfers disconnect arity-five failure in an Antihydra cover table",
+  "abstract": "In a 66-test Antihydra cover table, transfer any positive fraction of 1/28 between two of the fixed prices at the endpoint of an affine ray. Arity five fails throughout [1/2,3/5] and [19/20,1] on each transferred ray, and the least sufficient arity is exactly five at 49/54. Two exact cover traversals verify the separating segment. Explicit corner prices and interpolation give the strict obstructions for every positive transfer fraction. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parametric cover prices",
+    "cover inequalities",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first residue and two seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative prices for covers."
+    },
+    {
+      "target": "doi:10.4153/CJM-1965-045-4",
+      "reason": "Matching context."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder arithmetic."
+    }
+  ]
+}
