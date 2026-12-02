@@ -1,0 +1,37 @@
+{
+  "title": "A cooling front slowed by at least a factor of two on the nominal temperature ramp of one spin-crossover crystal",
+  "abstract": "In a selected region of one spin-crossover crystal, the plotted cooling-front position barely changed between 1.5 and 2 K below its local start temperature. At the reported 5 K/min ramp rate, the middle interval was at least 2.19 times slower than both flanking intervals under the primary graph-reading allowances. A separate source-image extraction gives a factor above 2.02. This excludes a single peak in apparent speed on the nominal ramp clock. A direct time plot with two-pixel uncertainty permits constant speed, and a mean of two monotone front motions reproduces the primary readings. Independent imaging with a measured specimen clock could test whether a fixed obstacle caused the delay.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "spin crossover",
+    "interface motion",
+    "cooling rate",
+    "phase boundary",
+    "optical microscopy"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1016/j.cplett.2021.138442"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/front.png",
+      "caption": "Six cooling-front positions in one crystal and the mean speed ranges for three successive intervals on the nominal 5 K/min ramp."
+    }
+  ]
+}
