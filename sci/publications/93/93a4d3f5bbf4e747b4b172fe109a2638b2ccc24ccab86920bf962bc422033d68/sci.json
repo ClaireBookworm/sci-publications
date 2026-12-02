@@ -1,0 +1,25 @@
+{
+  "title": "Low first-echo persistence predicts larger second-echo persistence gains in three selected ReadyNeuro runs",
+  "abstract": "Magnetic resonance images can be read at different echo times after the same excitation. We asked whether this choice changes measured signal persistence differently across cortical locations. In three selected public resting acquisitions, we selected low- and high-persistence locations using the first echo on one time block. We then measured second-minus-first echo changes on separate blocks. The low-minus-high difference in four-second autocorrelation was 0.11403 and 0.04394 in discovery and 0.06927 in a frozen independent Cornell cohort, above a fixed 0.03 target. Spatial deletion checks stayed positive. Detrending reduced one discovery difference to 0.00687. This is a finite-array measurement result, not a drift-robust population or neural-timescale claim.",
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "BOLD",
+    "autocorrelation",
+    "measurement sensitivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.12.028"
+    },
+    {
+      "target": "doi:10.3389/fnins.2021.619412"
+    },
+    {
+      "target": "doi:10.1038/s41597-022-01623-9"
+    }
+  ]
+}
