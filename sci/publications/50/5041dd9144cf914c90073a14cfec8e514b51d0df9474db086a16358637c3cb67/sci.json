@@ -1,0 +1,40 @@
+{
+  "title": "Fixing total volume preserves at least 96% of a matched phase-strain difference for bulk modulus ratios up to 1.5",
+  "abstract": "Two variant arrangements can give different phase-average volume strains even when the transformation dilation is the same in each phase. We derived the effect of a fixture that changes only total volume for two-phase solids with fixed geometry and isotropic linear elasticity. Holding total volume fixed multiplies the free difference in phase contrast by the effective bulk modulus divided by the phase-volume-weighted mean bulk modulus. This preserves at least 96% of the signal when the constituent bulk moduli differ by at most a factor of 1.5. Four reserved periodic model cells reproduced the predicted factor. A cell with modulus ratio 3.2 lost 12.13% of its signal. Fixing shape as well as volume broke the relation in a separate laminate test. The result gives a boundary sensitivity limit for prescribed variant changes. It does not estimate fractions in a measured thermal cycle.",
+  "keywords": [
+    "phase volume strain",
+    "bulk modulus",
+    "boundary conditions",
+    "transformation strain",
+    "variant rearrangement"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.1016/j.msea.2017.10.105"
+    },
+    {
+      "target": "doi:10.1007/s11661-022-06948-z"
+    },
+    {
+      "target": "doi:10.1016/0020-7225(70)90066-2"
+    }
+  ]
+}
