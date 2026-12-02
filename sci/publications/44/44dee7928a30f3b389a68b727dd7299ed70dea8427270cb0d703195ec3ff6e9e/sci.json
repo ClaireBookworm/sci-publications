@@ -1,0 +1,78 @@
+{
+  "title": "Exact cover prices across the Antihydra price triangle",
+  "abstract": "An exact 66-test table for Antihydra and a related holdout has 32 required lifts. Fix eight prices and require every cover that uses at most five other roots to cost at least 112 in scaled units. Two traversals and common weighted rows prove the exact global late price max(161-54t+u,189/2+15t). This completes the price formula on the triangle with earlier signed results. Two strict price points require distinct six-root supports. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "cover price",
+    "exact arithmetic",
+    "fractional cover inequalities"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:444d07f3ba19d629455b2149fabbfdb9e5f9f6ee4f3d4566acf7e98094863618",
+      "reason": "Exact global price through the first failure interval and demand attainment."
+    },
+    {
+      "target": "sci:sha256:f4da4a6f4b31f9a049fc0740ffc13a4c88b7c5c9b69617445888764584c954b9",
+      "reason": "Sharp global price on the middle band and the common six-root witness."
+    },
+    {
+      "target": "sci:sha256:f28963487867a44206a05122ed6635b62268d53461cd380642afb5fc50928576",
+      "reason": "Exact sufficiency intervals for the same table and price family."
+    },
+    {
+      "target": "sci:sha256:ed14448ef89b6c400812d749d761bd8c724185123a068567c85ff1a36c220272",
+      "reason": "Named early exit and all-cover late threshold for the same price triangle."
+    },
+    {
+      "target": "sci:sha256:59463e3ff4261e97087e41726a1254b6afa1f8f539c70ef265cd9b6770fb679f",
+      "reason": "Disconnected arity-five failure for every positive transfer and the same seed table."
+    },
+    {
+      "target": "sci:sha256:c99e552d7cde7696550a31f4507786b36742a837d6182e3033e5087dc8b382af",
+      "reason": "Sharp first onset of arity-five failure and the named early witness."
+    },
+    {
+      "target": "sci:sha256:9721935b8b0dafa4c9695fb6ca5cfad1062c33423e6a89eb83efc5e058ca2a14",
+      "reason": "Prior global upper bound of six."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first residue and two seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative prices for covers."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder arithmetic."
+    },
+    {
+      "target": "doi:10.1016/0166-218X(85)90003-4",
+      "reason": "Set-cover context."
+    }
+  ]
+}
