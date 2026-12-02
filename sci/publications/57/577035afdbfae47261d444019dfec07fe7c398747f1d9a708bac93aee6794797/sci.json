@@ -1,0 +1,44 @@
+{
+  "title": "At least 4.08% of one illuminated perovskite diffraction line must move more than 0.050\u00b0 under conservation of line area",
+  "abstract": "In the wider of two readings of a published diffraction figure, at least 63.49% of initial line area lies between 29.020\u00b0 and 29.530\u00b0. The final line has at most 59.42% within 0.050\u00b0 of this band. Any assignment conserving normalized area in the measured aperture must move at least 4.08% farther than 0.050\u00b0. Each starting angle can have its own shift distribution. Separate certificates for movement in both directions disappear when the pixel allowance is widened. With no constraint from white space, the color intervals even permit opposite one-sided reconstructions. A second published film did not meet the directional transfer threshold. The bound concerns diffraction area in one illuminated film and does not establish a transient phase.",
+  "keywords": [
+    "diffraction",
+    "halide perovskite",
+    "angular redistribution",
+    "light-induced segregation",
+    "partial transport"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/C4SC03141E"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/ribbons.png",
+      "caption": "Admissible ranges of the initial and final (200) curves from Hoke et al., Fig. 4b, CC BY 3.0. The shaded final band includes all angles within 0.050\u00b0 of the initial band. Each plotted ribbon averages the possible heights in 0.010\u00b0 bins."
+    },
+    {
+      "path": "files/witness.png",
+      "caption": "Two reconstructions using color-based height intervals alone. Matching equal cumulative fractions gives entirely leftward transport in one reconstruction and entirely rightward transport in the other. The obscured columns can take any height on the plotted scale in this test."
+    }
+  ]
+}
