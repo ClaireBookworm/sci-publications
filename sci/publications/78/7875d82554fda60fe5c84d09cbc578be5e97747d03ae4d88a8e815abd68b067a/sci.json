@@ -1,0 +1,33 @@
+{
+  "title": "A buried hydrate-band maximum imposes a lateral detour on bright paths in one perovskite diffraction map",
+  "abstract": "In a published diffraction map of one aged film, a point 18 µm across and 6 µm deep has a strong band assigned to monohydrate. On the half-micrometre grid, any path to the edge of the tested section must move at least 2 µm sideways or cross a site with at most 1/2.92 of the starting intensity. A separate check on the finer contour display gives a bound of 8.54 µm with one pixel of origin error. Shifting the shallow reference one more pixel sharply weakens that bound. These results limit inferences about connected bright regions in the displayed section. They do not measure water travel or establish a phase sequence.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "perovskite hydration",
+    "diffraction mapping",
+    "spatial connectivity",
+    "moisture degradation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "Left, a starting site and the 21 dim sites that block escape within the dotted strip on the 0.5 µm grid. Right, the minimum sideways excursion on the native display when the shallow exit moves through five rows. One pixel is about 0.157 µm laterally. Derived from Li et al., Supplementary Fig. S21a, CC BY 4.0."
+    }
+  ]
+}
