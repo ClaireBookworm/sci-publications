@@ -1,0 +1,34 @@
+{
+  "title": "Eight Antihydra offset progressions admit a guarded return at exactly 33 tests",
+  "abstract": "Start three counters at credit one with offsets 0, 2 and e from a common freely chosen start. A guarded return keeps the counters live, restores credit one and separates the endpoints modulo eight. For each e in eight specified classes modulo 2^24, a guarded return of exactly 33 tests exists. The proof checks 32,768 classes modulo 2^36 in each of two exact six-state machine reductions. In 24 classes, every guarded return of exactly 33 tests gives the first two endpoints opposite parity, even though their starts have equal parity. Both blank tapes remain holdouts.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit return",
+    "parity",
+    "shared offset"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:8e7862c559a53df768cf97140d0e821beb926e66b2550986366c33a360a0921f",
+      "reason": "Sharp flexible horizon on the same eight progressions."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Exact reductions and linked machine proofs."
+    }
+  ]
+}
