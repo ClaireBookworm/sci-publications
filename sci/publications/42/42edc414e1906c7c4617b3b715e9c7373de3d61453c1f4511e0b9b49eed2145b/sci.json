@@ -1,0 +1,11 @@
+{
+  "title": "One archived ZIF-4 diffraction profile uses a 288-fold different intensity scale",
+  "abstract": "One nitrogen-loaded ZIF-4 cooling profile at −20 °C stores 2,496 integer intensities. All 74,880 intensities in the other 30 heating and cooling profiles are compatible with integers divided by 288. In an angular band outside the fitted peaks, dividing the flagged profile by 288 gives a median cooling-to-heating ratio of 0.995 and a middle 80% of 0.950–1.038. The registered two-window phase-marker test misses its threshold. The scale result applies to this archive and helps prevent a spurious warm-endpoint intensity contrast.",
+  "categories": [{"scheme": "anzsrc2020", "code": "510407"}],
+  "keywords": ["ZIF-4", "powder diffraction", "intensity scaling", "thermal history"],
+  "citations": [
+    {"target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ]
+}
