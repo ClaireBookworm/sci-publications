@@ -1,0 +1,31 @@
+{
+  "title": "Fermat scans separate opposite edges at NanoMAX and center from edge at SoftiMAX",
+  "abstract": "In four complete held Fermat scans on two NanoMAX sample groups, opposite edges differed by 77.99 percent of the stored visit span. Center and outer positions differed by at most 0.50 percent. In one SoftiMAX scan the radial gap was 17.22 percent, while both opposite edge gaps were below 8.1 percent. The contrast distinguishes the spatial pattern from the visit order in recorded diffraction scans.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3406"
+    }
+  ],
+  "keywords": [
+    "ptychography",
+    "Fermat spiral",
+    "visit order",
+    "diffraction",
+    "drift"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/visit-gaps.png",
+      "caption": "Absolute visit-index gaps in each complete scan. Repeated EH2 maps within each folder share a sample group."
+    }
+  ]
+}
