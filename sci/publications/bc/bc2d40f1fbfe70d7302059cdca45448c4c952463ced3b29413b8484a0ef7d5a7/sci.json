@@ -1,0 +1,42 @@
+{
+  "title": "A 15-minute light pulse overpredicts the loss of diffraction peak height during longer illumination in two mixed-halide films",
+  "abstract": "A common linear response to light predicts how two films with the same nominal composition should respond to different pulse lengths. We tested that prediction with a published 15-minute exposure and a six-hour exposure on methylammonium lead bromide\u2013iodide. With a dark-film reference, matching the first 6\u201312 minutes requires the long film to respond at least 0.392 times as strongly as the short film. Hours 1\u20134 permit at most 0.095 times the response. The ranges remain separate with extra timing and reading errors. A line that broadens linearly can itself give a nonlinear change in peak height. The bound applies to the measured peak and these films.",
+  "keywords": [
+    "diffraction peak height",
+    "halide segregation",
+    "pulse response",
+    "time-resolved diffraction"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figure.png",
+      "caption": "Peak-height records for the two illuminated MA films and the dark film, with the response scales allowed during early illumination and by pulse addition at hours 1\u20134. Derived from Knight et al., Figure 2a, CC BY."
+    }
+  ]
+}
