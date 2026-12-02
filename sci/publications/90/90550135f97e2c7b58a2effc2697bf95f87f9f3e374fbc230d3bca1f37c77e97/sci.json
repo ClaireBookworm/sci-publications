@@ -1,0 +1,12 @@
+{
+  "title": "Separate case checks recover tagged case in Icelandic noun phrases with embedded nouns",
+  "abstract": "A case screen can require a noun inside a prepositional phrase or a possessor to have the same case as the outer noun. We compare that rule with separate case checks in Icelandic-PUD. In 191 held-out source documents, 16 arguments met the structural rule. Six arguments from six documents had dictionary support for both tagged noun cases under the separate checks, while the same-case rule rejected the outer case. Five passed both checks and five had missing readings. A separate implementation reproduced the result. All six recoveries remained when the inner noun could use any dictionary lemma with its written form.",
+  "keywords": ["Icelandic", "case concord", "case marking", "noun phrases", "Universal Dependencies"],
+  "categories": [{"scheme": "anzsrc-for", "code": "4704"}],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:0694eb167c2ef5de26e78de3a1fe171f899fc1afb5a8629076e3c145c1f3348b"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:1e36ca7eec44fa8301ccf9525881de9a14821e06ee8f766d7dd63cef75eb5538"}
+  ]
+}
