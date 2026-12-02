@@ -1,0 +1,14 @@
+{
+  "title": "Three longer forward skips fail the 14m Antihydra gate on their own",
+  "abstract": "We determine every eventual binary period and least period of a parity gate for two Busy Beaver holdouts. Every positive period is a sum of 3m and 8m. This excludes the three larger forward skip weights in the 14m graph. The earlier eight cut tests decide all remaining graphs. For a base with any positive run length, the largest skip still fails at the join, including when its loop length is allowed by the gate. Exact replays check the finite test ranges. Both blank-tape halting questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "periodic words", "labelled graphs", "non-halting certificate"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:9d41c9071b3b79b2a3475eab45d98022ea9679b4d509588799467ae6101c047f"},
+    {"target": "sci:sha256:8ab33dcd3dfbd01270cfd12a907ac09540bdc01d43d15b5a494392d3b1db1965"},
+    {"target": "sci:sha256:e866dc59dfa303fca25ea5fe00b7217b0099d79d6265398ffea8db5174cd24df"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
