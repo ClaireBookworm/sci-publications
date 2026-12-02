@@ -1,0 +1,17 @@
+{
+  "title": "Pair constraints give every cover price at one Antihydra face",
+  "abstract": "In a 66-test Antihydra residue problem, a valid demand-four price makes every cover of four named groups pay at least four. Fix the prices on eight specified roots at (1,0,7,1,1,7,7,7)/4. We prove that constraints on covers using at most two outside roots imply every cover constraint, for all nonnegative prices at this fixed face. Two exact searches verify the implication on the complete residue table. For an archived capacity vector with 1,024 individual unit mixtures and total capacity below 83, the exact price with pair constraints is 5.105544552199. With at most one outside root the exact price is 3.6440436370585. Both blank-tape outcomes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.CO"},
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "cover prices", "matching", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "Fixed first residue and two seed slices."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Formal tape and arithmetic reductions."},
+    {"target": "doi:10.1007/BF01584085", "reason": "Nonnegative blocking prices for covers."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity-cylinder arithmetic."}
+  ]
+}
