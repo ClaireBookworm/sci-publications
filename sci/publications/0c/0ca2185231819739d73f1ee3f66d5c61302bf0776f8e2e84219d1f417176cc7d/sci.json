@@ -1,0 +1,49 @@
+{
+  "title": "A 20% field reduction separates two models for a weak electron deflection in a 43 nm FeRh film",
+  "abstract": "A published 6.4 microradian deflection in iron–rhodium was attributed to a 7.9 nm ferromagnetic layer. We used the reported full-film scale of 35 microradians to calculate a test of a competing model in which the full film rotates as one magnet. Reducing the normal field from 15 to 12 millitesla at fixed temperature predicts 21.62 microradians for reversible uniform rotation. Any fixed layer up to 10 nm thick gives at most 8.14 microradians under the nominal calibration. The bounds remain separated by 8.05 microradians under a stated calibration range. A local field sweep with a structural phase marker could test this prediction. The original selected-area pattern does not supply that measurement.",
+  "keywords": [
+    "FeRh",
+    "ferromagnetic thickness",
+    "electron deflection",
+    "magnetic anisotropy",
+    "field rotation"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevMaterials.4.034410"
+    },
+    {
+      "target": "doi:10.1002/advs.202510686"
+    },
+    {
+      "target": "doi:10.1038/s42005-019-0187-8"
+    },
+    {
+      "target": "doi:10.1038/s41598-017-18194-0"
+    },
+    {
+      "target": "doi:10.1017/S1431927619009917"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/field.png",
+      "caption": "Predicted local deflection for decreasing normal field. The full-film and thin-layer models meet at the starting field. The bands show the stated calibration range and the maximum signal from a layer up to 10 nm thick."
+    }
+  ]
+}
