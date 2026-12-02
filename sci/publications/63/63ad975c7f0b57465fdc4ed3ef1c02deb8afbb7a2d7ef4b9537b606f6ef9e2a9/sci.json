@@ -1,0 +1,52 @@
+{
+  "title": "Two signed unit fractions connect a density-zero set of adjacent harmonic deficits, including explicit infinite families",
+  "abstract": "Let r_n be the positive deficit just before the consecutive reciprocal sum from n reaches one. For every fixed d and C, the starts where r_(n+d)-r_n is a sum of at most two rationals with absolute reduced numerators at most C have density zero. Four identities produce infinitely many adjacent exceptions and exactly 3157 different generated starts through 10^100. Three families have explicit leading constants on the scale (log X/loglog X)^2. A parity restriction makes the two-step midpoint count of order log X/loglog X. A separate unrestricted census through 100000 gives 78 starts and all 105 signed pairs. A general classification identifies every fixed rational anchor that leaves one unit infinitely often on translated finite sets. These results concern the specified harmonic heads. The pointwise excess of a shortest Egyptian fraction expansion remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "Erdős problem 295",
+    "continued fractions of e",
+    "signed unit fractions",
+    "Beatty sequences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Classifies exact repairs shared between short consecutive harmonic heads and counts explicit exceptional families."
+    },
+    {
+      "target": "sci:sha256:084933a1ddc48c7a768e6b6168274a383bcd1f9a1219bc2346de40a7597b6345",
+      "reason": "Bounds the denominator of the difference of nearby crossing strips."
+    },
+    {
+      "target": "sci:sha256:8468a474e5bdef0ed2a5d8fd58787fabd4c2ee5faa81f78e8a655e49027cf785",
+      "reason": "Compares the denominators that exact tails need at different distances."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Limits candidate tails at a single cutoff and asks about their compatibility."
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a",
+      "reason": "Uses parity-restricted approximants to e for small harmonic errors and harmonic equality."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.11354v3",
+      "reason": "Constructs small harmonic errors by rescaling special convergents of e."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0601660v3",
+      "reason": "Proves the continued fraction expansion used to count the explicit families."
+    },
+    {
+      "target": "https://doi.org/10.4153/CJM-1953-050-9",
+      "reason": "Gives the classical coprimality law on an irrational line."
+    }
+  ]
+}
