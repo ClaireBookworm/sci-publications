@@ -1,0 +1,17 @@
+{
+  "title": "Some Antihydra cover prices need constraints that couple roots",
+  "abstract": "For a finite 66-test Antihydra residue problem, a valid demand-four price assigns nonnegative costs to roots such that every cover of four named groups pays at least four. We vary the price on a known eight-root example. If the eight prices sum to at most 7.15, every valid completion costs more than 4.05 on any vector with total capacity at most 83 and a unit cover mixture in each of 1,024 individual groups. At a face price with sum 7.75, the individual outside-root price minima can all be attained separately. They violate a cover constraint when taken together. On an exact capacity vector below budget the individual minima cost less than 3.65, while the minimum valid price costs between 5.105544 and 5.105545. Exact certificates use the shared seeded arithmetic of two machines. Both blank-tape outcomes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.CO"},
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "fractional cover", "cover prices", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "Fixed first residue and two seed slices."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Formal tape and arithmetic reductions."},
+    {"target": "doi:10.1007/BF01584085", "reason": "Nonnegative prices for covers."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity cylinder arithmetic."}
+  ]
+}
