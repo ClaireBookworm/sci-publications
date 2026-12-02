@@ -1,0 +1,14 @@
+{
+  "title": "A common cut decides shortcut compatibility in the smallest aperiodic Antihydra gate graphs",
+  "abstract": "The smallest aperiodic graphs for the binary Antihydra gate have 8m vertices, where m=6k+13 and k is positive. We prove that all extra edges can coexist exactly when their cut intervals have a common integer. Every failed test yields a pair whose closed walk violates the gate. There are 2m-3 inclusion-maximal edge sets at fixed Hamiltonian numbering. Each has 7m+2 extra edges at 5m+1 origins. The gate gives a sufficient survival condition for two six-state Busy Beaver holdouts. Their blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "periodic words", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:84300ab2e6b3d41255dea75f14a8ba7ba0accbf7ece49d7121df78afa4e6dec0"},
+    {"target": "sci:sha256:e866dc59dfa303fca25ea5fe00b7217b0099d79d6265398ffea8db5174cd24df"},
+    {"target": "sci:sha256:bccba29b15c1e7e4bfe33584014a68fedc732cf3b41dc41803f10a1e11870c91"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
