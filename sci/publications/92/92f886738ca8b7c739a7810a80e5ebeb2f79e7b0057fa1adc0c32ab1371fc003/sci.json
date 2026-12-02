@@ -1,0 +1,37 @@
+{
+  "title": "Parts of two graded FeRh neutron profiles exceed their reported whole-film magnetizations",
+  "abstract": "In one published warming series on a graded FeRh film, the authors report that integration of the fitted magnetic depth profiles gives the plotted whole-film magnetizations. We checked the magnetic scattering-length density in absolute units. At 373 K, rectangles within 19 nm of the profile require at least 225.5 emu/cm³ averaged over the whole film. The reported value is 135.2 emu/cm³. At 483 K, rectangles within 34 nm require at least 436.4 emu/cm³ compared with 355.4 emu/cm³. The limits allow 1 nm depth error, 0.10 plotted units of vertical error and the largest reported film thickness. They assume conventional field-parallel magnetic scattering-length density and nonnegative signal elsewhere. A common scale and offset can intersect all five matched full-profile readout boxes. Raw fit exports would distinguish a display convention from a different depth average.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "polarized neutron reflectometry",
+    "FeRh",
+    "magnetic scattering-length density",
+    "depth profile",
+    "magnetization normalization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/1.4907282"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/roof.png",
+      "caption": "The green lines mark conservative rectangle roofs at 373 and 483 K. Each line extends 1 nm beyond the depth range counted. Figure adapted from Le Graët et al. (2015), CC BY 3.0."
+    }
+  ]
+}
