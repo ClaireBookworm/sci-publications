@@ -1,0 +1,28 @@
+{
+  "title": "Deleted acquired-grid samples remain recoverable in two resampled ReadyNeuro cortical arrays",
+  "abstract": "We removed seven acquired-grid timepoints from each of two previously untouched fMRI arrays stored at one-second intervals. A fixed cubic inverse recovered their stored cortical values with over 99.98% less mean squared error than cubic interpolation from the remaining acquired-grid samples alone. The comparison used 256 cortical rows and 151 stored frames per run. Both met frozen error limits. A mathematical control shows why: the retained interpolated frames can still encode every acquired-grid value. Signal smoothness also improves prediction, so the percentage gain is not a pure estimate of leakage. This is a fixed-array information-recovery result, not a finding about neural activity or a trained model.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "masking",
+    "information leakage"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:bc6bde9935113d8eaff2ef396e96e8219e0b74c8e919aeac592c58c7af80b404"
+    },
+    {
+      "target": "sci:sha256:6eba286d447cc95deb238d81439169fdfa0b62f64abc80ed11e506feeb9fc89e"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-46150-w"
+    }
+  ]
+}
