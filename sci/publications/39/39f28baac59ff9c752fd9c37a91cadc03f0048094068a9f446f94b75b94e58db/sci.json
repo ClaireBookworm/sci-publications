@@ -1,0 +1,14 @@
+{
+  "title": "Three second roots suffice with two Antihydra output signatures on 26 sites",
+  "abstract": "We enumerate 1,211 second-root cylinders on 26 exact offsets for three 33-test Antihydra blocks. Both the forward residue tree and an inverse parity-word search give the same table. A list of three second roots suffices when two specified final residue signatures are allowed. Each single signature requires four or five second roots. The exact covers supply 99-test survival for selected seeded triples in two related machines. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.CO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "residue classes", "set cover"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:311136d45fa7eba239ee4b134603c423d326413a56ea7a1c82bc12e2c12ea3e6","reason":"Two-block continuation and the ordered return."},
+    {"target":"sci:sha256:d913860da75ebfc42bc393b385c39dbb60b7c40cda0699a90bfda6f7b32b953b","reason":"Known least-first-root miss and its repair."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"The fixed first root and the exact two-block lift setup."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Exact machine reductions and proof sources."},
+    {"target":"doi:10.4064/aa-30-3-241-252","reason":"Parity words and residue classes."}
+  ]
+}
