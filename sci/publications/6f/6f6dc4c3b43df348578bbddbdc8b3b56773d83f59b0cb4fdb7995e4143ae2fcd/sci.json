@@ -1,0 +1,14 @@
+{
+  "title": "Two late price increases jointly lower the Antihydra cover minimum",
+  "abstract": "On a finite Antihydra cover table, vary seven late fixed prices by independent amounts in [0,1/20] and keep early prices fixed. Exactly three roots suffice individually to lower the minimum shared retained set from 14 lifts to 13. Two further roots suffice jointly, and either alone leaves the minimum at 14. These four cases give the exact criterion throughout the box. Two complete integer searches and rational price certificates prove the result. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.CO"},{"scheme":"arxiv","code":"math.OC"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "set cover", "price perturbation", "exact certificates"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:41d1e73fa455febacb88fb7c213d9bbb1a98c719686d445ae1c675f52c6dd7e2","reason":"Uniform increase and balanced transfer."},
+    {"target":"sci:sha256:4f38af9e5f0a10125700d4d11cc29834be40dd536aee48d88164945e07050462","reason":"Base price minimum."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Exact two-slice support table."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Public machine reductions."},
+    {"target":"doi:10.1007/BF01584085","reason":"Nonnegative-price cover framework."}
+  ]
+}
