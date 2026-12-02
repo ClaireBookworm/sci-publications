@@ -1,0 +1,40 @@
+{
+  "title": "Two endpoint profiles predict the VO₂ peak at 2 ps, but one fraction misses earlier reflection changes",
+  "abstract": "In a laser-excited vanadium dioxide film, a mixture fitted to five central detector columns predicts the other 43 columns of the 2 ps diffraction profile within 0.69% of peak height. In the same work, the loss of the 102 reflection and the rise of 200 disagree with a single fraction at six of eight early delays after allowing one symbol radius of graphical error, using a 19–20 ps late reference. Allowing the full 10–20 ps plateau reduces the count to one. The conclusion is conditional on the intensity scale and reference. An independent optical table lacked the pre-pulse rows needed for the registered transfer.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "vanadium dioxide",
+    "electron diffraction",
+    "phase transition",
+    "phase fraction",
+    "ultrafast dynamics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1038/s41467-023-37000-2"
+    },
+    {
+      "target": "doi:10.1126/science.abc0652"
+    },
+    {
+      "target": "doi:10.5281/zenodo.4781957"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/profiles.png",
+      "caption": "Left, 2 ps measurements and predicted profile. Right, minimum fraction from 102 loss minus maximum fraction from 200 growth. Positive values exclude a common fraction for the 19–20 ps reference at fixed scale."
+    }
+  ]
+}
