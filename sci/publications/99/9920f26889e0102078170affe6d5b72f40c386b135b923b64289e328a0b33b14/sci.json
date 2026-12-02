@@ -1,0 +1,32 @@
+{
+  "title": "Three thickness scans recover a growing three-registry stack, but a central sheet can move unseen",
+  "abstract": "For a stack of identical sheets with three possible lateral placements, three consecutive thickness scans determine the sequence if buried sheets stay fixed and each new placement differs from its neighbor. At 13 layers two mirror-averaged scans still leave 124 of 2,048 sequences ambiguous. Differences of Fourier coefficients use the final two sheets as references. Reconstruction tolerates up to 40 percent of the area one layer behind with corrected intensity error below 0.075 single-sheet units. A central shift can reproduce every oriented reading expected for uninterrupted growth. Exactly 32 of 11,264 tested one-sheet moves do so at 13 layers. The proof gives the symmetry and count at any thickness. The result applies to a single growth sequence under kinematic diffraction.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "stacking sequence",
+    "layer growth",
+    "diffraction",
+    "registry",
+    "homometry",
+    "lead iodide"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/C7NR09564C"
+    }
+  ]
+}
