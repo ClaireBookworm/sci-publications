@@ -1,0 +1,32 @@
+{
+  "title": "Correct echo-factor assignments reduced model error versus shuffled assignments in two ReadyNeuro runs",
+  "abstract": "Multi-echo MRI records several images after each excitation pulse. Their relative amplitudes contain physical information. ReadyNeuro standardizes each echo and saves earlier means and standard deviations. We tested the assignment of these saved factors in two preselected confirmation runs. Correct echo assignments lowered mean error outside a two-term echo-time model by 18.31% and 23.81% against all shuffled assignments of the same factors. Both met frozen thresholds. A prior discovery comparison against stored standardized values failed its practical threshold. The confirmed result concerns factor assignment, not a large gain over stored values alone. One confirmation run was close to the cutoff and some smaller row subsets failed it. These are fixed-array measurement results, not evidence of neural signal recovery.",
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "BOLD",
+    "standardization",
+    "saved moments",
+    "echo-time model"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.12.028"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.10.051"
+    },
+    {
+      "target": "doi:10.1038/sdata.2016.116"
+    },
+    {
+      "target": "doi:10.1162/imag_a_00057"
+    },
+    {
+      "target": "doi:10.1038/s41597-022-01623-9"
+    }
+  ]
+}
