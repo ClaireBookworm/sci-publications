@@ -1,0 +1,10 @@
+{
+  "title": "One-sided gates give unbounded cut cost at two credits",
+  "abstract": "For finite cap-three return graphs with a Boolean gate that never decreases across a zero, the sharp worst-case threshold cut cost is zero below reset one, one from reset one to below two, and unbounded from reset two onward. A local proof gives the upper bounds. For each positive integer m, a graph of length 8m+7 has a unique cut that needs m+1 intervals at every reset of at least two. These graphs relax the two adjacent gate rules that hold for discounted parity tails in Antihydra and a second Busy Beaver holdout. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "ordered reachability", "threshold cuts"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:3e0b79fb27d148e7e5c437e78d153e6f0ec020eda1dd067e6379a87a4f67a8a5"}
+  ]
+}
