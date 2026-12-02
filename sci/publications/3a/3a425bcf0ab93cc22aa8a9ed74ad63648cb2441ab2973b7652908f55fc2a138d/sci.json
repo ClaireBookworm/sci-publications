@@ -1,0 +1,39 @@
+{
+  "title": "Two angular sectors reverse intensity order late in an unseeded FAPbI₃ printing run",
+  "abstract": "In a control FAPbI₃ film scanned at fresh positions, the diffraction intensity ratio of two angular sectors changed from 0.550 to 1.872 late in printing. Across seven sectors and 120 late profiles, fitting a single shape with arbitrary exposure gains requires individual sector readings to move by a factor of at least 1.358. A fixed ordering alone requires a factor of 1.349. The late shape difference between positions separated by 1.2 nominal seconds was as large as the difference between positions 50 seconds apart. This is a bound on one recorded run. Position and age changed together.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "grazing-incidence diffraction",
+    "crystal orientation",
+    "film printing",
+    "angular sampling"
+  ],
+  "display": [
+    {
+      "path": "files/angular.png",
+      "caption": "Left, two control sectors switch intensity order late in printing. Right, root mean square change of normalized angular shape at matched nominal ages. Points are medians and bars enclose the middle half of sampled pairs."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1002/smll.202505895"
+    },
+    {
+      "target": "doi:10.14459/2025mp1793540"
+    }
+  ]
+}
