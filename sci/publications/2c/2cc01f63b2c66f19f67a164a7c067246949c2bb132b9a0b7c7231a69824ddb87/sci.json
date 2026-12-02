@@ -1,0 +1,13 @@
+{
+  "title": "The Antihydra cover gap still needs 14 lifts when either support can change",
+  "abstract": "In the 32-lift Antihydra cover table we fix eight root prices at each of two points. Each point needs a cover below 112 using six outside roots, while all covers using at most five outside roots cost at least 112. We allow arbitrary six-root supports at one point and require support admission on the full table at the other. Two exact searches show that at least 14 lifts must remain. The same eight sets attain the minimum in both directions. On one of them, exact root replacements give a strict pair whose two supports both miss a full-table lift after adding the free root. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.CO"},{"scheme":"arxiv","code":"math.OC"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","set cover","exact arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:48a723163ea821875fa1b42b73276a3464f42c11f53210b55c0a11b73d73cb8b","reason":"Full-table support classification and archived certificates."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Two-slice arithmetic table."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Machine reduction and proof sources."},
+    {"target":"doi:10.1007/BF01584085","reason":"Nonnegative cover price theory."}
+  ]
+}
