@@ -1,0 +1,31 @@
+{
+  "title": "A neutron peak ratio distinguishes mixed isotope labels from separate crystallites in a 10 K perovskite model",
+  "abstract": "Two powders with equal isotope content can give different neutron peaks when one has randomly mixed labels and the other has separate crystallites. For a 10 K methylammonium lead iodide structure, the predicted 210/112 peak-area ratio is 846 times larger in separate crystallites at an equal blend of CH₃ND₃ and CD₃NH₃. The factor stays above 27 for a 48–52% blend with specified isotope impurity and a two-error structural sensitivity range. At 45% the factor can fall below ten. A second crystal scaffold with constructed hydrogen positions gives factors above 80 at equal blend. These calculations predict isolated Bragg areas for fixed geometry. No mixed powder was measured.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "neutron diffraction",
+    "isotope mixing",
+    "methylammonium lead iodide",
+    "isotope contrast",
+    "Bragg intensity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/contrast.png",
+      "caption": "Modelled 210/112 area ratio of the mixed crystal as a percentage of the separate-crystallite value. The shaded band marks the registered 48–52% blend range. Both curves use the nominal 10 K coordinates."
+    }
+  ]
+}
