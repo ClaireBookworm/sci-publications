@@ -1,0 +1,31 @@
+{
+  "title": "A small-angle size calibration misses the diffraction size of a held-out ceria powder by at least 60%",
+  "abstract": "A calibration from one ceria powder predicts a diffraction size of 25.3 nm in a second powder, whose measured value is 99 nm. Even at twice all quoted uncertainties, the shortfall is at least 60.29%. Any nondecreasing calibration using small-angle size alone incurs at least 23.88% relative error somewhere among the three published preparations. A lognormal size-spread correction improves one held-out prediction and worsens the other. These finite-sample limits test measurement transfer across recipes.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "cerium oxide",
+    "small-angle X-ray scattering",
+    "diffraction",
+    "coherent domain size",
+    "size distribution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1107/S1600576724003108"
+    }
+  ]
+}
