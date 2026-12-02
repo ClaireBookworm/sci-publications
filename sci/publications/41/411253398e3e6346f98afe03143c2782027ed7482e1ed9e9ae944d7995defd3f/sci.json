@@ -1,0 +1,33 @@
+{
+  "title": "Two endpoint cooling scans miss a heat-flow feature near 40 K/s in one PA410 specimen",
+  "abstract": "In a held-out specimen of neat polyamide 410, the cooling trace at 39.96 K/s exceeded the interval spanned by the 4.995 and 199.79 K/s scans at 186 °C. After division by measured ramp speed and removal of an affine baseline, the gap was at least 0.002168 mJ/K, or 18.25% of the maximum endpoint separation, allowing independent temperature shifts up to 3 °C. A second fast scan on the same specimen gave 18.29%. The 150–200 and 210–800 K/s series gave smaller shifted gaps. This is a finite-specimen limit on two-scan interpolation of heat flow. It does not identify a polymorph.",
+  "keywords": [
+    "polyamide 410",
+    "cooling rate",
+    "crystallization",
+    "fast scanning calorimetry"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.polymer.2025.128432"
+    },
+    {
+      "target": "doi:10.4121/96e97e36-4440-41cb-9707-9c8af9fd8264.v1"
+    }
+  ]
+}
