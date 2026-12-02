@@ -1,0 +1,43 @@
+{
+  "title": "A third neutron band rejects a two-band contraction fit in recovered calcium silicate glass",
+  "abstract": "In magnesium and calcium silicate glasses recovered from 8.2 GPa, one reciprocal-space scale missed at least one of three bands when each band had a free gain and constant. The best worst-band residuals were 3.40\u20133.81 times the tabulated error. In calcium silicate two bands accepted a second alignment near a scale of 1.40. A third band gave a residual of 5.00 at that alignment. For scales of 1.00\u20131.06, a separate linear background in each band restored agreement at slope allowances of 0.186\u20130.256 structure-factor units per inverse \u00e5ngstr\u00f6m. These results give a background-calibration target for using peak shifts to test retained densification.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.15125/bath-00601"
+    },
+    {
+      "target": "doi:10.1016/j.nocx.2019.100024"
+    },
+    {
+      "target": "doi:10.1088/0953-8984/18/28/008"
+    }
+  ],
+  "keywords": [
+    "silicate glass",
+    "pressure recovery",
+    "neutron diffraction",
+    "densification",
+    "background subtraction"
+  ],
+  "display": [
+    {
+      "path": "files/scale.png",
+      "caption": "Band errors against a common reciprocal-space scale for recovered magnesium and calcium silicate. Each band has a free gain and constant. The shaded region marks the two-error allowance."
+    }
+  ]
+}
