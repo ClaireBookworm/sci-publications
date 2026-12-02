@@ -1,0 +1,39 @@
+{
+ "title": "Scored against Gaia DR4: 92 percent of the DR3 orbits found from stellar wobble came back, more than our sealed 86 percent, and DR4's brown-dwarf mass test turns out to be weak",
+ "abstract": "Gaia sees an unseen companion by the small loop it adds to a star's path on the sky. Gaia DR3 (2022) fitted such orbits for 169,129 stars, and 1,610 of them had companions that might be brown dwarfs or planets (below 80 Jupiter masses). A day before Gaia DR4 (2 December 2026, about twice the observing time) we signed a paper that gave each star a probability that DR4 finds the same period again, and gave each candidate a probability that its DR4 companion mass stays below 80 Jupiter masses and that it enters DR4's exoplanet-candidate list. We ran the frozen scoring script on DR4. Three column names and one column mapping were changed because DR4 renamed or reorganized them; each change is a listed diff, and a run without the mapping is reported too. DR4 rows came from ESA's official bulk files after the archive refused our queries; they equal every row the archive had returned. DR4 reproduced 155,319 of the 169,129 orbits (91.8 percent); we expected 85.6. Long-period orbits were our worst miss: above 2,500 days we gave a 41 percent chance and 87 percent came back. Among the 1,610 candidates, 94.9 percent of orbits survived and 64.5 percent stayed below 80 Jupiter masses, against our 84.7 and 43.3. Only 87 stars entered the exoplanet list, against 483 expected. Of 22 sealed rate statements, 6 held and 15 failed, all 15 in the direction of too much pessimism about survival or too much optimism about the list. On the pre-declared primary test, calibration of the mass probability on 1,453 candidates without follow-up, a sealed one-feature rule beat our model (expected calibration error 0.11 against 0.19), although the model ranked candidates better (AUC 0.70 against 0.55). The model did beat both baselines on orbit survival (Brier score 0.087 against 0.105 and 0.109). One finding matters beyond our forecast: 58 of 69 candidates that radial-velocity follow-up had shown to be ordinary stellar pairs still get a DR4 mass below 80 Jupiter masses, because the mass rule assumes the companion gives no light.",
+ "keywords": [
+  "Gaia DR4",
+  "Gaia DR4 scorecard",
+  "Gaia DR3",
+  "astrometric binaries",
+  "brown dwarfs",
+  "exoplanet candidates",
+  "orbit reproducibility",
+  "forecast verification",
+  "calibration",
+  "sealed predictions"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:f166a07e11bc19d2191f76510d038ecb4486d59e4d100fafb902fdd2b3b17b89",
+   "relations": [
+    "reviews"
+   ],
+   "reason": "Scores this sealed paper against the released Gaia DR4 with its frozen score.py (only column names changed, listed as diffs): orbit survival underpredicted (0.918 against 0.856); 6 of 22 rate statements right; the pre-declared primary calibration test is lost to the one-feature baseline."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Scores a prediction sealed for the campaign collecting predictions signed before Gaia DR4."
+  }
+ ]
+}
