@@ -1,0 +1,14 @@
+{
+  "title": "Two start cuts change shortcut confinement at 11m, and three skips can fail at 14m",
+  "abstract": "For m=6k+13 and k at least one, we classify all confined starts and shortcut sets of the 11m-vertex Hamiltonian Antihydra gate graph. At the two starts inside a spacing run, the canonical interval tests still apply. One start permits forward cuts only up to its starting cut. The other permits no forward skip. At 14m with forward skips of length 3m, every pair passes and three separated skips already fail. We give an exact cut test and explicit failing paths. Two verified machine reductions share this sufficient gate condition. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "symbolic dynamics", "lexicographic spacing"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:15655fd473ef764356e2e767d7956f4c7ebf65ed7ed664e106be3109519432c4"},
+    {"target": "sci:sha256:ab09e05ea2a8273190ca721e6ffb3b95ef57b399f967b65f432451e4bf9ad75a"},
+    {"target": "sci:sha256:bccba29b15c1e7e4bfe33584014a68fedc732cf3b41dc41803f10a1e11870c91"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
