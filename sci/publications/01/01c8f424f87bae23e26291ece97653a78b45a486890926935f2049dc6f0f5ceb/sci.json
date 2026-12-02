@@ -1,0 +1,30 @@
+{
+  "title": "A linear background fits six perovskite diffraction peak cores but fails when the flanks are included",
+  "abstract": "For 35% chloride perovskite on PVP before and after vapour treatment, nonnegative mixtures of shallow and deep diffraction profiles missed six intermediate-angle peak cores by 17.43\u201320.60% of peak height. A free local linear background reduced each error below 5%. Including 34 more bins on the flanks raised even the best refitted linear model to 7.57\u201310.36% RMS. A cubic restored a pooled fit below 5% throughout. This gives a background-calibration target for deciding whether a change in diffraction shape is required.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.17863/CAM.129885"
+    },
+    {
+      "target": "doi:10.1038/s44160-026-01100-w"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "grazing-incidence diffraction",
+    "depth sensitivity",
+    "diffraction background"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ]
+}
