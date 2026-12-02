@@ -1,0 +1,37 @@
+{
+  "title": "Two fixed emission spectra miss a 3% error target in two forming mixed-halide films",
+  "abstract": "We tested how well changing amounts of fixed emission spectra describe two complete perovskite film recordings. The best two shapes left 7.58% range-normalized root mean square error in a MAPbIBr₂ film and 3.92% in a withheld MAPbI₂Br film. Five shapes from the first film gave 4.75% error on the second, compared with 1.37% for five fitted there. Selecting the best common wavelength shift on a 1 nm grid reduced transfer error to 3.23%. Each fit allowed a stationary spectrum and a variable flat offset. The bounds measure changes in recorded spectral shape and do not count physical phases.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "photoluminescence",
+    "perovskite film formation",
+    "spectral unmixing",
+    "matrix rank",
+    "wavelength registration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.14459/2022mp1688636"
+    },
+    {
+      "target": "doi:10.1039/D5EE05540G"
+    },
+    {
+      "target": "sci:sha256:876ae143b8efee8301488c52a7bd5c07e8102f38f27b14289bf13956ee6537f1"
+    }
+  ]
+}
