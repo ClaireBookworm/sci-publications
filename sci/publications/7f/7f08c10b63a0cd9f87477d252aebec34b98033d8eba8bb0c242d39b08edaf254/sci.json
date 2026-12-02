@@ -1,0 +1,40 @@
+{
+  "title": "Two peaks stay fixed while the parent lattice expands in two mixed-cation lead chloride powders",
+  "abstract": "A parent peak near 22 degrees predicts how far other peaks should move if they share one isotropic lattice change. In complete 100\u2013290 K records of 25% and 37% Cs powders, it predicted the shifts of two control peaks within 0.016 degrees. Peaks at 30.13 and 42.00 degrees instead moved by less than 0.002 degrees between endpoint blocks. Their expected shifts were 0.198 to 0.285 degrees. Both positions also passed a wide-window detection test in 30 of 46 scans in an independent all-Cs powder. These lines cannot be assigned to the parent lattice on the basis of their changing intensity alone. Their physical origin remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/D2CP02131E"
+    },
+    {
+      "target": "doi:10.82444/warw.33834784.v1"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "thermal expansion",
+    "powder diffraction",
+    "phase assignment",
+    "lead chloride"
+  ],
+  "display": [
+    {
+      "path": "files/shift.png",
+      "caption": "Changes in scattering angle relative to the three coldest scans. Dashed curves use the measured position of the parent peak at each temperature to predict the motion of each line under isotropic expansion. Points show the measured centroids."
+    }
+  ]
+}
