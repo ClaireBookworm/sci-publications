@@ -1,0 +1,30 @@
+{
+  "title": "A flat cubic interface requires 39–48% minority twin in a two-variant model of one lead iodide perovskite powder",
+  "abstract": "At 15 temperatures from 322 to 336 K, the published cubic and tetragonal lattice lengths of hydrogenated methylammonium lead iodide permit a flat interface with an ideal laminate of two tetragonal variants. The required minority fraction ranges from 38.85% to 48.47%, with a median of 41.49%. Assuming equal volume per formula unit gives about one third instead. Independent shifts of ±0.0005 Å in the lengths preserve compatibility throughout 13 of 15 boxes and exclude one third at all feasible readings. This predicts a local twin fraction under a coherence assumption. The powder scan did not measure interfaces.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "twin fraction",
+    "phase coexistence",
+    "habit plane",
+    "methylammonium lead iodide"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fractions.png",
+      "caption": "Minority twin fraction required at the 15 published lattice-length triplets. Bars enclose fractions for compatible readings with independent ±0.0005 Å length allowances. Open points also admit readings without a solution. The dashed line shows the equal-volume prediction."
+    }
+  ]
+}
