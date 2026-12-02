@@ -1,0 +1,37 @@
+{
+  "title": "Two cubic lattice sizes predict a second peak pair in compressed RHO zeolite",
+  "abstract": "A single tetragonal lattice and two cubic lattice sizes predict exactly the same separation of the 211 peak pair in squared reciprocal spacing after fitting the two 110 peaks. The alternatives differ in the absolute positions of both peaks. Across three successive pressures on a held guest-filled zeolite RHO specimen, the two-cubic prediction missed by at most 0.091% in reciprocal spacing. The better single-tetragonal prediction missed by more than 0.818%. Allowing a joint tetragonal fit to all four peaks still required at least 0.408% worst error at the displayed precision. One empty RHO load gave the same preference. The records establish a geometric test over a resolved part of the reported transition. The origin of the two length scales requires other evidence.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1098/rsos.182158"
+    },
+    {
+      "target": "doi:10.15125/BATH-00580"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/prediction.png",
+      "caption": "Measured powder peaks in filled RHO at 0.365 GPa. The 110 pair fixes the predicted 211 positions for two cubic sizes and for the better single-tetragonal assignment."
+    }
+  ],
+  "keywords": [
+    "zeolite RHO",
+    "high-pressure diffraction",
+    "cubic lattice",
+    "tetragonal distortion",
+    "peak doubling"
+  ]
+}
