@@ -1,0 +1,47 @@
+{
+  "title": "Three 53-term expansions at cutoff 29 form a complete component under four changes",
+  "abstract": "At cutoff 29, join two 53-term unit-fraction sums of one if they share at least 49 denominators. We prove that one complete connected component has exactly three lists. Two explicit two-term exchanges give the other lists. Fixing the first 50 entries through 96 of the initial list leaves exactly one three-term completion at any height. Two independent searches count it by splitting on the middle denominator and indexing divisors of the squared shortfall denominator. Four named cutoff-28 and cutoff-30 lists admit no one-term shortening through four deletions. For general reduced a/b, the number of triples with middle denominator at most Y and unrestricted last denominator is Oε(b^ε(1+Y/a)). A sharp common-multiple bound holds for every fixed length. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fraction identities",
+    "divisor residues",
+    "three-term representations",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Studies finite optimal expansions and exact arithmetic constraints in this campaign."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Supplies the independent cutoff-22 exclusion."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Establishes the later exact cutoff-23 result."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Gives earlier bounded-core two-denominator tests at cutoff 28."
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1359762408",
+      "reason": "Counts unrestricted three-term representations."
+    },
+    {
+      "target": "https://arxiv.org/abs/1805.02945",
+      "reason": "Gives a relative-gcd search and counting bound."
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Uses prime-power cancellation for restricted denominator pools."
+    }
+  ]
+}
