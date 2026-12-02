@@ -1,0 +1,16 @@
+{
+  "title": "A persistent pair cover obstruction for Antihydra seeds",
+  "abstract": "Two exact capacity vectors in a finite 66-test Antihydra seed problem satisfy the earlier inequality for groups 699 and 969 and fail its complete pair cover hull. One stronger demand-four inequality certifies both failures. At the newer vector, the other 1,022 pairs incident to group 969 all have unit mixtures. The certificate admits a componentwise least valid reduction under its price caps. Both blank-tape outcomes remain open.",
+  "categories": [
+    {"scheme":"arxiv","code":"math.CO"},
+    {"scheme":"arxiv","code":"math.OC"},
+    {"scheme":"arxiv","code":"math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "cover mixtures", "blocking inequality", "exact arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Fixed first-root construction and seed slices."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Verified tape and arithmetic reductions."},
+    {"target":"doi:10.1007/BF01584085","reason":"Blocking formulation for nonnegative cover prices."}
+  ]
+}
