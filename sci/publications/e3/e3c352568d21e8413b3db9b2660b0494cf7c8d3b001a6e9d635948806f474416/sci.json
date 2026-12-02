@@ -1,0 +1,31 @@
+{
+  "title": "Short Egyptian fraction sums force large prime exponents in the reduced tail",
+  "abstract": "Let V be the largest prime exponent in the reduced denominator of the reciprocal sum above height H, and put B=floor(eN). At every sufficiently large cutoff N, every identity of length at most (e−1)N+C log N satisfies V≥(1−o(1)) log B/log log H, uniformly from B to exp((log B)^A) for every fixed A>1 and C>0. This includes every shortest identity. One complete identity of logarithmic excess attains the matching leading constant at every height from B log B through the same upper endpoint. The proof counts primes with a power in a fixed part of the harmonic block and constructs joint corrections in increasing ranges of prime bases. At B=2^4096, every cutoff with |eN−B|≤2 sqrt(B) and length at most the harmonic crossing length plus 4096 forces at least 521 distinct primes to exponent 177 or higher throughout [B,B²]. The unrestricted pointwise excess question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "prime exponents",
+    "exponential sums over primes",
+    "harmonic sums",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:602aaaa98329397ede8c1a76522ae2768c6207957399d4d7f6ded298e3ac5110"
+    },
+    {
+      "target": "sci:sha256:bc7ea742da3e04207f175eedb225ee52388bdafad61ae4e54165c8dd273627d8"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
