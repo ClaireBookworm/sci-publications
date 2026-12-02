@@ -1,0 +1,37 @@
+{
+  "title": "A same-glass instrument comparison cuts the diffraction mixture error by 55% in an arsenic\u2013selenium glass",
+  "abstract": "In a held selenium-76 glass series, mixing the 30 and 40 atomic percent arsenic endpoint diffraction profiles predicted the 35 percent glass with a shape error of 27.01 millibarns RMS at 1\u20134 inverse angstrom. A fixed correction derived from the same natural-selenium endpoint measured on GEM and D4c reduced the error to 12.07 millibarns. Even fitting both uncorrected endpoint amplitudes to the target left 18.28 millibarns. The instrument comparison explains part of the departure from mixing. The remaining error has no unique structural assignment.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/5.0027171"
+    },
+    {
+      "target": "doi:10.15125/BATH-00902"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/residual.png",
+      "caption": "Observed minus predicted diffraction for the held selenium-76 midpoint glass over 1\u20134 inverse angstrom. Each curve has its band mean removed."
+    }
+  ],
+  "keywords": [
+    "neutron diffraction",
+    "arsenic selenide",
+    "glass structure",
+    "instrument resolution",
+    "isotope substitution"
+  ]
+}
