@@ -1,0 +1,14 @@
+{
+  "title": "Two inequalities determine local Antihydra cover feasibility on eight sets",
+  "abstract": "We vary seven fixed prices of a finite Antihydra cover table near either of two known price points. On eight retained 14-lift sets, exactly two fixed-only cover inequalities are necessary and sufficient for strict six-root prices throughout the coordinate box of radius 1/256. Each inequality is tight at both base points on all eight sets. A positive uniform discount therefore blocks those witnesses regardless of the outside support. An explicit price adjustment proves sufficiency whenever both inequalities hold. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.CO"},{"scheme":"arxiv","code":"math.OC"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","fixed-price perturbation","set cover"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:2cc01f63b2c66f19f67a164a7c067246949c2bb132b9a0b7c7231a69824ddb87","reason":"The eight retained sets and baseline strict witnesses."},
+    {"target":"sci:sha256:44dee7928a30f3b389a68b727dd7299ed70dea8427270cb0d703195ec3ff6e9e","reason":"The full-table price triangle and the two base price vectors."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Two-slice arithmetic construction."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Machine reduction and proof sources."},
+    {"target":"doi:10.1007/BF01584085","reason":"Nonnegative cover price theory."}
+  ]
+}
