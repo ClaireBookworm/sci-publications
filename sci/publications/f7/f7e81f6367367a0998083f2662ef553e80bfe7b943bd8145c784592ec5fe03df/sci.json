@@ -1,0 +1,37 @@
+{
+  "title": "A fitted neutron boundary spans 29% of graded FeRh where its integrated moment implies 12% conversion",
+  "abstract": "In a published warming series on one graded FeRh film, we matched the fitted magnetic boundary depth and integrated magnetic moment from the same neutron states. Near 398 K, the wall covers 29.4% of the film while normalization by the published magnetic endmembers gives 11.9%. Allowing ±1 nm in depth and ±5 emu/cm³ per moment retains a 13.4-point minimum difference. Inverting the two-region mixing equation without the high-temperature extrapolation requires the effective mean magnetization behind the wall to rise by at least 160.39 emu/cm³ from 398 to 483 K if the remaining material stays within 5 emu/cm³ of the published baseline. With independently varying backgrounds between zero and 70 the bound falls to 3.36 emu/cm³. The cooling series missed a prespecified five-point criterion. These are comparisons of fitted summaries in one specimen.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "FeRh",
+    "polarized neutron reflectometry",
+    "thermal history",
+    "magnetization",
+    "phase boundary"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/1.4907282"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/moment-depth.png",
+      "caption": "Wall depth and normalized integrated moment for every interior neutron state. Points are displaced horizontally by 1.2 K for legibility. Bars give deterministic reading allowances."
+    }
+  ]
+}
