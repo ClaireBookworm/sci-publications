@@ -1,0 +1,43 @@
+{
+  "title": "One indexed pair captures over 96% of the largest angular change between published spin-state lattices in two iron compounds",
+  "abstract": "In the published FeB cell pair, the angle between the indexed (110) and (1,-1,0) reciprocal vectors changes by 4.149 degrees. This is 99.76% of the largest change possible for any two directions. In an independent iron(II) compound, the same pair changes by 2.228 degrees at 15 K and 2.333 degrees at 32 K upon photoexcitation, above 96% of the respective maximum for the central cells. For each structure pair the smallest independent linear distortions that can hide this angle shift can also make the full corresponding cells coincide. These calculations identify a directional measurement for spin states with weak radial powder shifts.",
+  "keywords": [
+    "spin crossover",
+    "single-crystal diffraction",
+    "thermal history",
+    "reciprocal lattice",
+    "angular distortion"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-51675-1"
+    },
+    {
+      "target": "doi:10.1107/S0021889807040149"
+    },
+    {
+      "target": "https://arxiv.org/abs/1201.6294v1"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/angles.png",
+      "caption": "Left, calculated FeB reciprocal directions after aligning their bisectors. Right, angle change for the indexed pair and the largest possible change for any pair. The two phen rows refer to [Fe(phen)₂(NCS)₂]. All angles come from cell refinements."
+    }
+  ]
+}
