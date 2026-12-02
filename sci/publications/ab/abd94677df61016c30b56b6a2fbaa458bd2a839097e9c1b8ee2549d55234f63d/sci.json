@@ -1,0 +1,13 @@
+{
+  "title": "The exact base surplus for each skip order in the Antihydra gate",
+  "abstract": "For a forward graph with the fewest skips for first failure at run L+2, the increasing order of the late weights needs one base unit for each position between its last label and L, plus one for each adjacent increase larger than the gate length m. We prove the exact bound, construct the cuts, and count all possible weight vectors for each order. Exact schedule and binary checks distinguish graph rejection from finite survival of the two blank seeds. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "weighted intervals", "labelled graphs", "non-halting certificate"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a116ead44f1de5e760ef6d6b4d4168e020d356585bd7490b612d33c390bc1b43"},
+    {"target": "sci:sha256:845b0b722a4260064f051716eef6a36f59c8caaf42c4eec608068ec04a573030"},
+    {"target": "sci:sha256:620b559fa1c35bc2015825f93b64cc476ded56cdd29ebf67293259ae72321316"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
