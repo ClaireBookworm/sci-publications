@@ -1,0 +1,46 @@
+{
+  "title": "Pair cover mixtures fail to extend to a triple on two Antihydra seed slices",
+  "abstract": "For two exact Antihydra seed slices, a capacity vector admits a mixture for each of the 523776 group pairs. Three of the groups force inconsistent binary choices at incidence cost six. A valid row on every eligible root requires cost at least seven. Independent forward and inverse arithmetic checks cover all 22813 eligible second roots. A reduced row keeps the same demand with four fewer charges. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "set cover",
+    "marginal consistency",
+    "exact certificates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first root and two exact seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Exact blank-tape reductions and proof sources."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity words and residue classes."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2009.09488",
+      "reason": "General consistency obstruction on a parity cycle."
+    }
+  ]
+}
