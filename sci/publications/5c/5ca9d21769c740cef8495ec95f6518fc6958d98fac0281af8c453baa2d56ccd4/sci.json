@@ -1,0 +1,37 @@
+{
+  "title": "Two plots give different diffraction phase fractions at the same six MAPbI₃ return states",
+  "abstract": "In the arXiv version of a MAPbI₃ thermal-memory study, a time plot and its stated replot against temperature assign different diffraction phase fractions to all six marked return states. The time plot reads 0.122 to 0.184 higher across 12 matched visits. The smallest gap remains 0.046 when the full symbols, both visits and independent axis errors are allowed. Changes on revisiting a state within either plot are at most 0.029 at the line centres. This distinction limits the absolute fraction that can be assigned to a return state from the figure. The physical fraction and the cause of the discrepancy require the source peak areas.",
+  "keywords": [
+    "phase fraction",
+    "diffraction",
+    "thermal history",
+    "return-point memory",
+    "methylammonium lead iodide"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevLett.134.076901"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fractions.png",
+      "caption": "The ranges include both marked visits, the printed symbols and axis-reading error. Blue shows the time plot. Orange shows the temperature plot. Each pair describes the same marked state in Supplement Figure 10 of arXiv:2502.04534v1."
+    }
+  ]
+}
