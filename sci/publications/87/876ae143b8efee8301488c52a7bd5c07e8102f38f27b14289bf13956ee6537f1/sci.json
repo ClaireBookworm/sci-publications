@@ -1,0 +1,40 @@
+{
+  "title": "One fixed background and one red peak fit 53 split emission spectra from a forming MAPbIBr₂ film",
+  "abstract": "In one bromide-rich perovskite film, 53 consecutive one-second spectra exceeded a 5% error threshold for any single emission peak. One fixed, nonnegative background plus one red peak per exposure fit the entire interval within 3.10% on 5 nm bins. The fixed background stayed below the measured signal in all 936 spectra. A scaled early reference left an error above 5% in 49 consecutive spectra even when subtraction could leave five counts below zero. The shape of the background determines whether these data require two changing emission bands. Its physical origin remains unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "halide perovskite",
+    "photoluminescence",
+    "crystallization",
+    "unimodal spectrum",
+    "background subtraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.14459/2022mp1688636"
+    },
+    {
+      "target": "doi:10.1039/D5EE05540G"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/episode.png",
+      "caption": "For each one-second spectrum from the same film, the vertical axis is the smallest maximum error in any 5 nm bin. The green curve uses the same fitted background throughout. The red mode is the strongest measured bin between 710 and 755 nm."
+    }
+  ]
+}
