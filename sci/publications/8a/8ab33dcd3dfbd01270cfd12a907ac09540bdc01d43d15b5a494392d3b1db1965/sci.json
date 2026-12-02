@@ -1,0 +1,14 @@
+{
+  "title": "At most three forward skips witness failure at the 14m Antihydra gate",
+  "abstract": "An exact test decides whether all paths in the 14m Antihydra gate graph stay in its lexicographic language when edges remove one or two periods. Any failing graph has a failing pair or triple. The witness emits a zero-length run of ones or successive runs of lengths 1, 2, and 2. We give a linear scan on sorted cuts and count all minimal obstructions. Exact reductions give the same sufficient credit condition for Antihydra and a companion machine. Their blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "symbolic dynamics", "non-halting certificates"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:65934e3f3aeb6471b131b6117dca1a90f86325707529dbd52703e747b78053ca"},
+    {"target": "sci:sha256:39a632ffce42986e1722c7cd55e089214a49bbeee23e56c7d6c76a790f5afa19"},
+    {"target": "sci:sha256:15655fd473ef764356e2e767d7956f4c7ebf65ed7ed664e106be3109519432c4"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
