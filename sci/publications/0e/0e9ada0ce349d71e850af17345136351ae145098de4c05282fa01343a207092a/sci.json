@@ -1,0 +1,34 @@
+{
+  "title": "At 80% shutter duty, a ten-frame precursor excess of 0.10 can require more than one rise and fall",
+  "abstract": "For two equal-period rectangular shutter schedules, a phase shift alone can raise the mean of ten target frames to 0.775 when every bracketing reference reads 0.50 and both shutters have 80% duty. But a target mean of even 0.60 then requires at least 3.2 units of total signal variation on a zero-to-one scale. A single rise and fall can supply at most two. A sharp overlap bound also shows that ten target frames averaging 0.60 exclude every shared bounded signal above 94.74% duty under exact reference readings. A higher physical amplitude ceiling can remove that exclusion. These are measurement design limits with no experimental holdout.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "exposure time",
+    "precursor kinetics",
+    "shutter duty",
+    "total variation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.3389/fenrg.2021.749604"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    }
+  ]
+}
