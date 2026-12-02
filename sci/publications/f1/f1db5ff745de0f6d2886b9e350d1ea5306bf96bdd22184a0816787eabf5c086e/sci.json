@@ -1,0 +1,14 @@
+{
+  "title": "Equal growth in marked Antihydra returns requires duplicate counters",
+  "abstract": "For any infinite marked Antihydra return chain with a repeating anchor and fixed integer counter differences, two non-anchor members have the same normalized real growth limit exactly when they are duplicate credit-one members. An exact graph gives a finite bound on bounded mixed-map differences. Rational periods and finite integer lifts test its sharp valuation bound. A single marked return with a duplicate gives a finite positive-measure survival certificate by reducing to four members. The four non-anchor limits are distinct on any such surviving path in a family of measure zero. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "growth limit", "parity", "integer translates", "coalescence"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:3654e7025d0acf6cd95cc9d13af92e7faa12f410c6cc317942d011125313e5b2","reason":"Separation for the previously classified opening language."},
+    {"target":"sci:sha256:02d5b33fc6033df92723891372e76861e4968b8ef7775dd51ee4e873639961b7","reason":"Four-member local survival certificate."},
+    {"target":"sci:sha256:a429b01336eb919307fd44afe5743272a15b245fd97f6416d33e08a286f0811e","reason":"Individual escape under the same repeating anchor."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Exact tape accelerations and proof sources."},
+    {"target":"doi:10.4153/cjm-1996-060-x","reason":"Parity coding precedent."}
+  ]
+}
