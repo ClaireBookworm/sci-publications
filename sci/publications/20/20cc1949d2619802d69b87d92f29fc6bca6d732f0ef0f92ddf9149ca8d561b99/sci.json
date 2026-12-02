@@ -1,0 +1,14 @@
+{
+  "title": "At the same Antihydra prefix budget, unrestricted spacings allow aperiodic paths and binary spacings do not",
+  "abstract": "In the increasing-run Antihydra gate, a finite graph reads one parity bit per edge. All infinite paths from its start must stay in the gate. Fix the minimum number of vertices needed to read the first r complete runs. Unrestricted spacings let a graph of that size admit a path with the prefix that is not eventually periodic. Binary spacings force every such path into the same periodic label. We prove both statements and give a larger binary graph with an aperiodic path. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "symbolic dynamics", "aperiodicity"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:6ce66e18c3ff008668ffd6f98b9f2e324ae9747f6899332bd76ff8ae03b20163"},
+    {"target": "sci:sha256:51e13066491cf99eef3f213a7ba171d6b9e2d038daeca4235fa80884d0f10684"},
+    {"target": "sci:sha256:04accb409d5d7b3319ec84f6456d617e9c24caf814d9adfbcfe88b1f2b9896ba"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
