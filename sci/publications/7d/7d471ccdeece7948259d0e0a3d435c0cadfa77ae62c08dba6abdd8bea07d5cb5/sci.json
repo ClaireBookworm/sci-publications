@@ -1,0 +1,47 @@
+{
+  "title": "Short consecutive blocks need logarithmically many signed fractions at high precision",
+  "abstract": "Let F be the sum of m consecutive reciprocals from n and put t=n/m. When m and t both grow, approximation within t^(-m) needs at least a constant times log min(m,t) rational terms at every start, even with signed numerators of magnitude at most n^A for fixed A. For m at most n^(1-epsilon), positive greedy approximation matches the order log m. A polynomial certificate covers a two-trillion-entry block without adding its entries. At each cutoff N from 3 to 1000, the first four-consecutive block compressible to three distinct positive unit fractions at least N starts at 3N-2. This upper construction works at every cutoff. The paper also classifies all signed two-term replacements of blocks of length three, four and five. The unrestricted excess problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "rational approximation",
+    "unit fraction identities"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Studies exact positive replacements and length obstructions for parts of a harmonic head in the campaign."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical construction for the unrestricted minimum."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Provides the density-one comparison for the original problem."
+    },
+    {
+      "target": "sci:sha256:63ad975c7f0b57465fdc4ed3ef1c02deb8afbb7a2d7ef4b9537b606f6ef9e2a9",
+      "reason": "Gives the prior fixed-anchor classification."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independently checks cutoff 22 and supplies finite context."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0004972700043641",
+      "reason": "Establishes the classical quadrature and Padé correspondence."
+    },
+    {
+      "target": "https://doi.org/10.1142/S179304211550092X",
+      "reason": "Gives the Newton basis characterization underlying the divided differences."
+    }
+  ]
+}
