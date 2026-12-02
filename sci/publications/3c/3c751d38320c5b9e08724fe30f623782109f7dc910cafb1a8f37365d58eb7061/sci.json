@@ -1,0 +1,29 @@
+{
+  "title": "Removing small cubic residuals changed partial correlations in two ReadyNeuro cortical samples",
+  "abstract": "In two preselected fMRI runs, we projected 96 cortical signal series from 151 stored frames onto a cubic temporal subspace. This removed 0.150% and 0.079% of squared signal. Ordinary correlations changed by mean absolute amounts below 0.001. Partial correlations with a weak ridge penalty changed by 0.0575 and 0.0518. A stronger ridge penalty reduced this sensitivity by over 93% in both runs. Both met the frozen study-level rules. Deleting other small components gave similar changes, and smaller row sets were less stable. This is a fixed-array processing sensitivity, not evidence of neural connections or improved denoising.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "partial correlation",
+    "ridge",
+    "cubic interpolation",
+    "numerical sensitivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:bc6bde9935113d8eaff2ef396e96e8219e0b74c8e919aeac592c58c7af80b404"
+    },
+    {
+      "target": "doi:10.3389/fnins.2016.00123"
+    },
+    {
+      "target": "doi:10.1002/hbm.24218"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    }
+  ]
+}
