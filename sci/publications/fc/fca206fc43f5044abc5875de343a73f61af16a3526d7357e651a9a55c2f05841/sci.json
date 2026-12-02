@@ -1,0 +1,28 @@
+{
+  "title": "Separate prime conditions determine joint feasibility in short Egyptian fraction expansions",
+  "abstract": "For every sufficiently large cutoff N and 3N≤H≤N(log N)^B with fixed B>0, arbitrary prescribed sets of multiples of the primes in [N,2N] occur together in an Egyptian fraction identity exactly when each prime cancels modulo itself. One common set of smaller denominators completes every allowed choice. Requiring primes as denominators gives joint least height equal to the maximum individual requirement. Requiring all band primes costs order N/log log N in excess length at height N(log N)^A for fixed A>1. Two tighter heights give the next two iterated logarithms in this denominator. At cutoff 1000 the 135 band primes simultaneously attain height 27986. For 28 required primes the least number of their multiples falls from 168 to 138 between heights 15431 and 19170. At cutoffs 6 and 11 separate admissible profiles have joint height gaps. A necessary recurrence bound also applies without a height limit. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime factors",
+    "harmonic subsums",
+    "denominator bounds",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:365e1f1f698db041eafd14652822ef8c414d016fec5b12eba05e6da284489baf"
+    }
+  ]
+}
