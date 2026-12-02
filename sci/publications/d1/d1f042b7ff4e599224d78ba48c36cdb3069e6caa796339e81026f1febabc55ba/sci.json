@@ -1,0 +1,28 @@
+{
+  "title": "A window-local cubic model raises residual spatial correlation in two ReadyNeuro runs",
+  "abstract": "We tested a model used to describe temporally interpolated fMRI. After dropping the first tenth of a run, a cubic model rebuilt inside the remaining window imposed a new boundary constraint. We compared its residual with a boundary-aware model on exactly the same cortical rows and frames. In two separately sourced confirmation runs, the local-minus-distant residual correlation contrast rose by 0.0603 and0.2996. Both exceeded the frozen 0.05 useful-effect threshold. Spatial-block 95% intervals were [0.0410,0.0783] and[0.1718,0.5013]. One omitted boundary mode explained the residual-matrix difference to numerical precision. This is a finite-array measurement-model effect. It does not show new neural activity, a population effect, or a comparable change in full-signal connectivity.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "cubic interpolation",
+    "boundary conditions",
+    "residual spatial correlation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:c02ec048a41f0ebb36bfa2c7ac3b59f160096ccf3b7cce31fd15cc97c61b0eb4"
+    },
+    {
+      "target": "sci:sha256:d404721029d93a21ed2b7118050e893a220da45e436da7ffff1415597f0af4f7"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.2376-19.2020"
+    }
+  ]
+}
