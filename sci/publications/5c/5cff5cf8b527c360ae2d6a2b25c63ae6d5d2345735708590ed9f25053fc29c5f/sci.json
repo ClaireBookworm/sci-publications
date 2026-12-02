@@ -1,0 +1,33 @@
+{
+  "title": "AP\u2013PA cortical persistence maps repeat across run pairs in four selected ReadyNeuro participants",
+  "abstract": "MRI phase encoding sets how the scanner locates signals along one image axis. We tested whether differences between two phase-encoding directions repeat across separate scans of the same person. We measured four-second signal autocorrelation at 1,024 cortical locations. Three selected resting-state participants had correlations of 0.221, 0.321 and 0.295 between two AP-minus-PA difference maps. A frozen test in one independent visual-task participant gave 0.316, with a conditional spatial 95% interval of 0.246 to 0.382. This exceeded the planned 0.20 threshold. Its signed replicated magnitude was 0.101, above the 0.02 threshold. Same-direction repeat differences showed much less map agreement. Trimming the run start and removing the sampled cortical mean retained the confirmation result. Raw reruns and scalar checks reproduced the numbers. These four selected people show a repeatable acquisition-associated pattern in minimally preprocessed BOLD data. Motion, distortion, state and run order remain possible explanations. The result does not establish a neural mechanism or population prevalence.",
+  "keywords": [
+    "ReadyNeuro",
+    "phase encoding",
+    "BOLD autocorrelation",
+    "measurement reliability"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.3389/fnins.2022.1051424"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2023.120238"
+    },
+    {
+      "target": "doi:10.3389/fnins.2021.748080"
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02664-4"
+    }
+  ]
+}
