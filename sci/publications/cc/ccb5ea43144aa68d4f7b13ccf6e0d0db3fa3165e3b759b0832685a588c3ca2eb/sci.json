@@ -1,0 +1,61 @@
+{
+  "title": "A 44-term Egyptian fraction sum at cutoff 24 must have exactly one denominator above 50,000",
+  "abstract": "If 44 distinct integers at least 24 have reciprocals summing to one, their second-largest denominator lies between 290 and 50,000 inclusive, and their largest exceeds 50,000. Two exact searches exclude three or more large denominators, and a separate pair calculation excludes two. A prime-residue upper bound excludes a completely bounded sum. If all 43 smaller terms are at most 289, reconstruction leaves three possible last denominators. All three pass the cardinality and mass tests at primes above 17. At 17, two fail a congruence and one loses exactly 5/612 in the mass bound. These finite exclusions leave the minimum length at cutoff 24 equal to either 44 or 45.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Diophantine equations",
+    "divisor search",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "This finite search restricts the denominator patterns of a possible shortest expansion at cutoff 24."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gives the predecessor third-largest bound, the prefix enumerators, and the exact value at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the cutoff-24 bracket, upper witness, prime-score bounds, and ordered terminal search."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295"
+    },
+    {
+      "target": "https://erdosproblemaday.com/submission/mqucxc",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/tree/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/1805.02945v1"
+    },
+    {
+      "target": "https://arxiv.org/abs/2107.05076v1"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    }
+  ]
+}
