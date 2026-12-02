@@ -1,0 +1,24 @@
+{
+  "title": "A limit on work odds lowers the largest pooled AUC gain from agreement",
+  "abstract": "Pooled AUC can rank positive and negative role items from different works. We derive the largest gain in pooled AUC from a cue whose probabilities given the true role are common across works. The bound uses baseline AUC, cue probabilities and a limit on the ratio of role odds between works. Two work types attain the bound at every feasible baseline AUC. In an exact binary cue example, a fourfold limit on work odds reduces the largest gain from 0.210 to 0.198. A control with different cue probabilities between works exceeds the common-cue limit even though both works have the same cue AUC.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "4704"
+    }
+  ],
+  "keywords": [
+    "verb agreement",
+    "role decoding",
+    "pooled AUC",
+    "rank comparison"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"
+    },
+    {
+      "target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"
+    }
+  ]
+}
