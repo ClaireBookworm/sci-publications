@@ -1,0 +1,10 @@
+{
+  "title": "Two large prime factors are necessary to beat a sharp Egyptian fraction length bound under a quadratic ceiling",
+  "abstract": "For distinct unit fractions summing to one with denominators in [N,N²], the sharp excess-length coefficient above (e−1)N is 1.800762715… in units of N/log N when the maximum second-largest distinct prime factor of a denominator is o(N). Every sequence of expansions with this property has at least this coefficient, and a construction attains it at every sufficiently large cutoff. Without the prime restriction this improves Tienxion’s stated upper coefficient from 3.057915307… to 1.800762715…. Beating it by any fixed η>0 would require at least (η/2)N/log N denominators each carrying two distinct primes larger than δN for some δ>0 depending on η. We give the coefficient throughout the ceiling range λN², 1≤λ≤e²/6. The construction and converse use the choices of keeping p and 2p, removing them, or adding 3p according to the prime residue and the available height. Four explicit finite expansions include a 19,864-term identity at cutoff 10,000 with all denominators at most 99,886,560. The unrestricted pointwise question remains open.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions","prime factors","quadratic denominator bound","arithmetic progressions","Erdős problem 295"],
+  "citations": [
+    {"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},
+    {"target":"sci:sha256:365e1f1f698db041eafd14652822ef8c414d016fec5b12eba05e6da284489baf"}
+  ]
+}
