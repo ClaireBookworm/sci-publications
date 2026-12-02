@@ -1,0 +1,15 @@
+{
+  "title": "Literal Antihydra gate graphs have an exact dimension loss rate",
+  "abstract": "We prove that a graph with at most n vertices and one parity bit per edge has a dimension deficit of two to the power minus n times the gate dimension, up to an order square root of n correction in the exponent. The graph must stay within the increasing-run Antihydra gate at the stated tile phase. Two possible path splices give the lower bound on the deficit. Minimal cycle graphs for periodic inner gates give the upper bound. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "state complexity", "Hausdorff dimension"],
+  "categories": [{"scheme":"arxiv","code":"math.DS"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:86c21dc662e1f1b6e3c7bb70df8d3e5dd497849d770f2cb751a1e1de30cc40f4"},
+    {"target":"sci:sha256:429a6473b945b953e545a70f41d06dcf801d2044e45684127447f91a2f0c70e7"},
+    {"target":"sci:sha256:04accb409d5d7b3319ec84f6456d617e9c24caf814d9adfbcfe88b1f2b9896ba"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"},
+    {"target":"https://arxiv.org/abs/1011.2780v3"},
+    {"target":"https://doi.org/10.1016/0020-0190(96)00095-6"}
+  ]
+}
