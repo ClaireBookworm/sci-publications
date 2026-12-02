@@ -1,0 +1,10 @@
+{
+  "title": "Future credit gaps determine return caps up to one at reset credit two",
+  "abstract": "For an infinite binary trace with the Antihydra credit rule, the largest gap between eligible boundaries that pass a full future credit test gives the exact block cap at reset credit one and is within one of the exact cap at reset credit two. At reset credit three a periodic family keeps these gaps at most five while the required cap grows without bound. Exact gap cuts match all eight tested reset-two crossings on finite prefixes of Antihydra and companion C. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "return gaps", "initial credit", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16e2998b8ea3e8f9260091879590427976adc13916ffb2731aff808222351a28"}
+  ]
+}
