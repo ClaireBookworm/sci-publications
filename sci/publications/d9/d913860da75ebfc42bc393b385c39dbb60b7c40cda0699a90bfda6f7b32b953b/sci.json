@@ -1,0 +1,16 @@
+{
+  "title": "A high lift breaks the least-root parity repair for Antihydra triples",
+  "abstract": "Three Antihydra counters with initial offsets 0, 2 and e take two guarded 33-test return blocks. For every e in one progression modulo 2^57, we classify whether the least guarded first root can restore even first-pair difference. It fails on exactly one of the 4,096 subclasses modulo 2^69. There it still gives seven guarded continuations, all ending with odd first-pair difference. The next first root repairs parity and can restore both ordered differences modulo eight. The resulting two-root rule supplies a 66-test seeded survival certificate on the entire progression. Two exact enumerations and 4,395 direct original-map witness replays verify the result. Both blank tapes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "credit return", "exact lifting"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:311136d45fa7eba239ee4b134603c423d326413a56ea7a1c82bc12e2c12ea3e6", "reason": "Two-block repair at the 24 canonical representatives."},
+    {"target": "sci:sha256:14ca92da1c76b97406f6ef86b7ec754aaa54354fa324d3e6a2e5b5fbd23eb65d", "reason": "Exact one-block parity obstructions."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Exact macro rules and linked proof sources."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity and residue correspondence."}
+  ]
+}
