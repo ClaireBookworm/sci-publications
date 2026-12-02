@@ -1,0 +1,16 @@
+{
+  "title": "Exactly 44 minimum Antihydra label plans reach test 396",
+  "abstract": "For 26 seeded sites under the fixed two-detour policy, the minimum through test 396 is seven extra labels. The admitted study lists seven plans with four early and three late labels. We find 37 with five early and two late labels and exclude six early and one late. At one site ordered test 330 is impossible through test 396 even with every early label available. The two exact residue searches agree. Positive paths replay in both native reduction rules. Both blank-tape questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.CO"}],
+  "keywords": ["Antihydra","Busy Beaver","parity words","residue classes","finite set cover"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:0d4ee676adab93ed1e003ecf227d823ed945f5d40e8e94039eb4b183f815e13f","reason":"Admitted minimum and the four-early, three-late plan class."},
+    {"target":"sci:sha256:c03ef8aa3e853464f03a28ccd4275f1b7a42075ef58149493938525a420ef928","reason":"Complete test-297 eligible early labels."},
+    {"target":"sci:sha256:ef4685de7eb886c4a84c1ed16acff35070aa556150a711a0631890b63287ac23","reason":"Test-132 root regression table."},
+    {"target":"sci:sha256:67ba812da431ed21b200ecd236f4783103ed58d16c803071648c8c8b1dc9ba78","reason":"Admitted test-363 support table."},
+    {"target":"sci:sha256:5de0d11964dbcec4953b99e623ef26285a67bfeedbd431d0bb7b44deadc109bd","reason":"Additional complete rows through test 363."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Public exact machine reductions."},
+    {"target":"doi:10.4064/aa-30-3-241-252","reason":"Parity-word residue method."}
+  ]
+}
