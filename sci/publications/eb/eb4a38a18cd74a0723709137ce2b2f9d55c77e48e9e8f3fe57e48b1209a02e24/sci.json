@@ -1,0 +1,13 @@
+{
+  "title": "Zero-measure survival of five Antihydra guards forces one rational offset",
+  "abstract": "Consider five fixed integer translates of one odd slope, with independent credits and either of two exact Busy Beaver parity rules. If their common set of surviving 2-adic offsets is nonempty and has measure zero, every all-positive node on a surviving path has one of three sorted credit vectors. Rotation of the initial credit classes forces one rational candidate for the entire family and excludes all ordinary integer offsets. The finite return table through six tests forces an eventual gap of three or six if all sufficiently late return gaps are at most six. For the repeating gap-six vector, two exact enumerations find 60 six-test blocks for each map assignment. Arbitrary sequences of these blocks uniquely lift to 2-adic counter tuples with a singleton survivor, and give exactly 60 to the power m admissible normalized difference residues over m blocks. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.LO"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "keywords": ["Antihydra", "busy beaver", "2-adic parity", "credit walk", "integer translates"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:02d5b33fc6033df92723891372e76861e4968b8ef7775dd51ee4e873639961b7", "reason": "Four-member local theorem, rational control, and periodicity obstruction."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "relations": ["uses"], "reason": "Exact machine reductions and formal proof sources."},
+    {"target": "doi:10.4153/cjm-1996-060-x", "reason": "Primary 2-adic parity coding precedent."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Primary finite parity coding precedent."}
+  ]
+}
