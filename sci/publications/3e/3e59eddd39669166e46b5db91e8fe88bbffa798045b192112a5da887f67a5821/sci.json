@@ -1,0 +1,38 @@
+{
+  "title": "The order in which salt solutions turned cloudy persisted across heat\u2013cool cycles",
+  "abstract": "An earlier heat\u2013cool cycle predicted which of two stirred NaCl vial channels would turn cloudy first in 78.9% of comparisons across three heavy-water concentrations on a held-out date. The chance baseline was 50%. Only one of 331,776 synchronized cycle relabelings reached the observed agreement. At supersaturation 1.02, one channel crossed the optical threshold during all five cooling ramps and another stayed above it through all five four-hour holds. Agreement fell to 60.7% when all compared detections had to occur during the hold. Channel persistence can reflect the vial, stirrer, optical channel or instrument position.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "sodium chloride",
+    "crystallization",
+    "induction time",
+    "repeated cycles",
+    "optical transmission",
+    "vial effects"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.3390/cryst13091388"
+    },
+    {
+      "target": "doi:10.15129/6bccdd95-1767-4245-88a0-6fa97fb43829"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/times.png",
+      "caption": "Time of the sustained transmission drop relative to the start of the 25 \u00b0C hold in the heavy-water S=1.02 record. Negative times fall in the cooling ramp. A clear channel at four hours is right-censored."
+    }
+  ]
+}
