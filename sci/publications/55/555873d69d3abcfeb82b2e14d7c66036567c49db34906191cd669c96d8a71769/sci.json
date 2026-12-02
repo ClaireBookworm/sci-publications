@@ -1,0 +1,29 @@
+{
+  "title": "Rounding to 0.1 segment standard deviations changed weak-ridge partial correlations in two ReadyNeuro cortical samples",
+  "abstract": "We tested a further rounding step in two preselected ReadyNeuro fMRI samples from separate source cohorts. Each had 96 cortical series and 151 stored time points. Rounding to 0.1 segment standard deviations changed ordinary correlations by mean absolute amounts 0.00265 and 0.00228, but weak-ridge partial correlations by 0.08401 and 0.07716. Increasing the ridge penalty from 0.0001 to 0.01 reduced this sensitivity by 88.75% and 85.55%. Both samples met frozen rules. Smaller row sets gave smaller effects and often missed the suppression criterion. This is a fixed-array representation-sensitivity result, not error against known brain connections or evidence that a specific penalty improves accuracy.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "quantization",
+    "partial correlation",
+    "ridge",
+    "numerical sensitivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:bc6bde9935113d8eaff2ef396e96e8219e0b74c8e919aeac592c58c7af80b404"
+    },
+    {
+      "target": "sci:sha256:3c751d38320c5b9e08724fe30f623782109f7dc910cafb1a8f37365d58eb7061"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2015.07.039"
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.162"
+    }
+  ]
+}
