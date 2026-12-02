@@ -1,0 +1,35 @@
+{
+  "title": "Short Egyptian sums must carry almost every prime in a large band",
+  "abstract": "At each of 1,001 cutoffs from 999,500 to 1,000,500, any identity for one using at most h+6 distinct denominators must carry at least 97,353 of the 97,480 primes from 66,971 through 1,358,463 into denominators above 16B. Here h is the first consecutive length to reach one and B is its endpoint plus six. The proof prices the changes needed to cancel each prime. More generally, for a block ending at B and fixed edit budget R with cost Σ|B/d−1|, every cutoff loses only O(√(B log B)) total log weight in primes above B^(3/4), for denominators up to a fixed multiple of B and starts at most 2B/5. At density-one harmonic endpoints the maximum log loss from lcm(1,…,B) has order √(BR log B). Balanced edits attain this order. One million admits a core missing 1,224 primes of the full tested band whose only possible final denominator lies strictly between consecutive integers. The original divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "prime factors",
+    "least common multiple",
+    "short intervals",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3"
+    },
+    {
+      "target": "sci:sha256:0506a75e32d5a291e0b6266e6cacc94b721d21ee527a46f2d0c49c04bba686a2"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    }
+  ]
+}
