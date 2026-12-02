@@ -1,0 +1,37 @@
+{
+  "title": "Fixed averages of diffraction peak centers miss a 32 K spin-fraction calibration by at least 6.4 percentage points",
+  "abstract": "Legrand et al. mixed high-spin and low-spin diffraction frames at eleven known weights. For a fixed positive average of normalized full peak centroids, output log odds cannot rise faster than input log odds. Applying this bound to the reported cell-volume estimates gives a minimum maximum error of 16.02 percentage points at the plotted centers and 6.43 points beyond the full bars with graphical allowance. Separate centroids for three reciprocal axes can fit every bar because one real-space axis contracts while two expand. This construction requires unmeasured intensity contrasts. The result tests one calibration series and gives a two-mixture check for future experiments.",
+  "keywords": [
+    "spin crossover",
+    "diffraction",
+    "phase fractions",
+    "peak centroids",
+    "crystal volume"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1107/S0021889807040149"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/mixtures.png",
+      "caption": "Inferred high-spin fraction across eleven known frame mixtures at 32 K. Bars are transcribed from Legrand et al. Figure 5. The separate-axis example enters every original bar."
+    }
+  ]
+}
