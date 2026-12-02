@@ -1,0 +1,50 @@
+{
+  "title": "A wider Antihydra support census lowers two exact cover prices",
+  "abstract": "An exact census finds 1,626 irredundant six-root supports on one retained mask of a finite Antihydra residue table. The minimum outside price is 302/3 at the late axis point, where the three previously named supports cost 105. At the saturated point the minimum is 80, compared with 81 on the named supports. One unchanged fixed root proves a universal lower bound of 80 on this mask. Two arithmetic paths check 6,504 price certificates. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "finite cover",
+    "exact certificate",
+    "support census",
+    "credit recurrence"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:dd9b89240f381dded85afacbd9a4cb149ff8095f6ad061796fc91e240cc853cf",
+      "reason": "Exact price formula on the 24 named supports."
+    },
+    {
+      "target": "sci:sha256:6f6dc4c3b43df348578bbddbdc8b3b56773d83f59b0cb4fdb7995e4143ae2fcd",
+      "reason": "Original relaxed support census."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Finite residue table."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Published machine reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Covering duality."
+    }
+  ]
+}
