@@ -1,0 +1,37 @@
+{
+  "title": "Two optical hysteresis loops in a spin-crossover crystal study match labeled cycles branch by branch",
+  "abstract": "At 1 K/min the Hiiuk et al. crystal and cycle panels contain closely matching optical traces. Crystal 4 matches cycle 3 within 0.125 K on cooling and 0.052 K on heating across 71 transmission levels. Crystal 1 matches cycle 1 on heating and cycle 2 on cooling. Ten consecutive heating markers on crystal 4 and cycle 3 agree within 0.00166 in normalized transmission. The matches identify which published traces can be distinguished at this precision. Raw specimen and cycle identifiers are needed to establish acquisition identity.",
+  "keywords": [
+    "spin crossover",
+    "thermal hysteresis",
+    "optical transmission",
+    "thermal cycling",
+    "specimen identity"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.cplett.2021.138442"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/branches.png",
+      "caption": "Largest temperature difference between visible traces, in kelvin. Each cell compares one labeled crystal with one cycle at equal normalized transmission levels."
+    }
+  ]
+}
