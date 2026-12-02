@@ -1,0 +1,31 @@
+{
+  "title": "Prime powers persist in the reduced tail of short Egyptian fraction sums",
+  "abstract": "Let b be the reduced denominator of the reciprocal subtotal above height H in a shortest expansion at cutoff N. For fixed r at least two, put x=(eN)^(1/r). The primes occurring in b to exactly the rth power have total log weight (1+o(1))x uniformly up to log H=o(x/log N), starting at floor(eN). The first possible log height for a positive r-free tail denominator in complete expansions with logarithmic excess has order x/log N. At that scale one common length realizes every prime-power class of the harmonic lcm grid. At all five cutoffs 17 through 21 every optimal expansion has a square in its reduced tail denominator above N+k(N)-1. Two searches exclude all 940 mass-admissible squarefree cores. At cutoff 17 the 720 classes of the head through 43 all have complete witnesses of length 115 at height 12384. The pointwise excess problem remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "harmonic sums",
+    "squarefree integers",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:bc7ea742da3e04207f175eedb225ee52388bdafad61ae4e54165c8dd273627d8"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:7a6a78add2ea9268458a3067641604f4520ea5336c7f9f3d8ffaf529bed225d4"
+    }
+  ]
+}
