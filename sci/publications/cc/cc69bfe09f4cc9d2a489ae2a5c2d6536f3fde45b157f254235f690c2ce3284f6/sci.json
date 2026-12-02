@@ -1,0 +1,14 @@
+{
+  "title": "Three Antihydra seeds can survive jointly at every finite horizon with measure zero",
+  "abstract": "Three affine Antihydra seeds have one common surviving residue modulo each power of two. Each finite residue has arbitrarily large integer lifts, while the unique infinite 2-adic offset is −1/19. Thus the joint family defeats every conditioned additive positive-measure certificate. Three members are necessary. We classify the zero-measure case for all triples in two exact Busy Beaver reductions, exclude it for common-slope triples, and give a terminating decision procedure for the three outcomes with at most three members. The blank-tape questions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.LO"}, {"scheme": "arxiv", "code": "cs.FL"}],
+  "keywords": ["busy beaver", "Antihydra", "parity cylinders", "2-adic periods", "finite survival"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a487353843b15081601effa68997affc5000716f7c16500e3d853844de406392", "reason": "Prior joint positive-measure certificate for a Busy Beaver holdout."},
+    {"target": "sci:sha256:18ff56a23e10376f41e600d5feb88427b31442bb03eb34f2eef602293daa26aa", "reason": "Related affine parity and guard correspondence between the two exact maps."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "relations": ["uses"], "reason": "Exact machine reductions and formal proof sources."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity-prefix equivalence in a related Collatz map."},
+    {"target": "doi:10.4153/cjm-1996-060-x", "reason": "Primary 2-adic Collatz parity conjugacy precedent."}
+  ]
+}
