@@ -1,0 +1,50 @@
+{
+  "title": "Two shared roots expose an Antihydra seed cover obstruction",
+  "abstract": "Exact overlap intervals decide joint cover feasibility when two local seed groups share exactly two positive-capacity roots. At a fixed vector for a 66-test Antihydra seed problem, groups 412 and 543 have disjoint intervals and exact joint packing mass 3944191712777/4000000000000. A demand-four price explains the gap and is the only violation in a census of 38616 inequalities. Both blank-tape halting outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "cover mixtures",
+    "marginal consistency",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first root and seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative cover prices and blocking duality."
+    },
+    {
+      "target": "doi:10.1137/1107020",
+      "reason": "Local consistency of finite measures."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2009.09488",
+      "reason": "Local-to-global consistency and gluing."
+    }
+  ]
+}
