@@ -1,0 +1,24 @@
+{
+  "title": "Local background subtraction lowers the test-peak threshold in two triglyceride WAXS runs",
+  "abstract": "We added Gaussian beta-peak signals to early wide-angle X-ray scattering profiles from two triglyceride cooling runs. In the held palm-stearin run, a local score that removes a linear background lowered the peak height for 80% recovery by 83% compared with a single-coordinate intensity score. Both scores used cutoffs with zero calls on the ten unmodified profiles. Direct addition of peaks reproduced the calculation. Cutoffs from the first five profiles gave calls on later unmodified profiles. The result gives a recovery limit for these archived backgrounds.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3406"
+    }
+  ],
+  "keywords": [
+    "triglyceride",
+    "WAXS",
+    "crystallization",
+    "weak peak detection"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
