@@ -1,0 +1,40 @@
+{
+  "title": "Opposite Mössbauer beam tilts reduce the angular range needed to certify field-axis alignment",
+  "abstract": "Two 4 K magnetic sextet fits for a spin-crossover salt assign identical component shares but imply different beam-axis moments. Three of four line ratios were fixed. A transverse ratio of four allows every hyperfine-field axis perpendicular to the beam. For an ideal sextet we derive sharp bounds on the field-axis moment from one or two additional views, allowing arbitrary orientation distributions. At absolute ratio error 0.05, ideal-centered data can certify a mean squared field-axis cosine above 0.95 at opposite tilts just over 33.024 degrees, versus 80.766 degrees for one extra view. To guarantee separation for all possible measurement errors requires 73.652 and 89.682 degrees respectively. These are design thresholds for an unchanged weighted distribution.",
+  "keywords": [
+    "Mössbauer spectroscopy",
+    "magnetic orientation",
+    "spin crossover",
+    "angular measurement",
+    "thermal history"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-51675-1"
+    },
+    {
+      "target": "doi:10.1063/1.1533836"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/angles.png",
+      "caption": "Sharp minimum field-axis moment with absolute ratio error 0.05 in every view. Dots mark the 0.95 boundary. The worst-reading design allows errors under both competing explanations."
+    }
+  ]
+}
