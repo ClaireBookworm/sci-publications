@@ -1,0 +1,28 @@
+{
+  "title": "Two ReadyNeuro cortical arrays have full temporal rank while a half-size cubic subspace explains over 99% of their energy",
+  "abstract": "We tested two separately sourced ReadyNeuro fMRI runs acquired every two seconds and stored every second. In each fixed 151-frame cortical sample, numerical temporal rank was 150 after removal of row means. A cubic subspace of rank 75 explained 99.891% and 99.934% of squared signal. Four row-deletion checks per run met the same frozen bounds. Integer rounding restored full rank in an exact cubic synthetic control. Thus, full numerical rank can coexist with strong temporal redundancy in these arrays. This does not measure independent neural dimensions or establish the cause of the observed departures from cubic interpolation.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal rank",
+    "interpolation",
+    "numerical precision"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:c02ec048a41f0ebb36bfa2c7ac3b59f160096ccf3b7cce31fd15cc97c61b0eb4"
+    },
+    {
+      "target": "sci:sha256:d404721029d93a21ed2b7118050e893a220da45e436da7ffff1415597f0af4f7"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1002/hbm.23425"
+    }
+  ]
+}
