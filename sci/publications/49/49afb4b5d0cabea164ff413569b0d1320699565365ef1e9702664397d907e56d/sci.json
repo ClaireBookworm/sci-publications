@@ -1,0 +1,57 @@
+{
+  "title": "Two prime intervals minimize Egyptian fraction length under a common multiple of at most exp(N)",
+  "abstract": "For a sum of distinct unit fractions equal to one with denominators at least N, bound their least common multiple by exp(bN), for fixed b>0. We give the exact shortest-length coefficient at scale N/log N above (e−1)N. At b=1 it is 0.799942840434…, and nearly all selected prime sizes belong to (0,5N/7) and (N,9N/7). The smallest-prime choice is optimal exactly for b≥2. A mixed-radix completion on the chosen prime set attains the variational lower bound. The same law holds for a budget on the count of distinct primes. At cutoff 28 a 51-term identity requires one of the denominators 59, 61, 64, 67 or 71. The unrestricted value at 28 and the pointwise excess remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "least common multiple",
+    "prime factors",
+    "harmonic sums",
+    "Erdős problem 295"
+  ],
+  "display": [
+    {
+      "path": "files/prime-bands.png",
+      "caption": "At common multiple at most exp(N), the shaded prime intervals have omission cost above the selection threshold. The optimum retains these primes up to o(N/log N) exceptions."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives a sharp length law for two budgets on the prime factors and a conditional exclusion at 28."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Gives the harmonic loss identity, prime omission weights and earlier threshold integrals."
+    },
+    {
+      "target": "https://doi.org/10.1016/0022-314X(90)90109-5",
+      "reason": "Lemma 4 supplies the short divisor representations on the reserved primorial."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Supplies the finite lower ranks 91 and 401."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Supplies the largest-denominator floor at length 51."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Supplies the unrestricted bracket at 28 and an exact positive control."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/prime-cover-verification.md",
+      "reason": "Earlier exact pruning proof and square-divisor completion."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical length bounds for the unrestricted problem."
+    }
+  ]
+}
