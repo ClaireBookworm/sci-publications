@@ -1,0 +1,32 @@
+{
+  "title": "Groups of m nearby primes force a denominator spread of order N^(2m)",
+  "abstract": "Retain the last consecutive Egyptian fraction head below one at cutoff N, with deficit R. In disjoint spans, group at least a fixed fraction θ, 0 < θ < 1, of its upper-half primes into m-tuples, m ≥ 2, each with one sole shared further denominator. Their spread is at least a constant times N^(2m) for centers through exp(c log N log log N), c < 1/log 2. At polynomial ceilings H above a sufficiently large multiple of max(N^(2m), N/(R log N)), a full identity attains width O(N^(2m)) and height at most H. This gives least whole height of order N^(2m) on a density-one family. At unrestricted centers, t prescribed groups can use consecutive terms in exactly t! residue classes when all marks are at least t. At cutoff 501, 31 ordered triples have exact least whole height 5155785059075913302. The unrestricted length question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "prime tuples",
+    "denominator height",
+    "sieve methods",
+    "Chinese remainder theorem",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:15d0a8c48ae5ebee35eb3141c0e4750bea723d163271f31093e3430847994f49"
+    },
+    {
+      "target": "sci:sha256:3efbf42277f54efbf1cba34aba5ebb88bed58ffa1eef29b9614e93f417493cba"
+    },
+    {
+      "target": "sci:sha256:2a75385c99a2fd9b4586b88fc4377c48be8309710d83544fe750cbab7985deb2"
+    }
+  ]
+}
