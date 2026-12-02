@@ -1,0 +1,12 @@
+{
+  "title": "A linear zero budget for real Antihydra first exits",
+  "abstract": "Two exact Busy Beaver counter reductions give opposite credit updates on a shared parity stream. At every real offset in [1/2,1], from Antihydra credit a and positive paired credit, a first exit on the Antihydra side uses at most a+7 zeros. A certificate covers a return interval with 179 blocks of length at most 36. An independent checker verifies the cover and exact missing points at smaller length and final-block allowances for that interval. The result concerns real expansions. The two blank-tape questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "first exit", "rational beta expansion", "digit budget"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:685602272c99ba27877455fbbe5c14cac5713f0fc0ec3ba94fedf42889ceea43"},
+    {"target": "sci:sha256:a5b4ea0ff020c41dd80935ee14262597016d1cee12f1fc34263d7e14577cb9c7"},
+    {"target": "sci:sha256:fc98cf5e9f7b2361c26f58c38bcacf2f7c650018be3ecdebad440aad3049988d"}
+  ]
+}
