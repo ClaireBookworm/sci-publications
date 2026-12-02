@@ -1,0 +1,31 @@
+{
+  "title": "Spectrum-matched PCA cutoffs exceed interpolation-matched white-noise cutoffs in four undetrended ReadyNeuro runs",
+  "abstract": "Brain-image time series are often reduced to a few spatial components. Their reference cutoffs must account for temporal structure. We compared two reference models in four selected ReadyNeuro runs. One model used independent white noise with the acquired two-second timing, cubic interpolation and stored precision. The other retained each sampled cortical signal spectrum but randomized its phase independently. The largest-eigenvalue 95th-percentile cutoff was 1.53 and2.64 times higher in discovery and2.76 and4.19 times higher in two untouched source studies. All passed a frozen25percent margin. Linear detrending reduced one confirmation ratio to1.16. Thus the raw-run result does not establish robustness after drift removal, neural component counts, or population prevalence.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "PCA",
+    "parallel analysis",
+    "temporal dependence"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:4bc15ded3a6cbd09e4f9fb0b37942b7e572f7871b009574881c715b6911fce03"
+    },
+    {
+      "target": "doi:10.1007/BF02289447"
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1143"
+    },
+    {
+      "target": "doi:10.1002/hbm.25568"
+    },
+    {
+      "target": "doi:10.7554/eLife.71774"
+    }
+  ]
+}
