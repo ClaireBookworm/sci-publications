@@ -1,0 +1,32 @@
+{
+  "title": "A constant growth rate fits five perovskite phase fractions that give a 198 kJ/mol apparent slope",
+  "abstract": "Five freely refined neutron diffraction fractions of deuterated methylammonium lead iodide at 169–171 K give 198 kJ/mol when their reported logarithmic slope is multiplied by the gas constant. The published value is 23.5 kJ/mol. A constant growth rate at Avrami exponent 2.5 fits the same fractions within 0.46 percentage points, while a growth rate with an imposed 23.5 kJ/mol barrier fits within 0.69 points. Through 175.5 K any nondecreasing transformed rate requires a 4.18-point fraction adjustment at nominal temperatures. Independent temperature shifts of ±0.50 K remove this constraint. The calculation audits one powder ramp and gives a test for separate heating rates.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "neutron diffraction",
+    "nonisothermal kinetics",
+    "Avrami equation",
+    "phase fraction",
+    "activation energy",
+    "methylammonium lead iodide"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fraction.png",
+      "caption": "Freely refined fractions on heating. Left, a constant growth rate fits the early rise. The orange line uses 23.5 kJ/mol as the direct apparent slope and the best uniform-error intercept. Right, the transformed fraction falls below a continuation of the early secant. All points come from one powder sweep."
+    }
+  ]
+}
