@@ -1,0 +1,34 @@
+{
+  "title": "Four chlorides per cobalt cannot give a 90% four-chloride reference at 3 mM in a published ionic-liquid model",
+  "abstract": "In a published model for dry [C4mim][Tf2N] at 298.15 K, four chloride equivalents give 59.0% four-chloride cobalt in an initially 3 mM optical titration. Mass balance rules out 90% at this charge throughout a sensitivity box of one reported standard deviation per log formation constant. A 131 mM chloride stock can reach 90% throughout the box while retaining at least half the starting cobalt concentration. Absolute cumulative heat from 25 additions tests the fitted model. Independent preparations are needed to confirm the fractions.",
+  "keywords": [
+    "precursor reference",
+    "cobalt chloride",
+    "conditional formation constants",
+    "calorimetry",
+    "ionic liquid"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3402"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.molliq.2025.128162"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/stock.png",
+      "caption": "Chloride stock needed to reach 90% four-chloride cobalt when the addition doubles the starting volume. The dots show the two published stock recipes. The lines use the central fit and weakest-binding corner."
+    }
+  ]
+}
