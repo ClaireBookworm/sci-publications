@@ -1,0 +1,16 @@
+{
+  "title": "Sharp exact return thresholds for paired Antihydra counters",
+  "abstract": "Two Antihydra counters may choose a common starting offset, with fixed nonzero normalized integer difference and initial credits (1,1). We certify live exact returns that restore both credits to one and end with difference nonzero modulo eight. For a fixed difference valuation 3k+r, the least uniform tail threshold is 3k+21 tests, except for k at least one and r=0, where it is 3k+18. The proof combines full residue checks at 33, 36 and 39 tests with an exact reduction of the shared prefix and exhaustive tests of the available credit. Both blank-tape machines remain holdouts.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "credit return", "parity", "difference set", "valuation"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:bd457e99af39c658e03e885dd87cd790dd2b3aaffc294d8cd147ff9fc2469379", "reason": "The 30-test split and the earlier sufficient threshold of 42."},
+    {"target": "sci:sha256:8e26d123d4504379fbea8c55a5ec0ce50bda5bccfbde730a29a01a37864a981a", "reason": "The prescribed 27-test split."},
+    {"target": "sci:sha256:ea3bc924e86655cf2ec7c2c1f9adc08a87a6c9a1b3b0c8b25d17b9c93c05b5d0", "reason": "The 21- and 24-test blocks and an 18-test obstruction."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "The exact macro reductions and linked proofs."}
+  ]
+}
