@@ -1,0 +1,56 @@
+{
+  "title": "Two signed unit fractions never connect harmonic deficits three starts apart",
+  "abstract": "Let r_n be the positive deficit just before consecutive reciprocals from n reach one. For every n at least 2, r_(n+3)-r_n has no expansion into at most two signed unit fractions. At distance two the six-entry upper strip is impossible at every start, and the full census through 10^7 has just the starts 3 and 4. For all sufficiently large n and all 3 <= d <= n^(1/40), even two rational terms of absolute numerator at most n^(1/40) cannot give r_(n+d)-r_n. Centering both strips forces a cubic lower bound on the error of a single bounded-numerator term. A second integer closes the limiting denominator-product case. Power-saving counts hold at distances one and two, and two direct contractions add 150 adjacent witnesses through 10^100. The pointwise excess problem for unrestricted positive Egyptian fractions remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "Erdős problem 295",
+    "signed unit fractions",
+    "Diophantine approximation",
+    "denominator bounds"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives a spacing obstruction and exact certificates for signed corrections to the consecutive harmonic heads."
+    },
+    {
+      "target": "sci:sha256:63ad975c7f0b57465fdc4ed3ef1c02deb8afbb7a2d7ef4b9537b606f6ef9e2a9",
+      "reason": "Provides the qualitative density-zero theorem, the sharpness construction, the prior census and four earlier construction rules."
+    },
+    {
+      "target": "sci:sha256:457e95d28ad5cf5797886a3a23e1e85e779a24d3cb4209127cf99f1977793220",
+      "reason": "Counts short signed repairs around one common shift in every window."
+    },
+    {
+      "target": "sci:sha256:084933a1ddc48c7a768e6b6168274a383bcd1f9a1219bc2346de40a7597b6345",
+      "reason": "Supplies prior denominator bounds for the difference of crossing intervals."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Gives the historical Egyptian fraction construction."
+    },
+    {
+      "target": "https://doi.org/10.5802/pmb.67",
+      "reason": "Theorem 1.1 states the rational-argument exponential measure needed for uniformity."
+    },
+    {
+      "target": "https://doi.org/10.1515/crll.1932.166.118",
+      "reason": "Proves the classical transcendence measure for e."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.11354v3",
+      "reason": "Uses centered harmonic expansions and special convergents of e."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Studies excess of unrestricted positive expansions by comparing nearby starts."
+    }
+  ]
+}
