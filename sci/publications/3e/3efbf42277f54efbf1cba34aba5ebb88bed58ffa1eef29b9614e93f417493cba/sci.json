@@ -1,0 +1,31 @@
+{
+  "title": "Shared prime factors force extra terms below a cubic height",
+  "abstract": "For distinct Egyptian fractions with denominators between N and o(N³), the excess length above (e−1)N has lower coefficient at least 1.3612651620 in units of N/log N. Below o(N^(5/2)) the coefficient is at least 1.4802622791. The proof prices each connected group of large prime factors and also bounds the lcm of terms escaping a ceiling. At cutoff 100000 every identity of at most 176828 terms sends at least 3645 primes above 40 billion. A 173593-term identity is certified. For a full consecutive head with deficit R and D=1/(NR log N) tending to infinity with log D=o(log N), the least completion height is asymptotic to eN/(R log N). The unrestricted pointwise length question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "prime factors",
+    "denominator height",
+    "harmonic sums",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:038250e910680c5199527f47e1bfbc69947b811fd1acb907b3fb07c3684fbc30"
+    },
+    {
+      "target": "sci:sha256:4d6e5b01a77b8b36bd1f247b2499cc9c4a08823e3809007966b4cbc9d84fb82c"
+    },
+    {
+      "target": "sci:sha256:2f8df3aba75a4171f3f1a583bf56c1fa525a4cae84493365c65628b7dd7ec813"
+    }
+  ]
+}
