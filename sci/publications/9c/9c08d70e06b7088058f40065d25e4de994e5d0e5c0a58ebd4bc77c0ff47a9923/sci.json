@@ -1,0 +1,38 @@
+{
+  "title": "At 14\u00b0, two nickel dislocation segments allow at most 1.49 and 1.07 pixels of stereo gain",
+  "abstract": "We tested whether depth from 1\u00b0 and 20\u00b0 electron channeling images improved the predicted positions of two dislocation segments in one nickel crystal. In a withheld 14\u00b0 image the correction reduced median paired error by 1.43 and 1.07 native pixels. The separation of the two predictions limited the largest possible gains to 1.49 and 1.07 pixels. A two-pixel validation target was therefore out of reach at this angle. At 26\u00b0 the geometric separation was larger, but changing the surface registration reversed the result on one segment. Known six-pixel displacements were recovered on both segments. The bounds can be calculated before acquiring a test view.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "stereo microscopy",
+    "dislocation depth",
+    "nickel",
+    "electron channeling contrast imaging",
+    "tilt angle",
+    "image registration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.57745/CYGMO4"
+    },
+    {
+      "target": "doi:10.1016/j.scriptamat.2026.117234"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/tilt.png",
+      "caption": "Lines give the largest possible median paired gain at each tilt for the fixed discovery segments and geometry. Dots show the measured 14\u00b0 gains. A two-pixel gain first becomes geometrically possible near 18.6\u00b0 and 25.9\u00b0. Registration and contrast also affect an actual test."
+    }
+  ]
+}
