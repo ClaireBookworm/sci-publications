@@ -1,0 +1,7 @@
+{
+  "title": "The excess length of an Egyptian fraction sum under a slowly growing height ceiling",
+  "abstract": "Let k(N,H) be the least number of distinct denominators in [N,H] whose reciprocals sum to one. For H=N exp((log N)^β) with 0<β<1 fixed, k(N,H)−(e−1)N is asymptotic to (1−β)N log log N/log N at every sufficiently large N. At each fixed ceiling λN with λ>e the coefficient is 1. The least possible largest denominator equals eN+(e+o(1))N log log N/log N, attaining Croot’s earlier lower coefficient. Large-prime cofactor numerators force either deletions or corrections. A narrow interval of cofactors supplies every local residue. At N=10000 the least largest denominator is between 42580 and 42632. With every denominator at most 45000 the minimum length lies between 21352 and 21413. Independent integer computations verify the two brackets. The unrestricted pointwise length question remains open.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions","denominator bounds","harmonic sums","modular subset sums","Erdős problem 295"],
+  "citations": [{"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},{"target":"sci:sha256:365e1f1f698db041eafd14652822ef8c414d016fec5b12eba05e6da284489baf"}]
+}
