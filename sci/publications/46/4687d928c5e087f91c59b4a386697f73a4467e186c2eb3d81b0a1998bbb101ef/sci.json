@@ -1,0 +1,43 @@
+{
+  "title": "Broadened endpoint profiles fit three diffraction bands in densified silica despite a change in modeled ring shape",
+  "abstract": "In silica recovered from 7.7 GPa at 400 \u00b0C, a mixture of room-temperature and 1200 \u00b0C endpoint profiles fits three measured bands on two probes. Its largest RMS error is 4.706% of the band intensity range with separate endpoint broadening and per-band normalization. In the diffraction-refined model, 9.29% of oxygen five-rings have a lifetime-to-squared-radius ratio at or below 0.18910. Even after a factor of 1.05 allowance, the endpoint populations can supply at most 6.59%. Ring-specific uniform shrinkage preserves this ratio. Thus a finite excess of modeled ring shapes can coexist with an acceptable endpoint profile fit. These comparisons concern archived models and plotted curves.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.15125/bath-01106"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.107.144203"
+    },
+    {
+      "target": "doi:10.1038/s41427-020-00262-z"
+    }
+  ],
+  "keywords": [
+    "silica glass",
+    "densification",
+    "neutron diffraction",
+    "ring shape",
+    "endpoint mixtures"
+  ],
+  "display": [
+    {
+      "path": "files/shape.png",
+      "caption": "Left: minimum six-ring mass that cannot be paired within a factor of 1.05 in normalized opening. Right: errors of one broadened endpoint mixture for the 400 \u00b0C glass. The broken line is the 5% band-range criterion."
+    }
+  ]
+}
