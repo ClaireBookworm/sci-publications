@@ -1,0 +1,45 @@
+{
+  "title": "Constant element corrections miss the sulfur profile by at least 8.27% in one Ba–Zr–S–O film",
+  "abstract": "We tested whether constant corrections for Ba, Zr and S can explain sulfur balance across three sulfurized thin films. We fitted six strips per film and allowed separate corrections on each film. The smallest possible largest relative sulfur errors were 2.36%, 4.68% and 8.27%. In the last film an interior strip had 1.408 sulfur atoms per cation where its two ends predicted 1.193. Three strips alone prove the error bound. Only one film passed the registered 5% failure threshold across all strip choices. Oxygen retention and a position-dependent fluorescence response remain possible.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "sulfurization",
+    "element balance",
+    "X-ray fluorescence",
+    "thin films"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:b3eef960b3d4755a5c40d1bdc595d9a2076b238aa45bdc54f1c946535e24de15"
+    },
+    {
+      "target": "doi:10.5281/zenodo.18759411"
+    },
+    {
+      "target": "doi:10.1039/D6TC02611G"
+    },
+    {
+      "target": "doi:10.48550/arXiv.1910.04978"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/strips.png",
+      "caption": "Sulfur atoms per cation against Ba fraction in six spatial strips on each 1000 °C film. The dashed line connects the two end strips. Each panel represents one preparation."
+    }
+  ]
+}
