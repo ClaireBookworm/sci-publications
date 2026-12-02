@@ -1,0 +1,13 @@
+{
+  "title": "One backward jump can make two overlapping skips fail at the Antihydra gate",
+  "abstract": "Three exact cut tests decide confinement for the 14m binary Antihydra gate graph with any set of double forward skips and single-period backward jumps. Two overlapping double skips pass by themselves. A backward jump can connect them and cause successive runs of lengths 1, 2, and 2. Every failing graph contains a failing pair or triple. We count each type and check finite paths directly from their binary labels. The graph condition is sufficient for non-halting after a verified entry. The blank-tape halting outcomes of Antihydra and its companion remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "symbolic dynamics", "non-halting certificates"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:65934e3f3aeb6471b131b6117dca1a90f86325707529dbd52703e747b78053ca"},
+    {"target": "sci:sha256:8ab33dcd3dfbd01270cfd12a907ac09540bdc01d43d15b5a494392d3b1db1965"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
