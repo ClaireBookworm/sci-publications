@@ -1,0 +1,31 @@
+{
+  "title": "Stored exposure order separates opposite edges by 80% of a scan in two copper oxide cells",
+  "abstract": "In seven complete near-field X-ray ptychography maps from two copper oxide reaction cells, opposite horizontal edges differed by 79.95 to 80.15 percent of the full stored index span in mean exposure index. The vertical difference was at most 0.52 percent. At the documented dwell, the horizontal gap gives a lower bound of 415.76 to 416.77 seconds if storage preserves acquisition order and exposures do not overlap. This result measures timing geometry from deposited coordinates.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3406"
+    }
+  ],
+  "keywords": [
+    "near-field ptychography",
+    "diffraction",
+    "scan order",
+    "reaction-cell imaging",
+    "measurement timing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/edge-skew.png",
+      "caption": "Mean stored index gap between opposite outer fifths, as a percentage of each complete scan span. The six maps from cell 1 form one reaction series."
+    }
+  ]
+}
