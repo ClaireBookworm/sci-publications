@@ -1,0 +1,37 @@
+{
+  "title": "A fivefold increase in feldspar dose exceeds the fixed-site freezing prediction in one powder series",
+  "abstract": "At \u221212.52 \u00b0C, at most 8% of droplets froze at 1 mg/mL of feldspar powder LNaK2 and at least 86% froze at 5 mg/mL, allowing \u00b10.2 \u00b0C per curve. Even an arbitrary fixed distribution of droplet susceptibilities at the reported dose ratio needs a 14.31-percentage-point adjustment per curve somewhere on the ramp. Across five held powder samples, separate fixed effective doses fitted the archived curves within 3.42 points per curve. A shared dose correction required 8.80 points. Batch-specific curves are unavailable.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5194/acp-26-5635-2026"
+    },
+    {
+      "target": "doi:10.5281/zenodo.17396669"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "ice nucleation",
+    "feldspar",
+    "dilution",
+    "active-site density",
+    "droplet freezing"
+  ],
+  "display": [
+    {
+      "path": "files/doses.png",
+      "caption": "Smallest change needed per archived frozen fraction to fit the four concentrations of each held powder, allowing \u00b10.2 \u00b0C per curve. The dashed line marks five percentage points."
+    }
+  ]
+}
