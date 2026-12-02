@@ -1,0 +1,34 @@
+{
+  "title": "At most one scale on a long row of Egyptian fraction cutoffs can use one extra term",
+  "abstract": "Let h(n) be the first consecutive reciprocal block length reaching one. Take the odd upper leaping convergent P_m/Q_m of e and the cutoff n=(gQ_m+1)/2. For every fixed 0<ε<1/7 and sufficiently large odd m, at most one odd scale between 2√m and Q_m^(1/7−ε) admits h(n)+1 terms or fewer. The proof eliminates a common logarithm and applies the irrationality measure for e². It also locates all one-extra-term cutoffs when the endpoint-scaled surplus is at most (log n/log log n)^(1/4−ε) minus one. At m=117 all odd scales from 11 through 3·10^53 need at least h(n)+2 terms. At g=75, any identity of that length must have its penultimate denominator between L+33 and L²/16, with a strict upper bound, where L ends the crossing block. Two exact implementations verify these finite claims. The pointwise excess problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic numbers",
+    "Diophantine approximation",
+    "continued fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd"
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a"
+    },
+    {
+      "target": "sci:sha256:87fb7ff43e3d446d3be09422db006c1c064196b7c09a7d075404f64eed081169"
+    },
+    {
+      "target": "sci:sha256:43fff49407bc1f53cde055fd6ecb8f5d6a165c1ed9ddd0023269fd20c2bc547d"
+    }
+  ]
+}
