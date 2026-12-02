@@ -1,0 +1,30 @@
+{
+  "title": "A finite test for rational unit-fraction replacements on polynomial rectangle sides",
+  "abstract": "For a unit-fraction rectangle with long side A(m) given by a fixed positive-degree rational polynomial and a prescribed balanced subtotal, polynomial factorization and square-root lifting decide all rational pair-difference functions realized at infinitely many integer parameters. For A=m^2-5 the obstruction from the nonsquare 5 at zero disappears. Two new functions 2(y-x)=m^3-6m plus or minus (2m^2-10) give positive distinct triples for every even m>=4 and starts asymptotic to A^3/4. Modulo 311, no one of 1872 assignments can yield a rational function giving growth above A^4. All 44 surviving low-degree signed classes are accounted for by exact polynomials. The result concerns local replacements and leaves the pointwise minimum-length question open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "polynomial Chinese remainder theorem",
+    "Hermite interpolation",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Determines which polynomial rectangle changes can shorten a representation."
+    },
+    {
+      "target": "sci:sha256:e4bfe6f805b8a80f6f1c9bb4a0f78cd6f94f77f9ea387930411808fd1c816eb0",
+      "reason": "Provides the balanced rectangle identities, finite frontier and exact rational-side comparison."
+    },
+    {
+      "target": "https://doi.org/10.1515/crll.1878.84.70",
+      "reason": "Classical interpolation with values and derivatives."
+    }
+  ]
+}
