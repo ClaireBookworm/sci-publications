@@ -1,0 +1,31 @@
+{
+  "title": "A changing iodine bend can extinguish the 471 reflection while 811 stays bright in tetragonal MAPbI\u2083",
+  "abstract": "Two measured superlattice amplitudes in a methylammonium lead iodide crystal gave a temperature endpoint ratio change of 0.932. Omitting the last point reversed the trend. We calculated a different pair for an oriented crystal. The 471 and 811 reflections have identical spacings. The iodine contribution at 471 passes through zero at a bend of 6.47 or 9.41 degrees with two published displacement tensors, while 811 stays finite. Both angles fall in the measured bend range. The calculation predicts a reflection that can disappear and return without a new structural state. A single-crystal experiment can test it.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "iodine",
+    "superlattice reflection",
+    "octahedral tilt",
+    "perovskite",
+    "displacement tensor"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/reflections.png",
+      "caption": "Left, single-crystal amplitudes from Kawamura et al. Bars show symbol-reading intervals. Right, calculated intensity ratios at equal spacing for three specified displacement tensors. The two panels use different reflection pairs."
+    }
+  ]
+}
