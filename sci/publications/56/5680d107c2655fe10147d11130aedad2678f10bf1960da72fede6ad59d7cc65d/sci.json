@@ -1,0 +1,11 @@
+{
+  "title": "Exact gate-defect cost at reset one and cap three",
+  "abstract": "For finite cap-three return graphs with reset allowance from one to below two, the greatest canonical height-threshold cut cost is the number of zero-rule violations plus one if any one-rule violation exists. A direct argument charges each rise of a chosen cut path to a distinct zero violation and charges one further violation at its last point. Explicit binary words give unique cuts attaining the formula at every pair of counts. With reset below one every failure has a prefix cut. The graph result applies to the signed-credit framework for Antihydra and a second Busy Beaver holdout. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "ordered reachability", "threshold cuts"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:60339745442b8e2519804c91639822db87ae145ee7ecd5b558ab70cd5ae7ef1e"},
+    {"target": "sci:sha256:c8b02046fe6c812afc56f27618898c2e49e006d7531ec2bf8cebcaaf62204bcc"}
+  ]
+}
