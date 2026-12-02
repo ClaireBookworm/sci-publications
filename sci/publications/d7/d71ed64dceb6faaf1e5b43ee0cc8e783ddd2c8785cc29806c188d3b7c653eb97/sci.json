@@ -1,0 +1,40 @@
+{
+  "title": "A dim Bragg reflection requires a brighter pure low-spin endpoint in two published spin-crossover simulations",
+  "abstract": "In two published 32 K diffraction simulations, an isolated reflection falls below the intensity possible from separate domains at the known spin fraction. The loss also limits the pure low-spin reflection. For fixed endmember amplitudes, this reflection must be at least 1.235 times as bright as the high-spin reference at 5% conversion and 1.137 times as bright for a marker at 20% conversion. The calculation allows spatial variation in conversion and gives an experimental test with a pure reference. The endpoint prediction is sensitive to relative gain and fraction error. The inputs are simulated intensities from one structural pair.",
+  "keywords": [
+    "spin crossover",
+    "diffraction",
+    "Bragg intensity",
+    "phase fraction",
+    "destructive interference"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1107/S0021889807040149"
+    },
+    {
+      "target": "doi:10.1107/S0909049505014561"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/loss.png",
+      "caption": "Two mixed reflections fall below the minimum intensity for separate domains and below the minimum for a pure low-spin endpoint no brighter than high spin. The bars cover both plot readings."
+    }
+  ]
+}
