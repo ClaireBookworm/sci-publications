@@ -1,0 +1,37 @@
+{
+  "title": "One cold powder scan predicts fine angular structure in some lead chloride diffraction records",
+  "abstract": "One 100 K scan of a 50% Cs lead chloride powder predicts the bin-to-bin shape near two peaks in a 13% Cs powder, with median correlations of 0.948 and 0.985 across 39 scans. The same reference fails in the 63% and 75% powders. In 51 other windows, the median fourth-difference correlation in the 13% powder is 0.780, compared with \u22120.025 after shifting the reference sequence. Two pure-Cs records give different results at four matched temperatures on identical angular grids. Fine angular structure can repeat across powders, so its recurrence alone cannot establish a structural state. The physical source of the common signal remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/D2CP02131E"
+    },
+    {
+      "target": "doi:10.82444/warw.33834784.v1"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "angular correlations",
+    "perovskite",
+    "detector response",
+    "lead chloride"
+  ],
+  "display": [
+    {
+      "path": "files/detail.png",
+      "caption": "Standardized second differences near 42 degrees. The cold 13% and 50% Cs powders share a bin-by-bin shape. Two archive records of pure Cs at 290 K give different patterns on the same angular grid. Standardization displays shape and removes amplitude differences."
+    }
+  ]
+}
