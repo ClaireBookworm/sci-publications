@@ -1,0 +1,55 @@
+{
+  "title": "The number of complete Egyptian fraction sums above a cutoff follows the unrestricted count at the excess length",
+  "abstract": "For each modulus b there is a distinct unit-sum identity of length O(1+log log(3b)) whose greatest denominator is divisible by b. The order is sharp. This one identity injects every r-term expansion of a/b, for all numerators, into unrestricted unit-sum expansions with that many extra terms. Let h be the harmonic crossing length at a lower cutoff N, and F the unrestricted full count. The count at h+t terms is bracketed by F(t−O(log N)) and F(t+O(log N+log log(t+3))) once t is large enough for the lower index. Thus moving cutoffs with log N=o(t) have the same lower and upper limiting double-log count slopes as the unrestricted sequence. The double logarithm of the greatest possible denominator is asymptotic to t log 2. At seven terms the first modulus absent as a divisor of a greatest denominator is 3541. Its exact first length is eight. The pointwise Erdős excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "largest denominator",
+    "representation count",
+    "rational sums",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Compares full exact-length representations at a moving cutoff with unrestricted counts."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "The preceding result counts the possible omissions, identifying what is lost by forgetting the tails."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "The uniform proper rational theorem supplies the short initial sum. The unrestricted count absorbs the small initial lists."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Gives the logarithmic upper bound for the minimum length in a moving harmonic block."
+    },
+    {
+      "target": "https://arxiv.org/abs/2512.22083v2",
+      "reason": "Studies the first integer absent as an actual denominator at a specified length."
+    },
+    {
+      "target": "https://doi.org/10.1134/S0001434614010295",
+      "reason": "Earlier divisor splitting and unrestricted counts."
+    },
+    {
+      "target": "https://doi.org/10.1080/00029890.1922.11986179",
+      "reason": "Classical extremal bounds for unrestricted lists."
+    },
+    {
+      "target": "https://arxiv.org/abs/2012.05984",
+      "reason": "Representation counts for a rational at fixed length."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original bounds of Erdős and Straus."
+    }
+  ]
+}
