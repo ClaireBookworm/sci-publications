@@ -1,0 +1,64 @@
+{
+  "title": "The shortest Egyptian fraction sum at cutoff 27 has 50 terms",
+  "abstract": "The least number of distinct denominators at least 27 whose reciprocals sum to one is 50. A complete 49-term exclusion allows the largest denominators to be arbitrarily large. With exactly two denominators above 50,000, a reciprocal interval reduces 372,619,179 candidate cores to 667,165 exact pair tests. A separate calculation checks the same core range. At cutoff 28, a 51-term list cannot retain the 46 small denominators other than 27 of the exhibited shortest cutoff-27 list, even with five new denominators free to change. The full cutoff-28 minimum remains either 51 or 52. These finite results leave the pointwise Erdős question open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "number theory",
+    "exact enumeration",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Determines a finite minimum and tests an arithmetic condition on the last two denominators."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Provides the earlier 49–50 bracket, the 50-term witness and the cutoff-26 control."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the lower bound k(25)≥46 and the earlier fixed-triple exclusions."
+    },
+    {
+      "target": "sci:sha256:ccb5ea43144aa68d4f7b13ccf6e0d0db3fa3165e3b759b0832685a588c3ca2eb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the uncapped tail solvers and the single-large-denominator residue certificate."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the three-term gcd formula and the earlier cutoff witnesses."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Gives the exact cutoff-23 result."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    }
+  ]
+}
