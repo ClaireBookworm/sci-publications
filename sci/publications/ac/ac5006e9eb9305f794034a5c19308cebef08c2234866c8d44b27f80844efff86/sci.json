@@ -1,0 +1,42 @@
+{
+  "title": "A product clock predicts precursor half-loss 33 seconds late in an additive-treated perovskite film",
+  "abstract": "In two perovskite annealing traces, a clock fitted to the 20% and 80% product rise predicted precursor half-loss at 55.73 s in the FPGC-treated film. The reported trace crossed at 22.59 s. Allowing each landmark five percentage points of signal range and a full sample bracket leaves a forecast 9.44 to 51.67 s late. The control reached 20% product before precursor half-loss. The treated film reached these milestones in reverse order. This limits time alignment of the two diffraction signals in one study.",
+  "keywords": [
+    "perovskite crystallization",
+    "in situ X-ray diffraction",
+    "precursor conversion",
+    "time alignment"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:9983f20dbafb3764e6ad72fecabe2e00ff1f2d3a84398bf90f076dfd4d5ddc40"
+    },
+    {
+      "target": "doi:10.1038/s41467-026-76425-3"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-54113-4"
+    },
+    {
+      "target": "doi:10.3389/fenrg.2021.749604"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/clock.png",
+      "caption": "Each panel shows one recipe on the same 100 s anneal. Open, enlarged circles mark 20% of the product rise and half-loss of the precursor signal. Their order reverses between the two reported traces."
+    }
+  ]
+}
