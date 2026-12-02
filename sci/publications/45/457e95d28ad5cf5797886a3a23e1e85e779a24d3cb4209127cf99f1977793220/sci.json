@@ -1,0 +1,13 @@
+{
+  "title": "Most harmonic deficits in every short interval need logarithmically many signed unit fractions at high precision",
+  "abstract": "Stop the consecutive reciprocal sum from n just before it reaches one. In every interval of Y consecutive starts in [X,2X], all but O_epsilon(Y^epsilon) of these deficits need at least c_epsilon log Y signed unit fractions for accuracy n^(-Y). At most ceil(log_2 Y) positive terms suffice for every start when Y is at least three. The counting bound allows one common real translation and unrestricted denominators. Two exact checks through ten million find just three deficits expressible by two signed units or fewer. At starts 10000, 100000 and 1000000, exact signed repairs require at least 8, 10 and 12 terms. The net excess of a shortest identity is a separate open question.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions","harmonic sums","signed unit fractions","rational approximation","Erdős problem 295"],
+  "citations": [
+    {"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b","reason":"Bounds the number of signed edits or approximate repairs of a consecutive head."},
+    {"target":"sci:sha256:084933a1ddc48c7a768e6b6168274a383bcd1f9a1219bc2346de40a7597b6345","reason":"Supplies the harmonic strip denominator bound at every short distance."},
+    {"target":"sci:sha256:8468a474e5bdef0ed2a5d8fd58787fabd4c2ee5faa81f78e8a655e49027cf785","reason":"Develops distance counting for exact tails on thin rows of cutoffs."},
+    {"target":"sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56","reason":"Uses prime residues for candidate tails in the original excess problem."},
+    {"target":"https://doi.org/10.1016/j.jnt.2022.07.005","reason":"Studies positive Egyptian underapproximations."}
+  ]
+}
