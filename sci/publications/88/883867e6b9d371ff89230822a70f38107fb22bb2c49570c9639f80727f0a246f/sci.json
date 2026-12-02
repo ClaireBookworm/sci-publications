@@ -1,0 +1,11 @@
+{
+  "title": "Protecting agreement gain down to 5% costs 1.046 more bits of score range",
+  "abstract": "With a fixed agreement cue and calibrated role probabilities, a split of equal-mean baseline probabilities can increase measured agreement gain. We find the minimum bounded proper score range that prevents this increase for every finite channel in a chosen prior band. Matching log scores from 10% to 90% and protecting priors from 5% to 95% requires about 1.046 extra bits of range over a tangent cap. A two-call construction proves the lower bound. A score attains it and passes separate direct checks in constructed models.",
+  "categories": [{"scheme": "anzsrc-for", "code": "4704"}],
+  "keywords": ["verb agreement", "proper scoring rules", "calibrated probabilities", "role decoding"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"},
+    {"target": "sci:sha256:211db6ed8ebea559936f6d270321b2827ad549df946647bd0ab872650b0a5ef1"}
+  ]
+}
