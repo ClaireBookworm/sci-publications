@@ -1,0 +1,13 @@
+{
+  "title": "Monotone drift cannot reproduce three published carbonate depth profiles",
+  "abstract": "We computed the smallest change needed to make depth means from three serial operando WAXS maps monotone. Two held maps of one lithium symmetric cell needed maximum adjustments of 28.05% and 36.14% of their mean intensity spans. A uniform specimen with a common monotone drift and depth blocks visited in sequence would give monotone means. The third map needed 15.08% when medians replaced means. A short temporal pulse can still produce a spatial-looking feature.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "3406"}],
+  "keywords": ["operando diffraction", "WAXS", "raster scan", "lithium carbonate", "isotonic fit"],
+  "citations": [
+    {"target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ],
+  "display": [
+    {"path": "files/monotone.png", "caption": "Measured depth means and one closest monotone fit for each full map. Each panel has its own intensity scale."}
+  ]
+}
