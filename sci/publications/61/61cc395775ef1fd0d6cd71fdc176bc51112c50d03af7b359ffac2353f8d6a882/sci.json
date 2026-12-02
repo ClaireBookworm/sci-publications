@@ -1,0 +1,43 @@
+{
+  "title": "Two wall positions in a graded FeRh film require a 423 K reference-film contrast under linear mixing",
+  "abstract": "In a graded iron–rhodium film, a magnetic phase boundary moved from 6.2 nm at 373 K to 49.5 nm at 523 K on warming. In a linear mixture of two deposition targets, the measured iridium-to-palladium signal permits at most a 0.331 change in target fraction between these two walls. The implied transition temperatures of the individual target films must differ by at least 423 K. This uses a 5 nm average of the plotted signals, ±2 nm per wall depth and ±5 K per temperature. Using the unsmoothed trace reduces the limit to 325 K. An interior wall at 398 K lies 33.1 K below a chord required by the same mixing rule at the nominal depths. Matched single-target reference films and a local magnetic map can test the interpretation. The limits describe one published film.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "FeRh",
+    "dopant gradient",
+    "phase boundary",
+    "polarized neutron reflectometry",
+    "elemental line scan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/1.4907282"
+    },
+    {
+      "target": "doi:10.1063/5.0038950"
+    },
+    {
+      "target": "doi:10.1038/s41598-017-18194-0"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/chord.png",
+      "caption": "Each dot pairs a warming neutron wall with the Ir/Pd signal at its depth. The dashed chord between the two outer states gives a lower limit on the temperature between them under the linear mixing rule at the nominal depths."
+    }
+  ]
+}
