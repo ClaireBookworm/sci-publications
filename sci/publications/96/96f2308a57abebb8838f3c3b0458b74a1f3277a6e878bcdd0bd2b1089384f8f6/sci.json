@@ -1,0 +1,32 @@
+{
+  "title": "A rigid change of reference leaves more than 0.5° of disagreement at 1,307 or more sites in a quartz map",
+  "abstract": "For two reconstructions of the same TMQ-7 quartz diffraction patterns, at least 1,307 of 32,905 selected interior sites must differ by more than 0.5° after any single rotation of sample axes. The angle between neighbors is invariant under that rotation. Each of 1,307 disjoint neighbor pairs changes its internal angle by more than 1°, so each requires a distinct site above tolerance. A wider boundary buffer and a 0.01° margin still give a 3.66% lower bound. The result applies to the archived specimen and does not identify which reconstruction is more accurate.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3705"
+    }
+  ],
+  "keywords": [
+    "quartz",
+    "electron backscatter diffraction",
+    "crystal orientation",
+    "reference frame",
+    "angular resolution",
+    "maximum matching"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1029/2020GL090056"
+    },
+    {
+      "target": "doi:10.5287/bodleian:9R9GMgO25"
+    }
+  ]
+}
