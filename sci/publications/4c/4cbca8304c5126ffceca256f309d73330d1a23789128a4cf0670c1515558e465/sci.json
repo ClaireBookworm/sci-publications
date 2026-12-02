@@ -1,0 +1,40 @@
+{
+  "title": "A selected outer region of a VO₂ diffraction pattern reproduces a ten-point intensity change on a second scan",
+  "abstract": "A region selected from the outer diffraction pattern of vanadium dioxide gained 10.25 percentage points of outer-field counts on a separate, finer electrical scan. Its count share tracked eleven settings with rank correlation 0.991. In the coarse scan a return to the original setting restored the share within 0.04 percentage points. Independent translations of up to 12 detector pixels per axis left at least a 2.59-point gain on the fine scan. The test uses separate acquisitions in one archive. Specimen identity and phase assignment remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "vanadium dioxide",
+    "electron diffraction",
+    "pump–probe",
+    "detector regions",
+    "repeatability"
+  ],
+  "display": [
+    {
+      "path": "files/transfer.png",
+      "caption": "Teal tiles gained count share from setting 200 to 300 on the coarse grid. The same tiles gained 10.25 percentage points on the fine grid."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.18554592"
+    },
+    {
+      "target": "doi:10.1093/mam/ozaf048.863"
+    }
+  ]
+}
