@@ -1,0 +1,34 @@
+{
+  "title": "Two upper diffraction spots separate 002 from 020 at the reported precision in one precursor film peak list, while another admits exact overlap",
+  "abstract": "Two pairs of indices can fit the low radius in a lead iodide precursor film. We used three published DMSO film peak lists to predict the angle between upper 021 and 022 spots from one grain. At the radial precision reported by Yun et al., the large-angle spot pairs for the competing low indices remain at least 2.445 degrees apart. For More et al., a single orthorhombic cell inside all three rounding intervals gives identical upper spots and equal-length 002 and 020 vectors at right angles. A direct construction of the two scattering vectors checked the predictions. Single-grain measurements are required to test either assignment in a film.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "precursor diffraction",
+    "single-grain indexing",
+    "spot azimuth",
+    "methylammonium lead iodide",
+    "DMSO solvate"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:29f4a6ec88f1335813c0cd04620de46ef7d2f9c9cbc395d2a5b7dded04588232"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/bands.png",
+      "caption": "Predicted large-angle pairs for each low index. Each dot uses the printed radii. Each line bounds one allowed spot-sign choice under last-digit rounding. Yun retains a gap. More admits a cell in which both low indices have the same radius."
+    }
+  ]
+}
