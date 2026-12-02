@@ -1,0 +1,31 @@
+{
+  "title": "A LaB₆ ring correction learned at short detector distances predicts angular shifts in a later session to 0.19 pixel",
+  "abstract": "A small detector tilt predicts that the shift between apparent powder-ring centers scales with the difference in squared ring radii divided by detector distance. Seven Diamond I04 images from April 2024 set the two correction coefficients. At 500–700 mm in September 2026, we fitted only the inner ring in each new exposure. Across five scorable images the median error on opposing arcs of the second ring fell from 2.05 to 0.19 pixel. A sensor-coordinate rule proportional to squared radius alone gave 5.92 pixels. Two other images lacked the target ring. The test measures one angular component in one held session and leaves the physical detector pose unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.22980691"
+    },
+    {
+      "target": "doi:10.1107/S1600576715004306"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "detector calibration",
+    "lanthanum hexaboride",
+    "beam center",
+    "detector tilt"
+  ]
+}
