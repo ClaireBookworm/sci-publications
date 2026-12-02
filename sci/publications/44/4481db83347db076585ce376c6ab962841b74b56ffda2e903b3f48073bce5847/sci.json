@@ -1,0 +1,40 @@
+{
+  "title": "Calibrating Raman intensity outside the diagnostic band reverses the model ranking in one mixed tin halide powder",
+  "abstract": "For one Cs₂SnBr₅.₅₄I₀.₄₆ powder, a calculated spectrum with more opposite iodide pairs had lower error than a random-placement calculation at 150–180 cm⁻¹ under published peak normalization (0.125 versus 0.206). We fitted scale, offset and frequency shift using frequencies outside the target. Under that calibration, the enriched calculation had higher target error (0.579 versus 0.357). Changing scale and offset alone reversed the ranking. Direct fits to the plotted measurement markers reproduced it. The ranking depends on whether the model must predict the intensity of the three peaks relative to the lower-frequency response. Neither comparison measures the absolute population of opposite iodide pairs.",
+  "keywords": [
+    "Raman spectroscopy",
+    "local order",
+    "mixed halide",
+    "trans isomers",
+    "intensity calibration"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/results/figure.png",
+      "caption": "Prediction error in the 150–180 cm⁻¹ Raman band for the same powder under three intensity calibrations. Smaller values indicate closer agreement."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1021/acs.chemmater.9b03267"
+    },
+    {
+      "target": "doi:10.1021/acs.chemmater.9b03267.s001"
+    }
+  ]
+}
