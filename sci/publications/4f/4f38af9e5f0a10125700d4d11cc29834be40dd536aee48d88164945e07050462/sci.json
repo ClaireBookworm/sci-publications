@@ -1,0 +1,14 @@
+{
+  "title": "The unrestricted paired Antihydra cover gap needs 14 lifts",
+  "abstract": "At two fixed price points of a finite Antihydra cover table, six outside roots must give a cover below 112 and every cover with at most five outside roots must cost at least 112. We allow arbitrary six-root supports and all affordable fixed completions at both points. Two exact searches exclude all retained sets of at most 13 lifts. Precisely eight sets of size 14 admit paired strict prices. A single pair of supports works on all eight and fails the full-table strictness test at each point. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.CO"},{"scheme":"arxiv","code":"math.OC"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","set cover","exact arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:2cc01f63b2c66f19f67a164a7c067246949c2bb132b9a0b7c7231a69824ddb87","reason":"Paired minimum with at least one strict full-table support."},
+    {"target":"sci:sha256:48a723163ea821875fa1b42b73276a3464f42c11f53210b55c0a11b73d73cb8b","reason":"Complete strict full-table support classification."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Two-slice arithmetic construction."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Machine reduction and proof sources."},
+    {"target":"doi:10.1007/BF01584085","reason":"Nonnegative cover price theory."}
+  ]
+}
