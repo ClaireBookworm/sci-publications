@@ -1,0 +1,42 @@
+{
+  "title": "A split perovskite reflection predicted two third-order peak positions in nine consecutive exposures",
+  "abstract": "In one MAPbIBr₂ deposition, two first-order diffraction maxima predicted two maxima at triple reciprocal radius within 0.4% in nine consecutive individual exposures. Only two consecutive five-exposure averages passed the test. The registered forecast required three. No average passed at twice the radius. Tightening the tolerance to 0.2% removed both third-order matches. The measured third-order splitting exceeded the predicted splitting by 8.3% and 12.9% in those two averages.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.14459/2022mp1688636"
+    },
+    {
+      "target": "doi:10.1039/D5EE05540G"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:2e77a9a10ab2554a49b88202b5cbe42743adae299ebe972824c0edec3d47f1ef"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite crystallization",
+    "diffraction peak splitting",
+    "reciprocal lattice",
+    "GIWAXS"
+  ],
+  "display": [
+    {
+      "path": "files/orders.png",
+      "caption": "Smoothed line profiles for the two matching five-exposure blocks. Each higher-order radius is divided by its order and plotted on the equivalent first-order angle axis. Dashed lines mark predictions from the first reflection."
+    }
+  ]
+}
