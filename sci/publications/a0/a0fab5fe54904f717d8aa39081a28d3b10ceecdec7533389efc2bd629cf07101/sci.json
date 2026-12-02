@@ -1,0 +1,39 @@
+{
+  "title": "A resolved second peak limits first-order size estimates in two FAPbBr₃ film scans",
+  "abstract": "A crystallite size inferred from the (001) peak predicts equal reciprocal-space widths for the first two orders under size-only broadening. In two archived FAPbBr₃ film scans, the main (002) lobe measured 62.5% and 60.4% of the first-order width. Both second-order lines have a satellite within one sample step of the expected copper Kα separation. In a held scan, a fixed doublet cut the RMS profile error from 9.80% to 1.43% of the peak intensity. The recordings constrain a single-line size interpretation while leaving source and structural splitting unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "diffraction",
+    "crystallite size",
+    "copper doublet"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsomega.5c04987"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15490167"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/second.png",
+      "caption": "The two archived (002) profiles. The dashed line gives the expected Kα2 position calculated from each primary maximum."
+    }
+  ]
+}
