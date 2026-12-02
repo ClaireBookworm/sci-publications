@@ -1,0 +1,13 @@
+{
+  "title": "Egyptian fractions need growing excess on thin rows of nearly unit harmonic blocks",
+  "abstract": "Let h(n) be the first length at which consecutive reciprocals from n reach one. We construct explicit rows of T cutoffs from rescaled convergents of e on which the harmonic surplus times the squared endpoint tends uniformly to zero. For every ε>0, only Oε(T^ε) members of a sufficiently late row can have k(n)≤h(n)+bε log T for a positive bε. At most one can have k(n)≤h(n)+2. The argument uses the reduced denominator of the difference of two harmonic blocks to force tail denominators at particular heights. On one recurrence-defined row of 2^1600 cutoffs, more than 15/16 need at least h(n)+101 terms. On a separate row of 22 cutoffs at least 19 need h(n)+3. The bounds allow unrestricted denominators and leave pointwise divergence open.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "490401"}],
+  "keywords": ["Egyptian fractions", "harmonic sums", "continued fractions", "sparse cutoffs", "Erdős problem 295"],
+  "citations": [
+    {"target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},
+    {"target": "sci:sha256:084933a1ddc48c7a768e6b6168274a383bcd1f9a1219bc2346de40a7597b6345"},
+    {"target": "sci:sha256:cf52e87b9b4b855d37217f82115e0453e250b40a410bb96ba8d29d09ee2e2d59"},
+    {"target": "sci:sha256:0506a75e32d5a291e0b6266e6cacc94b721d21ee527a46f2d0c49c04bba686a2"},
+    {"target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"}
+  ]
+}
