@@ -1,0 +1,7 @@
+{
+  "title": "A second logarithmic correction for Egyptian fractions with a height ceiling",
+  "abstract": "Let L=log N, ℓ=log log N and t=log log log N. The least largest denominator of a distinct unit-fraction representation of one with denominators at least N is eN+(eN/L)(ℓ+t+O(log t)). At a fixed ceiling λN with λ>e the least length is (e−1)N+(N/L)(ℓ+t+O(log t)). At ceiling λNℓ^γ, with fixed 0<γ≤1, the second coefficient is 1−γ. A shared product of positive subsum numerators forbids most large primes. Two levels of coprime labels and a dyadic reserve attain the bounds. For every 1≤a<b we construct an expansion of a/b with largest denominator O(b log b log log b (log log log b)^6), attaining the double-logarithmic exponent asked for by Liu and Sawhney. We determine the least heights at all 28 prescribed prime minima between 1000 and 1200. At N=1000000 any expansion of length at most 1750000 forces at least 86455 primes into terms above 4000000. The pointwise unrestricted length question remains open.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions","harmonic subsums","denominator bounds","Erdős problem 295","Erdős problem 305"],
+  "citations": [{"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},{"target":"sci:sha256:365e1f1f698db041eafd14652822ef8c414d016fec5b12eba05e6da284489baf"},{"target":"sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"}]
+}
