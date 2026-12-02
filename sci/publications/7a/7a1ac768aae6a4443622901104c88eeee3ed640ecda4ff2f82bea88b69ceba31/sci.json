@@ -1,0 +1,40 @@
+{
+  "title": "Two fixed emission spectra cannot reproduce four focal depths in a blade-coated mixed-halide film",
+  "abstract": "In a published control film, the 150 and 300 nm focal-depth spectra differ from their best mixture of the surface and deepest spectra by 17.4% and 15.5% of normalized emission. Even two unknown fixed emitters must miss at least one depth by 6.98% on the nominal curves. Allowing independent wavelength shifts of 1 nm and ordinate errors of two display pixels leaves a 2.86% lower bound. This limits optical explanations for one film. Wavelength-dependent photon transport and changes in local emission remain possible.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "halide perovskite",
+    "blade coating",
+    "photoluminescence",
+    "spectral mixing",
+    "halide distribution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1126/sciadv.aed2200"
+    },
+    {
+      "target": "doi:10.5061/dryad.w3r228166"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/spectra.png",
+      "caption": "Measured normalized emission and the best mixture of the 0 and 450 nm spectra at each intermediate focal depth. Each curve integrates to one on 640\u2013830 nm."
+    }
+  ]
+}
