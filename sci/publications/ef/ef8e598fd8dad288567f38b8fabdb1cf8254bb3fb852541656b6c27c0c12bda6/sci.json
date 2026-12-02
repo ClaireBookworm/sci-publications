@@ -1,0 +1,40 @@
+{
+  "title": "The FeB onset barrier predicts a 58 K magnetic crossing at least 950 seconds too early",
+  "abstract": "Early magnetic relaxation rates of an iron(III) spin-crossover compound give an activation energy of 10.28 kJ/mol. Transferring a 54 K hold duration with the published 10.3 kJ/mol value predicts a crossing of 2.0 cm³ K/mol by 2.20 ks at 58 K. The main figure places that crossing after 3.29 ks. A separate logarithmic plot of the same holds gives a minimum forecast error of 0.96 ks. At a fixed reading of 2.5 cm³ K/mol, 52–54 K and 54–60 K require disjoint energy ranges under two-pixel reading tolerance. The ranges overlap at four pixels. A test using time between crossings did not meet the specified threshold in both main-figure encodings. The result limits forecasts from the plotted starts.",
+  "keywords": [
+    "spin crossover",
+    "isothermal relaxation",
+    "activation energy",
+    "thermal history",
+    "hold duration"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-51675-1"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/crossing.png",
+      "caption": "The orange intervals transfer the observed 54 K times to 58 K using the early-rate barrier. Blue intervals show the published 58 K crossing of 2.0 cm³ K/mol. All rows use the same physical holds. Tolerance is two pixels in each plot."
+    }
+  ]
+}
