@@ -1,0 +1,10 @@
+{
+  "title": "Antihydra credit cuts can require arbitrarily many threshold intervals",
+  "abstract": "In a finite Antihydra digit trace, legal blocks have a length cap, use at most two units of initial credit, and finish without credit loss. We give a family with static cap five where the terminal is unreachable and every closed cut described by a time prefix and threshold intervals needs at least one interval per repetition plus one. This bound is attained. Two exact enumerations find that a single threshold first fails at length 20. The family has finite seeded realizations for Antihydra and companion C. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "minimum initial credit", "directed cuts", "bottleneck paths"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16e2998b8ea3e8f9260091879590427976adc13916ffb2731aff808222351a28"}
+  ]
+}
