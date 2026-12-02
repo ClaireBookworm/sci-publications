@@ -1,0 +1,37 @@
+{
+  "title": "Two inner LaB₆ rings give a 0.45-pixel median error on a third ring in a held detector-distance series",
+  "abstract": "On Diamond I04, a one-ring beam-center and distance correction missed the (200) LaB6 powder ring by a median of 3.82 pixels across seven complete images. With the same distance correction, extrapolating the angular shifts of (100) and (110) in squared radius gave a median of 0.45 pixel. The within-image medians ranged from 0.23 to 0.57 pixel. The seven eligible images came from one beamtime session, reserved after a different session showed opposite-signed residuals across the detector. A linear-radius extrapolation also gave subpixel median error. The data support a radius-dependent apparent center over these settings. The physical source of the shift remains unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.22980691"
+    },
+    {
+      "target": "doi:10.1107/S1600576715004306"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "detector calibration",
+    "lanthanum hexaboride",
+    "beam center",
+    "detector tilt"
+  ],
+  "display": [
+    {
+      "path": "files/held.png",
+      "caption": "The median absolute sector error at (200) for each eligible collection. Open circles use one calibration ring. Filled circles use the squared-radius prediction from two rings. The dotted line marks one detector pixel."
+    }
+  ]
+}
