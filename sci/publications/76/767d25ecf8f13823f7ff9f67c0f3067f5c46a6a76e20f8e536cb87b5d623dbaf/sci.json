@@ -1,0 +1,18 @@
+{
+  "title": "Exact cover prices reach 80 at two thresholds on eight Antihydra masks",
+  "abstract": "We give the exact outside price on 10,429 irredundant supports of a finite Antihydra cover table along a fixed-price axis. Four retained masks have constant minimum 80. The other four have minimum 81 through f=12, reach 80 at f=13, and stay there. One charged outside slot attains each exact price on 10,249 supports. The remaining 180 supports have eight exact curves, verified by rational weighted covers and feasible endpoint prices. Both blank-tape halting questions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.CO"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "set cover", "parametric linear programming", "exact certificate", "credit recurrence"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:be444b8c3ac7f13d2d2e8fb20d401ffd268f298da055bd293c4d773d67e0145d", "reason": "Common sufficient corner and fixed-root lower bound."},
+    {"target": "sci:sha256:dd9b89240f381dded85afacbd9a4cb149ff8095f6ad061796fc91e240cc853cf", "reason": "Exact formulas on 24 archived control supports."},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "Construction of the finite residue table."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Public blank-tape reductions and proof sources."},
+    {"target": "doi:10.1007/BF01584085", "reason": "Covering duality."}
+  ]
+}
