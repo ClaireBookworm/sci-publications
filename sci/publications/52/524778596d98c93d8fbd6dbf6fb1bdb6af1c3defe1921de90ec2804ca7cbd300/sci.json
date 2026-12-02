@@ -1,0 +1,40 @@
+{
+  "title": "Three MOF-801 diffraction curves exceed a shape limit for ideal diffusion growth",
+  "abstract": "If crystals grow in three dimensions with radius proportional to the square root of age, a transformed conversion curve must be convex under ideal Avrami overlap for any nonnegative history of nucleation. We tested the resulting three-point bound on separate published zirconium framework syntheses. The prediction for MOF-808 failed on all four held-out curves. In MOF-801, independently read markers at 25, 30 and 40 \u00b0C required errors of at least 2.98, 1.50 and 0.95 percentage points in normalized diffraction peak area. The bound tests a growth model and its diffraction readout together. At 25 and 40 \u00b0C the discrepancy persisted after a common rescaling of the peak area, subject to the later signal remaining physically possible.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "crystallization",
+    "nucleation",
+    "diffusion growth",
+    "in situ diffraction",
+    "Avrami kinetics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1088/2515-7639/ad9b4f"
+    },
+    {
+      "target": "doi:10.17630/15689b05-cd78-4f08-882d-bce6f7561380"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/chord.png",
+      "caption": "Three separately read colored markers per MOF-801 synthesis. A middle point above the line violates the convexity required by ideal diffusion growth and the stated diffraction model."
+    }
+  ]
+}
