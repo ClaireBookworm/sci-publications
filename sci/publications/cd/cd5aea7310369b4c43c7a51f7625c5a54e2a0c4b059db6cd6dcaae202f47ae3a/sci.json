@@ -1,0 +1,19 @@
+{
+  "title": "Echo-affine residuals retained local cortical correlation in three selected ReadyNeuro acquisitions",
+  "abstract": "Multi-echo MRI records several images after each excitation pulse. A simple model describes their signal changes with two terms: a constant and echo time. We measured the remaining signal in three selected ReadyNeuro acquisitions. Its correlation was much higher between adjacent cortical locations than between distant locations. Two discovery scans passed a fixed test. A source-disjoint confirmation scan then showed local-minus-distant correlations of0.496 and0.503 in separated time blocks. Raw reruns and scalar checks agreed. This is a measurement of released processed arrays. It does not isolate thermal noise or brain activity, and it does not test the accuracy of multi-echo denoising.",
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "spatial correlation",
+    "echo-time residual",
+    "BOLD measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.12.028"
+    }
+  ]
+}
