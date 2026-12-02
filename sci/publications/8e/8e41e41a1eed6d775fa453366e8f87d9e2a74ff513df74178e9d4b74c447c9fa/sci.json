@@ -1,0 +1,133 @@
+{
+ "title": "Signed before Gaia's fourth data release: we predict that the uncertain 7 percent speed excess of wide binary stars at accelerations below 1e-10 m/s^2 in the third release will shrink",
+ "abstract": "Question: Do wide binary stars, pairs of stars that orbit each other at separations of thousands of astronomical units, where the mutual gravitational acceleration is below 1e-10 m/s^2, move faster than Newtonian gravity predicts? MOND, a modification of gravity at low acceleration proposed as an alternative to dark matter, predicts relative speeds 15 to 20 percent above Newton there. Published Gaia DR3 analyses disagree, and the disagreement comes from analysis choices made after seeing the data (sample cuts, hidden companions, projection, statistic). Method: We freeze one complete analysis before Gaia DR4 opens on 2 December 2026, so that it can be run unchanged on DR4. The pair search follows El-Badry et al. (2021) on all Gaia sources with parallax above 4.5 mas. Members must be isolated main-sequence stars within 200 pc with RUWE below 1.2, no image-shape, photometric, radial-velocity or non-single-star flag, and a Gaia radial velocity for the perspective correction. The statistic D_cc is the median normalized velocity (sky-plane relative velocity divided by the Newtonian circular velocity at the projected separation) of pairs at accelerations below 1e-10 m/s^2, corrected for chance alignments measured with a shifted catalogue, divided by the median of pairs at 1e-9 to 1e-8 m/s^2 after convolution with the low-bin measurement noise. Newtonian gravity gives D_cc between 0.98 and 1.03; a MOND-like boost gives 1.12 to 1.16. Synthetic Newtonian and boosted binaries recover these values. Result on Gaia DR3: 10,895 pairs, 575 in the low bin; D_cc = 1.074 (68 percent interval 1.037 to 1.120; 95 percent 0.996 to 1.162). Without the chance correction the value is 1.089. Sealed predictions for DR4, each with a stated confidence between 45 and 60 percent: D_cc between 1.00 and 1.08; the excess shrinks to at most 1.054; D_cc at most 1.03; DR4 flags at least 10 percent of the DR3 pairs as non-single; the flagged pairs were faster in DR3; removing them lowers the DR3 excess; the DR4 low bin has at least three times the DR3 pairs. Each claim names who expects otherwise. Limitation: a median ratio with a data-internal template; hidden companions that escape all flags move it in the same direction as MOND, and the DR3-to-DR4 comparison, not D_cc alone, carries the test.",
+ "keywords": [
+  "Gaia DR4 prediction",
+  "wide binary stars",
+  "Gaia DR3",
+  "Gaia DR4",
+  "Newtonian gravity",
+  "MOND",
+  "low acceleration",
+  "hidden companions",
+  "pre-registration",
+  "sealed predictions",
+  "astrometry"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.GA"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "The Gaia DR4 prediction campaign this paper contributes to: predictions signed and timestamped before the release of 2 December 2026."
+  },
+  {
+   "target": "sci:sha256:edbe290ed60df2389b830665cc64c6fc09e9f266e47929b62edc50406af2e980",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Sciscape analysis of 49,836 El-Badry Gaia EDR3 pairs within 200 pc with DR2-to-EDR3 proper-motion-change flags: a 6 percent low-acceleration velocity excess (delta = 1.063, 95 percent 1.003 to 1.134) after hidden-companion flags, below a 14 percent MOND-like reference; its statistic (ratio of low- to high-acceleration normalized velocity) is the ancestor of the frozen statistic here, and its MOND-like reference value of 1.14 is adopted."
+  },
+  {
+   "target": "sci:sha256:59b6d737f179612de47fdeb0b2d24ca46fca84e14b1daba2e78a3ee06ecd6e92",
+   "reason": "Sciscape re-analysis of the 36 wide binaries with radial velocities: the two pairs that drive a reported gravity boost need opposite velocity shifts; shows how few systems carry the published 3D result."
+  },
+  {
+   "target": "sci:sha256:22d81a6cf8c898da1ac449a5a637efef1f462c25ecbb11e5c32ff9b7dfbb07cd",
+   "reason": "Sciscape analysis of the same 36 pairs: a common velocity shift removes 40 percent of the squared-speed gap; it froze 195 matched fast and slow pairs for a DR4 close-companion test, a different DR4 test from the population statistic frozen here."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ace101",
+   "reason": "Chae 2023, ApJ 952, 128: reports a gravitational anomaly in Gaia DR3 wide binaries at accelerations below 1e-10 m/s^2 (acceleration boost about 1.4, velocity boost about 1.2); defines the acceleration bins and the 200 pc, main-sequence sample that this test follows."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ad0ed5",
+   "reason": "Chae 2024, ApJ 960, 114: the same anomaly in a sample selected to be free of hidden companions (RUWE below 1.2 and photometric cuts); source of the RUWE 1.2 and main-sequence band choices."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ad61e9",
+   "reason": "Chae 2024, ApJ 972, 186: the anomaly measured from the normalized velocity profile; the velocity-profile form of the statistic, which the secondary profile table here reproduces in a simplified way."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/adce09",
+   "reason": "Chae 2025, ApJ 985, 210: Bayesian 3D orbit modelling gives a low-acceleration anomaly; the strongest published statement of the MOND side, which expects the DR4 excess to persist."
+  },
+  {
+   "target": "doi:10.1093/mnras/stad3393",
+   "reason": "Banik et al. 2024, MNRAS 527, 4573: a fit to the distribution of normalized velocities with an explicit hidden-companion population finds Newtonian gravity and excludes the MOND-like boost; the other side of the dispute, which expects the DR4 excess to shrink."
+  },
+  {
+   "target": "doi:10.1093/mnras/stab3038",
+   "reason": "Hernandez, Cookson and Cortes 2022, MNRAS 509, 2304: first Gaia EDR3 wide-binary kinematics showing a flat relative-velocity profile at wide separations."
+  },
+  {
+   "target": "doi:10.1093/mnras/stad2306",
+   "reason": "Hernandez 2023, MNRAS 525, 1401: Gaia DR3 wide binaries show anomalous behaviour in the low-acceleration regime."
+  },
+  {
+   "target": "doi:10.1093/mnras/stad3446",
+   "reason": "Hernandez, Verteletskyi and Nasser 2024, MNRAS 528, 4720: statistical analysis of the gravitational anomaly in Gaia wide binaries; claims the anomaly at high significance."
+  },
+  {
+   "target": "doi:10.1093/mnras/stz1898",
+   "reason": "Pittordis and Sutherland 2019, MNRAS 488, 4740: the normalized-velocity distribution method for Gaia DR2 wide binaries."
+  },
+  {
+   "target": "doi:10.21105/astro.2205.02846",
+   "reason": "Pittordis and Sutherland 2023, Open J. Astrophys. 6: Gaia EDR3 wide binaries prefer General Relativity over MOND when a triple population is fitted."
+  },
+  {
+   "target": "doi:10.33232/001c.142887",
+   "reason": "Pittordis, Sutherland and Shepherd 2025, Open J. Astrophys. 8: Gaia DR3 wide binaries with realistic triple modelling; Newtonian gravity preferred."
+  },
+  {
+   "target": "doi:10.1093/mnras/stae1820",
+   "reason": "Cookson 2024, MNRAS 533, 110: shows how the selection criteria change the interpretation of wide-binary kinematics; the reason every cut here is frozen with a stated reason."
+  },
+  {
+   "target": "doi:10.1093/mnras/stag342",
+   "reason": "Cookson, Banik and El-Badry 2026, MNRAS 547: a quality framework for testing gravity with wide binaries finds no evidence for MOND; a second analysis from the Newtonian side, with Banik and El-Badry as co-authors."
+  },
+  {
+   "target": "doi:10.1093/mnras/stab323",
+   "relations": [
+    "uses"
+   ],
+   "reason": "El-Badry, Rix and Heintz 2021, MNRAS 506, 2269: the pair-search rules (parallax consistency, bound-orbit proper-motion limit for 5 solar masses, isolation) that the frozen pair search copies."
+  },
+  {
+   "target": "doi:10.1093/mnras/stac675",
+   "reason": "Hwang, Ting and Zakamska 2022, MNRAS 512, 3383: wide binaries beyond 1,000 au have a superthermal eccentricity distribution; sets the size of the eccentricity systematic (about 1 percent in the median normalized velocity) quoted here."
+  },
+  {
+   "target": "doi:10.1088/0067-0049/208/1/9",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pecaut and Mamajek 2013, ApJS 208, 9: the main-sequence table (online version 2022.04.16) that gives stellar mass and the main-sequence locus from the absolute G magnitude and Bp-Rp colour."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1: Gaia DR3 summary; the gaiadr3.gaia_source table is the input."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202039709",
+   "reason": "Lindegren et al. 2021, A&A 649, A2: Gaia EDR3 astrometric solution; RUWE and the IPD multi-peak and harmonic-amplitude columns used as unresolved-companion flags."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202244220",
+   "reason": "Katz et al. 2023, A&A 674, A5: Gaia DR3 radial velocities; the RV variability criteria (chi-square p-value below 0.01 and renormalised goodness of fit above 4) used as a spectroscopic-companion flag."
+  }
+ ]
+}
