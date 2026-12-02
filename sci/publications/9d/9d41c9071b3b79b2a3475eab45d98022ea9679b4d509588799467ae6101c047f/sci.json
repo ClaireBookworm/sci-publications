@@ -1,0 +1,14 @@
+{
+  "title": "Eight cut tests decide the 14m Antihydra gate for every rollback weight",
+  "abstract": "Eight cut tests decide confinement for every size of the 14m Antihydra parity gate with arbitrary counts of single and double forward skips and every admissible rollback. A rollback of five periods always gives a rejecting loop on its own. The other failures have witnesses on at most three optional edges, and three are sometimes necessary. The gate gives a common non-halting condition after exact entry for two verified machine reductions. Both blank-tape halting questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labelled graphs", "symbolic dynamics", "non-halting certificate"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8d0c12e7358dbdd9b7d63e4ebf564288ff59b92972d05d0dfb8c536ab7471c8d"},
+    {"target": "sci:sha256:65934e3f3aeb6471b131b6117dca1a90f86325707529dbd52703e747b78053ca"},
+    {"target": "sci:sha256:16d335bc7f50c4912d163194e890cdd744f74072d3007cf05a032f4a4e12e89b"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
