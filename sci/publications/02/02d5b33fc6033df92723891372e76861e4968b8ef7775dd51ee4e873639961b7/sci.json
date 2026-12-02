@@ -1,0 +1,13 @@
+{
+  "title": "A sharp five-test bound for four common-slope Busy Beaver seeds",
+  "abstract": "For a family of up to four affine seeds of two exact BB(6) reductions, with a common odd slope and integer bases, joint 2-adic survival is decidable. Every all-positive-credit node of size four either exits everywhere or yields an additive certificate within five tests, and four tests do not suffice. A rational period-six example produces five-member integer-translate families that defeat every uniform local depth. For any fixed family, a surviving path with bounded pairwise counter differences gives positive measure. The two blank-tape questions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.LO"}, {"scheme": "arxiv", "code": "cs.FL"}],
+  "keywords": ["busy beaver", "Antihydra", "2-adic parity", "nontermination certificate", "common offset"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:cc69bfe09f4cc9d2a489ae2a5c2d6536f3fde45b157f254235f690c2ce3284f6", "reason": "Three-member classification and the complete positive-measure certificate used here."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "relations": ["uses"], "reason": "Exact macro reductions and formal proof sources."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity prefixes for a related Collatz map."},
+    {"target": "doi:10.4153/cjm-1996-060-x", "reason": "Primary 2-adic Collatz parity conjugacy precedent."}
+  ]
+}
