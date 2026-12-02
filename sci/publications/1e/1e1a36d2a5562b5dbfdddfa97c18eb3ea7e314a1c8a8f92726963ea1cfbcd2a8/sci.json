@@ -1,0 +1,34 @@
+{
+  "title": "Which small primes must survive in a short Egyptian fraction tail?",
+  "abstract": "Let B=floor(eN) and T=log B. At any fixed linear height B≤H≤λB, let Y be the greatest prime cutoff through which every separately available primary component of the reciprocal tail can be prescribed together in a complete identity of length at most (e−1)N+C log N. For every sufficiently large fixed C depending on λ, log Y = log T + log₂ T − log₃ T + O(log₄ T), with iterated natural logarithms, at every sufficiently large N. The same expression gives the log of the greatest attainable least prime factor of the reduced tail denominator and T divided by its smallest attainable maximum prime exponent. The lower construction uses a short cofactor interval with vanishing deletion price. Positive cofactor subsums force the opposite bound. For primes 2,3,5 at H=B without a length cap, all separate choices coexist exactly at cutoffs N≥11 among N≥2. At 10 all pair tests pass for 320 absent triples. At 11 all 1,536 triples have 35-term positive witnesses. The unrestricted pointwise length question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "reciprocal subset sums",
+    "multilinear exponential sums",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:e3c352568d21e8413b3db9b2660b0494cf7c8d3b001a6e9d635948806f474416"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:2a75385c99a2fd9b4586b88fc4377c48be8309710d83544fe750cbab7985deb2"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
