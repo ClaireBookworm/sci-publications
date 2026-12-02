@@ -1,0 +1,25 @@
+{
+  "title": "Three coupled bilayer flips change local diffraction variance from 0 to 48 at the same mean intensity",
+  "abstract": "Two equally weighted populations of seven-plane binary stacks have identical mean single-scattering diffraction at all angles and contrasts. Each stack contains three AB or BA pairs and one reference plane. At a phase advance of π and real amplitudes A=1, B=2 and reference=1, stacks with an odd number of AB pairs have constant intensity 4. Stacks with an even number have mean 4 and variance 48. For n pairs, both populations match every product of fewer than ceil(n/2) local intensities. We derive the first separating moment and test reference removal, unequal weights, domain averaging and photon noise. These are model predictions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "bilayer order",
+    "diffraction fluctuations",
+    "layer sequences",
+    "intensity variance",
+    "homometry"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
