@@ -1,0 +1,14 @@
+{
+  "title": "Antihydra pairs can return in 27 tests with credit restored at test 24",
+  "abstract": "For each integer normalized difference nonzero modulo eight, two Antihydra counters can start at a common adjustable offset, return to credits (1,1) in 27 tests, and keep their difference nonzero modulo eight. The credits can both be one at test 24. Independent exact residue checks verify that split. The alternative split at test 21 fails for 14,290 directed residue classes. With known lengths 21 and 24, the result gives every multiple of three from 63 onward on this domain. Both blank-tape halting questions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "credit return", "parity", "difference set"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:ea3bc924e86655cf2ec7c2c1f9adc08a87a6c9a1b3b0c8b25d17b9c93c05b5d0", "reason": "Exact lengths 21 and 24, the preceding uniform bound, and the control differences."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "The primary Cryptids paper and proof sources."}
+  ]
+}
