@@ -1,0 +1,40 @@
+{
+  "title": "Angle-dependent drift halves the held-band prediction error in one iron molybdate gas-switching run",
+  "abstract": "In an iron molybdate catalyst mixed with boron nitride, a one-parameter dilation fitted to eight low-angle diffraction windows predicted shifts in eight higher-angle windows with a median absolute error of 0.00950 degrees. A rigid offset gave 0.01869 degrees. A fixed-gas control gave 0.00312 degrees of apparent motion. A change in angular scale also fit well. The test shows which drift to allow before interpreting residuals as an additional structural state. It leaves the physical source of the drift open.",
+  "keywords": [
+    "gas switching",
+    "iron molybdate",
+    "diffraction peak shift",
+    "thermal expansion",
+    "angle calibration"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4017"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/cctc.71086"
+    },
+    {
+      "target": "doi:10.5281/zenodo.22085006"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/held-shifts.png",
+      "caption": "Peak shifts in the mixed bed. Both predictions use the eight open circles at low angles. The eight filled circles test the extrapolation."
+    }
+  ]
+}
