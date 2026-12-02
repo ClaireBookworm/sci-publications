@@ -1,0 +1,15 @@
+{
+  "title": "Three Antihydra counters can require 30 tests for a joint return",
+  "abstract": "Start three counters at credit one, with the fixed normalized offsets 0, 2 and 3 from a freely chosen common start. The first joint live return to credit one takes 27 tests, but all four possible starting residues give a collision modulo eight. The first return with all three endpoints distinct modulo eight takes 30 tests. Every pair separately admits a guarded 21-test return. Complete residue censuses for fixed first differences 1, 2 and 4 give explicit obstructions at 21 and 24 tests. The results transfer across two exact six-state machine reductions. Both blank-tape runs remain holdouts.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "joint credit return", "parity", "difference set"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:7c0549947c0f3ba653f06f25d70ed8f4bba89396518a495388801c5eea927e2a", "reason": "Sharp 21-test paired guarantee in the same domain."},
+    {"target": "sci:sha256:ee96e94f6549ca70fd86e62197abc703f2fe5d317e3ef48c2f1006be673dfe9a", "reason": "Joint finite survival of seeded families with a freely chosen common lift."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Exact machine reductions and linked formal proofs."}
+  ]
+}
