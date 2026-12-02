@@ -1,0 +1,31 @@
+{
+  "title": "Two fixed spectra miss the ultraviolet absorption of three lead iodide solutions even with sloping backgrounds",
+  "abstract": "The published absorption curves of 1, 10 and 500 mM lead iodide in dimethyl sulfoxide require more than two fixed spectral shapes or an energy-dependent change in the background beyond a straight line. The least additional error at the ten measured energies is 95.5 L mol⁻¹ cm⁻¹ after generous figure-reading allowances. If confined to the longer-path 1 mM cell, the extra error must reach 343.2 L mol⁻¹ cm⁻¹. A quadratic correction to that cell can restore a fit. Curves measured with the same cuvette protocol alone did not resolve the mismatch at this tolerance. This result gives a target for blank measurements before inferring a change in precursor chemistry.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "lead iodide",
+    "precursor solution",
+    "ultraviolet absorption",
+    "spectral mixture",
+    "solvent blank"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "Absorption intervals for three DMSO solutions and the extra error needed after doubled figure-reading allowances. Molar units are L mol⁻¹ cm⁻¹. Adding 4.9 eV increases the mismatch with two fixed shapes and linear backgrounds."
+    }
+  ]
+}
