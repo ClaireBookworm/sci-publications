@@ -1,0 +1,16 @@
+{
+  "title": "Five carry states classify six Antihydra return forms",
+  "abstract": "Five integer carry states classify every marked Antihydra return that preserves one of six affine forms. At each multiple of three from six onward there are exactly 60 words in the six classes. Each word gives one live shared offset residue. An explicit two-adic valuation bounds the total length of consecutive words from a single class in 186 of the 192 form and map pairs for any fixed integer-translate family. In each remaining pair, each finite list of prescribed words can occur on the exact form plane across varying families. A real lattice obstruction rules out eventually periodic guard words for any infinite marked chain of fixed integer translates, even when forms and closing phases switch. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "finite carry", "integer translates", "2-adic valuation", "affine invariant"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:cfbc3341d477797d3cb159b421060752c18d40ffc2625b6f5886521035971fda", "reason":"One-form obstruction and known six-opening control."},
+    {"target":"sci:sha256:392717640457e15c62560bd2212f7718ea69af6529d7d6e8f68ebc6c46d54a53", "reason":"Arbitrarily long marked construction and exact anchor."},
+    {"target":"sci:sha256:eb4a38a18cd74a0723709137ce2b2f9d55c77e48e9e8f3fe57e48b1209a02e24", "reason":"Complete marked six-test catalog."},
+    {"target":"sci:sha256:7f13f22ba5bafc723dd9dde6ed693a6420f8b9bdef696ae9b986205d6bdf5852", "reason":"Related real escape test on anchored handoff words."},
+    {"target":"doi:10.48550/arXiv.2610.22603", "reason":"Machine reductions and proof sources."},
+    {"target":"doi:10.4153/cjm-1996-060-x", "reason":"Primary parity coding precedent."},
+    {"target":"doi:10.1007/s11856-008-1056-4", "reason":"Primary rational-base digit precedent."}
+  ]
+}
