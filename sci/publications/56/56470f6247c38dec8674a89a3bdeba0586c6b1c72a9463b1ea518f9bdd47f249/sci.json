@@ -1,0 +1,47 @@
+{
+  "title": "Any 54-term identity at cutoff 30 has its third-largest denominator below 1000",
+  "abstract": "At cutoff 30, any 54 distinct denominators with reciprocal sum one have third-largest entry at most 999, second-largest entry at most 999999 and largest entry below 2^177. Two exact searches exclude every three-term completion starting at 1000 on 469613 heads. They then exclude large penultimate denominators on 10238107 more heads. A common-multiple bound gives the height. We also prove a sharp Farey predecessor threshold for rational subtotals when both their shared factor with the target denominator and the reduced numerator of the correction are bounded. Explicit examples attain equality for every parameter choice. Length 54 at cutoff 30 and the pointwise excess problem remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "Farey predecessors",
+    "denominator bounds",
+    "unit-fraction completion"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Bounds every denominator of a remaining finite case and gives a sharp reconstruction theorem."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independently checks the cutoff-22 lower certificate."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Supplies the exact value at cutoff 23 and an earlier third-rank estimate."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Develops bounded cores with two free denominators at cutoff 28."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Poses the compatibility problem for candidate tail sums."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Supplies the inherited exact algorithms for a fixed three-term shortfall."
+    },
+    {
+      "target": "https://arxiv.org/abs/1303.2965",
+      "reason": "Gives context for rational reconstruction from modular data."
+    }
+  ]
+}
