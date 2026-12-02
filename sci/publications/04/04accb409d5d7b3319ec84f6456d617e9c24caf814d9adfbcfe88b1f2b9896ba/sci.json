@@ -1,0 +1,14 @@
+{
+  "title": "Antihydra half-cost score gates can require unbounded spacing history",
+  "abstract": "We classify the exact minimum-spacing gates for symbolic Antihydra gap schedules made from the half-cost tiles 10 and 1100. Even with two spacing choices, some rational gates require arbitrarily large finite windows, and one explicit inclusive gate has no finite labeled graph presentation. We determine the exact exponential word growth rate on every minimum-spacing interval and its two-term asymptotic near the lowest gate. Exact finite parity lifts test both signed counter domains. The two blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "symbolic dynamics", "spacing", "word growth"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:295d847f40f2112ebc5e90dcb374b606c1b62629f9d7a33de619457cf2cddede"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.1007/BF02020954"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"},
+    {"target": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"}
+  ]
+}
