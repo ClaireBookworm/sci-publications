@@ -1,0 +1,12 @@
+{
+  "title": "One phase-weight correction leaves a bromide discrepancy in published mixed-halide perovskite powders",
+  "abstract": "Phase weights and site occupancies in a published diffraction table imply 91.01% bromide for an 80% feed and 49.40% for a 60% feed. After conversion from mass to mole fractions, one correction to the relative weights of the two phases leaves a discrepancy of at least 6.50 percentage points in one of eight powders, even when each parameter can move by twice its reported error. A four-powder subset made by one recipe still requires 5.22 points. These are limits on agreement between a published refinement and weighed starting mixtures. A bulk elemental assay of the recovered powder could distinguish a change during preparation from error in the inferred phase inventories.",
+  "categories": [{"scheme":"arxiv","code":"cond-mat.mtrl-sci"}],
+  "keywords": ["mixed halide perovskites","bromide","Rietveld refinement","mass balance","phase fraction"],
+  "citations": [
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"},
+    {"target":"sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ],
+  "display": [{"path":"files/gain-ranges.png","caption":"Ranges of the phase-weight multiplier that match each feed within half a percentage point under the twice-error assumption. The 80% and 87% powders require disjoint ranges."}]
+}
