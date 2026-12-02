@@ -1,0 +1,13 @@
+{
+  "title": "One exact price formula holds on 24 Antihydra cover supports",
+  "abstract": "On 24 named supports of a finite Antihydra cover table, the least late outside price is 112 minus half the sum of three specified fixed-price increases and the smaller of two others. The formula holds for independent increases from zero to one. Two base-optimal half-weight duals certify the lower bound and an explicit outside price vector attains it. The unit box is sharp. When only one specified root increases past one, the optimum stays at 223/2. These finite certificates leave both blank-tape halting questions open.",
+  "categories": [{"scheme":"arxiv","code":"math.OC"},{"scheme":"arxiv","code":"math.CO"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "finite cover", "exact certificate", "price sensitivity", "parametric linear programming"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:6f6dc4c3b43df348578bbddbdc8b3b56773d83f59b0cb4fdb7995e4143ae2fcd","reason":"The 24 original supports and exact coordinate criterion."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Two-slice finite support table."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Public machine reductions."},
+    {"target":"doi:10.1287/mnsc.18.7.406","reason":"Multiparametric linear programming with varying right-hand sides."}
+  ]
+}
