@@ -1,0 +1,43 @@
+{
+  "title": "A 19-pixel shift removes all forced reversals among the bracketed switch temperatures in one FeRh map",
+  "abstract": "In one published iron–rhodium field, 274 display cells had first magnetic appearance on heating at least 5 K below the corresponding cooling appearance. With finite switch brackets and the main color rule, a rigid shift must reach 19 display pixels along at least one axis to erase all forced reversals. This is about 0.23 µm. Alternative color rules gave 17 and 163 pixels. A total conflict area no larger than a disk of radius 35 nm was reached at integer shift allowances of 11–16 pixels across the three rules. The calculation measures the sensitivity of apparent switch order to image registration. Local temperature, structural phase fractions and matched dwell were not measured here.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "FeRh",
+    "thermal hysteresis",
+    "magnetic force microscopy",
+    "image registration",
+    "phase transition"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:1bac30a907345c0db66221b3c6f72352c1dc7766ac7f3f16f896026203511472"
+    },
+    {
+      "target": "doi:10.1038/s41598-020-60767-z"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.72.214432"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/registration.png",
+      "caption": "Minimum area with a forced 5 K reversal as the allowed rigid image shift increases. Each point gives the minimum over all translations within that integer allowance for the main color rule."
+    }
+  ]
+}
