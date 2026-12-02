@@ -1,0 +1,40 @@
+{
+  "title": "One cooling run predicted where new droplets froze early on two feldspar mounts",
+  "abstract": "On two annealed feldspar grain mounts, the temperature at the nearest droplet position in run 1 predicted which redeposited droplets froze in the warmest quarter of run 3. The ranking scores were 0.726 and 0.791, compared with 0.606 and 0.546 using the surrounding five neighbors. The forecast covered 133 of 151 and 156 of 166 target droplets. The first-run temperature retained predictive skill among pairs with similar estimated feldspar contact area. One mount per annealing route limits the claim to these specimens.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5194/acp-21-11801-2021"
+    },
+    {
+      "target": "doi:10.35097/1566"
+    },
+    {
+      "target": "doi:10.1073/pnas.2022859118"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "ice nucleation",
+    "feldspar",
+    "droplet freezing",
+    "spatial prediction",
+    "grain mounts"
+  ],
+  "display": [
+    {
+      "path": "files/locations.png",
+      "caption": "Fraction of matched run-3 droplets that froze early in each quartile of the run-1 temperature score. The dashed line gives the fraction across all matched positions on that mount. Labels give early droplets divided by matched droplets in the bin."
+    }
+  ]
+}
