@@ -1,0 +1,60 @@
+{
+  "title": "Capping prime powers at N adds about 1.058 N/log N terms to the shortest Egyptian fraction sum",
+  "abstract": "Let K be the shortest length of a sum of distinct reciprocals equal to one with denominators at least N and all prime powers at most floor(λN). For fixed λ>0 we prove K=(e−1)N+(C(λ)+o(1))N/log N with an explicit coefficient, positive precisely when λ<e. At λ=1 it is 2−(e/2)log 2. The same law holds for a cap on primes alone. Every list with o(N/log N) excess must use a prime at least (e−o(1))N, and such lists exist with all prime powers at most eN. A transfer from the Tenenbaum–Yokota primorial lemma completes the harmonic prefix within the permitted lcm grid. We also give the shortest-length law for fixed power caps via the Dickman function. At cutoff 28 the first feasible prime-power cap is 17. Its shortest length is 145, attained by exactly 46 lists. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime powers",
+    "sums of distinct divisors",
+    "Dickman function",
+    "practical numbers"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Quantifies the extra summands forced by a bound on all prime powers."
+    },
+    {
+      "target": "https://doi.org/10.1016/0022-314X(90)90109-5",
+      "reason": "Lemma 4 for primorials gives the short divisor repair after the extra prime-power digits."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Supplies the earlier omission weight for harmonic cores and calculations under quadratic denominator ceilings."
+    },
+    {
+      "target": "https://doi.org/10.1093/qmath/hau025",
+      "reason": "Studies the density for the same restriction on prime powers."
+    },
+    {
+      "target": "https://doi.org/10.5802/jtnb.101",
+      "reason": "Gives the Dickman density law used for fixed power caps."
+    },
+    {
+      "target": "https://doi.org/10.1090/S0002-9947-99-02327-2",
+      "reason": "Gives an earlier density expression involving rho(2) for dense Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Supplies two rank bounds for the conditional finite 51-term test."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Supplies the published lower bound for the largest denominator at length 51."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Supplies the unrestricted cutoff-28 bracket and the alternate 52-term identity."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "The original unrestricted length comparison."
+    }
+  ]
+}
