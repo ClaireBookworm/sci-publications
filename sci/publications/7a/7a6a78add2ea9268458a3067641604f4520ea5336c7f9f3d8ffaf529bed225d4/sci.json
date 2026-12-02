@@ -1,0 +1,34 @@
+{
+  "title": "The tail of every shortest Egyptian fraction expansion needs at least three rational squares",
+  "abstract": "In a shortest Egyptian fraction expansion at cutoff N, add all reciprocals of denominators above H. At every sufficiently large N this subtotal needs at least three rational squares for all heights from floor(eN) to exp(λN/log N), for fixed 0<λ<e log(2)/122. When log H=o(N/log N), the product of primes 3 modulo 4 dividing its reduced denominator exactly once has logarithm (e/2+o(1))N. Every three-square representation carries all these primes in all three coordinate denominators. Complete expansions of logarithmic excess attain square ranks three and four at the same prescribed height. At all 1001 cutoffs from 999500 through 1000500, let h be the harmonic crossing length. Every identity of length at most h+6 forces the inert-prime product above 2^438248 for every N+h+5≤H≤2^200000. At cutoff 17, 98 Gaussian norm subtotals survive local tests at height 76 and none completes an optimal identity. The unrestricted pointwise excess question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "sums of squares",
+    "quadratic norms",
+    "harmonic sums",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:a3149176622c1a9aba4727d89cd14fb9963e3ad553c4fde4b29438ff0ead76cc"
+    },
+    {
+      "target": "sci:sha256:2a75385c99a2fd9b4586b88fc4377c48be8309710d83544fe750cbab7985deb2"
+    },
+    {
+      "target": "sci:sha256:4022eb749d84130afd4ab06f297d866a07c27a758c50699a965701657f5ee072"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
