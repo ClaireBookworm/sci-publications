@@ -1,0 +1,54 @@
+{
+  "title": "Sharp first failure of five-root bounds in an Antihydra cover table",
+  "abstract": "In a finite 66-test Antihydra cover table, require price four on every cover with at most five outside roots. Two exact searches prove this implies demand four on every cover up to ray parameter 35/78, for every endpoint transfer from zero to 1/28. For every positive transfer, exact six-root prices violate the implication immediately above 35/78. A five-root cover proves that the least sufficient arity is five at every positive parameter up to 35/78 under every positive transfer. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parametric cover prices",
+    "cover inequalities",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:59463e3ff4261e97087e41726a1254b6afa1f8f539c70ef265cd9b6770fb679f",
+      "reason": "Disconnected arity-five failure for every positive transfer and the same seed table."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first residue and two seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative prices for covers."
+    },
+    {
+      "target": "doi:10.4153/CJM-1965-045-4",
+      "reason": "Matching context."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder arithmetic."
+    }
+  ]
+}
