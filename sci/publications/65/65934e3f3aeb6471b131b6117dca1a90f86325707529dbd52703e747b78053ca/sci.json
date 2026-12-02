@@ -1,0 +1,13 @@
+{
+  "title": "Two cut tests decide mixed shortcut confinement at 14m",
+  "abstract": "We give an exact test for confinement at cut zero of the 14m-vertex Antihydra gate graph, for a specified family of backward jumps and single forward skips. The backward intervals must share a cut. Two separated points must cover all forward intervals. A backward jump crosses at most one point per period it restores. This also handles skips across the lap cut. A separate classification for one double and one single skip gives passing graphs with a one-run. Two verified machine reductions share the sufficient gate condition. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "symbolic dynamics", "lexicographic spacing"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:39a632ffce42986e1722c7cd55e089214a49bbeee23e56c7d6c76a790f5afa19"},
+    {"target": "sci:sha256:15655fd473ef764356e2e767d7956f4c7ebf65ed7ed664e106be3109519432c4"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
