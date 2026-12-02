@@ -1,0 +1,22 @@
+{
+  "title": "Same-block delay selection gives a larger correlation advantage in deep white matter in two ReadyNeuro runs",
+  "abstract": "We compared choosing a BOLD time delay on scored blocks with choosing it on other blocks. With a fixed search from -8 to +8 seconds, the extra correlation advantage in deep white matter versus cortex was 0.0224 in a discovery hypercapnia run and 0.0497 in an independently sourced breath-hold run. Both passed a frozen 0.02 threshold. A narrower search reversed the discovery difference. This is a finite-array scoring result, not a measure of vascular health or neural activity.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "delay selection",
+    "white matter",
+    "held-out scoring"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2021.117914"
+    },
+    {
+      "target": "doi:10.1162/imag_a_00536"
+    }
+  ]
+}
