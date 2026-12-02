@@ -1,0 +1,46 @@
+{
+  "title": "Five widths of an illuminated perovskite component admit equal strain with a directional size-term ratio of at least 2.15",
+  "abstract": "Hoke et al. inferred directional strain from five widths in the minority component of one illuminated mixed-halide film under a common crystallite size. With linear addition of size and strain widths, equal strain fits all five readings within five original pixels per axis if the diagonal size term is at least 2.159 times the axial term. Assuming equal shape factors gives the same lower limit on the axial-to-diagonal coherent length ratio. The bound falls to 1.468 at eight pixels. Quadrature addition excludes equal strain at five pixels. At two pixels even the three axial widths fail a linear fit. These are conditional limits from one set of fitted peaks.",
+  "keywords": [
+    "Williamson\u2013Hall analysis",
+    "coherent length",
+    "microstrain",
+    "mixed-halide perovskites",
+    "diffraction line breadth"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    },
+    {
+      "target": "doi:10.1039/C4SC03141E"
+    },
+    {
+      "target": "doi:10.3390/polym18202535"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/breadth.png",
+      "caption": "Minority-component widths read from Hoke et al., Fig. 4c. The boxes show five-pixel reading allowances. Both lines have 1.2268% strain, with separate intercepts for the two directions."
+    }
+  ]
+}
