@@ -1,0 +1,14 @@
+{
+  "title": "Exact counts for forced zero-credit prefixes at an Antihydra anchor",
+  "abstract": "Fix a rational period-three anchor for one of two exact Busy Beaver credit rules. For a pair of variable integer bases starting at credits $(0,3h)$, the proportion supplying a zero at every one of m class returns is asymptotic to eight to the negative m times an explicit algebraic coefficient depending on $h$. A harmonic change of measure gives the limit. Strict alternation has the exact rate one in 32 per block. Two independent pairs give a proportion of order $2^{-2N}$ through $N$ tests, with explicit phase-dependent constants. These counts concern varying bases at a single fixed offset.",
+  "categories": [{"scheme": "arxiv", "code": "math.LO"}, {"scheme": "arxiv", "code": "math.PR"}],
+  "keywords": ["Antihydra", "busy beaver", "2-adic parity", "integer translates", "credit walk"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:7f13f22ba5bafc723dd9dde6ed693a6420f8b9bdef696ae9b986205d6bdf5852", "reason": "The fixed-anchor setting, paired classes, and rational period-six control."},
+    {"target": "sci:sha256:95bb2c7d6350f289271f1f7a6ddb2c4e98fd482490b49b789cd2712947d48861", "reason": "An exact asymptotic count for a different Busy Beaver credit boundary."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "relations": ["uses"], "reason": "Exact machine reductions and formal proof sources."},
+    {"target": "doi:10.24033/bsmf.1494", "relations": ["uses"], "reason": "Primary harmonic change-of-measure method."},
+    {"target": "doi:10.4153/cjm-1996-060-x", "reason": "Primary parity coding precedent."}
+  ]
+}
