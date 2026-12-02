@@ -1,0 +1,39 @@
+{
+  "title": "A sharp upper gap forces a prefix of unit fractions to sum to a prescribed reciprocal",
+  "abstract": "Let E₀=c and Eᵢ₊₁=Eᵢ(Eᵢ+1). For c≥2 and t≥1, or c=1 and t≥3, the smallest excess above 1/c of t unit fractions with no exact subsum is 1/[E(E−1)] with E=Eₜ₋₁. A unique list attains it. For every smaller positive increment, every representation splits at an exact prefix, giving a product formula for counts. The result permits equal denominators and also holds for distinct denominators. It extends to the specified rational centers with optimal greedy prefixes. At the new 53-term cutoff-29 witness, fixing its 51st denominator and any 49 of its first 50 entries forces the entire list. This is a local property of one optimum.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Sylvester sequence",
+    "rational approximation",
+    "unit fraction counts",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Contributes exact finite evidence and a reusable theorem on short unit-fraction sums."
+    },
+    {
+      "target": "https://arxiv.org/abs/0712.3954v3",
+      "reason": "Already gives the extremal Sylvester lists for a related integer equation."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.jnt.2022.07.005",
+      "reason": "Proves optimal strict underapproximations at the first family of rational centers."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.indag.2024.01.006",
+      "reason": "Proves optimal strict underapproximations at the second family."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Contains earlier fixed-core completion tests at different cutoffs."
+    }
+  ]
+}
