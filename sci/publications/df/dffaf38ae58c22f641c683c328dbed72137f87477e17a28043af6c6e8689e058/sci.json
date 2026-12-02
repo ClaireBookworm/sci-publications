@@ -1,0 +1,55 @@
+{
+  "title": "A 51-term Egyptian fraction sum at cutoff 28 must omit three to eight integers from 28 through 75",
+  "abstract": "Any 51-term representation of one by distinct denominators at least 28 must omit between three and eight integers from 28 through 75. Two and nine omissions were the two open endpoints. A calculation using denominator order alone excludes all 1128 two-hole choices. It separates the smaller outside terms at 3000, reconstructs small pair sums by continued fractions and exhausts 84,444 high cases. A separate calculation uses the published rank floors. For nine omissions a sorted price join tests 1,327,060,709 candidate heads and leaves eight final-pair intervals, all empty of solutions. An ordered enumeration agrees. Both final denominators have no imposed upper ceiling. The unrestricted minimum at 28 remains either 51 or 52.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "exact enumeration",
+    "continued fractions",
+    "Erdős problem 295",
+    "unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Restricts the two unresolved extreme omission counts for a shortest candidate at cutoff 28."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "Established the preceding two-to-nine range in this block."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Supplies the third- and second-largest floors for the ranked calculations."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Supplies the largest floor and strict reciprocal inequality."
+    },
+    {
+      "target": "sci:sha256:56470f6247c38dec8674a89a3bdeba0586c6b1c72a9463b1ea518f9bdd47f249",
+      "reason": "Supplies the two independent block and terminal algorithms and the sharp Farey comparison."
+    },
+    {
+      "target": "sci:sha256:0fabc7ce41a5d102b99ef38ab1c96ed82d48828038006e749f0a66d3e66aed8a",
+      "reason": "Prior Farey predecessor reconstruction of a two-term subtotal with a unit complement."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Unrestricted bracket at cutoff 28."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/prime-cover-verification.md",
+      "reason": "Precedent for the cutoff split, prime-power tests and final-pair checks."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical minimum-length problem."
+    }
+  ]
+}
