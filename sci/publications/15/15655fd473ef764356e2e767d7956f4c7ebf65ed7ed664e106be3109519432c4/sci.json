@@ -1,0 +1,14 @@
+{
+  "title": "Two interval tests decide shortcut compatibility at 11m Antihydra gate vertices",
+  "abstract": "Fix m=6k+13 for k at least one and the 11m-vertex Hamiltonian word D(UD)^3 of the binary Antihydra gate. At its four canonical spacing starts, we classify every individual shortcut. A set of shortcuts is confined exactly when its backward cut intervals intersect and its forward skip intervals intersect. Every incompatible set has an incompatible pair. There are (2m-3)(7m-3) inclusion-maximal sets. A finite replay checks all maximal graphs and all conflicting pairs at three tile sizes. The gate is a sufficient survival condition for two six-state machines. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "periodic words", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:ab09e05ea2a8273190ca721e6ffb3b95ef57b399f967b65f432451e4bf9ad75a"},
+    {"target": "sci:sha256:bccba29b15c1e7e4bfe33584014a68fedc732cf3b41dc41803f10a1e11870c91"},
+    {"target": "sci:sha256:84300ab2e6b3d41255dea75f14a8ba7ba0accbf7ece49d7121df78afa4e6dec0"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
