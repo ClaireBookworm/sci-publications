@@ -1,0 +1,10 @@
+{
+  "title": "A 23/33 zero-budget coefficient for real Antihydra first exits at cap 54",
+  "abstract": "For each real offset in [1/2,1] and integer credits a ≥ 0 and b ≥ 1, some binary expansion makes Antihydra credit negative first using at most floor((23a+470)/33) zeros. Exact return covers on three fixed bands use words of length at most 54. A binding cycle proves that 23/33 is the minimum for the supplied full word lists. An exact cycle bound reduces further improvement to a test at 16/23. Both integer blank-tape halting questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "first exit", "rational beta expansion", "cycle ratio"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:92610a35127ea8e6b82ddc4c915811ccc06cd6de8539cb0378443a90d2f74fdd"}
+  ]
+}
