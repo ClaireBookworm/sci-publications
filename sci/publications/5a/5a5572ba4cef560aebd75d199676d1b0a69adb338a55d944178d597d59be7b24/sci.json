@@ -1,0 +1,58 @@
+{
+  "title": "Four Antihydra sites have no ordered return at test 198",
+  "abstract": "Two exact residue searches extend a seeded Antihydra certificate from 165 to 198 tests. Of 166 earlier positive site and second-root pairs, 99 retain the ordered return. Four of 26 sites fail for every second root. All four can be repaired at the final boundary by the same replacement signature (7,1), and this signature is unique. If the first difference must be even, exactly two new signatures are needed. Native checks verify witnesses in both machines. Both blank-tape outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "residue classes",
+    "nontermination certificates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:a819217d8b596780fc6e6836816ee55fb57bf762c3346429dc99dee25ada2e44",
+      "reason": "Complete test-165 census, twelve-root minimum and the domain of 26 sites."
+    },
+    {
+      "target": "sci:sha256:ef4685de7eb886c4a84c1ed16acff35070aa556150a711a0631890b63287ac23",
+      "reason": "Complete fourth-block enumeration, prior minimum six and two forced roots."
+    },
+    {
+      "target": "sci:sha256:a731a3b71c7f7933f42bf22d79db84300249be5e94402f2d8f77765613a6d9cc",
+      "reason": "The fourth-block menus, their verified misses, and the 26 fixed sites."
+    },
+    {
+      "target": "sci:sha256:39f28baac59ff9c752fd9c37a91cadc03f0048094068a9f446f94b75b94e58db",
+      "reason": "The exact three-block setup and root lists."
+    },
+    {
+      "target": "sci:sha256:311136d45fa7eba239ee4b134603c423d326413a56ea7a1c82bc12e2c12ea3e6",
+      "reason": "The exact two-block lifts and ordered return."
+    },
+    {
+      "target": "sci:sha256:d913860da75ebfc42bc393b385c39dbb60b7c40cda0699a90bfda6f7b32b953b",
+      "reason": "The known second-block miss and repair used as controls."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Exact machine reductions and proof sources."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity words and residue classes."
+    }
+  ]
+}
