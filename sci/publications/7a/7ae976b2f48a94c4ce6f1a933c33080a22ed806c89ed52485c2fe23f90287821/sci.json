@@ -1,0 +1,34 @@
+{
+  "title": "A repeat near the start of a depth line improves the test for curved drift",
+  "abstract": "A regular forward and reverse depth scan cannot separate shared quadratic drift from a fixed depth profile. For 17 depths, one extra exposure at the third depth from the forward start gives 41.16 times lower standard error on quadratic drift than an extra exposure at turnaround. The gain is 23.23 to 70.19 in five complete scan designs with 11 to 25 depths. This is a scan design result with stable depth signals, shared drift and equal independent reading errors.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3406"
+    }
+  ],
+  "keywords": [
+    "operando diffraction",
+    "raster scan",
+    "curved drift",
+    "paired scan",
+    "measurement design"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:d0a60a874bc3cf484e3a6cbaebdd37ab9c99eb65d544dc09ed60769dd0b6e0eb"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/repeat-position.png",
+      "caption": "Standard error gain for the 17-depth case. A turnaround repeat gives a ratio of one."
+    }
+  ]
+}
