@@ -1,0 +1,37 @@
+{
+  "title": "Two preparations of MAPbI₃ exchange their order in diffraction signal after a positive temperature excursion",
+  "abstract": "Across two thermal preparations of methylammonium lead iodide, the difference in the right peak share of a diffraction pair changed from +0.196 before a positive excursion to −0.047 after return. The negative excursion kept the ordering. The positive crossing survived a second read and 168 shared peak-window and background choices. Changing the background method independently across curves could erase it. A unique scalar phase-fraction rate equation preserves order under identical temperature waveforms and a common monotone readout. The X-ray panels do not document matched specimen waveforms. An optical measurement on a separate growth run did not resolve the crossing. The result gives a quantitative target for a matched-waveform diffraction experiment.",
+  "keywords": [
+    "thermal history",
+    "powder diffraction",
+    "phase fraction",
+    "return-point memory",
+    "halide perovskite"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevLett.134.076901"
+    },
+    {
+      "target": "doi:10.1016/j.cplett.2021.138442"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/order.png",
+      "caption": "Right peak share before and after each excursion. Brown circles mark final approach by warming and blue triangles by cooling. Lines connect paired readings; the intermediate path was not measured here."
+    }
+  ]
+}
