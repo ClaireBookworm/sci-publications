@@ -1,0 +1,31 @@
+{
+  "title": "A square in-plane constraint excludes equal tetragonal variant populations at 15 published perovskite lattice settings",
+  "abstract": "A square imposed throughout a tetragonal specimen constrains how many cells can assign their long axis to the parent normal. We combine oriented face area with normal stretch and construct compatible twins inside the resulting interval. At published powder lattice lengths for methylammonium lead iodide at 330 K, the interval is near 13.61%. Independent changes of \u00b10.0005 \u00c5 in each length widen the outer limits to 6.31\u201320.92%. Equal thirds are excluded at all 15 plotted settings under this sensitivity. A uniform elastic change below 0.08% permits equal thirds at every setting. The fraction is a prediction for constrained specimens.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "tetragonal variants",
+    "biaxial constraint",
+    "lattice compatibility",
+    "perovskite",
+    "orientation fraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fraction.png",
+      "caption": "Normal-axis fraction for a constrained specimen at 15 published powder settings. Bars give outer limits for \u00b10.0005 \u00c5 changes in each input length. The dashed line is one third."
+    }
+  ]
+}
