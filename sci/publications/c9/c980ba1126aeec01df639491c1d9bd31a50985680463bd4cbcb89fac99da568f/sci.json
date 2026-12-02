@@ -1,0 +1,34 @@
+{
+  "title": "A single peak fits a light-soaked perovskite reflection, but a log-concave peak with the copper doublet leaves a local deficit",
+  "abstract": "In one published light-soaked mixed-halide film, a single-peaked curve fits the 200 diffraction profile within the plotted stroke and an added 0.13% of full-scale height. A log-concave line with a nonnegative linear background and two copper wavelengths requires an extra contribution of at least 16.0% of the local signal above background at one of two angles. The dark scan fits a single log-concave line. A lower-resolution reading gives a 3.2% lower bound for the same illuminated film. The bounds concern the plotted profile and do not identify a chemical phase.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "mixed halide perovskite",
+    "diffraction",
+    "light soaking",
+    "log-concavity",
+    "copper doublet"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:a087b27abc0cfe8823b1130fd16d7f2e5cdd17f2f9abc9fc6267f75ebddbb9ca"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/chord.png",
+      "caption": "Lower readings above the largest allowed background at two outer angles constrain a log-concave line at the middle angle. The doublet lowers the middle floor to 0.172. The plotted upper reading is 0.144."
+    }
+  ]
+}
