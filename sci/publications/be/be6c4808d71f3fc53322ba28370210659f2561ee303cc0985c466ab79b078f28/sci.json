@@ -1,0 +1,30 @@
+{
+  "title": "A small fixed aperture increases the measured diffraction loss during laser heating",
+  "abstract": "In two X-ray diffraction scans of one Ni–Mn–Ga film, a wide aperture recovers 20.4 and 16.6 percentage points of pre-pulse signal over a small fixed aperture. In the held scan, moving a small aperture recovers 14.6 points. Translated-spot controls and separate detector reductions support an aperture effect. The result applies to the measured spot in the two eligible scans.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "510407"
+    }
+  ],
+  "keywords": [
+    "time-resolved X-ray diffraction",
+    "martensite",
+    "detector aperture",
+    "laser pulse"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/apertures.png",
+      "caption": "The recording windows are shaded. The small fixed aperture loses more signal than either the wide fixed aperture or the tracked aperture."
+    }
+  ]
+}
