@@ -1,0 +1,46 @@
+{
+  "title": "Four readings on one illuminated perovskite line require symmetric peak centers to span at least 0.150 degrees",
+  "abstract": "Four readings in a published diffraction line of a 60% bromide film give opposite intensity orderings about two different midpoints. If each local line decreases symmetrically from its center and the blank slope is at most 0.05 plotted units per degree, the centers span at least 0.150 degrees. Even with both copper source wavelengths, the largest plane spacing exceeds the smallest by more than 0.250% for a common indexed reflection. The dark record and a separate illuminated film gave zero lower bounds. Increasing the reading error removed the bound for the varying blank. Asymmetric response and a continuous strain distribution remain possible.",
+  "keywords": [
+    "X-ray diffraction",
+    "mixed-halide perovskites",
+    "peak shape",
+    "diffraction intensity",
+    "halide segregation"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    },
+    {
+      "target": "doi:10.1039/C4SC03141E"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/centers.png",
+      "caption": "Gray bars show reading intervals for Hoke et al., Fig. 4b (CC BY 3.0). Each colored horizontal segment joins the two angles in a witness pair. Its diamond marks their midpoint. The falling and rising pairs constrain opposite ends of the range of local centers."
+    }
+  ]
+}
