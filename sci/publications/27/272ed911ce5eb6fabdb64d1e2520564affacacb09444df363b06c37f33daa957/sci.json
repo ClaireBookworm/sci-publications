@@ -1,0 +1,11 @@
+{
+  "title": "The sharp threshold for one-interval cuts at cap five",
+  "abstract": "In signed-credit return graphs at reset one, step cap five and score discount 2/3, the maximum canonical cut cost is one for thresholds from 196/513 through 4/9 and every cut has zero cost above 4/9. At every fixed threshold below 196/513 the cost is unbounded. A terminal path and the adjacent cut can continue together only through the blocks 011 and 00111. The fixed score of 011 bounds every continuing rise. Repeating a rise followed by a fixed number of plateaus gives exact cut cost equal to the number of repeats. Exact tests check all score cells through length 14 and verify repeat costs independently. The signed recurrence comes from the verified macro-transitions of Antihydra and its companion. Both blank-tape questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "threshold cuts", "discounted scores", "ordered reachability"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:bba65bf94226193eef1ef97972bb5483df21f2ca315c3ab69bca0d7dc9364be6"},
+    {"target": "sci:sha256:e7d2660014379d39b26d34b8b8a1b566f1ebe16d5f122f544bdb5c9d7b820993"}
+  ]
+}
