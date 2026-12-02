@@ -1,0 +1,43 @@
+{
+  "title": "On heating one NiTi crystal, its shear moduli became equal after more than half of the transformation heat was absorbed",
+  "abstract": "Two shear moduli in one NiTi crystal crossed at 252.02 K on heating. A separate scan of the same crystal reached half the transition heat at 247.11 K. At the elastic crossing, the nominal absorbed heat fraction was 82.35%. It stayed above 58.25% when we varied the heat baseline and allowed the crossing anywhere in the measured bracket expanded by 1 K. The cooling bound included half heat under a progress-dependent baseline. A common temperature offset of 5.31 K would align both nominal crossings with their heat midpoints within 0.40 K.",
+  "keywords": [
+    "martensitic transformation",
+    "elastic isotropy",
+    "NiTi",
+    "calorimetry",
+    "resonant ultrasound spectroscopy"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4017"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.14772432"
+    },
+    {
+      "target": "doi:10.1007/s40830-025-00534-z"
+    },
+    {
+      "target": "sci:sha256:a275efc94c2c3c60495cd3f39e3bcf9657f81ddf63c89081eb9b7e897020f3d3"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/crossing.png",
+      "caption": "Fraction of heat above the elastic crossing. The dots use the interpolated crossing and 10 K padding. Lines span the sign-change bracket expanded by 1 K and the tested baseline choices. The dashed line marks half heat."
+    }
+  ]
+}
