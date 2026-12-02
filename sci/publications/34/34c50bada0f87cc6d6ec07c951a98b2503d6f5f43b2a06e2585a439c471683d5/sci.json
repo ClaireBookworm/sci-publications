@@ -1,0 +1,37 @@
+{
+  "title": "Two emission angles require 9.07% of the metallic lead signal to come from below the sampling median in an equal-yield model of illuminated MAPbI₃",
+  "abstract": "Two Pb emission-angle ratios in illuminated methylammonium lead iodide bound the origin of its metallic lead signal. For a flat film with equal calibrated yields and exponential electron escape, at least 9.07% of the normal metallic signal must come from below the normal sampling median. This bound is sharp for arbitrary depth profiles. A single buried slab attains both the least total metal inventory and the shallowest bottom. A 1.5-fold relative yield permits a slab entirely above the median. An independent triple-halide work gives no required deep signal once its component-area uncertainty is included.",
+  "keywords": [
+    "angle-resolved XPS",
+    "metallic lead",
+    "depth profile",
+    "attenuation length",
+    "perovskite degradation"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:37f36a7ae3c57377d680a855fc89b16b48eff6cb7b59c91fcaa84ee34f2fc67a"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/floor.png",
+      "caption": "Smallest fraction of detected normal metal signal that must come from below each cutoff for the two published MAPbI₃ ratios. The curves assume equal calibrated yields and flat geometry. The point marks the normal-emission sampling median."
+    }
+  ]
+}
