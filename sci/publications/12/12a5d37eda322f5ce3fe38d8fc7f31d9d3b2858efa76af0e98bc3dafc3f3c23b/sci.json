@@ -1,0 +1,13 @@
+{
+  "title": "Fifteen lifts preserve two strict Antihydra cover price failures after repricing",
+  "abstract": "Two archived price assignments on a finite Antihydra table still refute an implication from all covers with at most five outside roots after retaining only 16 of 32 lifts. Two exact checks give four minimum retained sets for these assignments. There are 60 distinct 15-lift sets obtained by one more deletion from those four sets. With new outside prices on the same six-root supports, 12 preserve both strict failures, with exact minima 1117/10 and 111 below demand 112. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.CO"},{"scheme":"arxiv","code":"math.OC"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","set cover","hitting set","exact arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:44dee7928a30f3b389a68b727dd7299ed70dea8427270cb0d703195ec3ff6e9e","reason":"Original 32-lift price study and both archived price assignments."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Two-slice seed construction."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Formal machine reductions."},
+    {"target":"doi:10.1007/BF01584085","reason":"Nonnegative cover prices and blocking theory."}
+  ]
+}
