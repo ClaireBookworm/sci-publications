@@ -1,0 +1,50 @@
+{
+  "title": "One fixed root gives an exact saturated cover price on eight Antihydra masks",
+  "abstract": "The exact minimum outside price is 80 on eight retained masks of a finite Antihydra table throughout a common region of fixed prices. Of 10,429 irredundant six-mask supports, 335 attain the minimum. A private-bit criterion gives the same lower bound on all submasks of the union. In the 26-bit projection, 74 six-sets obstruct the criterion. The largest domains that avoid all obstructions have 24 bits. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "set cover",
+    "private bit",
+    "exact certificate",
+    "credit recurrence"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:5d36f38ca61e7e43f0a29a0b3b5091fc2b7b1dcbb783632d4ee0c377228f2dce",
+      "reason": "Exact census and fixed-root bound on one retained mask."
+    },
+    {
+      "target": "sci:sha256:dd9b89240f381dded85afacbd9a4cb149ff8095f6ad061796fc91e240cc853cf",
+      "reason": "Three-price formula on the 24 archived controls."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Finite residue table."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Published blank-tape reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Covering duality."
+    }
+  ]
+}
