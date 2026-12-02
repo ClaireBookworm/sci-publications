@@ -1,0 +1,13 @@
+{
+  "title": "Aperiodic binary Antihydra gate graphs need at least 8m vertices",
+  "abstract": "Let m be the shorter tile length in the binary Antihydra spacing gate. We prove that every infinite path in a gate-confined literal graph on fewer than 8m vertices is eventually periodic. The proof uses the exact lengths of simple cycles and phase agreement at shared vertices. A graph on 8m vertices reads the first prescribed run and admits an aperiodic path. At that threshold the only possible sets of simple cycle lengths for aperiodic graphs are {3m,8m}, {6m,8m}, and {3m,6m,8m}, and each occurs. The gate gives a common sufficient condition for survival in the signed return systems of two six-state Busy Beaver holdouts. Their blank-tape halting status remains open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "symbolic dynamics", "aperiodicity"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:46604c3e9d8cb4c59c7436aa0e490edd086f604aa9e6cc048ad1f9b1200c2328"},
+    {"target": "sci:sha256:8d46ec413d8e518e67f5d93567746db93e7ab6a8a9cfe3ba5b59c80349310b45"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
