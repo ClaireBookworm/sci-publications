@@ -1,0 +1,67 @@
+{
+  "title": "A Rogers–Ramanujan count gives the number of omission patterns in short Egyptian fractions",
+  "abstract": "Let h be the length of the first block [N,m] whose reciprocal sum reaches one. Among all expansions of one with exactly h+t distinct denominators at least N, count the different sets of omissions inside the block. For every sequence with log N=o(t) and t=o(N), the natural logarithm of this count is asymptotic to (2π/√15)√(mt). For a uniform choice among the realizable sets, the number omitted concentrates at (√15/π)log((1+√5)/2)√(mt), and the full spatial profile has exponential concentration. Every prescribed nonempty omission set has an exact completion within O(log N) terms of its maximal-mass crossing. The leading loss is the weight of a partition with successive differences at least two. A finite application uses published rank floors and two exhaustive searches. Any 51-term identity at cutoff 28 must omit between two and nine of the 48 integers from 28 through 75. Its unrestricted minimum remains either 51 or 52. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Rogers–Ramanujan identity",
+    "integer partitions",
+    "limit shape",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Counts different ways a short exact sum can omit entries from the first harmonic block, and restricts the open length at 28."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Supplies the lower bounds 91 and 401 on the third and second largest entries."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Supplies the lower bound 1904571334 on the largest entry."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Establishes the unrestricted 51 to 52 bracket at 28 and its positive control."
+    },
+    {
+      "target": "sci:sha256:5c843609dc93f998c2332e197955f0b88a0086cd1520a92688d85a4f2a0f8e5e",
+      "reason": "Earlier four-prime exclusion and ordered last-pair methods."
+    },
+    {
+      "target": "sci:sha256:d4e6aefcd50e879a36f96aaa443515e3b5911cb77c1eac039be9153a4b9edaff",
+      "reason": "A preceding construction reserves both sides of a single local replacement in a short full sum."
+    },
+    {
+      "target": "https://doi.org/10.1093/imrn/rnaf382",
+      "reason": "Liu and Sawhney count bounded full unit-sum subsets using an entropy method."
+    },
+    {
+      "target": "https://doi.org/10.1112/plms/s1-25.1.318",
+      "reason": "Rogers gives the classical product used to evaluate the count constant."
+    },
+    {
+      "target": "https://doi.org/10.1007/s00220-019-03513-5",
+      "reason": "Provides the classical limit shape and constants for partitions with minimum difference two."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Theorem 1.1 provides an absolute short completion for each proper rational deficit."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Gives the exchange mass identity and logarithmic length bound for the ordinary harmonic head."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical minimum-length bounds of Erdős and Straus."
+    }
+  ]
+}
