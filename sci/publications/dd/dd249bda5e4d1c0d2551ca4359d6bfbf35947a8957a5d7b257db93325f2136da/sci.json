@@ -1,0 +1,56 @@
+{
+  "title": "At cutoff 28 a 51-term identity would need a third-largest denominator of at least 91 and a second-largest of at least 401",
+  "abstract": "For 51 distinct denominators at least 28 with reciprocal sum one, the third-largest would have to be at least 91 and the second-largest at least 401, with both final denominators unrestricted. Over all lengths we bound the least third-largest entry between 87 and 108. A 55-term witness attains 108. Its last two terms sum to 4220897/13082761331670030. Exactly three pairs and two bounded cores realize this tail mass at its first feasible third cap, giving six identities. For L=lcm(1,…,M) the number of pairs M<y<z whose reciprocal sum lies on the 1/L grid is between exp((log 4−o(1))M/log M) and exp((log 5+o(1))M/log M). The unrestricted minimum k(28) is still 51 or 52. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "unit fractions",
+    "third-largest denominator",
+    "prime powers",
+    "binary Egyptian fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Bounds the final denominators of short expansions and counts the possible two-term tails."
+    },
+    {
+      "target": "sci:sha256:d3be164ebceb7c1b67ddd0c80aff2acc969608c70e535551335b167c2a0ae414",
+      "reason": "Supplies the all-length penultimate bound, the cofactor source, and positive controls."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Gives the height required at length 51 and the earlier common-grid algorithms."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Establishes 51≤k(28)≤52."
+    },
+    {
+      "target": "sci:sha256:5dba4da0e8ca24898f12740cc46c259e337049febac7d2c8bd370ac26cedaeff",
+      "reason": "Develops exact reciprocal interval tests for the finite cutoff search."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.jnt.2011.04.001",
+      "reason": "Gives classical fixed-target divisibility and mean-value results for binary Egyptian fractions."
+    },
+    {
+      "target": "https://doi.org/10.1006/jnth.2000.2508",
+      "reason": "Studies counts of binary Egyptian fractions."
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Develops prime-adic finite-pool subset searches."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Classical historical result for the asymptotic question."
+    }
+  ]
+}
