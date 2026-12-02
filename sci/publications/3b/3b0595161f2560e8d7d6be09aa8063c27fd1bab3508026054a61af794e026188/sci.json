@@ -1,0 +1,15 @@
+{
+  "title": "Three edges suffice to witness failure with two double skips, one single skip and any rollbacks",
+  "abstract": "In the 14m Antihydra gate graph, allow up to two double skips, one single skip and any set of single-period rollbacks. Six cut tests decide confinement for every k at least one. Any failure has a witness using at most three optional edges. Removing a closed walk raises the net number of deleted periods, which permits a finite analysis even when skips repeat. Exact finite checks use the binary labels. The graph gives a sufficient non-halting condition after exact entry. Both blank-tape halting questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "symbolic dynamics", "non-halting certificates"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:65934e3f3aeb6471b131b6117dca1a90f86325707529dbd52703e747b78053ca"},
+    {"target": "sci:sha256:8ab33dcd3dfbd01270cfd12a907ac09540bdc01d43d15b5a494392d3b1db1965"},
+    {"target": "sci:sha256:16d335bc7f50c4912d163194e890cdd744f74072d3007cf05a032f4a4e12e89b"},
+    {"target": "sci:sha256:3a2f9b3c986c4b3f944c0e3b6802b0d0efc50a610ec14fa05ff1998c5781161a"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
