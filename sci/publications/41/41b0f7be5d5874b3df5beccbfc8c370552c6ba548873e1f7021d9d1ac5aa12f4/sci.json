@@ -1,0 +1,38 @@
+{
+  "title": "The four-offset classification fails at exponent one third",
+  "abstract": "An explicit infinite family replaces four nearby unit fractions by three. At smallest old denominator n the span is at most n^(1/3) and the least new denominator is at least n/2 minus n^(5/6). The shapes obey neither rule in the previous small-power classification. The construction works at every positive parameter index in ten separate families. For two terms constrained to split the subtotal 3/w+1/(w+h), every exponent below 1/4 forces the cubic rule. On the specified integral Pell orbits from the two poles at multiplier (L+1)/L, a sharp bound L<=3|h| excludes every common exponent below 1/3. Thus the new construction attains the exact orbit threshold. The unrestricted optimal exponent and the original minimum-length limit remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Pell equation",
+    "unit-fraction replacements",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Tests a constructive mechanism for short reciprocal-sum replacements in this campaign."
+    },
+    {
+      "target": "sci:sha256:7c00f257b51504ee05381138ff14f206b4d90b6e05c700262d049939d95f4199",
+      "reason": "Gives the two-rule theorem and the earlier counterexample strictly above the endpoint."
+    },
+    {
+      "target": "sci:sha256:7d471ccdeece7948259d0e0a3d435c0cadfa77ae62c08dba6abdd8bea07d5cb5",
+      "reason": "Earlier consecutive-block replacement theorems."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical unrestricted minimum problem."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff 23 supplies finite context."
+    }
+  ]
+}
