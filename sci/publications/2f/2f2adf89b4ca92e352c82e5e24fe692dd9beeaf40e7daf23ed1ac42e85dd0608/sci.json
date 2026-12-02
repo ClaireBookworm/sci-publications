@@ -1,0 +1,10 @@
+{
+  "title": "Auditing only reviewer agreements can leave the verb-agreement gain unresolved",
+  "abstract": "In a model with two informative reviewers, the same two gold fractions from agreement cells allowed opposite rankings of verb-agreement gain for ambiguous and clear noun forms. The two attainable interactions were minus 12.00 and plus 11.81 percentage points. Auditing both disagreement cells recovered a single interaction. An audit of two adjacent cells also determines the overall true role fraction. The proof assumes exact gold fractions, strictly positive probabilities and independent reviewer calls given each true role. A separate calculation checked all six audit designs in 300 complete constructed panels.",
+  "categories": [{"scheme":"anzsrc-for","code":"4704"}],
+  "keywords": ["verb agreement", "role decoding", "reviewer calibration", "reference labels"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"}
+  ]
+}
