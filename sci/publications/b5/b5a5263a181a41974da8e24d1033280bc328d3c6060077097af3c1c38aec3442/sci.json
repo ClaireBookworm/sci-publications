@@ -1,0 +1,35 @@
+{
+  "title": "Spectrum-only references match crossing-triggered BOLD asymmetry within 9% in two ReadyNeuro cortical blocks",
+  "abstract": "A brain MRI signal can be averaged around the times when it rises through a threshold. The resulting curve can look like a response to an event. But selecting rising signals can itself produce a directional curve. We tested how closely a reference that keeps each signal's frequency power, but changes its timing, reproduces this direction. Two held-out ReadyNeuro studies contributed one run and one fixed block of 512 cortical voxels each. The difference between the average signal after and before a crossing was 0.253 and 0.191 standard units. Mean reference values differed from these measurements by 1.62% and 8.58%. Both met the frozen 20% limit. Exact reruns reproduced the results. This is a result for two selected blocks on the stored one-second grid. It is not evidence that the underlying brain events are random. It does not estimate a neural response function.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "event-triggered average",
+    "phase randomization",
+    "measurement",
+    "selection"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3014405/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3274757/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546168/"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "https://github.com/OpenNeuroDatasets/ds000157/tree/ff9ad0f6642136963e22e196a888ebabb1043d66"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003763.v1.0.5"
+    }
+  ]
+}
