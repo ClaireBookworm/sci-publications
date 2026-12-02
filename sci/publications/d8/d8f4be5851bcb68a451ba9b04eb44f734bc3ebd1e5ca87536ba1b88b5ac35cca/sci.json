@@ -1,0 +1,34 @@
+{
+  "title": "Three cooling speeds bound the error of independent spin relaxation at 50 K",
+  "abstract": "At 50 K, three cooling sweeps of an iron(III) spin-crossover compound give magnetic signals of 4.40, 4.21 and 2.82 cm³ K/mol. Independent sites with any distribution of first-order rates predict a convex response to inverse cooling speed when temperature paths scale in time. The middle reading exceeds the chord by 0.370 cm³ K/mol. Even with rounding in all three signals and speeds, every such model must miss at least one signal by 0.177 cm³ K/mol. This was the largest departure among eight speeds in one run of a held-out batch. A different run on that batch fell below the registered threshold. Distortion of the temperature ramp through the conversion interval remains an alternative.",
+  "keywords": [
+    "spin crossover",
+    "cooling rate",
+    "magnetic susceptibility",
+    "thermal history",
+    "relaxation kinetics"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-51675-1"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/chord.png",
+      "caption": "At 50 K the middle speed gives a signal 0.370 cm³ K/mol above the line joining the two outer settings on the inverse-speed axis. Left shows all eight run 4 sweeps. Right enlarges the tested region."
+    }
+  ]
+}
