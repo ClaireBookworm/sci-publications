@@ -1,0 +1,40 @@
+{
+  "title": "Seven scans set a 0.54% intensity tolerance for a one-change explanation of one illuminated perovskite line",
+  "abstract": "A local population that changes its diffraction spectrum once can lose only the intensity it initially supplies. This gives an exact inventory test even if all populations have different spectra and switch times. Seven scans of one illuminated FA/Cs mixed-halide film exceed the inventory in a 0.050 degree band of the (220) line. At fixed registration the native figure paths require more than 0.5400% extra error relative to initial peak height. An explicit one-change history fits all 48 scans and 37 bands at 0.5401%. An independent pixel reading also rejects 0.5% in the selected band. One alternate-scan subset fits with no extra error. The plotted data set a tolerance for an experiment with raw counts and independent films.",
+  "keywords": [
+    "diffraction",
+    "perovskite",
+    "irreversible conversion",
+    "intensity variation",
+    "halide segregation"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    },
+    {
+      "target": "doi:10.1002/mma.3077"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figure.png",
+      "caption": "Band intensity in time order during illumination of one FA/Cs film. The seven orange points bound three intensity losses against the earlier available intensity. Source data from Knight et al., Fig. 1d, CC BY."
+    }
+  ]
+}
