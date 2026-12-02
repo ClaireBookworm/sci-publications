@@ -1,0 +1,39 @@
+{
+  "title": "Two powder peak pairs overstate tetragonal depletion after a spin-transition cycle",
+  "abstract": "We tested two phase-specific X-ray peak pairs on iron-complex powders before and after cooling to 150 K. Both tracked the loss of tetragonal material. On a held powder they gave 0.237 and 0.181 for the fraction of initial tetragonal-to-triclinic odds retained, compared with 0.404 from the whole pattern. The lower-angle tetragonal line broadened more than its triclinic partner in both powders. Fitting both peak shapes brought this pair within 0.08 of the whole-pattern estimates in an exploratory check.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "spin crossover",
+    "powder diffraction",
+    "peak broadening",
+    "phase fraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/anie.202416924"
+    },
+    {
+      "target": "doi:10.5518/1564"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/odds.png",
+      "caption": "Tetragonal-to-triclinic odds after one cycle relative to the starting value. Blue shows fixed-window estimates and propagated count errors. Orange shows the results of varying the joint fit span. Dashed lines give whole-pattern estimates."
+    }
+  ]
+}
