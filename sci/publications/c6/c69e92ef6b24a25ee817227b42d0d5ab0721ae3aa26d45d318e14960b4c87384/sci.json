@@ -1,0 +1,33 @@
+{
+  "title": "Two half-order spots in lead iodide perovskite lie outside the reach of repeated Bragg scattering in a coherent twin pair",
+  "abstract": "In a coherent pair of body-centered tetragonal perovskite twins, every sequence of Bragg transfers has integer phase along a common wall translation. Two M-point classes violate this condition. With published 190 K and 10 K metrics of deuterated methylammonium lead iodide, the orthorhombic 102 and 201 spots miss all modeled sums by at least 0.0530 cycles per angstrom. Both carry a static iodine contribution. Projecting along the common translation admits an explicit false match. These results specify a spot and viewing-direction test for future specimens.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "multiple diffraction",
+    "perovskite twins",
+    "half-order reflections",
+    "octahedral tilt"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:738dc7c0aa0de081289a10673969087c74493ad81103094eb74250ec11f096fd"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/wall.png",
+      "caption": "Phase of each target along the xy wall translation. Dashed lines mark integer phase. Each segment shows the distance to the nearest allowed plane for the 190 K twin pair. The third M arm passes this test."
+    }
+  ]
+}
