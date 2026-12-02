@@ -1,0 +1,36 @@
+{
+  "title": "Matched brightness concealed a 97.5 nm shift in a forming perovskite film",
+  "abstract": "Two one-second exposures from a held MAPbIBr₂ film gave 127520 and 127925 integrated counts, yet their median detected wavelengths differed by 97.499 nm. At ±0.5% brightness tolerance, any wavelength forecast from one scalar reading can therefore err by at least 48.75 nm on this pair, rounded. Nine of 47 eligible exposures had a brightness match at least 20 nm away. Removing a two-second neighborhood of both witness exposures reduced the maximum gap to 15.77 nm. The bound concerns a single film under its recorded optical conditions.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.14459/2022mp1688636"
+    },
+    {
+      "target": "doi:10.1039/D5EE05540G"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "mixed-halide perovskites",
+    "photoluminescence",
+    "film formation",
+    "measurement ambiguity"
+  ],
+  "display": [
+    {
+      "path": "files/brightness.png",
+      "caption": "All 47 eligible one-second exposures from the held MAPbIBr₂ film. Highlighted points are separated by 46 seconds in acquisition time. At ±0.5% brightness tolerance their allowed readouts overlap."
+    }
+  ]
+}
