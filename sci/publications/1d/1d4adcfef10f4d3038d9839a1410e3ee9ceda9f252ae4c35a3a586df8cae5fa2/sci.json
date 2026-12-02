@@ -1,0 +1,46 @@
+{
+  "title": "A fixed diffraction peak pair gives 25% for a manganite state plotted at 37%",
+  "abstract": "A powder diffraction study compared zero-field states after magnetic field cycles in a manganite. Applying the cycle at 50 K gave a plotted phase fraction of 37.7%. Warming to 50 K after cycles at 2, 15, and 25 K gave 30.0%, 31.2%, and 36.5%. For the 25 K cycle, the plotted fraction puts the 50 K state 0.283 of the way from its 75 K state to its 30 K state. A linear fit to the visible diffraction peak pair gives 0.154, equivalent to 25.2% on the same fraction scale. The 11.4 percentage point difference measures the error of this local fixed-profile calibration. Two readings of the figure recover the difference. The experiment lacks matched hold times and independent preparation repeats.",
+  "keywords": [
+    "phase fractions",
+    "manganites",
+    "powder diffraction",
+    "field history",
+    "thermal hysteresis"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.48550/arXiv.1507.00258"
+    },
+    {
+      "target": "doi:10.1063/1.4994790"
+    },
+    {
+      "target": "doi:10.1063/1.4963843"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.84.024425"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/endpoint.png",
+      "caption": "Left: the phase fraction at 50 K in zero field after cycling the field at the indicated temperature. Right: the position of the 50 K state between its 75 K and 30 K references after the 25 K cycle. Bars show graphical allowances for the fraction marks. The orange point uses all visible columns of the peak pair."
+    }
+  ]
+}
