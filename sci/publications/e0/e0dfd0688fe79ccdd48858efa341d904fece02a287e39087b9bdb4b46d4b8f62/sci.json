@@ -1,0 +1,31 @@
+{
+  "title": "Rescaling individual cesium forces leaves 28.47% of the squared force difference in a bulk CsPbI₃ benchmark",
+  "abstract": "On 392 bulk cesium lead iodide structure records, fitting a separate signed multiplier for every cesium PBE+D3 force left 28.47% of its squared difference from PBE+MBD-NL. The minimum root mean square difference was 0.03910 eV/Å per component. Allowing a ten-degree rotation per site lowered the residual fraction to 11.13%. A single multiplier learned from slab structures removed 35.24% of the original squared difference on the 382 uniquely matched bulk geometries. These finite-benchmark limits distinguish how much a strength correction can achieve from the additional freedom gained by changing force direction.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "cesium lead iodide",
+    "force correction",
+    "dispersion",
+    "force direction",
+    "perovskite"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/qcvb-y84n"
+    },
+    {
+      "target": "doi:10.5281/zenodo.19686711"
+    }
+  ]
+}
