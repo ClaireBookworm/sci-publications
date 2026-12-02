@@ -1,0 +1,42 @@
+{
+  "title": "The lower background band accounts for 93\u201396% of the increase in a graphite 004 estimate when the analysis window widens in two Si/graphite cells",
+  "abstract": "In two held-out Si/graphite cells, widening the bands used to estimate a graphite 004 response increased its contrast by 32.25 and 20.94 percentage points of the 002 response. The lower background band moved toward copper 200 and supplied 93.16% and 95.69% of the increase. Keeping the background terms fixed reduced the width effects to +0.27 and \u22121.39 points. Continuous integration changed the magnitudes and preserved the dominant lower-side contribution. One cell had a documented electrolyte leak. These finite-profile measurements identify a background term that can inflate apparent support from a second diffraction band.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "operando diffraction",
+    "graphite staging",
+    "background subtraction",
+    "copper current collector"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.18710/MXJZMR"
+    },
+    {
+      "target": "doi:10.1039/D5CC04995D"
+    },
+    {
+      "target": "doi:10.48550/arXiv.2104.03564"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/bands.png",
+      "caption": "Mean measured intensities in the high and low 002 groups of the two held cells. The orange region is the lower background for the wider 004 estimate. The gray regions mark the central and upper bands. The logarithmic intensity axis shows the nearby strong copper line."
+    }
+  ]
+}
