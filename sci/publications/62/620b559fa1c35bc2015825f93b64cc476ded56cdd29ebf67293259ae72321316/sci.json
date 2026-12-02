@@ -1,0 +1,14 @@
+{
+  "title": "A sharp lap bound for forward skips in the Antihydra gate",
+  "abstract": "A cut algorithm decides confinement of the forward-only parity graph with base D(UD)^q for every q at least two and every allowed skip weight. A lap that deletes q+1 blocks gives a finite binary failure. Otherwise a failing zero suffix needs at most 2m-1 runs, where m is the length of U. Explicit graphs attain this bound for every m. The gate gives a sufficient condition after a verified entry to the exact arithmetic rules for two Busy Beaver holdouts. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labelled graphs", "lexicographic subshift", "non-halting certificate"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:d202f032adcbf8f2cfa6ac679447f884cd6f4018fb80a3408ea48dfa8e6bca40"},
+    {"target": "sci:sha256:8ab33dcd3dfbd01270cfd12a907ac09540bdc01d43d15b5a494392d3b1db1965"},
+    {"target": "sci:sha256:65934e3f3aeb6471b131b6117dca1a90f86325707529dbd52703e747b78053ca"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
