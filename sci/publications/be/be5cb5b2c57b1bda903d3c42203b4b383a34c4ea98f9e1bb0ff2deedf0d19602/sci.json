@@ -1,0 +1,37 @@
+{
+  "title": "Equal nuclei survival after a 130 °C spike requires more than 96% heat saturation in two models of P3HB crystallization",
+  "abstract": "For P3HB nucleated at 20 °C, a 130 °C spike left at most 14% of low-spike crystallization heat after a 100 s hold and at least 81% after a 1000 s hold under a specified scatter allowance. Equal nuclei survival then requires the longer hold to reach over 99.99% of its limiting heat under random growth coverage, or over 96% under a hyperbolic response. The ceiling was not measured. A forecast of a half-heat shift greater than 5 °C did not transfer clearly to two of three reserved nucleation temperatures. The result gives a same-specimen calibration target for distinguishing a stability change from a saturated readout.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "crystal nucleation",
+    "polyhydroxybutyrate",
+    "fast scanning calorimetry",
+    "thermal stability",
+    "signal saturation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acs.macromol.5c02381"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/survival.png",
+      "caption": "Heat developed at 70 °C for 5 s after nucleation at 20 °C, relative to each hold’s median low-spike heat. Bars at 125 and 130 °C allow the observed plateau range, graph-reading errors and the specified rebound allowance. Lines connect measured markers."
+    }
+  ]
+}
