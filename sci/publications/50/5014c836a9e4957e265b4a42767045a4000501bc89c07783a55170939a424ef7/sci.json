@@ -1,0 +1,37 @@
+{
+  "title": "Scaling by the median misses the large-grain tail in two gas-quenched perovskite film histograms",
+  "abstract": "A median-based size forecast passed a 10% error limit at six of nine held phase-field simulation settings. In published film grain counts, the 90th percentile was at most 1.50 times the median at 5% excess methylammonium iodide and at least 1.75 times the median at 20%. A forecast transferred from the first film therefore underestimated the second upper tail by at least 14.3%, allowing all positions within the reported bins. The bound fell to 2.5% after reassigning one count in each histogram and changing the quantile convention. The comparison applies to the reported histograms. Independent preparations are needed to test its transfer.",
+  "keywords": [
+    "perovskite",
+    "grain size",
+    "crystal growth",
+    "gas quenching",
+    "phase field"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1002/aenm.202303210"
+    },
+    {
+      "target": "doi:10.5281/zenodo.10955629"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/ratio.png",
+      "caption": "Large-grain size relative to the median in simulation settings and film histograms. The open symbol and dashed line mark the discovery setting. Film bars give the range allowed by the size bins."
+    }
+  ]
+}
