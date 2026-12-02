@@ -1,0 +1,40 @@
+{
+  "title": "Cortical cofluctuation peaks favor acquisition-aligned seconds in two unfiltered ReadyNeuro runs",
+  "abstract": "In two untouched ReadyNeuro study runs acquired every two seconds and stored every second, 82 of 94 and 103 of 105 selected cortical cofluctuation peaks occurred at acquisition-aligned seconds. Both exceeded a frozen 65% threshold. Low-frequency filtering removed the enrichment. Exact reruns and software controls passed. This is a finite selected-run measurement result in unfiltered voxel signals, not the timing of neural events or a claim about filtered parcel-level connectivity.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "cofluctuation",
+    "sampling phase",
+    "temporal interpolation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:c2bbe3fc942843aa5cc5641fc41f7dca7e84b7bfc70e09129b0f4870c3d6f525"
+    },
+    {
+      "target": "doi:10.1073/pnas.2005531117"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0169551"
+    },
+    {
+      "target": "doi:10.1038/s41598-019-56858-1"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10473297/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428936/"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
