@@ -1,0 +1,36 @@
+{
+  "title": "A distant high-spin calibration misses a crystal edge by 0.76% near spin crossover",
+  "abstract": "A spin coordinate inferred from Fe\u2013N distances predicts the chlorobenzene solvate b edge with a 0.83% error at 170 K. Any physical mixture of the two extrapolated lattice states leaves at least 0.75% error after a three-standard-uncertainty allowance on cell lengths. In a post hoc challenge, a curved extrapolation from three nearer high-spin cells predicts all three lengths within 0.076%. The result identifies a limit on using distant thermal calibration to infer an additional structural state.",
+  "keywords": [
+    "spin crossover",
+    "crystal lattice",
+    "thermal expansion",
+    "Fe\u2013N bond length"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1107/S2052520623005814"
+    },
+    {
+      "target": "doi:10.1107/S2053229626010740"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/clock.png",
+      "caption": "The chlorobenzene crystal during cooling. The mean Fe\u2013N length is near its high-spin plateau at 170 K. A local quadratic follows the change in the b edge more closely than a linear extrapolation from 210\u2013270 K."
+    }
+  ]
+}
