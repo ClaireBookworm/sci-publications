@@ -1,0 +1,43 @@
+{
+  "title": "One extra phase reading shortens two model holds by about a quarter when testing for a persistent gap",
+  "abstract": "A finite hold can hide the difference between slow relaxation and a persistent phase-fraction gap. We calculated the shortest whole-minute holds that separate complete closure from retention of at least 10% of the initial gap for every positive mixture of exponential decays under a known half-life cap. With a 1% error bound on each normalized gap reading, one extra reading reduced the hold from 55 to 42 minutes for a 15-minute half-life cap and from 92 to 69 minutes for a 25-minute cap. At a fixed two-hour hold the largest admissible cap rose from just below 32.93 to just below 43.77 minutes. A matching pair of spectra and an independent contrast calculation checked the limits. No experiment supplied a measured cap or a measured persistent fraction.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "phase fraction",
+    "thermal history",
+    "relaxation",
+    "hold time",
+    "experimental design"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/5.0032130"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.1021/acsami.7b00476"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/precision.png",
+      "caption": "Largest error compatible with guaranteed separation of full closure from 10% retention. Reading error must be strictly below the plotted limit."
+    }
+  ]
+}
