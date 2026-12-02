@@ -1,0 +1,40 @@
+{
+  "title": "A short plateau hid later particle appearances in a perovskite film",
+  "abstract": "A reported 10 × 10 µm field in a dilute perovskite precursor solution passed a 5% plateau rule at 81 s. Two six-second windows gave median counts of 516.9 and 517.4. By 174 s the last window contained 552.1 visible particles. Using this longer endpoint on unchanged observations moved the error of a concentrated-film timing prediction by −6.99 s. Separate digitization confirmed the shift, while the sign of the final error depended on extraction. The three concentration records do not resolve microscopic nucleation from delayed optical detection.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite nanocrystals",
+    "crystallization",
+    "particle counts",
+    "fluorescence",
+    "observation time"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-025-60826-x"
+    },
+    {
+      "target": "doi:10.6084/m9.figshare.25189316.v1"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/summary.png",
+      "caption": "The dilute field at two observation lengths. Left, median particle count in the last six seconds. Right, error in predicting the 80% crossing using the full-strength field’s clock. Each pair uses the same crossings panel and changes only the endpoint normalization."
+    }
+  ]
+}
