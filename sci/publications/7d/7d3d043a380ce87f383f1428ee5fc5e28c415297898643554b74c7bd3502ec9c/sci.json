@@ -1,0 +1,33 @@
+{
+  "title": "A 51 nm spherical iodide-rich domain in a uniform mixed-halide film requires ion travel of at least 7.40 nm",
+  "abstract": "A change from 60% to 20% bromide in a sphere 51 nm across requires 7.3964 nm maximum net displacement of bromide or iodide, even if the final number of halides is unknown. The limit follows from counts inside the core and the surrounding supply region and is attained in a closed continuum model. The diameter and composition come from a published diffraction interpretation. A thin plate permits a much shorter distance, and a pre-enriched region can require zero. A three-dimensional chemical map could test the assumptions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "halide segregation",
+    "ion displacement",
+    "mixed-halide perovskite",
+    "diffraction domain size"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:58a739f58d6319ccfe22781430a09657fca35e51302e1cac4a849362f86e2be4"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/distance.png",
+      "caption": "Increasing the final halide count in a 51 nm sphere reduces the required bromide displacement and increases the required iodide displacement. Their crossing gives the smallest common cap at the nominal compositions."
+    }
+  ]
+}
