@@ -1,0 +1,34 @@
+{
+  "title": "Few Egyptian fraction cutoffs with small harmonic surplus can use only one extra term",
+  "abstract": "Let h be the shortest length of a consecutive reciprocal block from n whose sum H reaches one, let L be its last denominator, and put x=L²(H−1). In X≤n<2X only O(1) starts with x≤(X log log X/log X)^(2/3) can have k(n)≤h+1. At x≤X^(2/3) the count is O(√(log X/log log X)). A denominator bound for differences of crossing blocks holds down to distance one. It confines starts with sparse changes to intervals of diameter proportional to the number of changes. At X=10^60 at most 256 starts with x≤10^38 can use h+1 terms or fewer, in a family containing more than 3.12·10^36 starts. At a specified 264-digit cutoff any length-h+2 identity must omit at least 65 block members from its first h terms. The pointwise divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "least common multiple",
+    "continued fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:cf52e87b9b4b855d37217f82115e0453e250b40a410bb96ba8d29d09ee2e2d59"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd"
+    },
+    {
+      "target": "sci:sha256:43fff49407bc1f53cde055fd6ecb8f5d6a165c1ed9ddd0023269fd20c2bc547d"
+    }
+  ]
+}
