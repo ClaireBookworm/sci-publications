@@ -1,0 +1,11 @@
+{
+  "title": "Two score breaks determine the shortest cap-five cut of cost three",
+  "abstract": "For finite reset-one return graphs at step cap five, the shortest word that requires three height intervals has length 25 at low score thresholds. Two rational breaks per step give every later minimum length. At each break an actual signed-counter tail requires three extra digits. For any target cost, an exact suffix algorithm keeps one score per plateau budget. A matching lower bound and full graph checks give closed formulas on the low and high threshold bands. Parity seeds witness the strict formulas in the normalized Antihydra and companion domains. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "threshold cuts", "ordered reachability", "discounted scores"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:60032125f16f065c050f2e5ba4d8a9c81ad8620925d84776d470b8000b4770f9"},
+    {"target": "sci:sha256:272ed911ce5eb6fabdb64d1e2520564affacacb09444df363b06c37f33daa957"}
+  ]
+}
