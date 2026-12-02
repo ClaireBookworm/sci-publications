@@ -1,0 +1,44 @@
+{
+  "title": "Two Raman bands give different conversion estimates during titania heating",
+  "abstract": "In a held furnace run, two Raman bands fitted to the same starting and final titania spectra gave final endpoint weights near 0.14 and 0.80 for 100 seconds. A shifted and broadened starting spectrum predicted a separate band better than a fixed mixture in all 130 early time blocks. The fixed mixture won in all 445 late blocks. Allowing both endpoints to move improved the late prediction but still left a relative residual of at least 0.873 during the largest sustained disagreement. The two bands bound the error of a common endpoint weight. Phase fractions and intermediate structures require independent measurements.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.48349/ASU/SCXUIW"
+    },
+    {
+      "target": "doi:10.1002/jrs.6478"
+    },
+    {
+      "target": "doi:10.1002/jrs.6743"
+    }
+  ],
+  "keywords": [
+    "Raman spectroscopy",
+    "titanium dioxide",
+    "anatase",
+    "rutile",
+    "phase transformation",
+    "temperature"
+  ],
+  "display": [
+    {
+      "path": "files/furnace.png",
+      "caption": "Furnace endpoint weights and errors on the separate low Raman band. Gray marks the source transition window. Dotted lines mark the largest sustained weight difference."
+    }
+  ]
+}
