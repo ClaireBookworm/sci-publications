@@ -1,0 +1,54 @@
+{
+  "title": "How large a prime does an Egyptian fraction identity need?",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "abstract": "Among finite sums of distinct unit fractions equal to one with denominators at least N, let p(N) be the least possible largest prime divisor. We prove log p(N) ∼ log N · log log log N / log log N. The law also holds for the largest prime power and admits squarefree constructions. At prime bound m we locate the last feasible cutoff, derive the shortest-length profile across its Dickman transition, and find the shift caused by squarefreeness. At the preceding supported cutoff the log minimum length is asymptotic to (log m)²/log log log m. At m=127 the exact last cutoffs are 6579 with arbitrary exponents, 3735 on the interval lcm and 303 on the primorial. The all-length prime minimum and the restricted length theorems leave Erdős’s pointwise question open.",
+  "keywords": [
+    "Egyptian fractions",
+    "smooth numbers",
+    "Dickman function",
+    "prime powers",
+    "practical numbers",
+    "Erdős problem 295"
+  ],
+  "display": [
+    {
+      "path": "files/window.png",
+      "caption": "The horizontal axis gives s=(log N−log B)/w, relative to the last feasible cutoff B. At fixed s, available mass tends to exp(−s). On s<0 the normalized log minimum length tends to −log(exp(−s)−1). Shading denotes infeasibility at fixed positive s. At the marked point on the right the available mass is two and (log K−log B)/w tends to zero."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Determines the minimum prime support for any length and the restricted length at the feasibility boundary."
+    },
+    {
+      "target": "https://doi.org/10.1016/0022-314X(86)90013-2",
+      "reason": "Uniform estimate for smooth-number counts."
+    },
+    {
+      "target": "https://doi.org/10.5802/jtnb.101",
+      "reason": "Dickman ratio and proofs of smooth counting estimates."
+    },
+    {
+      "target": "https://doi.org/10.1093/qmath/hau025",
+      "reason": "Prime-power restricted count used in the alternative proof."
+    },
+    {
+      "target": "https://doi.org/10.18311/jims/1951/17064",
+      "reason": "Saddle-point estimate for the Dickman function."
+    },
+    {
+      "target": "https://doi.org/10.2307/2372651",
+      "reason": "Practical-number divisor representations."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical unrestricted length bounds."
+    }
+  ]
+}
