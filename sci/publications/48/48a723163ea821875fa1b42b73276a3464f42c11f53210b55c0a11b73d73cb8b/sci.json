@@ -1,0 +1,18 @@
+{
+  "title": "Fourteen lifts are necessary for all 32 pairs of strict full-table Antihydra supports",
+  "abstract": "Fix eight root prices at each of two points in the 32-lift Antihydra cover table. A strict six-root support permits a price below 112, while every cover with at most five outside roots costs at least 112. There are eight projected strict full-table supports at the first point and four at the second. For each of their 32 pairs, at least 14 lifts must remain to preserve both strict price gaps when the outside prices can change. The same eight minimum sets work for every pair at prices 559/5 and 223/2. Both blank-tape halting questions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.CO"},
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "set cover", "hitting set", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:0dbe55fe30631271bd1bf540ffa5682d32336fe8563f6d9a27f2bae74b4a30fd", "reason": "Exact minimum on the original support pair."},
+    {"target": "sci:sha256:44dee7928a30f3b389a68b727dd7299ed70dea8427270cb0d703195ec3ff6e9e", "reason": "Full-table price formula and necessary threshold lists."},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "Two-slice arithmetic table."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Formal machine reductions."},
+    {"target": "doi:10.1007/BF01584085", "reason": "Nonnegative cover prices and blocking theory."}
+  ]
+}
