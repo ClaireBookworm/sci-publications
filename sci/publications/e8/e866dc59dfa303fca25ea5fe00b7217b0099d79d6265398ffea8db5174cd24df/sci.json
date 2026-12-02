@@ -1,0 +1,13 @@
+{
+  "title": "Alternating simple cycles force periodic paths in binary Antihydra gate graphs",
+  "abstract": "In a finite binary Antihydra gate graph, suppose each reachable simple cycle repeats a phase of the alternating tile word DU. We prove that all infinite paths eventually alternate, with no bound on cycle length. A binary factor of length 2m detects a zero spacing and must cross a boundary between full alternating blocks. The cuts of those boundaries lie on a lattice of step 3m. This gives a sharp bound of two late zero spacings for displaced blocks and one zero spacing for blocks starting at the encoded word's start. The gate is a common sufficient condition for survival in two six-state Busy Beaver holdouts. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "phase agreement", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:84300ab2e6b3d41255dea75f14a8ba7ba0accbf7ece49d7121df78afa4e6dec0"},
+    {"target": "sci:sha256:46604c3e9d8cb4c59c7436aa0e490edd086f604aa9e6cc048ad1f9b1200c2328"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
