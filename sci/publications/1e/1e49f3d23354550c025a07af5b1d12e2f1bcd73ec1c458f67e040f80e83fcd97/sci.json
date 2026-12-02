@@ -1,0 +1,37 @@
+{
+  "title": "The orthorhombic MAPbI₃ diffraction peak moves by about one third of its displayed width on cooling and heating",
+  "abstract": "We measured the (202) peak in two published MAPbI₃ diffraction maps. From 111 to 136 K its midpoint changed by 0.0297° on cooling and 0.0309° on heating, or 0.313 and 0.329 of its displayed half-height width. Moving the cold reference peak reduced the error of a two-reference fit at 136 K by 92% and 94% in the orthorhombic peak window. At all four interior temperatures on both maps, a translated peak fitted better than a mixture of the two fixed orthorhombic endpoint profiles. An independent single-crystal study agreed with the sign of the tetragonal spacing trend but missed the predicted magnitude in a higher temperature interval. The maps have no angular standard or matched hold record. They cannot distinguish lattice expansion from instrumental motion or establish a final phase fraction.",
+  "keywords": [
+    "powder diffraction",
+    "peak position",
+    "thermal history",
+    "phase fractions",
+    "methylammonium lead iodide"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevLett.134.076901"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/motion.png",
+      "caption": "Peak midpoints at the displayed half height for the orthorhombic and tetragonal lines. Each pair of curves comes from the same two thermal sweeps. Lines join readings within a sweep."
+    }
+  ]
+}
