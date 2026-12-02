@@ -1,0 +1,33 @@
+{
+  "title": "One-peak and three-peak bond distributions match the same four reconstructed Pb–I cumulants at 150 K",
+  "abstract": "For orthorhombic MAPbI₃, two Gaussian bond populations separated by 0.1461 Å reproduce four reconstructed central cumulants from one absorption study and give a single peak in the bond-length density. A smooth three-peak density has the same four cumulants. At a wave number of 12 inverse angstrom their normalized single-path magnitudes are 0.100 and 0.434. This predicts a measurable difference within the reported wave-number range. Across one reported error on each input, the sharp minimum two-center separation is 0.1218 Å under the stated offset convention. Both one and two density peaks are possible in that box. The calculation does not determine which local structure is present.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "extended X-ray absorption fine structure",
+    "fourth cumulant",
+    "bond-length distribution",
+    "methylammonium lead iodide"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "The two distributions have equal first four cumulants. Their predicted single-path magnitudes separate toward high wave number."
+    }
+  ]
+}
