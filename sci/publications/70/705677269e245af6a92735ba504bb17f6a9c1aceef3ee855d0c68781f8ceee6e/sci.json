@@ -1,0 +1,40 @@
+{
+  "title": "Three cooling ramps rule out fixed local switching delays on a shared optical scale in one spin-crossover crystal",
+  "abstract": "Five groups of regions with fixed onset temperatures and fixed waits reproduce all six published cooling transition temperatures for one iron spin-crossover crystal. The full optical curves test that explanation. If normalized transmission gives the same weight to each bright region across runs, two slower ramps require at least 37.2% of the weight to remain bright at 271.375 K on a 10 K/min ramp. The published fast curve allows at most 8.8%. A separate reading of the same figure retains an 8.2-percentage-point gap. Doubling the graphical allowances removes the guarantee. Imaging the same regions across rates with a calibrated optical reference would test the local switching law.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "spin crossover",
+    "thermal history",
+    "optical transmission",
+    "cooling rate",
+    "phase transition kinetics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.cplett.2021.138442"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/light.png",
+      "caption": "Bounds on the common optical weight of bright regions at 289.875, 289.125 and 271.375 K on three cooling ramps. The fourth row is the minimum required on the fast ramp by the first two readings."
+    }
+  ]
+}
