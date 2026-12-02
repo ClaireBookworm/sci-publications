@@ -1,0 +1,12 @@
+{
+  "title": "A mixed-pair growth check stops before the end of a marked Antihydra return",
+  "abstract": "Given a verified marked Antihydra return of length T with an exact repeating SSE anchor and ordinary integer counter differences, a mixed-pair growth check needs differences through T minus one on an H anchor and T minus two on a J anchor. On H it always finds a difference that proves unequal growth. On J it does the same or forces the repeated ESS and SES words and a valuation bound. Exact six-test examples make both cutoffs sharp. A relaxed-credit construction shows which credit restriction the J result uses. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "growth limit", "parity", "credit balance"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:f1db5ff745de0f6d2886b9e350d1ea5306bf96bdd22184a0816787eabf5c086e","reason":"The earlier growth check and exact-anchor normalization."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Exact tape accelerations and proof sources."},
+    {"target":"doi:10.1007/s11856-008-1056-4","reason":"Rational-base arithmetic precedent."}
+  ]
+}
