@@ -1,0 +1,28 @@
+{
+  "title": "The cost of cancelling a prime in a short Egyptian fraction expansion",
+  "abstract": "Let L=log N, ℓ=log L and t=log ℓ. At height λNℓ^γ, for fixed λ>0 and γ>1, the least length of a distinct unit fraction expansion of one above cutoff N is (e−1)N+(N/L)(ℓ−log t+O(1)). Counting small selections of cofactors forces a prime cost. Two levels of rational corrections attain it. Without a height limit the argument bounds the primes entering tall terms. At cutoff 10000 a list of at most 17500 terms sends at least 118 specified-band primes above 160000. For all 30578 positive proper fractions a/p with 1000<p<1200 prime, the first feasible cofactor endpoint gives the exact minimum height. For every prime p>13333891783 the least height of 3/p is 24p, and at that prime it is 23p. The unrestricted pointwise question in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime factors",
+    "harmonic subsums",
+    "denominator bounds",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"
+    }
+  ]
+}
