@@ -1,0 +1,39 @@
+{
+  "title": "The neat-polyethylene peak shift in Figure 2 is missing from the cooling curves assigned to neat polyethylene in Figure 1",
+  "abstract": "The peak summary in an archived polyethylene crystallization paper places the 1.5 wt% carbon nanotube composite 1.18\u20131.43 K above neat polyethylene on cooling at 1\u20137 K/min. In the heat-flow figure the two panels assigned to those materials both label the composite, and the corresponding peak regions align to within one native pixel. A 1.20 K injected translation is recovered. Peak-reading intervals from the two representations remain disjoint under stated digitization allowances. The figure cannot provide a verified neat-polymer onset curve. The test applies to one conference PDF and makes no claim about the original instrument traces.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polyethylene crystallization",
+    "multiwalled carbon nanotubes",
+    "differential scanning calorimetry",
+    "curve digitization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15452626"
+    },
+    {
+      "target": "doi:10.1021/ma102036h"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/contrast.png",
+      "caption": "Temperature shift inferred from the two figures at four cooling rates. Bars span deterministic digitization allowances for the two points or curve apices in each comparison."
+    }
+  ]
+}
