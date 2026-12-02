@@ -1,0 +1,64 @@
+{
+  "title": "At cutoff 28 a cap of 200 requires 62 terms and 51 terms would require a denominator above 1.9 billion",
+  "abstract": "At cutoff 28 the minimum length of a distinct reciprocal sum of one is 64 for denominator ceilings 161 through 183, 63 for 184 through 195, and 62 for 196 through 200. No representation exists through 160. At ceiling 200 there are 7,942,730,645,309 representations of all lengths. The 119 shortest share 38 denominators. With no ceiling, any 51-term identity would have largest denominator at least 1,904,571,334. Its third-largest denominator would have reciprocal greater than the sum of the two smaller reciprocals. Exact prime residue tables and two independent searches on three-term deficits certify these restrictions. For any finite allowed subset of the integers through M, an lcm recurrence counts shortest representations in exp(O(√M)) bit operations and space. The unrestricted minimum at 28 remains either 51 or 52. The pointwise Erdős question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Erdős problem 295",
+    "bounded denominators",
+    "subset sums",
+    "exact enumeration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Relates the fewest terms to the allowed largest denominator and constrains a possible length-51 identity."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Provides the unrestricted 51–52 bracket, upper witnesses, fixed-core enumeration and unrestricted triple programs.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:5dba4da0e8ca24898f12740cc46c259e337049febac7d2c8bd370ac26cedaeff",
+      "reason": "Provides the preceding finite rank and transfer results at cutoff 28."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Supplies the bounded-denominator price and prime residue certificates.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:ccb5ea43144aa68d4f7b13ccf6e0d0db3fa3165e3b759b0832685a588c3ca2eb",
+      "reason": "Supplies block rounding proofs and unrestricted divisor-completion algorithms.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://oeis.org/A294651",
+      "reason": "Múgica and Schoenfield give the first feasible height at 28 and all original lists at that height.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Martin and Shi develop prime-adic enumeration from finite allowed denominator sets."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "The original 1971 Erdős–Straus paper gives historical context for the unrestricted question."
+    }
+  ]
+}
