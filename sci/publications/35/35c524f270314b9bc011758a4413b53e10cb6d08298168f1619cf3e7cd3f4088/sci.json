@@ -1,0 +1,40 @@
+{
+  "title": "Fractional lattice spacing predicts a diffraction shape change during heating of a 63% Cs lead bromide powder",
+  "abstract": "During heating of a reserved 63% Cs mixed lead bromide powder, the (100) reflection predicted a Fourier magnitude of the (200) reflection with median absolute error 0.0218 across 55 profiles. A model with a common absolute reciprocal width gave 0.0757. Both used only the three hot profiles for amplitude calibration. The fractional-spacing prediction survived independent peak centering and changes in the integration window. A reserved 25% Cs powder had the same model ranking but missed the minimum signal change. Synthetic displacements recovered both competing limits. These data favor a shared fractional-spacing change for two orders in the 63% powder. They do not identify a specific strain or phase.",
+  "keywords": [
+    "lead bromide",
+    "powder diffraction",
+    "lattice spacing",
+    "line broadening",
+    "thermal transition"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/D2CP02131E"
+    },
+    {
+      "target": "doi:10.82444/warw.33834784.v1"
+    },
+    {
+      "target": "doi:10.1063/1.1699713"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/prediction.png",
+      "caption": "Measured and predicted (200) Fourier magnitudes along two complete heating series. The last three scans set the hot reference. The panels use different vertical scales to show the smaller change in the 25% Cs powder."
+    }
+  ]
+}
