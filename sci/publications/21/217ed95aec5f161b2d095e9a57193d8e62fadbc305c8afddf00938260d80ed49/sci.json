@@ -1,0 +1,40 @@
+{
+  "title": "Four Mn-Sb-O diffraction groups exceed the range of both boundary scans even with 0.50\u00b0 of angular motion",
+  "abstract": "In four of fourteen reserved groups in opXRD LBNL-C, an interior band contains 5.82\u201328.91% more of the total scan intensity than can be supplied by either boundary scan or a nonnegative linear background, in any mixture, with each contribution free to move by 0.50 degrees. The strongest departures cluster near a dominant peak. In one group the separation between two crests shrinks by 0.63 degrees, which rules out a common angular offset for those maxima. The archive lacks the specimen and temperature links needed for a phase-fraction comparison.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "thermal history",
+    "manganese antimony oxide",
+    "peak motion",
+    "opXRD"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.14954598"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/peaks.png",
+      "caption": "In group 15 the dominant crest moves farther than the lower-angle crest. Curves are scaled to each local maximum."
+    }
+  ]
+}
