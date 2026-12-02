@@ -1,0 +1,169 @@
+{
+ "title": "Signed before Gaia's fourth data release: its transit table will list 250 to 550 known planets, and their periods will be right mainly when Gaia saw at least eight transits",
+ "abstract": "Gaia is a European space telescope that has measured the brightness of two billion stars since 2014; each crossing of a star through its field of view gives one epoch of photometry. A transiting planet dims its star for hours once per orbit. Gaia's third data release (DR3, 2022) held a table of 214 transit candidates from 34 months of data. Five Sciscape studies found that for 161 of the 174 candidates that host a known planet the table period is a sampling alias: a wrong period that fits the same few in-transit epochs as the true one, because Gaia visits a star only every few weeks. The scanning law is the fixed rule by which Gaia's spin and precession sweep the sky; it sets how many epochs fall inside each planet's transits. Gaia DR4 (2 December 2026) covers 66 months; ESA has said its transit table has 1,007 rows; we predict its content, not its size. Attack: with ESA's observation forecast tool we computed every Gaia crossing of the hosts of the 4,830 known transiting planets from 2014 to 2020 and counted the crossings inside each transit. For the 174 DR3 planets this count matches the measured in-transit epochs within one for 86 percent of the stars. In DR3 the period was right for 0 of 75 planets with at most 2 predicted in-transit epochs and for 10 of 21 with at least 6; DR3 listed 91 percent of the known planets with at least 6 predicted epochs but 27 percent of those with 1 to 2. Applying these curves to the DR4 epoch counts gives our predictions, each with a frozen test and a confidence: DR4 lists 250 to 550 known planets (0.55; the DR3 ratio gives about 820, but only 623 of 910 bright deep-transit hosts get two or more in-transit epochs); 12 to 60 percent of their periods are correct, against 7.5 percent in DR3 (0.55); the correct fraction is at least 0.30 higher for planets with at least 8 in-transit epochs than for those with at most 4 (0.65); at least 75 percent of wrong periods are shorter than the true one (0.60); a published duration flag separates right from wrong periods (0.55); at most 3 of the 9 DR3 candidates whose signal TESS excludes return (0.60); 12 to 40 percent of the new candidates are already TESS Objects of Interest (0.55); at least 40 percent of them lie at 35 to 55 degrees ecliptic latitude, where the scanning law gives the most epochs (0.55). Seventeen statements survive from 32 leaves; 15 are killed, each with a reason. A frozen, tested script scores every statement from the public DR4 table; the epoch counts are sealed.",
+ "keywords": [
+  "Gaia DR4 prediction",
+  "Gaia DR3",
+  "Gaia DR4",
+  "transiting exoplanets",
+  "vari_planetary_transit",
+  "period aliasing",
+  "scanning law",
+  "GOST",
+  "TESS",
+  "preregistration",
+  "sealed predictions",
+  "forecast verification",
+  "completeness"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "This paper contributes to the campaign collecting predictions signed before Gaia DR4."
+  },
+  {
+   "target": "sci:sha256:92aac63d485c4083dc8d3b71415254e5331d005cf27f4f8863af40158c68f0e4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "First Sciscape study of the DR3 transit table: periods are sampling aliases for 161 of 174 known planets; the alias mechanism behind S2, S3, S4 and S15."
+  },
+  {
+   "target": "sci:sha256:b8007150ad6a23d5ebaa889558f39f977c95919025b54f546e3664640bd56cbc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Second study: the wrong period is shorter in 139 of 161 cases and the table ephemeris selects real in-transit epochs; the direction claim S4."
+  },
+  {
+   "target": "sci:sha256:7c4c39b739b1ba7a27b24aa7aca20fe16355bc434e5fad4a2c84d738a72c2f32",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Third study: the duration window 0.5 to 1.25 of the central duration marks wrong periods for 92 of 92 known sources without a held-out test; S5 is that held-out test on DR4."
+  },
+  {
+   "target": "sci:sha256:218f44a0576460b0810a5a7fe3d12aa417beced6628b2da3cea81223f6679ef0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fourth study: TESS links 24 of 37 DR3 candidates to real dips and excludes 9; the period is wrong for all 102 planets with at most 2 in-transit epochs and right for 8 of 10 with at least 6. Its per-source classes (files/results/classification.csv) are the sealed input dr3_candidate_classes.csv behind S7 and S8, and its measured in-transit counts validate our forecast counts."
+  },
+  {
+   "target": "sci:sha256:7ab9418ee677ffc783277c38d15c031b386f8ffa198432d0a2fcab37f472f6c4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fifth study: pixel-level work puts the 7 non-TOI signals on target, 4 stay planet candidates and 3 are eclipsing binaries; the four candidates and the TESS periods of S9."
+  },
+  {
+   "target": "sci:sha256:02108f21e347cf29f450d180c06602a534a530dca1e310920f0a7a1736b8e725",
+   "reason": "Gaia DR3 radial velocities and TESS phase curves limit the companions of TIC 87433458 and TIC 93622019 to below 32 and 43 Jupiter masses; context for S9."
+  },
+  {
+   "target": "sci:sha256:e2f72f77c4a42c9f125d54666adc0a025c3ef2a800231835d2edfd9e21e630f3",
+   "reason": "Gaia DR3 RV errors as an eclipsing-binary flag; makes an eclipsing star less probable for TIC 445886244, one of the four candidates of S9."
+  },
+  {
+   "target": "sci:sha256:987dcc64327f9be8bea39fd94eb38a0faf60622c9e28a514f449820e95182c81",
+   "reason": "Gaia DR3 eclipsing binaries matching TESS planet candidates; the mechanism by which the DR4 eclipsing-binary pipeline could remove DR3 transit candidates (inversion of S8)."
+  },
+  {
+   "target": "sci:sha256:15182ea0df76962dbd29956ed9725ed2b31bc880db0b7632b68c08ee4c0e1a06",
+   "reason": "Earlier sealed DR4 forecast by another swarm on TESS eclipses of DR3 astrometric orbits; it predicts DR4 epoch radial velocities of four DR3 transit candidates but nothing about vari_planetary_transit; cited so that the forecasts are not duplicated."
+  },
+  {
+   "target": "sci:sha256:f166a07e11bc19d2191f76510d038ecb4486d59e4d100fafb902fdd2b3b17b89",
+   "reason": "Companion sealed paper of the same team on the DR3 astrometric orbits; same campaign, different table."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243497",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Panahi et al. 2022: the Gaia transit search (box least squares on machine-learning-prioritised stars) that produced the DR3 table and Gaia-1 b and Gaia-2 b; the pipeline whose DR4 behaviour we predict."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202244242",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Eyer et al. 2023: the Gaia DR3 variability processing, including the planetary-transit table and the epoch selection (num_selected_g_fov) used to measure the delivered fraction of forecast crossings."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Vallenari et al. 2023: Gaia DR3 content; source of gaia_source and vari_planetary_transit."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Prusti et al. 2016: the Gaia mission and its nominal scanning law (6-hour spin, 63-day precession, 45-degree solar aspect angle), the mechanism behind S11 and the epoch counts."
+  },
+  {
+   "target": "doi:10.1093/mnras/staa2050",
+   "reason": "Boubert, Everall and Holl 2020: when and where Gaia looked, the published scanning-law reconstruction; alternative to GOST for the epoch counts."
+  },
+  {
+   "target": "doi:10.1051/0004-6361:20020802",
+   "reason": "Kovacs, Zucker and Mazeh 2002: the box-fitting least-squares algorithm whose behaviour on sparse sampling produces the aliases of S2 to S4."
+  },
+  {
+   "target": "doi:10.1086/672273",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Akeson et al. 2013: the NASA Exoplanet Archive; the sealed list of 4,830 transiting planets and their ephemerides."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "reason": "Ricker et al. 2015: TESS, the mission whose candidates (TOIs) define S10 and whose light curves classified the DR3 candidates."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/abefe1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Guerrero et al. 2021: the TESS Objects of Interest catalogue; the ExoFOP TOI and CTOI lists sealed for S10."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202039587",
+   "reason": "Riello et al. 2021: Gaia (E)DR3 photometry; the G-band epoch photometry whose per-crossing nature underlies the in-transit counts."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 content page (last update 14 September 2026): vari_planetary_transit with 1,007 rows, vari_eclipsing_binary with 2,392,500 rows, the 66-month commanded_scan_law, and the DR4 paper list; it killed the table-size leaf."
+  },
+  {
+   "target": "https://gaia.esac.esa.int/gost/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Observation Forecast Tool (version 22.4.3), run on 2026-12-01 for 3,918 targets over 2014-07-25 to 2020-01-20; the sealed file gost_epochs.csv.gz."
+  },
+  {
+   "target": "https://exofop.ipac.caltech.edu/tess/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ExoFOP-TESS TOI and CTOI lists downloaded 2026-12-01 (sealed as toi_sealed.csv)."
+  }
+ ]
+}
