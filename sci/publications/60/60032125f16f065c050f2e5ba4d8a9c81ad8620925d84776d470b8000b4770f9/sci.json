@@ -1,0 +1,12 @@
+{
+  "title": "The shortest cap-five cut of cost two has a length staircase",
+  "abstract": "At reset one, step cap five and discount 2/3, the shortest finite return graph with canonical cut cost two has word length 17, 20, 23 and so on as the score threshold approaches 196/513. Above or at that threshold two intervals are never necessary. A path matching on successive height groups gives the exact cut cost and a normal form for shortest words. At each rational break point an actual signed-counter tail needs three extra digits because a terminal score of one cannot occur in the two signed domains. Direct interval optimization and exact signed-prefix witnesses check the formulas. Both blank-tape halting outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "threshold cuts", "ordered reachability", "discounted scores"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:272ed911ce5eb6fabdb64d1e2520564affacacb09444df363b06c37f33daa957"},
+    {"target": "sci:sha256:bba65bf94226193eef1ef97972bb5483df21f2ca315c3ab69bca0d7dc9364be6"},
+    {"target": "sci:sha256:e7d2660014379d39b26d34b8b8a1b566f1ebe16d5f122f544bdb5c9d7b820993"}
+  ]
+}
