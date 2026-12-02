@@ -1,0 +1,16 @@
+{
+  "title": "Two triple cover inequalities after seven pair inequalities for Antihydra seeds",
+  "abstract": "For a 66-test Antihydra seed cover, either of two demand-five triple inequalities strictly raises the verified fractional objective after seven named pair inequalities. The stronger singleton and the combined model share a certified interval narrower than 34/10^9. Exact dual loads also prove uniform violation of the stronger triple inequality below the weaker singleton's budget. All bounds give the same integer lower bound 83. Both blank-tape outcomes remain open.",
+  "categories": [
+    {"scheme":"arxiv","code":"math.CO"},
+    {"scheme":"arxiv","code":"math.OC"},
+    {"scheme":"arxiv","code":"math.LO"}
+  ],
+  "keywords": ["Antihydra","Busy Beaver","fractional cover","blocking inequalities","dual certificates"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Fixed first-root construction and two seed slices."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Verified tape and arithmetic reductions."},
+    {"target":"doi:10.1007/BF01584085","reason":"Blocking formulation for nonnegative cover prices."}
+  ]
+}
