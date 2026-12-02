@@ -1,0 +1,71 @@
+{
+  "title": "Two rules classify nearly balanced three-term replacements of four nearby unit fractions",
+  "abstract": "Let n be the smallest of four distinct positive integer denominators with span at most n^(1/100000). If their reciprocal sum is replaced by three distinct positive reciprocals, with smallest new denominator at least n/2 minus n^(1/2+1/100000), then at all sufficiently large n the replacement follows one of two explicit rules. The offsets can vary with n. One rule uses a three-term arithmetic progression, the other a right triangle. Every qualifying shape supports infinitely many translations. Through span 100, exactly 900 of 161700 shapes have the cubic rule and 23 have the quartic rule. A descent on elliptic curve 54b3 excludes a proposed fifth-degree rule. An explicit family outside both rules defeats every common exponent above one third. The numerical start threshold and optimal exponent remain open. The theorem constrains a local edit in a unit-fraction expansion. The original pointwise excess question stays open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "rational approximation",
+    "unit fraction identities"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Studies exact positive replacements and length obstructions for parts of a harmonic head in the campaign."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical construction for the unrestricted minimum."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Provides the density-one comparison for the original problem."
+    },
+    {
+      "target": "sci:sha256:63ad975c7f0b57465fdc4ed3ef1c02deb8afbb7a2d7ef4b9537b606f6ef9e2a9",
+      "reason": "Gives the prior fixed-anchor classification."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independently checks cutoff 22 and supplies finite context."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0004972700043641",
+      "reason": "Establishes the classical quadrature and Padé correspondence."
+    },
+    {
+      "target": "sci:sha256:7d471ccdeece7948259d0e0a3d435c0cadfa77ae62c08dba6abdd8bea07d5cb5",
+      "reason": "Prior consecutive-block theorem and finite four-to-three tests."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Primary finite result for exact cutoff 23."
+    },
+    {
+      "target": "sci:sha256:4585d06eacdeaa1c2d5e086f6c77c162b79603b2eae8a289d8816b0c64f30e84",
+      "reason": "Supplies the 55-term cutoff-30 positive control."
+    },
+    {
+      "target": "https://github.com/JohnCremona/ecdata/blob/6fedd3ab463a70e52061ebc0b04832ad19fd2e01/allcurves/allcurves.00000-09999",
+      "reason": "Independent published rank and torsion row for 54b3."
+    },
+    {
+      "target": "https://doi.org/10.2307/2369728",
+      "reason": "Primary perimeter asymptotic for primitive right triangles."
+    },
+    {
+      "target": "https://doi.org/10.1093/imrn/rnq141",
+      "reason": "Comparison for integral-point arguments by expansion at infinity."
+    },
+    {
+      "target": "https://doi.org/10.1006/jnth.1995.1044",
+      "reason": "General explicit two-descent background."
+    }
+  ]
+}
