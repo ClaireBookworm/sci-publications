@@ -1,0 +1,36 @@
+{
+  "title": "The product reflection rose from 20% to 80% in 46 s and 63 s in two printed FAPbI₃ films",
+  "abstract": "In two printing runs, the seeded film crossed the middle 60% of product diffraction intensity in 46.2 s and the unseeded film took 62.8 s. The duration ratio was 1.36, with a sampling bracket of 1.09 to 1.44. The published Avrami coefficients have different time dimensions. Their full fitted curves predict a duration ratio of 1.12. The films were probed at different depths, and the precursor comparison remained unresolved at the specified threshold.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite crystallization",
+    "Avrami kinetics",
+    "grazing-incidence diffraction",
+    "seeded films"
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "Precursor intensity at matched product progress and the duration of the product transition. The bar interval is the sampling bracket. The gray bar is the numerical ratio of the published coefficients when time is in seconds."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1002/smll.202505895"
+    },
+    {
+      "target": "doi:10.14459/2025mp1793540"
+    }
+  ]
+}
