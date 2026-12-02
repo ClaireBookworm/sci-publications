@@ -1,0 +1,10 @@
+{
+  "title": "Fixed terminal credit gives one sharp exception to the reset-two gap bound",
+  "abstract": "We consider blocks of a binary Antihydra digit trace that keep credit above a reset floor and return with no credit loss. For a fixed eligible terminal, discard each boundary that exceeds terminal credit or fails the reset floor before the terminal. At reset two the largest remaining gap bounds the minimum block cap within one, except for an eligible three-step terminal block 110 with gap one and cap three. At reset one a rule using the last two positions gives the exact cap. The static gaps give all 204 feasible caps in 560 tests on exact prefixes of two blank traces. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "minimum initial credit", "bottleneck paths", "terminal credit"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16e2998b8ea3e8f9260091879590427976adc13916ffb2731aff808222351a28"}
+  ]
+}
