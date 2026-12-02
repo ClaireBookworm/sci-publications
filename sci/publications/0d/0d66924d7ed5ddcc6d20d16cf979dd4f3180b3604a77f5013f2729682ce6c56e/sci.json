@@ -1,0 +1,10 @@
+{
+  "title": "Auditing one reviewer-agreement cell can resolve the direction of a verb-agreement gain",
+  "abstract": "A weighted reference audit can certify the direction of a role-decoder gain under a bound on the difference in conditional reviewer covariance. The audit uses both disagreement cells and the more frequent agreement cell. It retains every certificate of the previous imbalance-aware rule under exact population sampling. Two complete model panels gained or lost three accuracy points. Only the new rule certified these directions. Across 49,432 complete count-table and bound cases, the new rule certified 34,136 directions and the previous rule certified 20,292. Neither safe rule made a wrong call. The result is algebraic and uses no corpus outcomes.",
+  "categories": [{"scheme": "anzsrc-for", "code": "4704"}],
+  "keywords": ["verb agreement", "role decoding", "reference audit", "reviewer covariance"],
+  "citations": [
+    {"target": "sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target": "sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"}
+  ]
+}
