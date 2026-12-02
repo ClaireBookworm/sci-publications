@@ -1,0 +1,37 @@
+{
+  "title": "Two fixed reference patterns need correlation changes of 0.023 on cooling and 0.038 on heating to fit MAPbI₃ diffraction",
+  "abstract": "We tested whether changing two fixed phase-pattern weights could explain reported diffraction correlations across the MAPbI₃ structural transition. Each of ten temperatures per sweep had correlations with a 110 K and a 160 K reference. At least one plotted correlation must change by 0.0232 on cooling and 0.0379 on heating for all spectra to fit the reference plane. A separate reading of the heating markers gave 0.0384. If the published uncentered formula was applied to nonnegative intensities, full marker widths plus 0.005 still leave at least 26.9% and 37.4% of the spectrum length outside the reference plane at 136 and 142 K. Changes in peak position, shape or background can cause this effect. The results apply to two sweeps in one work.",
+  "keywords": [
+    "powder diffraction",
+    "phase fractions",
+    "spectral mixtures",
+    "thermal history",
+    "methylammonium lead iodide"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevLett.134.076901"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/planes.png",
+      "caption": "Each dot gives the pair of reference correlations at one diffraction temperature. The solid curve gives the best fit with two fixed patterns, allowing signed weights. The dotted curve shows a 90-degree angle between the references."
+    }
+  ]
+}
