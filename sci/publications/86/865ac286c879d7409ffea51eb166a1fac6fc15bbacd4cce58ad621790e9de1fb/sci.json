@@ -1,0 +1,42 @@
+{
+  "title": "A clock fitted to neat PLLA underestimates late heat release in the 1% triallyl phosphate formulation",
+  "abstract": "On a 5 K/min cooling scan, a clock fitted to neat poly(L-lactic acid) predicted 45.4 seconds from 50% to 90% heat release for a 1% triallyl phosphate formulation. The measured duration was 61.5 seconds with the registered baseline. The measured excess ranged from 7.7 to 18.5 seconds across six background choices. Three of five held formulations exceeded a 20% error threshold with a straight baseline; none did with a changing heat-capacity baseline at the same anchor distance. One curve per formulation limits interpretation to the published profiles.",
+  "keywords": [
+    "polymer crystallization",
+    "differential scanning calorimetry",
+    "cooling",
+    "heat capacity"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:076db79299dc803af4aca42a3260ae9842391ebeb9e1cc53090087b8261c7886"
+    },
+    {
+      "target": "doi:10.5281/zenodo.21451752"
+    },
+    {
+      "target": "doi:10.1016/j.polymer.2026.130730"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/tail.png",
+      "caption": "Error in the predicted 50% to 90% heat-release duration at 5 K/min. Points use a 20 \u00b0C anchor distance. Vertical lines span three anchor distances. The dashed line marks the registered 20% threshold."
+    }
+  ]
+}
