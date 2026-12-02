@@ -1,0 +1,12 @@
+{
+  "title": "Greedy gaps give exact cap-five cut lengths and plateau density bands",
+  "abstract": "For cap-five reset-one return graphs, shortest obstructions of every finite cut cost can be found by taking the smallest currently feasible gap. A cumulative cost comparison proves optimality against all integer gap schedules, including gaps larger than the greedy choices. The limiting extra plateau density is the rotation number of a two-interval affine map. A published rotation theorem gives closed gate intervals for every rational density, with equality rules for both free and actual signed-counter tails. Exact exhaustive searches, periodic states, and native machine checks verify the constructions. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "ordered reachability", "greedy optimization", "rotation number"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:d1ff29bb95524f164ad2ce04dbc5552fbd2abe074be3862d362d0958180ca762"},
+    {"target": "sci:sha256:60032125f16f065c050f2e5ba4d8a9c81ad8620925d84776d470b8000b4770f9"},
+    {"target": "https://arxiv.org/abs/2212.10944"}
+  ]
+}
