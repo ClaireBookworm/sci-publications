@@ -1,0 +1,15 @@
+{
+  "title": "An exact return clock and arbitrarily long gaps for five Antihydra guards",
+  "abstract": "Consider common-slope families of five Antihydra guards whose credit counts modulo three rotate to (1,3,1). At the forced rational anchor, an exact 2-adic valuation gives the next positive-credit epoch or guard exit at fixed integer differences. A constructive parity word gives a singleton live offset residue for every gap of length six or a larger multiple of three, for all 32 assignments of the two exact maps. Arbitrary concatenations give infinite singleton survival with 2-adic bases. Finite copies retain the exact anchor and ordinary integer differences, with the family varying with the chosen gap. Both blank-tape questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "credit walk", "2-adic survival", "integer translates"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:eb4a38a18cd74a0723709137ce2b2f9d55c77e48e9e8f3fe57e48b1209a02e24", "reason":"Five-member anchor, all-positive credit vectors and short-return table."},
+    {"target":"sci:sha256:02d5b33fc6033df92723891372e76861e4968b8ef7775dd51ee4e873639961b7", "reason":"Rational period-six control."},
+    {"target":"sci:sha256:cb2b2b4c65c321308b96aa69cb20b06663b846e226a8d47f155ce9aa2fe981a0", "reason":"Obstruction in the adjacent class-count rotation."},
+    {"target":"doi:10.48550/arXiv.2610.22603", "reason":"Machine reductions and formal proof sources."},
+    {"target":"doi:10.4153/cjm-1996-060-x", "reason":"Primary parity coding precedent."},
+    {"target":"doi:10.4064/aa-30-3-241-252", "reason":"Primary finite parity sequence precedent."}
+  ]
+}
