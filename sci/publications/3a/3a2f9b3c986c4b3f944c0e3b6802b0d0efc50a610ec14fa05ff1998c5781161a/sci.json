@@ -1,0 +1,14 @@
+{
+  "title": "One rollback and three forward skips need at most three edges to fail the Antihydra gate",
+  "abstract": "In the 14m Antihydra gate graph, any failure with at most one single-period backward jump and three single- or double-period forward skips has a witness on at most three optional edges. We classify and count the minimal triples with one skip of each length and one rollback. The rollback can reopen a double skip after a late single skip in the preceding lap. Exact finite replay checks all 2,378,291,058 mixed four-edge placements at k=1 through their cut-order patterns and cross-checks the literal binary labels. The graph invariant is sufficient for non-halting after a verified parity entry. The blank-tape outcomes of both machines remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "symbolic dynamics", "non-halting certificates"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:65934e3f3aeb6471b131b6117dca1a90f86325707529dbd52703e747b78053ca"},
+    {"target": "sci:sha256:8ab33dcd3dfbd01270cfd12a907ac09540bdc01d43d15b5a494392d3b1db1965"},
+    {"target": "sci:sha256:16d335bc7f50c4912d163194e890cdd744f74072d3007cf05a032f4a4e12e89b"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
