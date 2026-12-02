@@ -1,0 +1,10 @@
+{
+  "title": "One reset credit forces longer blocks in two Antihydra traces",
+  "abstract": "At gap cap 62, the least reset credit over gain-preserving return paths ranges from 2 to 8 across 70 early starts in two blank traces. At reset credit one, nine Antihydra starts require cap 258 and five companion C starts require cap 74. Future credit cuts certify these caps and exclude the other 56 starts for every cap. Each path reaches past position 512. A general sharp bound is floor(2B/3) reset credit at cap B, with finite witnesses lifted to both machines. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "beta expansions", "return gaps", "initial credit"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16e2998b8ea3e8f9260091879590427976adc13916ffb2731aff808222351a28"}
+  ]
+}
