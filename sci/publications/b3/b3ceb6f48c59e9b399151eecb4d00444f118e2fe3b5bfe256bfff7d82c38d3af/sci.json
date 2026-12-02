@@ -1,0 +1,50 @@
+{
+  "title": "Six outside roots give every cover constraint at one Antihydra price",
+  "abstract": "In a 66-test Antihydra residue table, a valid price makes every cover of four named groups pay at least four. At fixed prices on eight roots, covers using at most six outside roots suffice to check validity for every nonnegative outside price assignment. A six-root witness costs 219/56 while all covers using at most five outside roots pay at least four. An eight-root completion shows that one smaller constraint can give only 93/28, while three disjoint constraints give the required four. Two independent exact replays verify the threshold and witnesses. Both blank-tape outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "cover prices",
+    "disjoint cover inequalities",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first residue and two seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative prices for covers."
+    },
+    {
+      "target": "doi:10.4153/CJM-1965-045-4",
+      "reason": "Matching context."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder arithmetic."
+    }
+  ]
+}
