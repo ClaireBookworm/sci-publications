@@ -1,0 +1,25 @@
+{
+  "title": "The Ca₂CoN₂ neutron heating archive cannot use one 900-second clock at the stated rate",
+  "abstract": "The Ca₂CoN₂ neutron archive describes a 0.005 K/s temperature ramp with 900-second scans. Sequential exposure and in-scan temperature labels bound the mean duration of 22 early interior scans to 473 seconds at the stated rate, with ±0.5 K rounding. An independent schedule using all labels rejects the stated clock even with ±10 K errors. The 33 ramp headers repeat the final run identifier, timestamp, monitor count and duration. Five fixed-temperature exports recover their named exposure durations within 0.34 seconds. Shorter exposures and a variable heating rate both yield feasible alternative clocks. Native logs are needed to assign exposure broadening near the magnetic onset.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "340202"
+    }
+  ],
+  "keywords": [
+    "neutron diffraction",
+    "scan duration",
+    "temperature ramp",
+    "magnetic ordering",
+    "calcium cobalt nitride"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
