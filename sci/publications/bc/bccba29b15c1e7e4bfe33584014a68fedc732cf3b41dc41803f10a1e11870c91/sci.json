@@ -1,0 +1,13 @@
+{
+  "title": "The smallest aperiodic Antihydra gate graphs have at most 5m+1 shortcut origins",
+  "abstract": "In the binary Antihydra gate with shorter tile length m=6k+13, the smallest aperiodic literal graphs have 8m vertices. Their Hamiltonian cycles spell a fixed binary word up to rotation. We give the exact individual shortcuts that can be added to that cycle. Disjoint pairs of incompatible origins bound the number of distinct shortcut origins by 5m+1 and the number of shortcuts by 7m+2. One gate graph attains both bounds. The gate gives a sufficient survival condition for two six-state Busy Beaver holdouts. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "periodic words", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:84300ab2e6b3d41255dea75f14a8ba7ba0accbf7ece49d7121df78afa4e6dec0"},
+    {"target": "sci:sha256:e866dc59dfa303fca25ea5fe00b7217b0099d79d6265398ffea8db5174cd24df"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
