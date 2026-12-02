@@ -1,0 +1,10 @@
+{
+  "title": "Sharp eligibility cutoffs for overlapping Antihydra paths",
+  "abstract": "Antihydra and a companion holdout share a signed counter and credit rule. In the associated finite path graph, we use a credit drop of at most two and an edge length of at most four. We prove that the largest eligibility cutoff permitting a strict overlap on opposite sides of a failed path is 46/81 in the full graph and 11273/19683 if eligible vertices can be omitted. Two exact enumerations give the same six candidate rows and exclude every longer row. Both thresholds are attained for binary sequences and are suprema for signed integer seeds. The full graph admits a one-threshold cut at its endpoint. Both blank-tape halting questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "ordered reachability", "credit rule", "exact arithmetic"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16e2998b8ea3e8f9260091879590427976adc13916ffb2731aff808222351a28"}
+  ]
+}
