@@ -1,0 +1,43 @@
+{
+  "title": "Two carbon budgets limit the rich austenite available to survive a steel quench",
+  "abstract": "In a 06CV steel held at 280 \u00b0C for 900 seconds, a carbon balance requires at least 55.7% of the retained austenite to come from material below 1.8 wt% carbon if all pre-cooling austenite contains at least 0.55 wt% carbon and averages at most 0.70 wt%. The bound allows any pre-cooling austenite fraction. A low-carbon tail supplies an explicit alternative. In an independent steel, mean carbon and measured loss during cooling give a 41.9% nominal lower bound below 1.9 wt% carbon without a local floor, falling to 20.6% under a joint error test with a 1.8 wt% cutoff.",
+  "keywords": [
+    "retained austenite",
+    "quenching and partitioning",
+    "phase fractions",
+    "carbon mass balance",
+    "in situ diffraction"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.3390/ma16041557"
+    },
+    {
+      "target": "doi:10.3390/ma11071087"
+    },
+    {
+      "target": "doi:10.1016/j.msea.2017.10.105"
+    },
+    {
+      "target": "doi:10.3390/ma14143849"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/budgets.png",
+      "caption": "Two independent limits on the pre-cooling mass above 1.8 wt% carbon in the 06CV model. The highest allowed mass is below half the minimum retained fraction when the assumed local floor and mean ceiling hold."
+    }
+  ]
+}
