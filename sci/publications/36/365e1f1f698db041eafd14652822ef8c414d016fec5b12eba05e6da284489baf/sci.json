@@ -1,0 +1,35 @@
+{
+  "title": "Short Egyptian fractions at cutoff 10,000 need at least 17,186 terms",
+  "abstract": "Every sum of distinct unit fractions equal to one with denominators at least 10,000 needs at least 17,186 terms. At equality the three largest denominators must exceed 2^1024, 2^4096 and 2^14000 in increasing order. At least 2,552 of 2,658 tested primes must reach the three or four terms above 2^1024. A separate theorem identifies the sharp leading loss of prime factors from the reduced denominator of a positive edited block. Its maximum log loss from lcm(1,…,B) is asymptotic to √(2BR log B) with budget R measured by Σ|B/d−1| and denominators at most a fixed multiple of B. This holds at density-one harmonic starts for fixed positive through cube-root budgets, and at every start n≤2B/5 when B^(1/3)/log B=o(R) and R=o(B/log B). Near-maximizing edits must delete almost the entire corresponding interval of endpoint primes. The pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "prime factors",
+    "continued fractions",
+    "least common multiple",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    }
+  ]
+}
