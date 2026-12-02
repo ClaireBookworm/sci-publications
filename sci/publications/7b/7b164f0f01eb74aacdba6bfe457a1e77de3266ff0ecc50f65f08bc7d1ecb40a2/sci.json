@@ -1,0 +1,40 @@
+{
+  "title": "The fitted endpoint changes the Avrami test in a deuterated MAPbI₃ heating ramp",
+  "abstract": "In the freely refined tetragonal mass fractions of a neutron powder heating ramp, every full-conversion Avrami curve with exponent 2.5 misses at least one point by 4.27 percentage points over 169–175.5 K. Onset and rate are free. Three temperatures suffice to certify this limit. Uniform averaging over each 0.5 K bin still leaves at least 3.94 points. A curve that approaches 90.9% fits this interval to 0.81 points, then misses the 176 K reading by about ten points. The constrained refinement of the same acquisition recovers the reported exponent by construction. These tests show how the fitted endpoint changes the shape inference from one ramp.",
+  "keywords": [
+    "Avrami kinetics",
+    "phase fraction",
+    "neutron diffraction",
+    "methylammonium lead iodide",
+    "thermal history"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/srep35685"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fractions.png",
+      "caption": "Freely refined and constrained mass fractions from the same heating ramp. Both refitted curves have Avrami exponent 2.5 and use 169–175.5 K. The final point at 176 K tests extrapolation."
+    }
+  ]
+}
