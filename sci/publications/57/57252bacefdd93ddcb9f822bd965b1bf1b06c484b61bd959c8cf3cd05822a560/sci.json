@@ -1,0 +1,25 @@
+{
+  "title": "Four diffraction gates can count independent regions that switch between two states",
+  "abstract": "Four disjoint exposures can identify the number of independent regions in a stationary two-state Markov model with equal contrast and common rates. A ratio of distinct-gate cumulants removes occupancy, switching rate and finite exposure shape. For balanced regions with different rates and contrasts, equally spaced matched gates retain a lower bound on the count. Irregular spacing can make two regions read as 3.51. In a one-photon-per-gate comparison of one and four regions with identical three-gate marginals, at least 6,800 independent records are needed for 5% equal-prior error at step correlation 0.75. This is a measurement design without an empirical count.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "time-resolved diffraction",
+    "two-state switching",
+    "cross-cumulants",
+    "finite exposures",
+    "domain count"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
