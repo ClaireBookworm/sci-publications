@@ -1,0 +1,40 @@
+{
+  "title": "Pooled Fe–N distances require 0.253 and 0.268 Å bond ranges to hide site differences in two hydrates",
+  "abstract": "We removed iron-site labels from two intermediate spin-crossover structures and reassigned every Fe–N distance. Making the two site means agree within 0.030 Å required a local bond range of 0.253 Å in the Pd hydrate and 0.268 Å in the Pt hydrate. The widest endpoint octahedra spanned 0.088 and 0.112 Å. Even after distances moved within three reported standard uncertainties, an endpoint-limited model required site-mean differences of at least 0.145 and 0.066 Å. This bound tests local site differences. Establishing their spatial order requires other measurements.",
+  "keywords": [
+    "spin crossover",
+    "bond lengths",
+    "single-crystal diffraction",
+    "coordination geometry",
+    "site selectivity"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/D0SC04246C"
+    },
+    {
+      "target": "doi:10.1021/acsomega.7b00630"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/ranges.png",
+      "caption": "Measured endpoint bond ranges and minimum ranges needed to bring the two site means within 0.030 Å. Each adverse comparison expands both endpoint and intermediate bond lengths by three reported standard uncertainties."
+    }
+  ]
+}
