@@ -1,0 +1,66 @@
+{
+  "title": "The late arity-five boundary in an Antihydra cover table",
+  "abstract": "For a finite 66-test Antihydra cover table, the least sufficient arity is the smallest number of outside roots per cover constraint that implies every price constraint. On the late band 49/54 <= t <= 1, 0 <= u <= t, two exact traversals and rational price witnesses give arity six precisely when 54t-u>49. The least arity is five on the remaining positive-transfer triangle and four at its zero-transfer vertex. A named six-root cover has an exact two-piece affine minimum under arity-five constraints. A different named six-root cover ceases to be strictly cheap on 54t-u=35 in the middle band. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parametric cover prices",
+    "cover inequalities",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:59463e3ff4261e97087e41726a1254b6afa1f8f539c70ef265cd9b6770fb679f",
+      "reason": "Disconnected arity-five failure for every positive transfer and the same seed table."
+    },
+    {
+      "target": "sci:sha256:c99e552d7cde7696550a31f4507786b36742a837d6182e3033e5087dc8b382af",
+      "reason": "Sharp first onset of arity-five failure and the named early witness."
+    },
+    {
+      "target": "sci:sha256:9721935b8b0dafa4c9695fb6ca5cfad1062c33423e6a89eb83efc5e058ca2a14",
+      "reason": "Prior global upper bound of six."
+    },
+    {
+      "target": "sci:sha256:dd4543ffbceda2d3291ebe85c71dff233f38de697fc597d6de529f9659d0647e",
+      "reason": "Exact unperturbed price ray and the original late obstruction."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first residue and two seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative prices for covers."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder arithmetic."
+    },
+    {
+      "target": "doi:10.1016/0166-218X(85)90003-4",
+      "reason": "Set-cover context."
+    }
+  ]
+}
