@@ -1,0 +1,33 @@
+{
+  "title": "Spin duration reverses which depth-sensitive diffraction trace rises faster in two layered perovskite coating records",
+  "abstract": "In published diffraction traces from layered perovskite films, the bulk-sensitive reflection led the surface by 2.19 s at 20% of its observed rise and by 3.80 s at 80% after an 8 s spin stop. In the 30 s spin record, the surface led by 0.68 and 2.24 s. A constant delay cannot match both crossings in either record under the primary sampling brackets. Angle-dependent reflection intensity and unresolved film-to-film variation limit physical interpretation.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "layered perovskite",
+    "spin coating",
+    "depth-sensitive diffraction",
+    "crystallization time"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1038/s41467-021-26753-3"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/lags.png",
+      "caption": "Time to reach each fraction at the surface minus the time in the bulk-sensitive measurement. Bars allow each crossing to lie anywhere between consecutive readings."
+    }
+  ]
+}
