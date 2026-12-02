@@ -1,0 +1,14 @@
+{
+  "title": "Three noncollinear openings are necessary in six Antihydra cases",
+  "abstract": "In six exceptional cases of the Antihydra marked return classification, a congruence modulo 19 bounds consecutive returns from any collinear opening set at fixed integer differences. An infinite chain in one case must use at least three noncollinear openings infinitely often. Each case has 208 noncollinear triples. Any finite prescribed chain from a set that contains such a triple has an integer-translate realization on its common affine space. A separate proof shows that, for any marked return of length at least six with the repeating anchor, the guard starts outside its bounded real interval and each credit-one counter leaves its interval within three tests. An exact finite witness attains this bound. Thus every non-anchor counter of a hypothetical infinite marked chain has an aperiodic parity word. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "integer translates", "affine lattice", "2-adic valuation", "parity"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:ebd783e282fe28f47d7bd99ac306c40acc83e46a335c4a531088b675155e57e6","reason":"Six-form classification, exact anchor, and guard escape."},
+    {"target":"sci:sha256:eb4a38a18cd74a0723709137ce2b2f9d55c77e48e9e8f3fe57e48b1209a02e24","reason":"Complete marked six-test catalog."},
+    {"target":"sci:sha256:7f13f22ba5bafc723dd9dde6ed693a6420f8b9bdef696ae9b986205d6bdf5852","reason":"Raw interval escape for the anchored handoff setting."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Machine reductions and proof sources."},
+    {"target":"doi:10.4153/cjm-1996-060-x","reason":"Primary parity coding precedent."}
+  ]
+}
