@@ -1,0 +1,14 @@
+{
+  "title": "Exact vertex budgets for aperiodic binary Antihydra prefixes",
+  "abstract": "Fix the first r runs of the increasing-run binary Antihydra gate for r at least two. Let m be the shorter tile length and N the ordinary minimum graph budget for the prefix. We prove that the least budget admitting an aperiodic continuation is 11m for r=2 and N+3m for r at least three. A suffix classification and an exact phase argument exclude all smaller finite graphs. Explicit reset graphs attain the two bounds. This gives a sharp size requirement for one common sufficient condition for two six-state Busy Beaver holdouts. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "symbolic dynamics", "aperiodicity"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8d46ec413d8e518e67f5d93567746db93e7ab6a8a9cfe3ba5b59c80349310b45"},
+    {"target": "sci:sha256:20cc1949d2619802d69b87d92f29fc6bca6d732f0ef0f92ddf9149ca8d561b99"},
+    {"target": "sci:sha256:51e13066491cf99eef3f213a7ba171d6b9e2d038daeca4235fa80884d0f10684"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
