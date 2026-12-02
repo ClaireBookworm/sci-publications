@@ -1,0 +1,184 @@
+{
+ "title": "Nine predictions signed before Gaia's fourth data release, led by the claim that it will again assign brown-dwarf masses to known pairs of twin stars",
+ "abstract": "Gaia is a European space telescope that measures the positions of two billion stars repeatedly (astrometry). Gaia's third data release (DR3, 2022) published orbits for 169,129 stars that move around an unseen companion. For 1,610 of them the companion mass is below 80 Jupiter masses, which would make it a brown dwarf (too light to fuse hydrogen) or a planet. Radial-velocity spectroscopy (the line-of-sight speed of the star) found that 43 to 75 percent of these candidates are pairs of similar stars: the centre of light (photocentre) of two equal stars barely moves, so the mass computed for a dark companion is small. Gaia's fourth data release (DR4) appears on 2 December 2026 with 66 instead of 34 months of data. We write nine predictions about DR4, each with a frozen test and a confidence between 0.40 and 0.70, and sign them before the data exist. The boldest: DR4 will again report masses below 80 Jupiter masses for most known twin-star impostors, because the photocentre has not changed. Tests: (S1) of the 216 DR3 candidates with a companion mass below 40 Jupiter masses, at least 100 keep an agreeing DR4 orbit and a DR4 mass below 80 Jupiter masses (0.65; the companion paper sci:sha256:f166a07e expects 58); (S2) at least 25 of ESA's 72 DR3 exoplanet candidates do the same (0.70; companion paper 16); (S3) DR4's new HR-diagram probability flags at least half of the confirmed impostors (0.40); (S4) for 7,865 DR3 orbits with periods of 1,038 to 1,500 days (above the DR3 time span), the median DR4-to-DR3 period ratio is at least 1.10 (0.50); (S5) at most 55 percent of the 26,696 DR3 orbits with periods above 900 days are reproduced (0.55; companion paper 66); (S6) at most 100 of the 1,610 candidates enter the DR4 exoplanet-candidate table (0.65; companion paper 192); (S7) DR3 eccentricities of the candidates are high by at least 0.05 (0.45); (S8) at most 75 percent of the 96 'Validated' exoplanet-pipeline orbits are reproduced (0.55; companion paper 92.5); (S10) a one-feature baseline is within 0.01 Brier score of the companion paper's model (0.55). We tiled 28 candidate predictions in four splits and killed 19 with a reason each, three because public pre-release numbers (ESA; Panuzzo et al. 2024) settle them. The scorer reuses the companion paper's sealed matching code, stops on a missing column or a wrong period unit, and passes 10 synthetic tests. Limitation: eight statements test what the DR4 pipeline publishes, not the truth about the companions.",
+ "keywords": [
+  "Gaia DR4 prediction",
+  "Gaia DR3",
+  "Gaia DR4",
+  "astrometric orbits",
+  "brown dwarfs",
+  "exoplanet candidates",
+  "near-twin binaries",
+  "false positives",
+  "preregistration",
+  "sealed predictions",
+  "forecast verification",
+  "nss_two_body_orbit",
+  "nss_masses"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "This paper contributes to the campaign collecting predictions signed before Gaia DR4."
+  },
+  {
+   "target": "sci:sha256:f166a07e11bc19d2191f76510d038ecb4486d59e4d100fafb902fdd2b3b17b89",
+   "relations": [
+    "uses",
+    "challenges"
+   ],
+   "reason": "The main paper of the same team: one probability per DR3 astrometric orbit. We reuse its sealed scorer (score.py, copied unchanged as protocol_score.py), its predictions, baseline and S_bd definition, and we predict against it in S1, S2, S5, S6, S8 and S10."
+  },
+  {
+   "target": "sci:sha256:c4a2abd6e9b4ba26d6ace34158a3a2f612099460e1c90d6d3207fa23aecc378c",
+   "reason": "Companion sealed paper of the same team on the 186,905 DR3 spectroscopic orbits; cited to show what the low-risk predictions of the team look like."
+  },
+  {
+   "target": "sci:sha256:c1fba147ef16dc49fd4d528558576adf6c0050ee4043281318c01bcb2e810906",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of the 72 ESA DR3 exoplanet candidates (ASOI) with their radial-velocity grades (files/systems.csv), reproduced in files/asoi_72.csv for statement S2."
+  },
+  {
+   "target": "sci:sha256:0bff1f43b06c781e12f6fb2acb2e45488b0af99557c3ccdd99692ac7e7f6d392",
+   "reason": "Independent distances move two of nine DR3 companion masses below 13 Jupiter masses at fixed orbit and host mass; context for the mass thresholds of S1, S2 and S6."
+  },
+  {
+   "target": "sci:sha256:15182ea0df76962dbd29956ed9725ed2b31bc880db0b7632b68c08ee4c0e1a06",
+   "reason": "Earlier sealed DR4 forecast by another swarm (TESS eclipses and DR4 inclinations of DR3 astrometric orbits); cited so that the forecasts are not duplicated."
+  },
+  {
+   "target": "sci:sha256:76d94bae20ee9198f64a7c57212c2f0ab3518896f80bcb5bf9809e700db258be",
+   "reason": "Earlier sealed DR4 forecast by another swarm on DR3 black-hole candidates; its RUWE-orbit relation is a feature of the main paper whose skill S10 tests."
+  },
+  {
+   "target": "sci:sha256:ff74bc49dab22909b005322bc28c89d1573b23a2c60143088113fc77a3c9d30a",
+   "reason": "Earlier sealed DR4 forecast by another swarm (98 vetted black-hole candidates); same method, different subset, not duplicated."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243782",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Arenou et al. 2023: DR3 non-single-star overview; the substellar candidate list behind S_bd and the remark that near-twin impostors sit above the main sequence (S1, S3)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243969",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Halbwachs et al. 2023: DR3 astrometric orbit pipeline, filters and the period search limit at span/0.6; the serious expectation against S4 and S7."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202244161",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Holl et al. 2023: the exoplanet pipeline, the OrbitalTargetedSearch(Validated) types tested in S8, and the statement that periods above the span are under-estimated (S4)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2212.11971",
+   "reason": "Holl et al. 2023, scan-angle dependent signals and spurious periods; grounds the killed leaf A3."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2411.00088",
+   "reason": "El-Badry et al. 2024: generative model of the DR3 orbit catalogue and forecast of about one million DR4 astrometric orbits; the published expectation behind the killed leaves C5 and C5b."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2410.05654",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Stefansson et al. 2025 (Gaia-4b and 5b): 21 of 28 ESA candidates are near-twin SB2 binaries; the impostor labels behind S1b, S2 and S3."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202557585",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Barbato et al. 2026 (GAPS): 6 of 14 DR3 substellar candidates are stellar binaries; impostor labels."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2609.08590",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Marcussen et al. 2026: 13 of 20 bright DR3 substellar candidates are near-twin impostors; impostor labels and the mechanism of S1."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2511.04673",
+   "reason": "Lammers and Winn 2025: most unresolved twin binaries cannot be excluded by colour and luminosity alone, and about 13% of DR4 planet candidates (50% around M dwarfs within 1 au) are expected to be impostors; the evidence against S3 and the DR4 contamination behind S1."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2601.03539",
+   "reason": "Wallace and Casey 2026: 'Perhaps there is no brown dwarf desert'; the contrary expectation of the killed leaves B1 and B4."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202347578",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Unger et al. 2023: CORALIE radial velocities of DR3 brown-dwarf candidates; impostor and confirmation labels."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/acd53d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Marcussen and Albrecht 2023: spectroscopic follow-up of Gaia exoplanet candidates; impostor labels and the RV-inconsistent Validated candidates of S8."
+  },
+  {
+   "target": "doi:10.1086/111159",
+   "reason": "Lucy and Sweeney 1971: upward bias of eccentricities estimated from noisy orbits; the mechanism of S7."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 content page (last update 14 September 2026, accessed 1 December 2026; its content is marked as under development): the table list with row counts (nss_two_body_orbit 5,901,111; nss_masses 4,323,300) and the performance-verification table gaia_exoplanet_candidates; it killed two first-draft statements and grounds S6."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2611.41859",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kalinowski et al. 2026: radial-velocity verdicts on 53 DR3 substellar candidates (37 stellar); impostor labels behind S1b and S3."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2508.08374",
+   "reason": "An et al. 2025 (orvara): three DR3 orbits near 1,000 d are fits to orbits of decades; the long-period mechanism of S4."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2512.04606",
+   "reason": "Pinamonti et al. 2026 (Gaia-6): the DR3 period of 1,089 d is wrong by a factor 3 for a real 19.8 Jupiter-mass companion; the long-period mechanism of S4."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2404.09350",
+   "reason": "Sahlmann and Gomez 2024: machine-learning selection of DR3 candidates; the false positives are longer-period binaries fitted with a shorter orbit (S4)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2410.14372",
+   "reason": "Comparison of DR3 spectroscopic periods with the SB9 catalogue: 74% of periods above 500 d agree within 10%; the serious expectation against S4."
+  },
+  {
+   "target": "doi:10.1086/655775",
+   "reason": "Johnson et al. 2010: giant-planet occurrence rises with host mass; the expectation behind the killed leaf B2."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202449763",
+   "reason": "Gaia Collaboration, Panuzzo et al. 2024 (A&A 686, L2): the preliminary DR4 non-single-star run on 10,450,939 bright sources produced 1,469,196 orbital solutions, with many more expected in the final run; this killed the statement on the total number of DR4 astrometric orbits (leaf C5b)."
+  }
+ ]
+}
