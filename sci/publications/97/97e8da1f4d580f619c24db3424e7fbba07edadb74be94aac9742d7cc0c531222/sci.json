@@ -1,0 +1,43 @@
+{
+  "title": "Four serial steps suffice for the 54 K FeB relaxation curve, and three fail at a two-pixel reading tolerance",
+  "abstract": "A magnetic relaxation curve can accelerate even when sites act independently if each site must pass through several hidden steps before it switches. For the published FeB spin-crossover hold at 54 K, we bound all mixtures of paths with different fixed exponential rates. Four readings exclude every path mixture with at most three steps per site, a common start at the plotted zero, and total magnetic contrast at most 5 cm³ K mol⁻¹. A four-step mixture with only two rates crosses all 44 JPEG and 50 PDF reading windows in the same hold. Three steps suffice if the graphical tolerance doubles or the clock starts 0.5 ks later. The minimum stage count describes the model complexity needed for this trace. It does not identify intermediate molecular states.",
+  "keywords": [
+    "spin crossover",
+    "isothermal relaxation",
+    "thermal history",
+    "serial kinetics",
+    "magnetometry"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-51675-1"
+    },
+    {
+      "target": "doi:10.1080/15326348708807067"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/trace.png",
+      "caption": "One independent four-step model crosses the reading windows in both encodings of the 54 K cooling hold. The solid curve uses two fixed rates and a common low-spin floor."
+    }
+  ]
+}
