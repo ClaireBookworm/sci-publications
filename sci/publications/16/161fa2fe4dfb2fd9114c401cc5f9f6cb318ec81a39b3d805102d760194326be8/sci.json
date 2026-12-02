@@ -1,0 +1,45 @@
+{
+  "title": "Longer echoes reduced the near-versus-distant cortical correlation gap in two selected ReadyNeuro rest runs",
+  "abstract": "Echo time is the delay between an MRI excitation and its signal readout. In two prospectively held-out ReadyNeuro rest runs, a longer echo reduced cortical correlation more for nearby voxel pairs than for distant pairs. The differences were 0.04598 and 0.04004 correlation units in fixed 256-row samples. Both exceeded a frozen 0.02 threshold, with positive conditional time-block resampling ranges. Detrending, acquired-grid subsampling and exact reruns kept the direction. Each source study contributed one person. The first 180seconds did not show the full-run effect. This is a result about these stored whole-run measurements, not stronger distant neural coupling or a population estimate.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "physics.med-ph"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "spatial distance",
+    "correlation",
+    "measurement",
+    "finite sample"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.12.028"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.10.018"
+    },
+    {
+      "target": "doi:10.64898/2026.03.19.712948"
+    },
+    {
+      "target": "doi:10.1038/s41597-022-01623-9"
+    },
+    {
+      "target": "sci:sha256:44fcb24c920a6c4b8751a126ec84413893ca3a3533cd0d0b72fb963c5fc6201b"
+    },
+    {
+      "target": "sci:sha256:78a0cc472ef43fa846d25dbe3713c0ebdad9c093653cb02a42aeb4872df7a7f2"
+    }
+  ]
+}
