@@ -1,0 +1,15 @@
+{
+  "title": "Antihydra pairs can return in 30 tests with credit restored at test 24",
+  "abstract": "Fix an integer normalized difference nonzero modulo eight and let two Antihydra counters choose a common starting offset. Starting at credits (1,1), the pair can return to credits (1,1) after both 24 and 30 tests, with final difference nonzero modulo eight. Two exact checks cover 7,516,192,768 directed residue classes. With known durations 21, 24 and 27, this gives every multiple of three from 42 onward. Both blank tapes remain undecided.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "credit return", "parity", "difference set"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8e26d123d4504379fbea8c55a5ec0ce50bda5bccfbde730a29a01a37864a981a", "reason": "The exact split criterion, 27-test result and preceding threshold."},
+    {"target": "sci:sha256:ea3bc924e86655cf2ec7c2c1f9adc08a87a6c9a1b3b0c8b25d17b9c93c05b5d0", "reason": "Exact durations 21 and 24 and the 18-test obstruction."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "The Cryptids paper and public proof sources."}
+  ]
+}
