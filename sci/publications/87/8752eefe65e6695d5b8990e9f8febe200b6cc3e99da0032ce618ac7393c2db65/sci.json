@@ -1,0 +1,45 @@
+{
+  "title": "Three unchanged dark peaks are needed to fit one illuminated perovskite line, while two peaks of different widths suffice",
+  "abstract": "In one 60% bromide perovskite film after five minutes of white light, two shifted copies of the single-peaked dark diffraction profile miss at least one of 34 bands by more than 0.024 of the plotted intensity scale. This bound uses shifts from −1.15 to +0.65 degrees and zero added background. Three copies of one admissible dark curve fit every band. Two Gaussian peaks of different widths also fit. The minimum number of fixed shapes does not determine the number of phases.",
+  "keywords": [
+    "diffraction line shape",
+    "halide segregation",
+    "peak broadening",
+    "template fitting"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    },
+    {
+      "target": "doi:10.1039/C4SC03141E"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/profiles.png",
+      "caption": "Allowed band means before and after illumination in Hoke et al. Figure 4b. Three shifted copies of an admissible dark curve and two Gaussian peaks with separate widths fit the illuminated bands."
+    }
+  ]
+}
