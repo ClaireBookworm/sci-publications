@@ -1,0 +1,31 @@
+{
+  "title": "A divisor test rejects a candidate last Egyptian fraction and fixed excess is rare at square cutoffs",
+  "abstract": "Let h(n) be the first length whose consecutive reciprocal sum from n reaches one. A common multiple of the possible core edits forces the missing last denominator to have a complementary divisor in a known residue class. For a family of density 1/100, prime bands of relative widths 3/20, 3/40 and 1/20 leave at most one, two and eleven candidates at length h(n)+1 for all sufficiently large members. At 249 the prime 661 selects one 967-bit integer and the prime 347 rejects it. A separate fixed-allowance refinement of Branch’s interval argument gives at most O_s((log x)^s) square cutoffs n up to x with k(n) at most h(n)+s. Exact checks exclude h(n)+1 at 99 small-surplus cutoffs and all 69 squares from 32 squared through 100 squared. The unrestricted pointwise question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "divisors in residue classes",
+    "harmonic numbers",
+    "perfect squares",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:87fb7ff43e3d446d3be09422db006c1c064196b7c09a7d075404f64eed081169"
+    },
+    {
+      "target": "sci:sha256:f2c665cac1fb4cd398495534a62b1f7b0113cea4fed370f10eab5a8f0c86a011"
+    }
+  ]
+}
