@@ -1,0 +1,46 @@
+{
+  "title": "Two FeB cooling holds admit opposite predictions for a temperature exchange ending at 53 K",
+  "abstract": "Two serial kinetic models match the published magnetic relaxation of FeB at 52 and 54 K. Placing the most temperature-sensitive step first or last gives identical constant-temperature curves. After exchanged six-kilosecond pulses and a common 500-second hold at 53 K, the two models predict opposite magnetic contrasts of −0.447 and +0.447 cm³ K mol⁻¹. Mixtures cover every value between them. A third model also fits the two holds and gives zero contrast. All three fit 194 reading windows at two-pixel tolerance. Their extrapolations to 56 K fail. The pulse experiment would test a distinction left open by the two isothermal holds.",
+  "keywords": [
+    "thermal history",
+    "spin crossover",
+    "identifiability",
+    "isothermal relaxation",
+    "temperature jump"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-51675-1"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.1039/d4sc04225e"
+    },
+    {
+      "target": "doi:10.1214/aop/1176995936"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/pulses.png",
+      "caption": "The reversed step orders give the same curves in the two published holds (left). They give opposite signed changes after exchanging the pulses and holding at 53 K (right). Vertical marks in the left panel show graphical signal tolerances."
+    }
+  ]
+}
