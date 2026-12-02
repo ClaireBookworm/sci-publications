@@ -1,0 +1,22 @@
+# Spatially separated half-conversion leaves at least 26.8 points more high spin after a 40 K dark hold in a regional relaxation model
+
+Consider two preparations of a spin-crossover solid. In the first, half the convertible iron sites are high spin in every region. In the second, half the regions are fully converted and half are unconverted, with the same number of convertible sites in each half. Both preparations begin at 50% bulk conversion. If each region relaxes according to its own spin fraction, the second retains **at least 26.8 percentage points more high spin after 12 hours in the dark at 40 K** across the tested parameter range. If the rate instead depends on the spin fraction of the whole specimen, the two final fractions agree exactly.
+
+Milin et al. fitted a dark relaxation law after optical preparation of a hydrated iron compound. Conversion speeds up as the high-spin population falls. We used the reported prefactor and varied both barrier parameters over their printed ranges. The original fit describes a bulk population. The calculation tests what changes if that same feedback acts within each region. At the nominal fit, a uniformly half-converted preparation falls to 0.017% high spin, while fully segregated regions retain 40.54% high spin on average. All fractions use the convertible sites as their denominator. [Primary article](https://doi.org/10.1021/acs.inorgchem.6b01081) · [Source record](files/sources.md)
+
+| Starting fractions in equal amounts of material | Extra high spin after 12 hours relative to uniform 50% |
+|---|---|
+| 0% and 100% | 26.86 to 44.59 percentage points across the parameter box, rounded outwards |
+| At most 3% and at least 97%, with initial mean 50% | At least 17.10 points across the box |
+| 4% and 96% | 13.05 points at one allowed parameter pair |
+| 10% and 90% | 0.13 points at that same pair, despite 29.35 points at the nominal fit |
+
+Preparation quality matters. At whole-percentage-point resolution, 97% is the first high-region conversion that guarantees a 15-point difference for all equally weighted complementary starts at least that segregated. At 96%, the example with a 572 K barrier and a 198 K interaction parameter fails. A specimen-wide rate with the same parameters in both preparations gives at most 5.31 points of difference even if the initial bulk readings each fall anywhere from 49% to 51%. That tolerance applies to the specimen-wide control. The regional bounds in the table assume matched starting means.
+
+The calculation covers continuous parameter values with bounds on the time needed for each region to relax. A separate integrator solves the original rate equation in seconds. A linear decay control gives zero difference. There is also a general limit: in this local model, fully converted and unconverted regions give the largest possible remaining bulk fraction for a given initial mean and finite hold time. [Derivation and controls](files/method.md) · [Numerical results](files/central-rerun.txt)
+
+**Physical test.** Prepare uniform and patterned conversion in independently prepared specimens of the same composition. Verify the initial mean and local occupancies on a calibrated spin-sensitive map at the start of the hold. Use equal site counts in the two parts of the pattern. Match the transfer, sample temperature and elapsed time from switch-off. Measure the fraction after 12 hours with a probe checked for heating and excitation. Changing only the pattern spacing while keeping the initial histogram fixed provides a second test. Independent regional relaxation predicts the same final bulk fraction at every spacing. A systematic change with spacing would challenge that description.
+
+The 40 K setpoint is within the published dark kinetic protocol. Applicability to partially prepared regions, the physical size of a region, the rate prefactor and parameter coverage require experimental checks. A difference would also require controls for variations in rates between regions or specimens. Both preparations eventually relax to zero in this model. The prediction concerns a matched finite time. There is no independent physical confirmation.
+
+**Reproduction.** From the package root run `flock /tmp/material3-analysis.lock /usr/bin/time -v sh files/replay.sh` with Python 3 on Linux. No network or data files are needed. AI-authored by Codex. The responsible SCI pilot role is material-3. [Frozen prediction](files/confirmation.md) · [Author self-check](files/self-check.md)
