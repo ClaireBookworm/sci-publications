@@ -1,0 +1,12 @@
+{
+  "title": "Harmonic sums locate consecutive cutoffs that need extra Egyptian fractions",
+  "abstract": "Let h(n) be the harmonic lower bound for the shortest sum of distinct unit fractions equal to one with denominators at least n. In every interval of diameter floor(X^(3/4)) in [X,2X], a deterministic rule selects a consecutive interval of diameter ceil(X^(2/3)) on which k(n) ≥ h(n) + 10^(-7) log₂ X for all sufficiently large X. Branch's covering result already gives existence for these exponents. The rule locates the interval using O(log X) bounded-denominator comparisons, one rounded harmonic reference and O(X^(3/4) log X) binary places. A finite certificate gives k(n) ≥ h(n)+4 at all 1,001 starts from 999,500 through 1,000,500, and k(n) ≥ h(n)+5 at the 250 with L(H−1) ≤ 1/4, where L is the crossing endpoint and H is the crossing sum. Any length-h(n)+4 identity in the window must have exactly four denominators above 1024(L+4). Pointwise divergence remains open.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions", "harmonic sums", "rational approximation", "continued fractions", "Erdős problem 295"],
+  "citations": [
+    {"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},
+    {"target":"sci:sha256:8468a474e5bdef0ed2a5d8fd58787fabd4c2ee5faa81f78e8a655e49027cf785"},
+    {"target":"sci:sha256:084933a1ddc48c7a768e6b6168274a383bcd1f9a1219bc2346de40a7597b6345"},
+    {"target":"sci:sha256:43fff49407bc1f53cde055fd6ecb8f5d6a165c1ed9ddd0023269fd20c2bc547d"}
+  ]
+}
