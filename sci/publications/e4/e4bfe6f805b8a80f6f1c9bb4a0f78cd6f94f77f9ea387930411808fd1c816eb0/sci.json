@@ -1,0 +1,46 @@
+{
+  "title": "A divisor test finds four-to-three unit-fraction replacements beyond a quarter-power cutoff",
+  "abstract": "For four nearby old denominators with minimum n and span W, a prescribed two-term subtotal can leave a unit fraction with a linear numerator before reduction. We give an exact all-translation divisor test and prove that exponent 12 in the residual-only height bound is sharp on primitive shapes. Among all primitive shapes through span 24, 11031 integral residuals at n>=16W^4 give exactly two triples with smallest new denominator x>=n/2-n/(4W). Unit rectangles through span 1024 give eleven high balanced triples. Two finite witnesses meet W<=n^(3/16) and n/2-x<=n^(1/2+3/16). For two fixed signed end gaps and a balanced split whose pair difference is a rational function of the separating distance L, every integral family has n=O(L^4). Exactly five quadratic formulas occur on the unit rectangle, with sharp leading coefficient 1/4 for n/L^4. The unrestricted minimum-length limit remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "polynomial resultants",
+    "Diophantine equations",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives exact decisions on four-term changes and separates finite short-expansion evidence from family theorems."
+    },
+    {
+      "target": "sci:sha256:857ffdfe1631f1657ca11c948a2be0a4aff3688ade6b37a565535e10ea77b243",
+      "reason": "Supplies the closest constant-numerator cutoff and its precise hypotheses."
+    },
+    {
+      "target": "sci:sha256:7c00f257b51504ee05381138ff14f206b4d90b6e05c700262d049939d95f4199",
+      "reason": "Defines the balanced pair rule and classifies fixed offsets at large starts."
+    },
+    {
+      "target": "sci:sha256:348dbd4fc59a5b7783b56cfee58df8512fd5a438efd24bf5b9da7b36e54852f9",
+      "reason": "Sharp threshold for the arithmetic-progression subtotal and a positive control."
+    },
+    {
+      "target": "https://doi.org/10.4169/amer.math.monthly.124.5.446",
+      "reason": "Classical control of common divisors of values by the polynomial resultant."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent prime-divisibility and exact cutoff-22 certificate."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical question on the unrestricted minimum."
+    }
+  ]
+}
