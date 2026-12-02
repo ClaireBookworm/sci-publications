@@ -1,0 +1,42 @@
+{
+  "title": "Two infrared bands reached 90% of their observed change 58 minutes apart in a 120 °C PLA hold",
+  "abstract": "In one polylactic acid film held at 120 °C, the 955 and 921 inverse-centimeter bands reached 90% of their observed change at minutes 6 and 64 using a common 1454 reference. Across four reserved temperature histories, the two reference-scaled progress estimates agreed within 0.15 at 80 and 90 °C. Larger sustained errors remained at 110 and 120 °C. Changing band windows and endpoint estimates gave a 47–73 minute gap at 120 °C. Independent reduction of the source spectra recovered the central times. Orientation, packing and optical response remain possible causes.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polylactic acid",
+    "crystallization",
+    "infrared spectroscopy",
+    "ordering kinetics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5285/4a568f41-ab14-475c-b13e-3499277fef79"
+    },
+    {
+      "target": "doi:10.3390/polym14235300"
+    },
+    {
+      "target": "doi:10.3390/polym18010030"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/bands.png",
+      "caption": "Reference-scaled progress of the two PLA bands in the complete 90 and 120 °C records. The dotted line marks 90% of the measured change."
+    }
+  ]
+}
