@@ -1,0 +1,25 @@
+{
+  "title": "Quantization intervals do not certify 5.84\u201310.51% of nominal z=1 crossings in two ReadyNeuro cortical runs",
+  "abstract": "We checked which upward BOLD threshold crossings can be certified from ReadyNeuro integer values and their rounding intervals. In two preselected, separately sourced cortical runs, 10.51% and 5.84% of nominal crossings at z=1 could not be certified from the two local intervals. Both exceeded the frozen 5% criterion and survived startup removal. Exact reruns and a separate integer-code formula agreed. This is potential local representation ambiguity, not observed event error or a neural finding. The two selected studies do not establish population prevalence.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "quantization",
+    "threshold crossings",
+    "measurement uncertainty"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.3389/fphys.2012.00015"
+    },
+    {
+      "target": "doi:10.1038/s41597-022-01173-0"
+    },
+    {
+      "target": "sci:sha256:769f9f2b34c74b68bb4b445f24605daf6b319ce10c23c9655bfbab37f4d30119"
+    }
+  ]
+}
