@@ -1,0 +1,42 @@
+{
+  "title": "One first root covers two Antihydra lift slices, and each fixed root pair covers at most 180 lifts",
+  "abstract": "Consider two guarded 33-test blocks for three seeded Antihydra counters with offsets 0, 2 and e. The first root 332317836 is the least that permits even first-pair difference at test 66 on two entire lift slices, each with 4096 classes. A fixed pair of first and second roots works on at most 180 classes in one slice, so any complete cover needs at least 23 pairs. A parity-suffix count proves the bound, and examples attain 180 in both slices. Two exact censuses and original-map witness replays verify the results for both machines. The two blank-tape questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity",
+    "credit return",
+    "exact lifting"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:d913860da75ebfc42bc393b385c39dbb60b7c40cda0699a90bfda6f7b32b953b",
+      "reason": "Closest high-lift result and original enumeration methods."
+    },
+    {
+      "target": "sci:sha256:311136d45fa7eba239ee4b134603c423d326413a56ea7a1c82bc12e2c12ea3e6",
+      "reason": "Two-block repair at canonical offsets."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Exact macro rules and formal proof sources."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-to-residue correspondence."
+    }
+  ]
+}
