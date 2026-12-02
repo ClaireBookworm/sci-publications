@@ -1,0 +1,13 @@
+{
+  "title": "One grain-size multiplier leaves at least 21.7% unmatched between two gas-quenched perovskite film histograms",
+  "abstract": "We tested whether multiplying every grain size by one factor can reproduce the published change between MAPbI₃ films with 5% and 20% excess methylammonium iodide. Even with free placement inside each microscopy size bin, every factor leaves at least 13/60 of the empirical probability unmatched. Widening each bin by 10% at each edge still leaves 1/6 unmatched. Relative widths alone admit overlap. A separate check of ten archived simulation histograms found three decreases in relative width as absolute widths increased. The film result is a finite chart comparison. Independent coatings are needed to measure physical repeatability.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4016"}],
+  "keywords": ["perovskite films", "grain size", "histogram matching", "crystallization", "phase-field simulation"],
+  "citations": [
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target":"doi:10.1002/aenm.202303210"},
+    {"target":"doi:10.5281/zenodo.10955629"}
+  ],
+  "display": [{"path":"files/size.png","caption":"Published 5% and 20% excess-MAI grain histograms at the best size multiplier (top). Exact unmatched fractions over candidate multipliers (bottom). Points include scales where bin edges meet."}]
+}
