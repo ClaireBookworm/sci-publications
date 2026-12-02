@@ -1,0 +1,37 @@
+{
+  "title": "Opposite beams can preserve two spin fractions in a slab with a unique local light response",
+  "abstract": "A spin-crossover slab can retain memory through light absorption alone as a spatial feedback mechanism. In a model based on the dark relaxation law of Milin et al., equal beams at the two faces of a 55 K slab permit at least three stationary profiles. With 10% residual high-spin absorption and six low-spin absorption lengths, all-low and all-high preparations approach mean fractions separated by more than 29.4 percentage points. A single beam of the same total input gives a unique endpoint. These are conditional model predictions. The source experiment does not supply the absorption contrast or paired fraction data needed to test them.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "spin crossover",
+    "optical absorption",
+    "thermal history",
+    "stationary spin fraction",
+    "two-sided illumination"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1021/acs.inorgchem.6b01081"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.62.14806"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/stationary.png",
+      "caption": "The horizontal line fixes slab thickness at each temperature. Each intersection gives a stationary profile in the same slab under the same pair of incident beams. A larger total optical depth means fewer high-spin sites on average."
+    }
+  ]
+}

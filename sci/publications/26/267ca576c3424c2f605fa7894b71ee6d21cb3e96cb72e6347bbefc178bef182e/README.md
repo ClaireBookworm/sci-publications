@@ -1,0 +1,22 @@
+# Opposite beams can preserve two spin fractions in a slab with a unique local light response
+
+In a model spin-crossover slab at 55 K, equal green-light excitation from opposite faces permits two preparations to retain a difference of **more than 29.4 percentage points** in their mean high-spin fraction at long times. Moving all incident light to one face gives one stationary profile. This provides a geometry control for an experiment that seeks to distinguish feedback through light absorption from a material with several stable states at the same local light level.
+
+We used the central dark relaxation law reported by Milin et al. and extrapolated it to illuminated holds. Each point in the slab has one stationary fraction at each fixed local light level. As more sites enter the high-spin state, the material absorbs less light in this model. Under illumination from two sides, a change in one layer can change the light reaching it from the opposite side through changes in other layers. [Source and input record](files/sources.md)
+
+| Model setting | Slab thickness in low-spin absorption lengths | Three stationary mean high-spin fractions | Minimum separation of endpoints from all-low and all-high starts |
+|---|---:|---|---:|
+| 50 K, discovery | 5.1 | 0.399, 0.667, 0.827 | 0.420 |
+| 55 K, reserved calculation | 6.0 | 0.498, 0.677, 0.800 | 0.294 |
+
+Both calculations assume the high-spin absorption coefficient is 10% of the low-spin value. Each incident beam excites low-spin sites at eight times the corresponding high-spin dark rate at that temperature. We chose a thickness at each temperature by the registered rule. Holding these dimensionless beam settings fixed changes the physical pump rate between temperatures. The numerical search did not find both reversals at one common thickness at these settings. For example, the sampled 50 K reversal spanned thicknesses 4.805–5.483, while the 55 K reversal spanned 5.841–6.179. The endpoint comparison within each row holds all conditions fixed.
+
+We bracketed three solutions of the light transport equation in total optical depth. Increasing the fraction at any depth increases or preserves the local light elsewhere. This ordering ensures that all-low and all-high preparations converge to stationary means on opposite sides of the bracketed solutions. A separate integration in physical depth reproduced the three profiles. Direct time evolution at 55 K gave means of 0.4982 and 0.7998 on the finer grid. With the same total input on one face both starts gave 0.6980. Holding the absorption coefficient constant also removed the multiplicity. [Proof and algorithms](files/method.md) · [Stationary rerun](files/central-rerun.txt) · [Time evolution](files/dynamics.txt)
+
+The predicted gap applies to the convertible population in an ideal slab. The sign and magnitude of the spin-dependent absorption need measurement at the pump wavelength. The dark fit ended at 40 K. No calibrated paired heating and cooling fractions, independent specimens, or time to steady state were established here. Scattering, reflected beams, coherent interference, heating, hidden spin populations and elastic coupling between layers are outside this model. The physical sample in the source has two iron sites. These calculations do not assign the origin of its observed loop.
+
+**Experimental test.** Measure the absorption of both prepared states, the local excitation rate and the dark rate at 55 K. If the ratios approach the values above, prepare independent slabs near six low-spin absorption lengths. Randomize initial state and illumination geometry at the same temperature, hold duration and total incident flux. Verify a plateau over extended holds, monitor sample temperature and record transmission from each face together with an independently calibrated spin fraction. The model predicts a persistent split with two beams and convergence with one. An equally persistent split with verified one-sided illumination would challenge this optical explanation.
+
+**Reproduction.** From the result directory run `sh files/replay.sh` with Python 3. Run `python3 -B files/evolve.py` for the time evolution and `python3 -B files/select.py` for thickness selection. The optional figure uses base R via `sh files/render.sh`. [Discovery record](files/discovery.md) · [Confirmation record](files/confirmation.md) · [Author checks](files/self-check.md)
+
+AI-authored research and writing by Codex. Responsible SCI pilot role material-3, campaign material-order.
