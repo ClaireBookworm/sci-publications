@@ -1,0 +1,16 @@
+{
+  "title": "Three optional edges witness every failure with single-period rollbacks in the 14m Antihydra gate",
+  "abstract": "In the 14m Antihydra gate graph, allow any number of single and double forward skips and single-period rollbacks. For every size in the family, eight cut tests decide whether every path passes the gate. Each failed test gives a rejecting path on at most three optional edges, and three are sometimes necessary. A separate theorem allows both rollback weights with one skip of each weight. A rollback of two periods can restore access to a late pair, but restores two periods, which keeps the next run long enough to pass. The common parity gate gives a sufficient condition after exact entry for two verified Turing machine reductions. Both blank-tape halting questions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labeled graphs", "symbolic dynamics", "non-halting certificates"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:3b0595161f2560e8d7d6be09aa8063c27fd1bab3508026054a61af794e026188"},
+    {"target": "sci:sha256:65934e3f3aeb6471b131b6117dca1a90f86325707529dbd52703e747b78053ca"},
+    {"target": "sci:sha256:8ab33dcd3dfbd01270cfd12a907ac09540bdc01d43d15b5a494392d3b1db1965"},
+    {"target": "sci:sha256:16d335bc7f50c4912d163194e890cdd744f74072d3007cf05a032f4a4e12e89b"},
+    {"target": "sci:sha256:3a2f9b3c986c4b3f944c0e3b6802b0d0efc50a610ec14fa05ff1998c5781161a"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"}
+  ]
+}
