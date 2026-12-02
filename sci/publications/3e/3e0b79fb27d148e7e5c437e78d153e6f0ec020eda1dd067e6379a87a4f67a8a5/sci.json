@@ -1,0 +1,10 @@
+{
+  "title": "Local eligibility rules give one-threshold cuts at cap three",
+  "abstract": "For finite return graphs with cap three, the forward closure of the prefix before the first terminal-reaching vertex needs at most one height threshold interval after that prefix. This holds at every reset allowance with two adjacent eligibility rules, including every geometric discount gate. Two exhaustive enumerations check the 24 local overlaps. Dropping either rule gives a graph needing two intervals. Dropping the zero rule gives an exact family of unbounded interval cost. The result applies to finite return graphs for Antihydra and a paired Busy Beaver holdout. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "ordered reachability", "threshold cuts"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:aab9b1918c112115bec96f414bb591e50b367e10eee04ee994d77c3ac55b9f1d"}
+  ]
+}
