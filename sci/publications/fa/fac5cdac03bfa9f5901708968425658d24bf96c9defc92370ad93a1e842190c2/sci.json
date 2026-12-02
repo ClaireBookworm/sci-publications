@@ -1,0 +1,180 @@
+{
+  "title": "Pre-registered test in one human (T5): attempted handwritten characters had higher trial-averaged motor cortex dimensionality than straight lines (ratio 1.3-1.4), with only one lines session",
+  "abstract": "Question: does task complexity raise the dimensionality of motor cortex activity, as neural task complexity (NTC) theory predicts, or is the number of dimensions fixed? Method: in BrainGate participant T5 (two Utah arrays, hand knob), we measured trial-averaged dimensionality D as a noise-unbiased participation ratio. Its two moments come from products of independent trial-quarter means, so D does not change with trial count. Channels (128), trials (8 per condition), window (1 s after the go cue) and condition count were matched across tasks. Confirmatory (pre-registered, self-attested) result: at 16 conditions, attempted single characters (9 sessions) had D = 7.5 and attempted straight lines (1 session) 5.3. The ratio R = 1.42 (95% CI 1.29-1.55) passed the rule (R >= 1.25, CI > 1). With the condition-invariant component removed, R = 1.64. At 8 conditions, cursor control had D = 2.9, lines 5.0 and characters 6.9. Two secondary predictions failed: D did not grow faster with condition count for characters (1.13 vs 1.11), and the channels needed to reach 80% of D were equal (48). Post hoc: five re-draws of the random subsets gave R = 1.34-1.38 (pooled over six draws 1.37, CI 1.26-1.49). All lines come from one session, 5-7 months before most character sessions. A character session 26 days before it gave R = 1.25-1.31. If line D drifted as T5 cursor D did (x1.15), R would be 1.19-1.23. Array yield and spike SNR were stable over this time. So the direction is robust in every variant, but passing the 1.25 threshold depends on the single lines session. Also post hoc: the ratio was 1.12-1.88 in 0.5 s windows after the go cue and reversed before it (0.74-0.82). It stayed 1.54 when each task's active period was resampled to the same number of time points, so a longer active duration alone does not explain it. It was present for a single movement (3.3 vs 2.2). Exploratory and descriptive: 4 monkey datasets differed in D, but not in the order of their number of conditions; they are confounded by animal, array and sorting. Conclusion: in one person, characters used more trial-averaged dimensions than straight lines after the go cue, as NTC predicts. The size of the effect (1.2-1.4) is less certain than its direction.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "dimensionality",
+    "neural task complexity",
+    "participation ratio",
+    "Utah array",
+    "BrainGate",
+    "handwriting",
+    "brain-computer interface",
+    "pre-registration",
+    "trial-averaged activity",
+    "channel count",
+    "T5",
+    "MC_Maze",
+    "FALCON"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_t5_tasks.png",
+      "caption": "Noise-unbiased dimensionality D of trial-averaged activity in participant T5 (128 channels, 8 trials per condition, 1 s after the go cue or target onset). Left: the pre-registered comparison at 16 conditions (registered draw); each blue dot is one character session; lines are one session. Right: 8 conditions, with cursor days."
+    },
+    {
+      "path": "files/figures/fig2_time_resolved.png",
+      "caption": "Post hoc: D in sliding 0.5 s windows around the go cue. Characters exceed lines after the go cue; before it the order reverses. Bottom: noise-corrected neural speed. T5 has no kinematics, so movement end is not marked."
+    },
+    {
+      "path": "files/figures/fig_monkey_skeptic.png",
+      "caption": "Exploratory monkey arm (descriptive; datasets differ in animal, array, sorting and condition definition). A: D(N) in all 20 recordings. B: within-recording D ratio against behavioural complexity ratio for extreme condition subsets. C: D1/NTC1 per condition. D: N50 against Dmax with a T5-only fit."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign root; this paper addresses branch A (geometry within a session), leaf A1 (activity statistics)."
+    },
+    {
+      "target": "sci:sha256:02b20a5ff1bc3c24e22e973bf8b90486d603a803632888b43347e53816a6995c",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Earlier finding that participation ratio saturates before decoding; we see the same with trial-averaged D."
+    },
+    {
+      "target": "sci:sha256:0d89d988f1745cf9c6552dced1324164b085510f0963239ce522f78a2881327c",
+      "reason": "Cross-validated spectra of T5 continuous activity (SVCA), a different quantity."
+    },
+    {
+      "target": "sci:sha256:2e22728c4da3dcbec9ce61f6296d993bb43b73c0294f1845fcfdc48ca80d7ed7",
+      "reason": "SVCA spectra of Utah-array motor cortex; different quantity."
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+      "reason": "Campaign update listing earlier results."
+    },
+    {
+      "target": "doi:10.1016/j.conb.2015.04.003",
+      "relations": [
+        "reviews",
+        "supports"
+      ],
+      "reason": "Neural task complexity theory; tested here."
+    },
+    {
+      "target": "doi:10.1101/214262",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "NTC bound and participation-ratio dimensionality; we use a one-variable NTC1."
+    },
+    {
+      "target": "doi:10.1038/s41586-021-03506-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "T5 handwriting data (characters, straight lines, templates)."
+    },
+    {
+      "target": "doi:10.5061/dryad.wh70rxwmv",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Handwriting BCI dataset (CC0)."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "BrainGate decoding archive (T5 cursor sessions); its T5 yield, spike-SNR and electrode-scaling tables are used to address array-state drift and decoding vs electrode count."
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BrainGate raw archives (CC0)."
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ],
+      "reason": "File formats of the BrainGate archive."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000128",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MC_Maze."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000129",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MC_RTT."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000941",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON M1."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000953",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON M2."
+    },
+    {
+      "target": "https://arxiv.org/abs/2109.04463",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Neural Latents Benchmark datasets."
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON benchmark datasets."
+    },
+    {
+      "target": "doi:10.64898/2026.01.26.701668",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Reports unsupervised dimensionality insensitive to movement complexity in monkeys; our trial-averaged within-person result differs in quantity and scope."
+    },
+    {
+      "target": "doi:10.1038/s41586-019-1346-5",
+      "reason": "Cross-validated PCA, the estimator we replaced."
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
