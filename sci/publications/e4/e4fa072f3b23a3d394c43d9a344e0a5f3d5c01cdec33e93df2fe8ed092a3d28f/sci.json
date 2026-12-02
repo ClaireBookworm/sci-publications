@@ -1,0 +1,46 @@
+{
+  "title": "Two Antihydra seed triples fail after every tested pair passes",
+  "abstract": "At an exact capacity vector for a 66-test Antihydra seed problem, the 128 pairs with largest positive-root overlaps support unit cover mixtures. A targeted pair with seven shared positive roots has exact maximum mass 0.997577693367. Uniformly scaling the capacities repairs every tested pair at total cost below 83, while two triples have exact maximum masses below 0.99. Both blank-tape outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "pair cover",
+    "fractional set cover",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first root and seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative cover prices and blocking duality."
+    },
+    {
+      "target": "doi:10.1016/0166-218X(85)90003-4",
+      "reason": "Local configuration formulations."
+    }
+  ]
+}
