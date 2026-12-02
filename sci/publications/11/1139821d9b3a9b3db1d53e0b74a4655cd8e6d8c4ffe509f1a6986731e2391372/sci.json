@@ -1,0 +1,40 @@
+{
+  "title": "At 120 bar a pressed copper bromide crystal has a 1.19 K window for two 90% transition entropy targets",
+  "abstract": "In layered bis(nonylammonium) tetrabromocuprate, the published calorimetry curves for a pressed single crystal admit a common temperature from 305.16 to 306.34 K for two branch targets. The heating branch reaches 90% of its entropy rise at 1 bar and the cooling branch releases 90% at 120 bar. The loose powder misses the same condition by 0.30 K. Varying the target levels, curve plateaus and pixel positions preserves both signs. Sample form and thermal contact varied together. A separate work on didecylammonium chloride gives 90/90 spans of 1.30, 1.68 and 1.97 times its reported peak separations as scan rate increases from 0.1 to 2 K/min. These limits concern thermal branches and require a separate test of isothermal cycling.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "barocaloric effect",
+    "thermal hysteresis",
+    "calorimetry",
+    "entropy",
+    "layered halides"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-022-29800-9"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-46248-1"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/windows.png",
+      "caption": "Each point gives the signed common temperature window for heating at 1 bar and cooling at the stated pressure. Whiskers show the reading envelope. Positive values admit both 90% targets."
+    }
+  ]
+}
