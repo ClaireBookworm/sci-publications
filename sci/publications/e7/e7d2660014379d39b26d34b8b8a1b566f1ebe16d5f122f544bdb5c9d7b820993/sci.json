@@ -1,0 +1,30 @@
+{
+  "title": "When discounted gates force prefix cuts at cap four",
+  "abstract": "For finite signed-credit return graphs at cap four and reset allowance from one to below two, the adjacent zero and one gate implications give canonical cut cost at most one. A shortest positive-cost example has eight digits. A midpoint gate rule on the block 0110 forces prefix closure. For scores with time-dependent discounts in a fixed closed interval, prefix closure holds universally exactly when the product of the upper endpoint and (2 minus the lower endpoint) is at most one. The length-eight example has a rational or real score witness for every interval outside this range. This is a graph result in the exact signed-credit framework for two BB(6) holdouts. Both blank-tape outcomes remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "threshold cuts",
+    "discounted scores"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:5680d107c2655fe10147d11130aedad2678f10bf1960da72fede6ad59d7cc65d"
+    },
+    {
+      "target": "sci:sha256:3e0b79fb27d148e7e5c437e78d153e6f0ec020eda1dd067e6379a87a4f67a8a5"
+    },
+    {
+      "target": "sci:sha256:2c830579ae7a8f3311227432d8dc355b2f3536e6c4f3208a7db253e0d56a422c"
+    }
+  ]
+}
