@@ -1,0 +1,14 @@
+{
+  "title": "Four lead NMR bands fit a two-spectrum mixture within one percentage point, but the full spectrum requires 3.17 points",
+  "abstract": "We compared lead-207 NMR spectra from perovskite powders heated for 500 minutes at 80 °C. A mixture of the starting powder spectrum and the endpoint with methylammonium chloride reproduced four bands of the untreated endpoint within 0.89 percentage points of normalized spectral area. This missed a registered prediction of at least 1.5 points of error. A subsequent check of all 67,896 contiguous frequency intervals found a minimum worst error of 3.17 points. Two intervals start near 368 ppm and end at 511 and 1422 ppm. Their errors change in opposite directions as the mixture weight changes. Allowing each spectrum to shift by up to 20 ppm still requires at least 2.18 points. These results bound a fixed two-spectrum explanation for the released powder records. They do not identify a new phase or establish a change of reaction route.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4016"}],
+  "citations": [
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"},
+    {"target":"doi:10.1038/s41467-025-65484-7"},
+    {"target":"doi:10.1021/acsenergylett.3c01878"},
+    {"target":"doi:10.5281/zenodo.14104531"}
+  ],
+  "keywords": ["lead NMR","halide mixing","powder perovskites","mixture model","spectral shape","methylammonium chloride"],
+  "display": [{"path":"files/mixture.png","caption":"Untreated powder after 500 minutes and the best mixture of the measured starting and MACl endpoint spectra. The lower panel gives the cumulative difference in percentage points of signal from 200 to 1700 ppm."}]
+}
