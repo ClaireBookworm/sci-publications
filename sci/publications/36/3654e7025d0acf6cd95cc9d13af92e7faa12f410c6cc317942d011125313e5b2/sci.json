@@ -1,0 +1,13 @@
+{
+  "title": "The four Antihydra return counters must have distinct real growth limits",
+  "abstract": "Consider five Antihydra parity-credit counters with fixed integer differences and the repeating rational anchor. In an infinite chain from the classified marked-return language, the four non-anchor counters have distinct normalized real growth limits. The proof permits changes in opening, closure and length at every return. An exact graph has only one loop for bounded differences, up to reversing the pair. Its two words force a finite repeat bound from the number of factors of two in an integer. Rational periods and finite anchored prefixes attain the respective infinite rational and finite integer cases. Two independent exact checks establish the graph. The blank-tape halting questions and infinite survival of a fixed integer family remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "integer translates", "affine recurrence", "2-adic valuation", "parity"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:ebd783e282fe28f47d7bd99ac306c40acc83e46a335c4a531088b675155e57e6","reason":"Classified return words, exact anchor, and individual guard escape."},
+    {"target":"sci:sha256:eb4a38a18cd74a0723709137ce2b2f9d55c77e48e9e8f3fe57e48b1209a02e24","reason":"The 60-word marked opening catalog."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Exact machine accelerations and proof sources."},
+    {"target":"doi:10.4153/cjm-1996-060-x","reason":"Parity coding precedent."}
+  ]
+}
