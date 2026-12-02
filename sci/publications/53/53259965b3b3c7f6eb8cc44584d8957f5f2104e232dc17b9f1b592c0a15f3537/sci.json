@@ -1,0 +1,25 @@
+{
+  "title": "Prime conditions for Egyptian fraction identities first fail at a sharp height",
+  "abstract": "Prescribe exactly which denominators divisible by primes in [N,2N] occur in an Egyptian fraction identity. Starting at N squared, the first ceiling at which all marked primes can cancel without a full identity is asymptotic to exp(1−EulerGamma) times N to the power 1+1/log 2. Its ratio to the first unit-mass crossing of the union of all marked multiples is 1+O(1/N). Above the critical constant a list can have positive deficit of order 1/(N log N) and fail even though every proper subset of its prime restrictions extends under the same ceiling. The full list can require an arbitrarily chosen fixed height increase factor. For H=N^(1+alpha) with fixed 1<alpha<4/3 the worst admissible list needs (2+o(1))pi(H/N) additional terms. At cutoff 5 two separately realizable restrictions at height 85 first coexist at 204. At cutoff 100 a full identity attains an exact lower bound of 58 additional multiples of specified outside primes. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime factors",
+    "reciprocal sums",
+    "denominator bounds",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
