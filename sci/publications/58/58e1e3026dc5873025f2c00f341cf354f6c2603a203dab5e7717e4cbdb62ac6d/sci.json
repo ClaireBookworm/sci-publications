@@ -1,0 +1,20 @@
+{
+  "title": "Exact pair cuts and cycle obstructions for Antihydra-style covers",
+  "abstract": "Three new exact two-group inequalities improve the fractional bound for a shared list of Antihydra second roots. Combined with one earlier inequality they give a fractional bound near 82.31824 with ceiling 83. The check regenerates all 22813 eligible roots in two independent ways. For every cycle length of at least three, a synthetic cover using the same restriction on omitted lifts has mixtures on every proper group subcollection at half capacities, while the full cycle has sharp incidence demand 2m+1. The machine test concerns seeded survival for 66 tests. Both blank-tape questions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.CO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "set cover", "marginal consistency", "cutting planes", "exact certificates"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "The fixed first root and two finite Antihydra seed slices."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Exact blank-tape macro reductions."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity word and residue correspondence."},
+    {"target": "doi:10.1007/BF01584085", "reason": "Blocking polyhedra and valid cover inequalities."},
+    {"target": "doi:10.1137/0606047", "reason": "Hierarchies from local convexification."},
+    {"target": "doi:10.1137/1107014", "reason": "Extension of compatible probability measures."},
+    {"target": "doi:10.48550/arXiv.2009.09488", "reason": "General acyclicity theorem and the parity cycle in its proof."}
+  ]
+}
