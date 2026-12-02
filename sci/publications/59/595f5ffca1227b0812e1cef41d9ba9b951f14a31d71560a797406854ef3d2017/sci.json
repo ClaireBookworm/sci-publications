@@ -1,0 +1,27 @@
+{
+  "title": "Distant cortical pairs had larger averaging-induced persistence changes than matched nearby pairs in two ReadyNeuro runs",
+  "abstract": "Averaging brain scan signals can change how slowly they vary. We compared nearby and distant cortical voxel pairs with similar simultaneous correlation and individual four-second persistence. A fixed rule was developed in two discovery runs and tested in two unopened studies. Distant pairs had larger averaging-induced persistence changes by median 0.05980 and 0.04875 correlation units. Both exceeded the frozen 0.02 threshold, with positive spatial-block intervals. Trimming early frames and tighter matching kept the direction. In one confirmation run, both near and far changes were negative: distant pairs decreased less. Author reruns and an alternate scalar calculation reproduced the result. These are four selected individuals, not a population estimate or evidence of neural timing.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "spatial averaging",
+    "temporal autocorrelation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.3389/fnins.2022.1051424"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2005.02.007"
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.1002570"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0295142"
+    }
+  ]
+}
