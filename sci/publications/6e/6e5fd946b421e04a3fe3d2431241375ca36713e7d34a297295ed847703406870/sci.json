@@ -1,0 +1,161 @@
+{
+  "title": "Fast shared variability in motor cortex is mostly local (about 0.5 mm); a weak cross-array part cannot predict single channels, and a slow cross-array signal weakly predicts vigour in one person",
+  "abstract": "Question: is the fast shared variability left after lagged behaviour a global gain signal, shared across arrays and predictive of vigour (H1)? Data: two people with two Utah arrays each in closed-loop cursor control (BrainGate T5, 43 days; T7, 31 days), T5 attempted handwriting, monkey J (MC_Maze, two arrays, sorted units) and monkey N (DANDI 000070, unreferenced, for artefacts). Method: held-out residuals of a lagged-behaviour filter; sharing by frequency and electrode distance; prediction of a channel from the other array or from neighbours; gain test; pre-registered links to vigour and cursor progress. Pre-registered results: the locality test C1 failed in T5 (array-mean ratio) and J; 'slow is global' C2 failed in T7 and J, so our alternative (C1 and C2) was met in no dataset; gain passed in T5/T7; vigour and BCI tests passed in T5 only. Post hoc pairwise reading: fast (>4 Hz) correlation falls with a length constant of 0.40 mm (T5) to 0.59 mm (T7) and is synchronous within 10 ms. Between arrays, the fast pair correlation is weak (about 8-9% of the neighbour level) but positive on every day; the other array's held-out R2 for a channel's fast residual is about 0, but a simulation shows the test cannot detect a component this weak. Cross-array sharing is mainly slow (array-mean r 0.27 below 1 Hz vs 0.02 at 4-30 Hz in T5); it is gain-like in human cursor data but additive in J and handwriting. Behaviour: in T5, activity before the target predicts vigour with day as the unit and with decoder-potent covariates (random-effects r: movement time -0.050, reaction time -0.050, peak speed +0.033); not in T7 or in J before the target. Artefacts: in unreferenced monkey N (two sessions), behaviour-locked common-mode events inflate fast cross-array coupling, and removing spikes coincident within 0.1 ms removes 42-69% of the fast within-array pair correlation (a different measure; sham-dependent). With the same 10 ms detector, synchrony events are 10-24x in excess in N but 1.4-2.3x in T5, and removing them changed no T5 criterion. Verdict: H1 is not supported for fast shared variability; it is mostly local, with a weak cross-array floor. We give a causal state estimator. Limits: whether the human local part is neural is untested; closed-loop behaviour; small effects; self-attested pre-registration.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "shared variability",
+    "noise correlations",
+    "gain",
+    "Utah array",
+    "brain-computer interface",
+    "BrainGate",
+    "T5",
+    "T7",
+    "MC_Maze",
+    "handwriting",
+    "artefact",
+    "common-mode",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_distance.png",
+      "caption": "Pairwise correlation of lag-filter residuals against the distance between electrodes, for fast (>4 Hz, left) and slow (<4 Hz, right) residuals; lines are medians over days (T5 blue, 43 days; T7 orange, 31 days), shading IQR; dots are pairs on different arrays. The fast correlation falls about 4x between 0.4 and 1.2 mm and then more slowly towards the small cross-array level."
+    },
+    {
+      "path": "files/figures/fig3_increment.png",
+      "caption": "A: held-out R2 for a channel's fast residual predicted from the other array or from neighbours within 0.6 mm (each dot one day; monkeys J and N single points); the dashed line is the best R2 any predictor could reach from the other array given the measured cross-array pair correlation, so R2 near 0 does not show absence. B: per-day fast pair correlation for neighbours, far pairs on the same array, and pairs on different arrays: the cross-array correlation is weak but above zero on every day."
+    },
+    {
+      "path": "files/figures/fig4_vigour.png",
+      "caption": "Partial correlation of global activity before the target with peak speed, movement time and reaction time, with day as the unit (random effects, 95% CI). Filled: frozen pre-registered model. Open: decoder-null predictor with decoder-potent covariates (post hoc). Monkey J: before the target (filled) and before the go cue (open squares, exploratory)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign root; this paper addresses question P9 (what is the fast shared variability in motor cortex?)."
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign update 1; context."
+    },
+    {
+      "target": "sci:sha256:3ab06216dd496d024770db28fa66b3cf459e910c7d157a7b9f0960c1368f8496",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier campaign work on behaviour-only floors for motor-cortex latent structure; context for treating lagged-behaviour residuals as the object of study."
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier campaign work on behaviour-only floors for motor-cortex latent structure; context for treating lagged-behaviour residuals as the object of study."
+    },
+    {
+      "target": "sci:sha256:58fd8c3354c8922f9029ec0b231904b0daade22e46b6f229ae0ce34fc13b1c57",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier campaign work on behaviour-only floors for motor-cortex latent structure; context for treating lagged-behaviour residuals as the object of study."
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BrainGate decoding archives (T5, T7), CC0."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hahn et al. 2026, source publication of the BrainGate archive."
+    },
+    {
+      "target": "doi:10.5061/dryad.wh70rxwmv",
+      "relations": [
+        "uses"
+      ],
+      "reason": "T5 handwriting data (Willett et al. 2021)."
+    },
+    {
+      "target": "doi:10.1038/s41586-021-03506-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Willett et al. 2021, handwriting BCI."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000128",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MC_Maze, monkey J, two arrays, sorted units."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000070",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Churchland et al. 2012 reaching, monkey N with labelled M1/PMd arrays (artefact analysis)."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2006.10.034",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Churchland, Afshar & Shenoy 2006: preparatory state predicts movement variability; our pre-go vigour link in monkeys reproduces this kind of effect."
+    },
+    {
+      "target": "doi:10.1038/s41593-021-00822-8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hennig et al. 2021 neural engagement: closest prior global-state account in BCI motor cortex."
+    },
+    {
+      "target": "doi:10.1038/nn.3711",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Goris, Movshon & Simoncelli 2014: multiplicative gain model of shared variability."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2015.06.035",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Lin et al. 2015: additive vs multiplicative shared variability."
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.2929-08.2008",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Smith & Kohn 2008: distance dependence of correlations in V1; we find a sub-mm length constant for fast residual correlation in motor cortex."
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
