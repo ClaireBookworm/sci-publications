@@ -1,0 +1,62 @@
+{
+  "title": "Nine cover bounds give the full three-price formula on 24 Antihydra supports",
+  "abstract": "On 24 named supports of a finite Antihydra residue table, nine proper-cover bounds give the exact minimum outside price for three independent nonnegative fixed price increases. Two exact checks verify the rational price witnesses at 38 vertices per support type. The third price ceases to affect the formula at the sharp uniform increase of 41/2, and at 13 when the other two increases are zero. The two blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "finite cover",
+    "exact certificate",
+    "price sensitivity",
+    "parametric linear programming"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:5fb9ffa1fd63a1d2ab44d77c2ea94573c49f43f1383ca277b6cbfeae743048f6",
+      "reason": "Previous exact five-bound formula and its sharp scope."
+    },
+    {
+      "target": "sci:sha256:e72535c3f9886702758edbf2cc5314d4eeedc7b8bf9fe259f214762ee6f6ab40",
+      "reason": "Five-cover formula at the previously fixed third prices."
+    },
+    {
+      "target": "sci:sha256:33076b197adb1a45844be09fce786dd3fce9eb5fd1fe3776848b46bfea726a09",
+      "reason": "The preceding sharp thresholds and quarter-weight lower bounds."
+    },
+    {
+      "target": "sci:sha256:202c7355cd0ce1ffa44eb19c0ccafc5fc99db3b17650bdb1615daea2176db770",
+      "reason": "The preceding unit-box formula and axis plateau."
+    },
+    {
+      "target": "sci:sha256:6f6dc4c3b43df348578bbddbdc8b3b56773d83f59b0cb4fdb7995e4143ae2fcd",
+      "reason": "The original scope of the 24 named supports."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Two-slice finite support table."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Public machine reductions."
+    },
+    {
+      "target": "doi:10.1287/mnsc.18.7.406",
+      "reason": "Multiparametric linear programming with varying right-hand sides."
+    }
+  ]
+}
