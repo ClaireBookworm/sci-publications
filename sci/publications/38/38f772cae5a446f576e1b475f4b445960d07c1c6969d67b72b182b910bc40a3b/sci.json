@@ -1,0 +1,34 @@
+{
+  "title": "Early blue-light calibration gives 15.7% red-band error in one of two lithium iron phosphate electrode recordings",
+  "abstract": "We tested whether a band centered at 500 nm predicts two other optical bands over complete battery electrode histories. Whole-record calibration gave 90th percentile errors of 4.26% and 9.87% of the 750 nm signal span in two held-out lithium iron phosphate recordings. When calibrated only on the first quarter, the errors rose to 4.71% and 15.74%. In the latter recording every later blue reading lay within the calibration range. The 620 nm band stayed below 6% with early calibration in both recordings. These are precision estimates for the recorded electrodes. The archive leaves the loading labels uncertain.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "lithium iron phosphate",
+    "diffuse reflectance",
+    "operando spectroscopy",
+    "calibration transfer",
+    "battery electrodes"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.17863/CAM.129500"
+    },
+    {
+      "target": "doi:10.1039/D6EE00376A"
+    }
+  ]
+}
