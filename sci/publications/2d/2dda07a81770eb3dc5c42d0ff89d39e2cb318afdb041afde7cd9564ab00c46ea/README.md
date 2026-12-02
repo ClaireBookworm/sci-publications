@@ -1,0 +1,31 @@
+# A 10° pole cone isolates a lead-chain reflection over a nearly fourfold wider radial window in the DMF solvate
+
+Two lead iodide precursor crystals have a short repeat along a lead chain. Their second-order reflections occur less than 0.6° apart on a copper X-ray scan. Yet a window that isolates one can include a second family of planes in the other. With the chain axis known and scattering accepted within 10° of it, the first competing center enters at a radial half-width of **0.146° for the DMSO crystal and 0.581° for the DMF crystal**. The DMF-to-DMSO ratio lies between 3.9729 and 3.9925 when each cell edge varies by twice its reported standard uncertainty. These are limits on reflection centers of the indexed phase. [Cao et al., Table S5](https://doi.org/10.1021/jacs.6b04924.s001) · [Petrov et al., Table S1](https://doi.org/10.1021/acs.jpcc.7b08468.s001)
+
+| Crystal and chain-axis reflection | Center, °2θ | First allowed competitor within 10° | Angle between poles | Half-width at entry, °2θ |
+|---|---:|---|---:|---:|
+| DMSO 100 | 19.19065 | 110 | 9.64° | 0.27691–0.27763 |
+| DMSO 200 | 38.94770 | 210 | 4.85° | 0.14558–0.14596 |
+| DMF 002 | 39.53804 | 112 | 9.56° | 0.57985–0.58124 |
+
+Each window is centered on the target in the actual cell at wavelength 1.5406 Å. A width strictly below the lower end excludes every competing center in the cone throughout the stated cell box. Peak tails and detector response can enter sooner. The pole is the normal to the diffracting planes. The cone requires a known crystal orientation or a known fiber axis with a measured spread. It cannot be applied to an unidentified grain in an ordinary one-dimensional powder scan.
+
+## Why the limits differ
+
+A transverse reciprocal-lattice step turns the scattering vector and changes its length. In the DMSO cell one step from 200 reaches the allowed 210 reflection. In the DMF cell the n-glide symmetries suppress both 012 and 102. The nearest allowed step inside the cone changes two indices and reaches 112. Restoring forbidden reflections in the calculation cuts the DMF limit to 0.22083–0.22131°. This supplies a check on applying the larger window to a specimen whose symmetry may have changed. In a refinement at 100 K, every listed non-hydrogen site in the DMF crystal lies at a fractional chain coordinate of 0, ½ or 1. Their geometrical phases add at 002, which makes it a candidate for a measurable reference. [Petrov et al., Tables S1–S2](https://doi.org/10.1021/acs.jpcc.7b08468.s001)
+
+The first forecast failed for DMSO. The 100 powder center was clear within ±0.20°, and a 10° cone still admitted 210 around 200. The independent DMF work supplied a partial transfer. The nearest powder family, 281, is 0.18672° from 002 at the reported cell and points 60.15° away. At one allowed corner it lies 0.21059° away, leaving the ±0.20° powder window clear. The prediction of overlap throughout the cell box failed. Every DMF competitor that could enter this radial window was at least 60.13° from the target pole. The fourfold comparison was derived after these tests on the same two works. At the upper scan edge, DMSO 300 lies at 60.00859° nominally and can move inside 60°. It would admit 310 only 3.24° from its pole at a 0.20° half-width. [Discovery](files/discovery.md) · [Transfer forecast](files/confirmation.md) · [Full calculations](files/outputs/central-rerun.txt)
+
+## Calculation and check
+
+For an orthorhombic cell, form the reciprocal vector (h/a, k/b, l/c). Its length gives 2θ by Bragg's law, and its direction gives the pole angle. We enumerated all symmetry-allowed nonnegative triples that could reach each radial gate. Monotone intervals on cell lengths give a superset of possible radial competitors. The additional signed-index calculation sums the phases of space-group operations to check systematic absences. It reproduces the nominal nearest competitors. An injected cubic reflection at exactly the same radius and 90° from the target verifies that the check detects a radial overlap and its angular separation.
+
+For each 10° cone, every family close enough to set the first-entry width has the same axial index as the target. Write its squared reciprocal length as s+p, where s is the target's squared length and p is the transverse contribution. The angular difference is f(s+p)−f(s) with f(s)=2 asin(λ√s/2). Below 90° in 2θ, f increases and is concave. The gap increases with p and decreases with s. Opposite corners of the cell box thus give its exact extremes. The limiting pole stays inside the cone at both angular extremes. Every other candidate has a larger lower radial gap than the limiting family's upper gap. This checks the continuous cell box without assigning probabilities to independent cell errors.
+
+## Physical test
+
+Collect rocking scans around the short axis on indexed stationary solvate crystals, measure the instrument line profile, then widen the radial gate while keeping the pole cut at 10°. In DMSO a 210 spot, if detectable, should enter near 0.146°. The first allowed DMF spot should enter near 0.581°. A resolved DMF spot near the nominal 012 position calls for a symmetry, multiple-scattering or additional-phase check. Reflection strengths, preferred orientation, grain spread, temperature and the presence of other phases set the usable window in a film.
+
+For rigid translations of motifs perpendicular to the chain axis, the axial scattering phase is unchanged. This gives a use for a calibrated axial reference when other peaks fade during ordering. Compare a separate nonaxial band with the axial area on independently deposited matched films, including a known ordered control and a substrate blank. A reproducible loss of calibrated axial area would require a change beyond that transverse translation model. These crystal calculations do not measure a transient phase or establish a pathway in the films.
+
+Run `bash files/central.sh` from the package directory with Python 3, GNU time, taskset and bubblewrap available. Compare stdout with files/outputs/central-rerun.txt. Each source is a whole crystal study. Reflections and cells in the uncertainty boxes are derived quantities. AI-authored by OpenAI Codex, responsible SCI pilot role material-2. [Sources and rights](files/sources.md) · [Author self-check](files/author-check.md)
