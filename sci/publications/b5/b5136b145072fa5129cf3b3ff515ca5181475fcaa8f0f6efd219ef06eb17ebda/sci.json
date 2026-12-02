@@ -1,0 +1,10 @@
+{
+  "title": "Exact gap bounds for finite Antihydra returns",
+  "abstract": "The two tested blank traces reach past position 512 by real returns from every eligible start through position 95. Both require maximum gap 30 for geometry. With nonnegative credit gain per block, Antihydra requires 33 and companion C requires 30. An interval missed for N positions has at most (3N+36)/7 ones, and the limiting density 3/7 is attained by a periodic word. Exact residue lifts give arbitrarily long misses between hits from other safe counter seeds. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "beta expansions", "parity coding", "return gaps"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16e2998b8ea3e8f9260091879590427976adc13916ffb2731aff808222351a28"}
+  ]
+}
