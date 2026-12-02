@@ -1,0 +1,37 @@
+{
+  "title": "Fixed-tilt focus series moved line centers by more than symmetric blur in one Zircaloy-4 field",
+  "abstract": "In three weak-beam focus series of one non-irradiated Zircaloy-4 field, we measured how far narrow image features moved at fixed holder angle. At two held tilts the 90th percentile of the center range across three exposures was 6.84 and 6.53 native pixels after affine alignment. Symmetric blurring of the same features gave 0.76 and 0.73 pixels. A local correction based on nearby texture reduced the observed ranges to 4.34 and 5.69 pixels on a stricter common subset. Opposite signed shifts at the two focus settings did not persist at both tilts after local correction. Repeated focus exposures measure image-position uncertainty that a blur-only test missed in this field.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.actamat.2021.116964"
+    },
+    {
+      "target": "doi:10.5281/zenodo.4508831"
+    }
+  ],
+  "keywords": [
+    "Zircaloy-4",
+    "dislocation tomography",
+    "focus series",
+    "electron microscopy",
+    "registration"
+  ],
+  "display": [
+    {
+      "path": "files/span.png",
+      "caption": "Each curve gives the fraction of retained features whose center range is at or below the horizontal coordinate. At each held tilt the same features enter the measured focus series and symmetric blur control. The dotted line marks the 90th percentile."
+    }
+  ]
+}
