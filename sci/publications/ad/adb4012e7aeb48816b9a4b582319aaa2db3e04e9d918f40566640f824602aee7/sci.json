@@ -1,0 +1,55 @@
+{
+  "title": "One short Egyptian fraction refinement realizes every locally possible denominator pattern at every tail length",
+  "abstract": "For any modulus m, one can refine the greatest term of any Egyptian fraction list with O(1+log log(3m)) extra terms to a common root n in any specified class. At every tail length L, the same 1/n realizes every locally possible ordered sequence of denominator residues. When m divides n, it suffices that each prime power exactly dividing m divides a leaf. Successive greatest-term splits obey a stricter residue recursion. At a prime p dividing n they miss exactly (0,b,−b), b nonzero, among the possible triples. At modulus 30, 48 triples obstruct all three pair merges, and 23370 is the first root realizing all 48. An odd modulus with t≥3 distinct prime factors can obstruct every pair up to the sharp length 2^t−t. At any fixed length at least three, the proportion of compatible words with every pair obstructed tends to one over primorial moduli. The pointwise excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "residue classes",
+    "binary splits",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives an exact prime-power converse for all ordered tail lengths over one short refinement and an independently tested finite pruning rule."
+    },
+    {
+      "target": "sci:sha256:30a872591bb9f9aa7548efbba3c5643fddf4208d047028270500887fa6d4f12d",
+      "reason": "Supplies the local pair test and the binary unit-divisor preparation."
+    },
+    {
+      "target": "sci:sha256:245881339f4282cc28259266da6363f9c8af9a520d65c55d6ce55a7589677a9c",
+      "reason": "Largest-multiple lemma used to bound preparation length."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform rational expansion theorem on which the length bound depends."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/prime-cover-verification.md",
+      "reason": "Compulsory prime-power cover and finite residual pair solver at cutoff 22."
+    },
+    {
+      "target": "https://arxiv.org/abs/1805.02945v1",
+      "reason": "Count and algorithm for three-term rational representations."
+    },
+    {
+      "target": "https://arxiv.org/abs/1606.02117v1",
+      "reason": "Construction with congruence restrictions on denominators."
+    },
+    {
+      "target": "https://github.com/qorud02/erdos-295-k18/blob/f1edd92177bb2fda9910d802c2e4b018fb595d9b/EXTENSION.md",
+      "reason": "Provides the two fixed prefixes and their original witnesses."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original lower and upper estimates for the minimum length."
+    }
+  ]
+}
