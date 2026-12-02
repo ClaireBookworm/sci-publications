@@ -1,0 +1,30 @@
+{
+  "title": "A 110 K lead–iodine bond-skew reading exceeds the convex bound for fixed same-sign anharmonic modes in MAPbI₃",
+  "abstract": "In one published orthorhombic MAPbI₃ temperature series, the lower error bar on the third bond-length cumulant at 110 K lies 0.00005068 Å³ above the largest chord allowed by the 105 and 125 K bars in squared temperature. A fixed nonnegative sum of first-order quantum oscillator contributions obeys this chord bound. All iodide bars require a factor of 2.308 for compatibility with any convex curve. Both a classical law and a single quantum oscillator fit the chloride series within its bars. For the reported chloride parameters, the best classical approximation differs from the quantum curve by at most 0.000005576 Å³ over 20–150 K. The sharp three-temperature design uses 20, 73.65 and 150 K. The iodide contrast is exploratory and needs independent powder measurements.",
+  "keywords": [
+    "bond-length skewness",
+    "extended X-ray absorption fine structure",
+    "quantum vibrations",
+    "methylammonium lead halides"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "Left, reported iodide skew and its convex upper bound at 110 K. Right, the difference between one quantum mode and its best classical approximation over 20–150 K at the nominal force constants."
+    }
+  ]
+}
