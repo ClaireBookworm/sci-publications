@@ -1,0 +1,35 @@
+{
+  "title": "Three diffraction families bound hidden orthogonal lattice distortion when the axes are unassigned",
+  "abstract": "An axial and a body-diagonal reflection can have the same reduced radius in an orthogonal cell with three unequal lengths. Adding a resolved member of the 320 family forces the range of the three squared reduced radii to span at least 5/39 of the squared reciprocal length difference. The bound allows a free cubic scale and arbitrary axis assignments. At the deposited YBa2Cu3O6.48 metric the third probe raises the guaranteed separation from the body diagonal from 0.00865% to 0.58364% in squared radius. It adds no such gain at the measured 300 K metric of a separate O6.56 powder. Unresolved centroids can exactly hide the distortion. These predictions concern component positions from a common metric.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "orthorhombic distortion",
+    "cubic metric",
+    "reflection indexing",
+    "perovskite",
+    "oxygen ordering"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:517efd82e779f49b6943bc2ca042ba50c7cc07a31f87d033fd59db950e8c2253"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/separation.png",
+      "caption": "Separation guaranteed by the axial probe and the third family as the middle squared reciprocal length moves between the two extremes. The axial probe alone can coincide with the body diagonal. Circles mark the sharp three-family lower limit."
+    }
+  ]
+}
