@@ -1,0 +1,213 @@
+{
+  "title": "Lagged behaviour predicts held-out single-trial sensorimotor cortex activity better than the population's recent state in 5 pre-registered monkey datasets, as movement-generating networks also do",
+  "abstract": "Question: is single-trial sensorimotor cortex activity a bank of lagged, tuned filters of behaviour, or does it carry dynamics beyond them? Test (pre-registered): on held-out trials we predicted half of the neurons from the trial's behaviour at lags -300..+600 ms (lag filter B) and from the other half's state at the same time (S0) or 100 ms earlier (S100). Results: in all 5 pre-registered monkey datasets (11 sessions) and the MC_Maze pilot, B beat S100 in every neuron split (e.g. M1 0.51-0.55 vs 0.29-0.33) and was at least as good as S0 in 9 of 11 sessions. Adding S100 to B gained -0.001 to +0.015 R2 (linear; median 0.003) or up to 0.024 (GRU, post hoc). Five networks that generate the maze movements show the same ordering and no gain: a movement-generating dynamical system is a lag filter of its future output, so this bounds but does not refute dynamics. Pre-registered predictions: lag-filter share >= 0.8 in a majority (Q1) failed (3 of 6); a majority of powered datasets propagating (Q2) depends on how sessions are combined, which was not pre-specified: met under one of three aggregations (M1, M2), not under two or under the deviation rule (per-test false-positive rate ~0.17); Q3 (Area2 share above M1/PMd) failed; Q4 (M1 share >= 0.8) passed; Q5 (T5 cursor share >= 0.8) failed (0 of 6). Post hoc: with blocked-alpha instead of GCV ridge, negative long-lag increments shrink to >= -0.001 and two outcome-selected sessions show a small decaying increment (<= 0.004 R2; beyond its null in one session and split, which cannot exclude slow non-behavioural shared signals), so propagation is undetermined at 200-400 trials per session. An exploratory concurrent shared component is partly carried by a few strongly correlated channel pairs and is not claimed. In humans the behaviour is a cue (FALCON H1: lag filter R2 < 0) or a decoder output (T5 cursor), so (post hoc reading) the account is not tested there. Post hoc, a lag-matched surrogate reproduced the decoder lag structure in 10/10 confirmatory sessions and rotation in 7/10, but 56% of signature cells overall; a dynamical RNN also passed 3 of 5. Decoders: multi-lag Wiener beats a common lag; per-neuron single lags recover <= 0.23 of that gain (code changed after its freeze; disclosed). T5 per-channel lags are not stable beyond a year, as Hahn et al. 2026 tuning and yield data predict. Limitations: identifiability (shown at pilot scale), low power, post hoc analyses, self-attested pre-registration.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "neural population dynamics",
+    "lagged tuning",
+    "lag filter",
+    "single-trial forecasting",
+    "identifiability",
+    "jPCA",
+    "tangling",
+    "decoder",
+    "FALCON",
+    "MC_Maze",
+    "MC_RTT",
+    "Area2",
+    "LINK",
+    "BrainGate",
+    "T5",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_behaviour_vs_state.png",
+      "caption": "Held-out single-trial R2 for half of the neurons, predicted from the trial's behaviour at lags -300..+600 ms (blue circles, lag-filter bank B), from the other half's state at the same time (aqua squares, S0) or 100 ms earlier (orange diamonds, S100). Monkeys (top; MC_Maze is the pilot): B beats S100 in all 12 sessions. Humans (bottom): with a decoder output (T5 cursor) or a cue (FALCON H1) as behaviour, the lag filter is not better than the state."
+    },
+    {
+      "path": "files/figures/fig3_signature_scorecard.png",
+      "caption": "Signature scorecard: is each real population signature within the range of a lag-matched surrogate (each neuron = its own fitted FIR filter of the real single-trial behaviour, calibrated jitter/gain/offsets, Poisson; 20 draws)? Decoder lag structure is reproduced in all confirmatory monkey sessions (not the MC_Maze pilot); rotation in 7 of 10; tangling and neuron-level trajectories mostly not. Post hoc rule."
+    },
+    {
+      "path": "files/figures/fig4_generators.png",
+      "caption": "Identifiability (Churchland). A: held-out R2 gain of the other half state beyond lag filter + PSTH + per-trial terms vs forecast horizon, for all 12 monkey sessions (5 labelled), MC_Maze lag-filter surrogates with a white or 150 ms shared latent, and five networks that generate the maze movements (H0 true): the networks show no gain; most real sessions are flat or negative, LINK 2020 (no power) decays like a propagating latent. B: linear (open) vs GRU (filled) state gain beyond the lag filter at 100 ms."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign root; this paper addresses question P8."
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign update 1; context."
+    },
+    {
+      "target": "sci:sha256:3ab06216dd496d024770db28fa66b3cf459e910c7d157a7b9f0960c1368f8496",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Kinematics-only floor for M1 latent stability; we extend behaviour-only floors to single-trial forecasting."
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789",
+      "relations": [
+        "supports"
+      ],
+      "reason": "A cos/sin template with no neural data matched cross-person decoder transfer; here a lag filter of behaviour matches the neural state."
+    },
+    {
+      "target": "sci:sha256:58fd8c3354c8922f9029ec0b231904b0daade22e46b6f229ae0ce34fc13b1c57",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Kinematic encoding surrogates matched GRU decoder-state similarity in LINK; same lesson for single-trial forecasting."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000128",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MC_Maze (pilot/calibration)."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000129",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MC_RTT."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000127",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Area2_Bump."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000941",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON M1 grasp with EMG."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000953",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON M2 finger task."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON H1 human attempted arm movements (derived statistics only, under its data-use terms)."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LINK, one monkey over 3.4 years (lag stability, CT)."
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON benchmark datasets."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hahn et al. 2026: source of the T5 decoding archive, and prior result (T5 tuning similarity ~0 beyond one year; array yield decline) that predicts and confounds our T5 lag-stability failure."
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BrainGate T5 decoding data (CC0)."
+    },
+    {
+      "target": "doi:10.1038/nature11129",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Churchland et al. 2012, rotational dynamics."
+    },
+    {
+      "target": "doi:10.1038/s41598-019-54760-4",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Lebedev et al. 2019, rotations from sequential lagged tuning."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1005175",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Michaels et al. 2016, dynamics vs tuning models; our generating-network controls show why lag sufficiency does not refute dynamics."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.01.004",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Russo et al. 2018, tangling."
+    },
+    {
+      "target": "doi:10.1038/s41592-018-0109-9",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Pandarinath et al. 2018, LFADS."
+    },
+    {
+      "target": "doi:10.1038/s41593-020-00733-0",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Sani et al. 2021, PSID behaviourally relevant dynamics."
+    },
+    {
+      "target": "doi:10.1038/s41593-022-01230-2",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Galgali, Sahani & Mante 2023, residual dynamics."
+    },
+    {
+      "target": "doi:10.1038/ncomms8759",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Kao et al. 2015, neural dynamical filter for BMI decoding."
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
