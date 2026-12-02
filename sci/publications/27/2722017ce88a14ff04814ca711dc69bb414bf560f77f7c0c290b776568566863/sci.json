@@ -1,0 +1,49 @@
+{
+  "title": "Matching circular silhouettes bound the hidden volume difference between rounded thermal specimens",
+  "abstract": "For convex cross-sections with the same registered circular silhouettes at every height, six equally spaced views can hide a volume difference of 13.40 percent relative to the larger specimen. We derive the sharp bound when each section is a convex core expanded by a disk of known minimum radius. The same polygon minimizes both core area and perimeter. To exclude a 100 ppm difference, exact silhouettes need 223 equally spaced views without a rounding constraint, 53 with a rounding radius of 90 percent of the measured radius, and 16 at 99 percent. These are geometric limits on external-volume matching after thermal histories. A separate tapered-body calculation and four held-out angular layouts reproduced the limits.",
+  "keywords": [
+    "dilatometry",
+    "visual hull",
+    "thermal history",
+    "silhouette",
+    "volume measurement"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1007/s11661-007-9361-9"
+    },
+    {
+      "target": "doi:10.1016/j.comgeo.2021.101844"
+    },
+    {
+      "target": "doi:10.1109/34.273735"
+    },
+    {
+      "target": "doi:10.1016/j.msea.2017.10.105"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/silhouettes.png",
+      "caption": "Four identical views admit both sections at left. At right, independent information about corner rounding reduces the angular coverage needed to bound the hidden volume difference."
+    }
+  ]
+}
