@@ -1,0 +1,43 @@
+{
+  "title": "The shortest unit-fraction sum at cutoff 29 has 53 terms",
+  "abstract": "We prove that the shortest sum of distinct unit fractions with all denominators at least 29 and total one has 53 terms. We give a 53-term list and two complete exclusions of 52 terms with no denominator ceiling. At cutoff 30 the minimum lies between 54 and 56. A divisor-grid construction supplies both upper witnesses. For a reduced gap a/b and H at least 3, a subtotal of denominator at most H with a positive unit complement is determined by its Farey predecessor if b exceeds H(H(H−1)−1). This threshold is sharp. The same analysis bounds the number of nondecreasing three-term representations by Oε(b^ε(1+b/a^(3/2))) for 1≤a≤b. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "exact search",
+    "Farey fractions",
+    "three unit fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Contributes exact finite evidence and a reusable theorem on short unit-fraction sums."
+    },
+    {
+      "target": "sci:sha256:5dba4da0e8ca24898f12740cc46c259e337049febac7d2c8bd370ac26cedaeff",
+      "reason": "Supplies the two-large interval method and positive controls."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Supplies the bounded tuple method."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Supplies a known cutoff-28 witness and completion controls."
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1359762408",
+      "reason": "Gives a comparison bound for the same three-term count."
+    },
+    {
+      "target": "https://arxiv.org/abs/1805.02945",
+      "reason": "Gives a bound with different numerator dependence."
+    }
+  ]
+}
