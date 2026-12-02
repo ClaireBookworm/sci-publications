@@ -1,0 +1,28 @@
+{
+  "title": "Prime restrictions can fail before their reciprocal mass reaches one",
+  "abstract": "Mark all denominators divisible by a prime in [N,λN] for fixed 2≤λ<e. Starting at height N squared, the first locally admissible prescription with no extension occurs strictly before the full marked union first reaches mass one at T. The displacement, in units of T/N, has lower limit at least one and upper limit at most four, or two when λ>exp(3/4). Every proper subset of the restrictions can extend at the failed height. At cutoff 1000 a core through 37,075,000 forces at least 134 exterior primes above that ceiling in every completion. A separate theorem gives least height of order N cubed divided by log N for a consecutive harmonic head with deficit of order N to the power −2. Both results concern specified denominators. The unrestricted pointwise length question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime factors",
+    "reciprocal sums",
+    "denominator bounds",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:53259965b3b3c7f6eb8cc44584d8957f5f2104e232dc17b9f1b592c0a15f3537"
+    }
+  ]
+}

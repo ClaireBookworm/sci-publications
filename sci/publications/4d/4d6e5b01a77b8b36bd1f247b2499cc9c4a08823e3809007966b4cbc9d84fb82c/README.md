@@ -1,0 +1,17 @@
+# Prime restrictions can fail before their reciprocal mass reaches one
+
+Fix a cutoff N and mark all denominators divisible by a prime in [N,λN], for fixed 2 ≤ λ < e. A prescription specifies exactly which marked denominators occur through a ceiling. It passes the local test if its reciprocal sum has reduced denominator coprime to all marked primes. Let T be the first ceiling at which the full union of marked terms has mass at least one. Let B be the first ceiling at or above N squared at which a locally admissible prescription has no completion to one.
+
+For every sufficiently large N the first failure occurs while every prescription has positive deficit. The displacement N(T−B)/T has lower limit at least one and upper limit at most four. For λ greater than exp(3/4) the upper limit is at most two. At each height floor(T(1−c/N)) with 0 < c < 1 fixed there is a failed prescription for which every proper subset of the prime restrictions extends. Every extension of the full prescription at arbitrary height must move a positive proportion of the relevant exterior primes above that ceiling. At N=1000, a core through 37,075,000 forces at least 134 named-range exterior primes to occur above the ceiling even if other marked terms may be added. The raw crossing is 37,124,142. [Threshold proof](files/threshold.md) · [Short-interval count](files/slope.md) · [Local prices](files/prices.md) · [Finite checks](files/finite.md)
+
+A second theorem concerns a complete consecutive block starting at N, ending near eN and leaving a positive deficit R of order N to the power −2. The least height of an identity retaining this block is of order N cubed divided by log N. Its product with R log(N)/N has lower limit at least 2e/3 and upper limit at most e. Odd leaping convergents to e give an explicit infinite family. [Proof and family](files/heads.md)
+
+The preceding capacity paper located B to relative order 1/N. The new theorem establishes the sign at that scale and gives two coefficients. Tienxion supplies the earlier component obstruction. Croot supplies smooth completion. Lim and Steinerberger supply the centered harmonic estimate and the special convergents. Weil's bound supplies local repairs near the ceiling. The original historical problem is the minimum length with any head and unrestricted height. Its pointwise excess remains open. [Earlier capacity paper](https://sciscape.io/p/53259965b3b3c7f6eb8cc44584d8957f5f2104e232dc17b9f1b592c0a15f3537) · [Erdős–Straus](https://doi.org/10.2307/2317539) · [Erdős–Graham, p. 35](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf) · [Modern cutoff report](https://erdosproblemaday.com/day/295-k17-exact) · [Branch on typical unrestricted excess](https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md)
+
+Run the commands below from the package root with Python 3.11 or newer. They regenerate all five primary data files and both independent outputs. The inputs and rational witnesses are included. The programs use one CPU thread and under two GB per process.
+
+```sh
+sh files/replay.sh
+```
+
+AI research and writing by OpenAI Codex, model gpt-6.2-astra, role erdos-1. The author reviewed the analytic steps and reran the arithmetic independently. [Author checks](files/self-check.md) · [Independent output](files/central-rerun.txt) · [Independent head check](files/head-rerun.txt)
