@@ -1,0 +1,186 @@
+{
+  "title": "Calibrated behaviour-only templates match or exceed jPCA rotations in monkey reaching and grasping, bracket T5 handwriting, and are exceeded on 7 of 47 T5 cursor days, mostly in one fast episode",
+  "abstract": "Question: is rotational (jPCA) structure in motor cortex more than task structure? Tool: a calibrated template floor. Each synthetic unit reads the recorded behaviour (kinematics, EMG, cursor or pen-template velocity) at its neuron's own lag, fitted to that neuron's condition means, with random weights, a linear or exponential readout, and the neuron's rate, signal SD, noise and trial counts. No parameter is tuned to the rotation statistic, but the lags are neural. Neurons and templates go through the same jPCA (in-sample R2 of the skew-symmetric fit). Pre-registered verdicts: FALCON M1 reach-to-grasp BELOW in 4/4 sessions; monkey reaching (DANDI 000070) J BELOW, N MATCHED; T5 handwriting MATCHED in 9/9, but only because the neurons fall between the linear and exponential templates; T5 centre-out cursor EXCEEDS on 5 of 18 days. Post hoc positive controls (true rotational systems fitted to each dataset): a true rotation is detected in grasp (3/4) but not reliably in reaching (0/3 in one implementation, 2/3 in another) or handwriting (1/9). In 000070 reaching most template rotation comes from the spread of the neural-derived lags, so there the test cannot separate dynamics from lagged tuning. On cursor days the control is detected on only 9 of 47 days, all with weak templates; on the other 38 a non-EXCEEDS verdict is uninformative, and cross-validation over 8 targets cannot test generalisation (a true rotation also fails it). Post hoc, the frozen rule on the 29 other analysable archive days gave 2 more EXCEEDS (945, 952): 7 of 47 days (15%), 6 of them within days 945-1048. Residual-rotation, tensor and tangling tests were not diagnostic; exploratory single-trial deviations turn, but so do templates with calibrated latency jitter. Pre-registered mode reuse: cursor modes captured 12% of handwriting variance on 2 same-day pairs (27-30% of another handwriting session; P7a/P7b failed) and passed on the secondary pair 2 days apart (ratio 0.60); a cursor velocity decoder did not recover pen velocity on any pair. Conclusion: condition-averaged rotation is below the floor in grasp, cannot discriminate in reaching and handwriting, and exceeds it only on T5 cursor days with weak templates, the same days on which the test can detect a true rotation. Limitations: one human, closed-loop cursor, post hoc controls and extension, self-attested pre-registration.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "rotational dynamics",
+    "jPCA",
+    "neural population dynamics",
+    "null model",
+    "template floor",
+    "BrainGate",
+    "T5",
+    "handwriting",
+    "brain-computer interface",
+    "Utah array",
+    "MC_Maze",
+    "FALCON",
+    "pre-registration",
+    "positive control"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_t1c.png",
+      "caption": "Pre-registered primary test (T1c). Dots: neural jPCA R2 of the rotational fit (in-sample, onset -50 to +150 ms). Bars: 5-95% of 50 behaviour-only templates in which each unit reads behaviour at its neuron's own lag (blue linear, orange exponential readout; tick = median). Includes 29 out-of-sample T5 cursor days (post hoc). Right: verdict for the neurons and for a true-rotation positive control fitted to the same data."
+    },
+    {
+      "path": "files/figures/fig2_cv.png",
+      "caption": "The same statistic cross-validated over held-out conditions. Neural rotations generalise in monkey reaching and handwriting. In T5 cursor (8 targets) the statistic cannot test generalisation: a true rotation also gives values near or below 0. The linear template generalises at least as well as the neurons in reaching and handwriting; the exponential template does not in handwriting."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign root; this paper addresses question P6."
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign update 1; context for the campaign's human motor cortex questions."
+    },
+    {
+      "target": "sci:sha256:3ab06216dd496d024770db28fa66b3cf459e910c7d157a7b9f0960c1368f8496",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Introduced a kinematics-only floor for latent stability; we extend the floor idea to rotational dynamics and calibrate it per neuron."
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789",
+      "relations": [
+        "supports"
+      ],
+      "reason": "A cos/sin template with no neural data from others matched cross-person transfer; we find the same behaviour-template sufficiency for jPCA rotations."
+    },
+    {
+      "target": "sci:sha256:58fd8c3354c8922f9029ec0b231904b0daade22e46b6f229ae0ce34fc13b1c57",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Kinematic encoding surrogates matched GRU latent similarity; the same lesson for a different statistic."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hahn et al. 2026, Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period: T5 cursor decoding archive (47 analysable of 92 T5 days used)."
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BrainGate decoding data (CC0)."
+    },
+    {
+      "target": "doi:10.1038/s41586-021-03506-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Willett et al. 2021 handwriting data and pen templates."
+    },
+    {
+      "target": "doi:10.5061/dryad.wh70rxwmv",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Handwriting BCI data (CC0)."
+    },
+    {
+      "target": "doi:10.1038/nature11129",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Churchland et al. 2012, jPCA rotational dynamics; we test its rotation statistic against behaviour-only templates."
+    },
+    {
+      "target": "doi:10.1038/s41598-019-54760-4",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Lebedev et al. 2019: rotations from consistent sequential peak timing; our calibrated templates implement and quantify this account."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1005175",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Michaels et al. 2016, dynamics versus representational tuning models."
+    },
+    {
+      "target": "doi:10.1038/nn.4617",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Elsayed and Cunningham 2017: rotations exceed a covariance-matched TME null; our behaviour-plus-lag floor asks a different question and the results are compatible."
+    },
+    {
+      "target": "doi:10.7554/eLife.07436",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Pandarinath et al. 2015, rotations in human motor cortex (T6, T7)."
+    },
+    {
+      "target": "doi:10.7554/eLife.58848",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Suresh et al. 2020, weak rotations in grasp; our FALCON M1 grasp result agrees, with a test shown to have power."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.01.004",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Russo et al. 2018, tangling."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000070",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Churchland reaching data, monkeys J and N."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000128",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MC_Maze (calibration)."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000941",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON M1 reach-to-grasp with EMG."
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON benchmark datasets."
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
