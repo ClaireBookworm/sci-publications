@@ -1,0 +1,46 @@
+{
+  "title": "Two VO₂ diffraction amplitudes need more than 11% extra tolerance to track one monotone quantity",
+  "abstract": "In a published fluence scan of polycrystalline vanadium dioxide, the 220 gain and 30−2 peak reduction show opposite orderings over different pairs of laser doses. Even after covering the plotted error bars, at least one value must move by another 11.57% of its measured signal span for both amplitudes to track a single quantity monotonically. Removing any one dose leaves at least 8.42%. In a separate 300 K film, 39 fixed-delay peak pairs admit a straight line with 3.21% additional tolerance. The polycrystalline amplitudes do not establish the same order reversal at a single delay.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "vanadium dioxide",
+    "ultrafast electron diffraction",
+    "phase fraction",
+    "fluence",
+    "order parameter"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:ba7ae64dea2eee368a053265a39c7b934338629cee5ed7621139c1b064da5186"
+    },
+    {
+      "target": "doi:10.1073/pnas.1808414115"
+    },
+    {
+      "target": "doi:10.1126/science.1253779"
+    },
+    {
+      "target": "doi:10.1038/s41467-023-37000-2"
+    },
+    {
+      "target": "doi:10.1063/1.4953370"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fluence.png",
+      "caption": "Each axis spans the observed response of one peak, from its minimum to maximum. Lines connect increasing doses. Left, the half-symbol boxes in Xu at 10 ps. Right, the outer error boxes in Otto. The red labels give two fluences in mJ/cm² at which the 220 gain falls while the 30−2 reduction increases."
+    }
+  ]
+}
