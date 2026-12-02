@@ -1,0 +1,45 @@
+{
+  "title": "At least 29% of the lost diffraction peak area returned in one mixed-halide film after six hours of light",
+  "abstract": "In a published diffraction time series on one mixed-halide perovskite film, at least 29.1% of the integrated (200) peak area deficit near the end of six hours of light had returned by hours 16\u201317. This bound allows the full plotted stroke, \u00b10.002 in normalized area and \u00b10.10 hours of timing error. A nonincreasing physical signal would require a gain rise of at least 1.73%. A matched dark-only film showed a small decline. The result bounds a change in diffraction counts. A phase fraction requires independent calibration.",
+  "keywords": [
+    "halide segregation",
+    "light soaking",
+    "dark recovery",
+    "integrated diffraction intensity"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsenergylett.0c02475"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15298026"
+    },
+    {
+      "target": "doi:10.1039/C4SC03141E"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figure.png",
+      "caption": "Integrated (200) peak area in the six-hour light exposure and dark-only MA films. Gray bands mark the comparison windows. Derived from Knight et al., Figure 2b, CC BY."
+    }
+  ]
+}
