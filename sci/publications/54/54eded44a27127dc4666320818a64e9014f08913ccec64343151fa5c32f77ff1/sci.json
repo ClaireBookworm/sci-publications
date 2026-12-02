@@ -1,0 +1,10 @@
+{
+"title":"Boundary white-matter components remove more cortical variance than deep components in three ReadyNeuro runs",
+"abstract":"Tissue-based fMRI correction depends on which white-matter signals supply its components. We compared five temporal components from equal-sized boundary and deep white-matter samples after each row was standardized. In two discovery runs, boundary components explained 20.00 and 13.60 percentage points more cortical variance. A frozen test in one independently recruited control run confirmed a 17.40-point difference. Mask resampling, time shifts and startup removal supported this finite-run contrast. This is a measurement sensitivity, not proof of neural signal loss or better denoising.",
+"keywords":["ReadyNeuro","BOLD","white matter","principal components","nuisance regression"],
+"citations":[
+{"target":"sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"},
+{"target":"doi:10.1016/j.neuroimage.2007.04.042"},
+{"target":"doi:10.1016/j.neuroimage.2014.03.028"}
+]
+}
