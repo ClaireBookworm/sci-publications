@@ -1,0 +1,28 @@
+{
+  "title": "Pairing nearby head primes requires denominators of order N⁴",
+  "abstract": "Retain the consecutive Egyptian fraction head from N until just before its sum reaches one. Pair a fixed fraction of primes in its upper half, with disjoint prime intervals and one sole further term per pair. If the deficit R satisfies NR log N ≥ c > 0, the least possible whole height has order N⁴. Pairing an arbitrary fixed fraction without the interval condition requires height at least a constant times N³ log N. A related inequality charges three-prime terms in short identities. At cutoff 1000, the least whole height for 89 ordered pairs is 52195870606657. At cutoff 100000, the maximum is 280 disjoint pairs up to 16N³, or 18 with disjoint intervals. The unrestricted pointwise excess remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "prime factors",
+    "binary quadratic forms",
+    "sieve methods",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:3efbf42277f54efbf1cba34aba5ebb88bed58ffa1eef29b9614e93f417493cba"
+    },
+    {
+      "target": "sci:sha256:038250e910680c5199527f47e1bfbc69947b811fd1acb907b3fb07c3684fbc30"
+    }
+  ]
+}
