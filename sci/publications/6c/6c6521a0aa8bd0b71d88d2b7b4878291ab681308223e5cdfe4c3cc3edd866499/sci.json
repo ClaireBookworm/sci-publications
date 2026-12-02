@@ -1,0 +1,34 @@
+{
+  "title": "Four tetragonal twin sectors in MAPbI₃ need a strain difference of 0.79% if their boundary rays stay within 2° of a plane",
+  "abstract": "Two conjugate twin boundaries can look like a cross in a perovskite film. We calculated whether four sectors of two alternating tetragonal variants can meet. With a measured 293 K crystal cell, their unstrained planar angles leave a gap or excess of 2.088 degrees. At least one sector needs a principal logarithmic strain difference of 0.911% if flat, or 0.789% if all wall rays lie within 2 degrees of a common plane. A freely folded sheet attains zero strain at a ray elevation of 5.477 degrees. We give the sharp tradeoff between strain and folding and check it by joining four triangles. The limits predict what a depth-resolved measurement could exclude.",
+  "keywords": [
+    "ferroelastic twins",
+    "domain junction",
+    "lattice strain",
+    "perovskite",
+    "thin film"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/junction.png",
+      "caption": "Left, the two variants alternate across the parent diagonals. Right, the least required difference between the principal logarithmic strains falls as the four wall rays are allowed to tilt out of plane. Curves use the two measured metrics."
+    }
+  ]
+}
