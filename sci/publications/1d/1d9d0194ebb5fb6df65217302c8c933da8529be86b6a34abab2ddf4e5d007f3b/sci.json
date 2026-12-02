@@ -1,0 +1,29 @@
+{
+  "title": "A quadratic-residue test on the sum of two Egyptian fraction denominators",
+  "abstract": "Consider Egyptian fraction identities at cutoff N with length at most h+s, where h is the harmonic crossing length, and exactly two denominators x,y above twice the block endpoint B=N+h+s−1. For 3B/4<p≤4B/5 with p≥N, p>3 and p∥(x+y), a failed quadratic-residue test forces a change to p or 2p costing at least B/p−1. For s=2 on a cutoff family of density 3/40, prescribe p∥(x+y) at all m primes of a narrower band. Exactly 2^(−m) times the sum of the first four binomial coefficients of order m passes the joint local, mass and count tests. Other classes exclude every gap. At N=1000000 and s=6 the surviving fraction is below 2^(−117) among the prescribed classes. A sharp prime-power theorem on the distinct differences between two tails and a full nine-term repair at cutoff 4 give further certificates. The unrestricted length limit remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "quadratic residues",
+    "harmonic sums",
+    "prime powers",
+    "denominator spacing",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"
+    }
+  ]
+}
