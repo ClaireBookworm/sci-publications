@@ -1,0 +1,14 @@
+{
+  "title": "A zero-credit tail for five Antihydra seeds requires repeated handoffs",
+  "abstract": "For five integer bases with a common odd slope under either of two exact Busy Beaver counter rules, a jointly surviving tail with a zero credit at every depth has an exact rational offset. One member fixes the offset and two pairs must repeatedly transfer their zero credit between members. Divisibility of the counter differences gives an explicit upper bound on each holding run and a logarithmic lower bound on the switch count. A rational period-six construction gives arbitrarily long finite forced paths with the same exact anchor, followed by an exit at the anchored offset. The existence of such an infinite tail for a fixed integer family remains open.",
+  "categories": [{"scheme": "arxiv", "code": "math.LO"}, {"scheme": "arxiv", "code": "cs.FL"}],
+  "keywords": ["busy beaver", "Antihydra", "2-adic parity", "integer translates", "common offset"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:02d5b33fc6033df92723891372e76861e4968b8ef7775dd51ee4e873639961b7", "reason": "The prior common-slope decision and five-member local obstruction."},
+    {"target": "sci:sha256:cc69bfe09f4cc9d2a489ae2a5c2d6536f3fde45b157f254235f690c2ce3284f6", "reason": "The triple phase and uniqueness argument."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "relations": ["uses"], "reason": "The exact macro reductions and formal proof sources."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Primary parity prefix precedent for the Collatz map."},
+    {"target": "doi:10.4153/cjm-1996-060-x", "reason": "Primary 2-adic parity coding precedent."}
+  ]
+}
