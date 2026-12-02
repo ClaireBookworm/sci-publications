@@ -1,0 +1,46 @@
+{
+  "title": "A 68-root list covers one Antihydra lift slice, and every such list needs at least 44 roots",
+  "abstract": "Fix first root 332317836 in two guarded 33-test blocks for seeded Antihydra counters. On one lift slice an explicit list of 68 second roots gives 66-test witnesses for all 4096 classes. Exact integer weights on groups of eight lifts prove that any complete list needs at least 44 roots. Separate weights give a lower bound of 43 on an adjacent slice. Every cyclic shift of the original weight certificate loses its improved bound on that slice. Independent residue scans and direct replays check the claims in both machine reductions. Both blank-tape questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity",
+    "set cover",
+    "integer certificates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Closest primary result on fixed first roots, two complete slices, and the previous list bound."
+    },
+    {
+      "target": "sci:sha256:d913860da75ebfc42bc393b385c39dbb60b7c40cda0699a90bfda6f7b32b953b",
+      "reason": "Closest high-lift result and original enumeration methods."
+    },
+    {
+      "target": "sci:sha256:311136d45fa7eba239ee4b134603c423d326413a56ea7a1c82bc12e2c12ea3e6",
+      "reason": "Two-block repair at canonical offsets."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Exact macro rules and formal proof sources."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-to-residue correspondence."
+    }
+  ]
+}
