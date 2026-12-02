@@ -1,0 +1,32 @@
+{
+  "title": "When the harmonic lower bound for Egyptian fractions is attained",
+  "abstract": "Let h(n) be the least length at which consecutive reciprocals from n reach one, and write the preceding sum as A/D in lowest terms. For every n at least two, k(n)=h(n) exactly when D−A=1. The unique list in that case appends D to the preceding block. For every odd prime p, equality at n=(p+1)/2 occurs only at p=3 and p=5. Separately, equality is excluded for every integer from 4 through 10^1000, with unrestricted denominators. The finite limits of q(b−eq) for coprime positive odd b,q and increasing q form exactly 4Z. This gives a sharp primitive harmonic gap of (1−exp(−2))/24 after scaling by n squared, and explicit infinite families with k(n) at least h(n)+2. The pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic numbers",
+    "Diophantine approximation",
+    "continued fractions of e",
+    "Erdős problem 295",
+    "Erdős problem 314"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:87fb7ff43e3d446d3be09422db006c1c064196b7c09a7d075404f64eed081169"
+    },
+    {
+      "target": "sci:sha256:f2c665cac1fb4cd398495534a62b1f7b0113cea4fed370f10eab5a8f0c86a011"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    }
+  ]
+}
