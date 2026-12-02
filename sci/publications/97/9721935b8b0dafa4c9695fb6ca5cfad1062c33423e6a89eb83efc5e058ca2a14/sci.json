@@ -1,0 +1,54 @@
+{
+  "title": "Six outside roots suffice across the Antihydra price triangle",
+  "abstract": "In a finite 66-test Antihydra cover table, fix eight root prices and require price four on every cover with at most six other roots. Two exact searches prove that every cover must then cost at least four across the full two-parameter price triangle. Both searches leave the same seven covers for an exhaustive disjoint bound check. Rational prices give an exact minimum of 17/4 for each of those covers over the middle band. The least sufficient arity is six just above the earlier 35/78 boundary for every positive transfer through ray parameter 1/2. Both blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parametric cover prices",
+    "cover inequalities",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:59463e3ff4261e97087e41726a1254b6afa1f8f539c70ef265cd9b6770fb679f",
+      "reason": "Disconnected arity-five failure for every positive transfer and the same seed table."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first residue and two seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative prices for covers."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder arithmetic."
+    },
+    {
+      "target": "doi:10.1016/0166-218X(85)90003-4",
+      "reason": "Set-cover context."
+    }
+  ]
+}
