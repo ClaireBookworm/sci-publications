@@ -1,0 +1,12 @@
+{
+  "title": "Prime powers force five extra Egyptian fractions at 1,001 consecutive cutoffs",
+  "abstract": "Let h(n) be the first length for which the consecutive reciprocals starting at n reach one. Every expansion of one with distinct denominators at least n has at least h(n)+5 terms for all 1,001 cutoffs from 999,500 through 1,000,500. At the 125 cutoffs with L(H−1)≤1/8, at least h(n)+6 terms are required. Here L ends the crossing block and H is its reciprocal sum. In particular k(1,000,000)≥1,718,287. The proof clears shared prime powers before testing rational approximations. A family theorem bounds the log denominator of harmonic edits with d≤CB and total cost Σ|B/d−1|≤R, for fixed C>1 and R>0. In units of √(BR) log B the maximum is at most √2+o(1) everywhere and averages at most √(3/2)+o(1) along the harmonic endpoints B=L+s for each fixed s. This bounds the prime powers missing from the large terms of a short identity. Pointwise divergence remains open.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions", "prime powers", "harmonic sums", "least common multiples", "rational approximation", "Erdős problem 295"],
+  "citations": [
+    {"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},
+    {"target":"sci:sha256:92705bfc999124bdbc988c63cc29be4f2a893ef56c5e408ca7650f37a58ae135"},
+    {"target":"sci:sha256:084933a1ddc48c7a768e6b6168274a383bcd1f9a1219bc2346de40a7597b6345"},
+    {"target":"sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"}
+  ]
+}
