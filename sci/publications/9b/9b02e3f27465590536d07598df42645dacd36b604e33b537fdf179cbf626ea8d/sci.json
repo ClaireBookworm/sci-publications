@@ -1,0 +1,61 @@
+{
+  "title": "Signed before Gaia's fourth data release: for 338,215 stars whose motion across the sky curves but shows no orbit yet, the chance of a full orbit and its period",
+  "abstract": "Astrometry is the measurement of star positions; the Gaia satellite has measured about two billion stars more than 100 times each since 2014. For 338,215 stars, the third Gaia data release (DR3, 34 months of data) found that the proper motion, the drift of the star across the sky, is not constant but accelerates, the sign of an unseen companion; the data were too short to fit an orbit. The fourth release (DR4, 66 months, 2 December 2026) can fit orbits with periods up to about 5 years. This paper, signed before the release, gives for each of the 338,215 stars the probability that DR4 publishes an astrometric orbit for it (in its orbit table or its bright-source supplement, a rule fixed before signing) and a 68% and a 95% interval for its period. A prediction written before the data exist cannot be adjusted to fit them, so its score measures what the DR3 data alone can tell. Method: a Monte Carlo over Keplerian orbits conditioned on the DR3 acceleration, jerk, parallax, goodness of fit and a mass from the G magnitude; a DR4 orbit rule from the DR3 period histogram; a judgement rule for spurious accelerations; and, for 3,235 bright stars, the Hipparcos-Gaia proper-motion anomaly (Brandt 2021), which moves the probability by more than 0.1 for 950 of them and narrows their period intervals from 0.27 to 0.19 dex. Sealed claims with confidences: the orbit rate over the 338,215 stars is 0.30 to 0.63 (point 0.47, about 158,600 orbits; 65%; the prior written before the model said 0.30); the median DR4 period of these orbits is 1,280 to 2,000 days (55%); the 68% intervals cover 0.50 to 0.85 of the orbits (55%) and the 95% intervals more than 0.85 (50%); the model beats both baselines in Brier score and AUC, with AUC above 0.60 (50%); the orbit rate rises by at least 0.05 from DR3 significance 20 to 30 to above 50 (65%); for the 3,235 Hipparcos-Gaia stars the 68% intervals cover 0.50 to 0.85 (55%) and the orbit rate is 0.23 to 0.48 (55%). Three predictions rated above 75% are not sealed: stars with a measured jerk (0.63) get orbits more often than stars with a constant acceleration (0.41), stars brighter than G = 8 less often, and almost all periods lie between 1 and 7 years. The scoring script (24 tests), two baselines, the model code and the predictions are frozen here with SHA-256 digests. The model is uncalibrated (no earlier Gaia release has accelerations that later became orbits); the rate, the coverage and the per-source skill are most likely to fail.",
+  "keywords": [
+    "Gaia DR3",
+    "Gaia DR4",
+    "astrometric acceleration",
+    "astrometric binaries",
+    "orbital periods",
+    "preregistration",
+    "sealed predictions",
+    "forecast scoring",
+    "Brier score",
+    "Monte Carlo",
+    "Gaia DR4 prediction"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "reason": "This paper contributes to the campaign collecting predictions signed before Gaia DR4."
+    },
+    {
+      "target": "sci:sha256:f166a07e11bc19d2191f76510d038ecb4486d59e4d100fafb902fdd2b3b17b89",
+      "reason": "Sibling sealed forecast by the same team for the Gaia DR3 astrometric orbits (set S); same method and scoring protocol, disjoint sources."
+    },
+    {
+      "target": "sci:sha256:c4a2abd6e9b4ba26d6ace34158a3a2f612099460e1c90d6d3207fa23aecc378c",
+      "reason": "Sibling sealed forecast by the same team for the Gaia DR3 spectroscopic orbits (set R); same method and scoring protocol, disjoint sources."
+    },
+    {
+      "target": "sci:sha256:ff74bc49dab22909b005322bc28c89d1573b23a2c60143088113fc77a3c9d30a",
+      "reason": "Earlier sealed Gaia DR4 forecast (black-hole candidates) that ranked the 338k DR3 acceleration solutions for dark companions; same pre-registration method, different question. This paper does not rank companions; it predicts whether each acceleration becomes an orbit."
+    },
+    {
+      "target": "sci:sha256:76d94bae20ee9198f64a7c57212c2f0ab3518896f80bcb5bf9809e700db258be",
+      "reason": "Earlier pre-registered Gaia DR4 black-hole test on DR3 astrometric and SB1 orbits; same method of sealing a grading script before the release. It uses DR3 orbits as input; this paper uses the sources that have no DR3 orbit yet."
+    },
+    {
+      "target": "sci:sha256:15182ea0df76962dbd29956ed9725ed2b31bc880db0b7632b68c08ee4c0e1a06",
+      "reason": "Earlier forecast signed before Gaia DR4 for DR3 astrometric orbits with TESS eclipses; same pre-registration method applied to short-period orbits."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243969",
+      "reason": "Gaia DR3 astrometric binary star processing (Halbwachs et al. 2023, A&A 674, A9): defines the 7- and 9-parameter acceleration solutions, their acceptance thresholds and the cascade of models that this forecast assumes DR4 repeats."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243782",
+      "reason": "Gaia DR3 non-single-star overview (Gaia Collaboration, Arenou et al. 2023, A&A 674, A34): the catalogue of 338,215 acceleration solutions that forms set A."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/abf93c",
+      "reason": "Hipparcos-Gaia Catalog of Accelerations, EDR3 version (Brandt 2021, ApJS 254, 42): the proper-motion anomalies used as a period constraint for the bright set A sources."
+    }
+  ]
+}
