@@ -1,0 +1,25 @@
+{
+  "title": "A single lag curve with adjustable offsets misses two full ice correlation records",
+  "abstract": "We tested whether correlations between X-ray frames from amorphous ice can follow a single curve that depends on the gap between frames. The model can use a different additive offset for each 100-frame block. In two of seven held records from one specimen, at 123 K and 143 K, every such model must miss at least one lag-bin mean by 0.00541 and 0.00855 correlation units, respectively. The first 500 frames of both records stay below the practical threshold. The 143 K result survives five block settings. Allowing gains as well as offsets reduces error in the strongest pair from each record. A separate exact calculation reproduces the bounds.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "340202"
+    }
+  ],
+  "keywords": [
+    "X-ray photon correlation spectroscopy",
+    "amorphous ice",
+    "stationarity",
+    "lag curve",
+    "finite error bound"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
