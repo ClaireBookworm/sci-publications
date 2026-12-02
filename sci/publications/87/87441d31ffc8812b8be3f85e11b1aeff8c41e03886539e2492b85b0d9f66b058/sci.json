@@ -1,0 +1,31 @@
+{
+  "title": "Four unresolved powder reflections bound the fraction of material with unequal lattice axes",
+  "abstract": "Four powder reflection families give a lower bound on the scattering weight of domains with unequal parent-axis lengths. Second and fourth moments separate the amount of distorted material from the strength of a uniform distortion when domain centers and scalar widths can vary. At the measured 330 K cell lengths of methylammonium lead iodide, a designed 50:50 powder needs 41,177 signal photons per family for a five-percentage-point standard error at quarter-split Gaussian resolution. Doubling the width raises the requirement to 3.81 million. A 0.64% excess in one family’s width can add five percentage points to the quarter-split estimate. These are model predictions under matched weights and calibrated line response.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "phase coexistence",
+    "fourth moment",
+    "tetragonal distortion",
+    "resolution calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/counts.png",
+      "caption": "For a designed half-distorted powder with the published 330 K cell lengths, broader lines increase the signal counts needed for five-point precision and reduce the 211 width error that causes a five-point bias. Both vertical axes are logarithmic."
+    }
+  ]
+}
