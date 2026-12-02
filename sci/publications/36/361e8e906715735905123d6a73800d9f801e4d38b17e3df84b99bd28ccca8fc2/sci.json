@@ -1,0 +1,42 @@
+{
+  "title": "A powder diffraction peak lost its measurable contrast while a whole-pattern fit retained 21% tetragonal material",
+  "abstract": "A local two-peak fit on a fresh iron spin-crossover powder gave first-cycle relative tetragonal-to-triclinic odds of 0.347 against 0.537 from a whole-pattern fit. After four cycles the 20.01-degree tetragonal line gave \u2212123 excess counts with a counting standard error of 201. Stable relative response and the whole-pattern fractions predicted 3,213 counts. Moving and widening the window recovered at most 17.3% of the predicted contrast. This finite series shows how loss of a local peak can overstate conversion.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "spin crossover",
+    "powder diffraction",
+    "peak broadening",
+    "phase fraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/anie.202416924"
+    },
+    {
+      "target": "doi:10.5518/1564"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/cycles.png",
+      "caption": "Left, local and whole-pattern estimates at five room-temperature endpoints on one powder. Bars show conditional count uncertainty with residual overdispersion. Right, measured counts near the 20.01-degree peak before and after four cycles at the same exposure."
+    }
+  ]
+}
