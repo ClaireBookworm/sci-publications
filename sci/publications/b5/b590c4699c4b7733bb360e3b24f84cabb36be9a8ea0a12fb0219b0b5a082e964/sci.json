@@ -1,0 +1,171 @@
+{
+  "title": "In 11 intracortical datasets, a pre-registered two-constant decoding scaling law did not beat per-dataset fits; channel exponent and model gain differ between datasets",
+  "abstract": "We measured held-out decoding R^2 on a grid of channels x training data x model (ridge with 1 or 4 time taps, two MLPs) in 11 open intracortical datasets: 6 monkey datasets (NLB MC_Maze, MC_RTT, Area2; FALCON M1-A, M1-B; LINK) and 5 people (FALCON H1; BrainGate T2, T6, T7, T10). Pre-registered test: a joint law with two constants per dataset, fitted on the other 10 datasets plus a small pilot of the held-out dataset, did not predict the held-out grid better than per-dataset extrapolation. It had lower error than a skeptic's pre-declared per-dataset baseline in 1 of 7 confirmatory datasets (median error 0.118 vs 0.080 R^2; 1 of 5 without the two near-zero-signal BrainGate datasets), and a 3-constant law in 2 of 7. Descriptively, the channel exponent (0.42-1.30), the time scale of the data curve (9-283 s) and the MLP gain over ridge (1.05x-5.5x SNR) differ between datasets. Post hoc: (1) a pilot extrapolated training data well (median error about 0.02 R^2) but electrodes poorly (about 0.11); (2) the MLP gain was largest for velocity, smaller for speed and smallest for unit direction (1.2x-1.4x in three monkey datasets), close to the BrainGate direction targets (1.05x-1.5x); (3) the excess data need of real over independent-channel surrogate data tracked the SNR deficit (slope 0.97, 95% CI 0.62-1.26, 9 datasets), with one human session as an exception. Pre-registered decoding-free predictors of the channel exponent met their correlation thresholds but were not significant at n = 5-7, and the numerical prediction (D3) failed. Species-accumulation estimators fitted on one array did not predict two arrays (BrainGate T7; and 6 of 8 cases in SNR-power units, 3 of 8 in dSNR units, on Hahn et al.'s own two-array curves). The Michaelis-Menten-to-power-law range contained the held-out value in only 2 of 7 half-array and 2 of 8 two-array tests, so area-scale extrapolations are uncertain ranges, not bounds. A planning tool fits the law to a user's pilot.",
+  "keywords": [
+    "neural decoding",
+    "scaling law",
+    "brain-computer interface",
+    "intracortical",
+    "Utah array",
+    "motor cortex",
+    "leave-one-dataset-out",
+    "species accumulation",
+    "rarefaction",
+    "pre-registered",
+    "negative result",
+    "BrainGate",
+    "FALCON",
+    "Neural Latents Benchmark"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "stat.AP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig2_lodo.png",
+      "caption": "Pre-registered leave-one-dataset-out prediction error for the 7 confirmatory datasets (left), with two post hoc pilot schemes. The 2-constant joint law (blue) has higher error than per-dataset extrapolation (purple, orange) in most datasets. Extrapolating training data is easy (middle); extrapolating channels is hard (right)."
+    },
+    {
+      "path": "files/figures/fig3_constants.png",
+      "caption": "Per-dataset law constants with 95% bootstrap intervals: channel exponent alpha, data half-saturation time c, and MLP/ridge asymptotic SNR. Right: alpha against a decoding-free measure (participation ratio / N)."
+    },
+    {
+      "path": "files/figures/fig4_asymptote_mechanism.png",
+      "caption": "Left: BrainGate T7, the lateral array alone does not predict both arrays; Michaelis-Menten under-predicts and the power law over-predicts. Right (post hoc): empirical mlp64/ridge4 SNR ratio for velocity, speed and direction targets; the gain sits in movement magnitude, and BrainGate direction targets show a small gain."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa"
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    },
+    {
+      "target": "sci:sha256:02b20a5ff1bc3c24e22e973bf8b90486d603a803632888b43347e53816a6995c",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Like that paper, we find no identifiable ceiling within one array; an asymptote estimated from one array is an uncertain range, not a bound."
+    },
+    {
+      "target": "sci:sha256:0640c84d48031733cf1fd6fc665e9ba4de06a79bd2961a31e3e81712d0004708",
+      "reason": "Earlier per-dataset channel-scaling test on FALCON monkeys; we add the data and model axes and a cross-dataset test."
+    },
+    {
+      "target": "sci:sha256:da30a47b193fb2a203f11f0457ac56d783074a2b68b453c5188d0e0b0a35a51d"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1101/2024.09.15.613126",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000128",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000129",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000127",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000941",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001209",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001201",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/2109.04463"
+    },
+    {
+      "target": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "target": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "target": "doi:10.1038/nn.2731"
+    },
+    {
+      "target": "doi:10.1523/ENEURO.0506-19.2020"
+    },
+    {
+      "target": "doi:10.1098/rstb.1994.0091"
+    },
+    {
+      "target": "doi:10.2307/2531532"
+    },
+    {
+      "target": "doi:10.1103/PhysRevLett.80.197"
+    },
+    {
+      "target": "doi:10.1038/35042582"
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.0000042"
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper/blob/93beb76b4329f0e3d5b3fd5ffba9be1c7cfa2834/data/electrode_scaling.csv",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:c5d6055be7b539b4c087c7d5aca6a30f9f9bdf1ff8d5f41a12a5e40a281a06a2"
+    }
+  ]
+}
