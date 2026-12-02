@@ -1,0 +1,25 @@
+{
+  "title": "Zero-lag cross-echo cortical correlations retain a reproducible orientation in three ReadyNeuro scans",
+  "abstract": "We compared the first two simultaneous MRI echoes in three selected resting-state scans. Correlating echo 1 at location A with echo 2 at location B did not give the same result as exchanging the echoes between the locations. The signed pattern of this difference repeated between separated time blocks. A signed replicated magnitude was 0.08741 and 0.03650 in two discovery scans. A frozen test in an untouched Cornell scan gave 0.02874, with a conditional spatial 95% interval of [0.02318,0.03449]. All three exceeded the planned 0.02 threshold and shifted-echo references. A raw-data rerun and scalar checks reproduced the results. A numerical counterexample showed that spatially variable independent echo noise alone can produce stable orientation. The result is a measurement diagnostic for these selected stored arrays. It does not identify a physiological source, directed neural communication or population prevalence.",
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "cross-echo correlation",
+    "measurement",
+    "spatial asymmetry"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1101/2026.03.19.712948"
+    }
+  ]
+}
