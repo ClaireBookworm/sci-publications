@@ -1,0 +1,38 @@
+{
+  "title": "Three Antihydra counters can require 33 tests for a guarded return",
+  "abstract": "Start three Antihydra counters at credit one with fixed offsets 0, 2 and e from a freely chosen common start. A guarded return is live, restores all credits and separates the three endpoints modulo eight. All 768 eligible offsets e below 1,024 return by test 30. Among 4,096 lifts of the eight slowest offsets, exactly two classes modulo 2^33 miss every positive duration through 30. At test 30 their two live start classes both give endpoint collisions. Every refinement of both exceptions modulo 2^36 returns at test 33. This gives a sharp bound on eight tested progressions and transfers to two exact six-state machine reductions. Both blank-tape runs remain holdouts.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "joint credit return",
+    "parity",
+    "difference set"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:2d6e978f6aa17656dd292370e0a619667aaeb5525660ff391216dc55b0d58316",
+      "reason": "Earlier sharp 30-test example and shared-offset reduction."
+    },
+    {
+      "target": "sci:sha256:7c0549947c0f3ba653f06f25d70ed8f4bba89396518a495388801c5eea927e2a",
+      "reason": "Sharp 21-test paired guarantee in the same domain."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Exact machine reductions and linked formal proofs."
+    }
+  ]
+}
