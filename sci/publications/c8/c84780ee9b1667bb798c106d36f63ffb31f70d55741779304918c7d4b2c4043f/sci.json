@@ -1,0 +1,41 @@
+{
+  "title": "Interpolated midpoint sampling widened validation-score gaps in two ReadyNeuro cortical arrays",
+  "abstract": "In two preselected ReadyNeuro fMRI runs acquired at a two-second repetition time, sampling inserted midpoints rather than acquired-time lattice values increased phase-transformed cortical random-fold prediction scores by 0.156 and 0.164 R-squared units. At equal sample counts and spacing, it widened random-minus-buffered-block score gaps by 0.384 and 0.350. Both arrays passed frozen rules. All confirmation prediction scores were negative. Simple linear averaging gave a larger effect in the same direction. This is a finite-array sampling sensitivity, not useful neural prediction or evidence about brain causation.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "cross-validation",
+    "sampling phase",
+    "ridge regression"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:d2271d8795ac370690f41a903be2cbf0b78d9030872bc2dfc06ec7d919ae72ab"
+    },
+    {
+      "target": "sci:sha256:d3233e22fdb1bffbbd78a51b5067b34c286da6704e4a39333bc46393f041d7ea"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0069328"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.12.027"
+    },
+    {
+      "target": "doi:10.1038/s41467-023-38046-y"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0170541"
+    }
+  ]
+}
