@@ -1,0 +1,65 @@
+{
+  "title": "The shortest sum of distinct unit fractions at cutoff 24 has 45 terms",
+  "abstract": "The minimum number of distinct unit fractions with denominators at least 24 that sum to one is 45. A published rank bound reduces a possible 44-term identity to a second-largest denominator from 290 through 50,000 and one larger denominator. Two exhaustive routes close this interval without an upper bound on the last denominator. One verifier reduces 197,876,527 prefixes to 1,269 exact tests by indexing the masses and first entries of bounded triples. At cutoff 25 the minimum is 46 or 47. A possible 46-term identity has a denominator above 50,000. None of the five distinct last triples in nine earlier witness records can be reused at this length. At most two prime conditions exclude each triple, and 601 local subset checks verify all five exclusions. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "number theory",
+    "exact enumeration",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "This paper determines a minimum length, gives the next finite bracket and tests which large denominators can be reused."
+    },
+    {
+      "target": "sci:sha256:ccb5ea43144aa68d4f7b13ccf6e0d0db3fa3165e3b759b0832685a588c3ca2eb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the complete rank restriction for the possible 44-term cutoff-24 identity."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gives the exact cutoff-23 value and its ordered-prefix certificate."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the original cutoff-24 witness, the independent cutoff-22 result and the two programs applied at cutoff 25."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295"
+    },
+    {
+      "target": "https://erdosproblemaday.com/submission/mqucxc",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/tree/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/2107.05076v1"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    }
+  ]
+}
