@@ -1,0 +1,18 @@
+{
+  "title": "Two outside roots suffice along an Antihydra price segment",
+  "abstract": "A valid price on a 66-test Antihydra residue table makes every cover of 32 specified lifts pay at least four. Vary eight fixed root prices along a specified line segment. Throughout the segment, constraints on covers using at most two outside roots imply every full-cover constraint. Two exact searches verify the implication for every real parameter in the segment. Singleton constraints suffice at parameter zero. Under the least prices allowed by singleton constraints, the minimum full-cover price is exactly 4-2t on the whole segment. A single cover attains it throughout. Both machine outcomes from blank tape remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.CO"},
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "cover prices", "matching", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "Fixed first residue and two seed slices."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Formal tape and arithmetic reductions."},
+    {"target": "doi:10.1007/BF01584085", "reason": "Nonnegative prices for covers."},
+    {"target": "doi:10.4153/CJM-1965-045-4", "reason": "Matching context."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity-cylinder arithmetic."}
+  ]
+}
