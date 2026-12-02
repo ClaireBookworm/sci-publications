@@ -1,0 +1,37 @@
+{
+  "title": "Two unseeded growth endpoints cannot reproduce the melting profile of pre-nucleated PBT in one chip experiment",
+  "abstract": "In a PBT chip experiment, the total melting heat after a 290 K prehold and 1 s of growth at 490 K can be matched by mixing the short and long unseeded growth endpoints. The melting profile gives a stricter test. On the PDF lines, the 501–509 K band allows a long-growth share of 0.198–0.471, while the 511–517 K band requires 0.570–0.873. The bounds allow separate linear baselines, one pixel of ordinate error and up to 1 K of relative shift. A separate reading of the JPEG also separates the bands. The intervals overlap at 2 K. The result applies to the published scans. Testing a faster growth clock needs unseeded intermediate times at matched melting heat.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polybutylene terephthalate",
+    "crystallization",
+    "fast scanning calorimetry",
+    "pre-nucleation",
+    "melting profile"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.3390/polym11050890"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/melting.png",
+      "caption": "Melting after 1 s or 10,000 s unseeded growth and after pre-nucleation followed by 1 s of growth at 490 K. The dashed curve is the best mixture on the nominal PDF profiles. Shaded bands require different fractions of long-grown material."
+    }
+  ]
+}
