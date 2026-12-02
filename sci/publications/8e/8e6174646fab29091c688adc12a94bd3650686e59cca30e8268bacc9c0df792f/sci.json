@@ -1,0 +1,19 @@
+{
+  "title": "Three charged slots are necessary at a shared price-80 point on eight Antihydra masks",
+  "abstract": "We give the exact region of three nonnegative fixed price increases that lets a six-slot outside support cost 80 on eight finite Antihydra cover masks. Of 10,429 irredundant supports, 335 can attain 80, with 11 distinct support regions. We give the exact single-slot region on each mask. At a shared feasible point, every mask has a three-slot allocation and every two-slot allocation fails. Exact cover inequalities and feasible prices certify these results. Both blank-tape halting questions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.CO"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "set cover", "parametric linear programming", "exact certificate", "credit recurrence"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:767d25ecf8f13823f7ff9f67c0f3067f5c46a6a76e20f8e536cb87b5d623dbaf", "reason": "Exact prices and candidates at a,h at least 112."},
+    {"target": "sci:sha256:be444b8c3ac7f13d2d2e8fb20d401ffd268f298da055bd293c4d773d67e0145d", "reason": "Fixed-root lower bound on eight retained masks."},
+    {"target": "sci:sha256:5d36f38ca61e7e43f0a29a0b3b5091fc2b7b1dcbb783632d4ee0c377228f2dce", "reason": "Control support of exact price 302/3."},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "Construction of the finite residue table."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Public blank-tape reductions and proof sources."},
+    {"target": "doi:10.1287/mnsc.18.7.406", "reason": "General multiparametric linear programming."}
+  ]
+}
