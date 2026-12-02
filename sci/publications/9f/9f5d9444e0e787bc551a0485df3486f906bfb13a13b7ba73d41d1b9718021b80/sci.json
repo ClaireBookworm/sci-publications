@@ -1,0 +1,31 @@
+{
+  "title": "The 90% bromide-feed refinement reverses the reflection order of seven other mixed-halide powders",
+  "abstract": "Seven paired room-temperature refinements in a published mixed-halide perovskite powder series place the iodine-rich lattice at lower scattering vector in every corresponding direction. The 90% bromide-feed refinement reverses that ordering in every direction, even at twice the tabulated cell errors. Its cubic 200 partner can lie within 0.0029 degree of a tetragonal component. The unsplit 222 family predicts a gap of 0.0474 degree at the lower bound after rounding at twice the errors, and 0.0309 degree at four times the errors. These are tests of the tabulated phase assignments. Independent batches with diffraction and composition measured in the same domains would test whether the reversal is physical.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "mixed-halide perovskites",
+    "powder diffraction",
+    "reciprocal metric",
+    "phase assignment",
+    "bromide"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/angle-gaps.png",
+      "caption": "Predicted angle shifts of the iodine-rich model at 90% bromide feed. Dark and light bars allow twice and four times the tabulated cell errors, respectively. The dashed line marks one scan step."
+    }
+  ]
+}
