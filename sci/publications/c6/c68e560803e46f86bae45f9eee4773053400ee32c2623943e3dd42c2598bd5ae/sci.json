@@ -1,0 +1,31 @@
+{
+  "title": "The number of hidden states changes how much of the 54 K FeB magnetic loss can come from small reversible networks",
+  "abstract": "After rapid cooling to 54 K, the magnetic relaxation of the iron complex FeB restricts independent sites that keep a constant signal until their first switch. Even with branches and repeated visits, reversible networks with at most three transient states leave part of the magnetic loss unexplained. If every site has at most four transient states, the part requiring four states has a minimum magnetic amplitude between 1.2782 and 1.2791 cubic centimetres kelvin per mole. If the remaining sites can switch at arbitrary times, their minimum is between 0.1989 and 0.1991. Both results use two encodings of one published hold, a two-pixel reading tolerance and the plotted clock origin. A delay of 500 seconds admits a three-state fit.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "spin crossover",
+    "magnetic relaxation",
+    "first passage",
+    "detailed balance",
+    "hidden states"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-51675-1"
+    },
+    {
+      "target": "doi:10.1051/ps:2008037"
+    }
+  ]
+}
