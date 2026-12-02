@@ -1,0 +1,38 @@
+{
+  "title": "A seed hold lowers the Li₇P₃S₁₁ crystallization peak on a slow ramp and raises it on a fast ramp",
+  "abstract": "In two published heating-rate series for Li7P3S11 powder, a 180 °C seed hold lowered the crystallization peak by 1.93 °C at 3 °C/min and raised it by 1.55 °C at 25 °C/min. The temperatures at 20%, 50% and 80% of released heat also changed direction. This order excludes a fixed heating-rate multiplier on the plotted temperature scale with ±0.5 °C per reading. Under a one-sided ramp-delay model, 1.55 s is the smallest differential delay that restores compatible ordering with that allowance. Sample temperature and independent batch uncertainty were unavailable.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "lithium thiophosphate",
+    "calorimetry",
+    "crystallization kinetics",
+    "heating rate",
+    "thermal lag",
+    "nucleation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1016/j.est.2026.121046"
+    },
+    {
+      "target": "doi:10.5281/zenodo.17549302"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/rates.png",
+      "caption": "Seeded minus untreated temperature at each heating rate. Gray shading spans the largest difference attributable to moving each reading by up to 0.5 °C. The four markers come from the same ramps."
+    }
+  ]
+}
