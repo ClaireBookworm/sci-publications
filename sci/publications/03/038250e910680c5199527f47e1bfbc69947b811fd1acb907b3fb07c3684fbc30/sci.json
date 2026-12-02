@@ -1,0 +1,24 @@
+{
+  "title": "The height needed to complete a consecutive block of Egyptian fractions",
+  "abstract": "For the last consecutive harmonic block below one, let R be the deficit and H its least completion height. The normalized height H R log N/N tends to 2e when N R log N tends to infinity. It tends to e when D=1/(N R log N) tends to infinity with D log\u00b2(2D)=o(log N). The same constants give the number of tail terms in units of N/log N. Allowing m omissions gives height asymptotic to 2eN\u00b2/(m log N) at every cutoff when m grows and m log N=o(N^(1/4)). At cutoff 11 the least heights at tail lengths three through six are 1315600, 22724, 4080 and 3780. The unrestricted pointwise length problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "denominator height",
+    "prime factors"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:4d6e5b01a77b8b36bd1f247b2499cc9c4a08823e3809007966b4cbc9d84fb82c"
+    }
+  ]
+}
