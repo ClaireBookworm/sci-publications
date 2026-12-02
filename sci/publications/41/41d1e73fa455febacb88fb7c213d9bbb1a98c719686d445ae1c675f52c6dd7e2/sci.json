@@ -1,0 +1,14 @@
+{
+  "title": "A uniform late-price increase lowers the Antihydra cover minimum to 13",
+  "abstract": "We vary fixed prices in a finite Antihydra cover table built from two 33-test arithmetic blocks. At the base price points the minimum shared retained set has 14 lifts. Raising every positive late fixed price by the same t gives minimum 13 for 0 < t ≤ 1/20, with exactly eight sets of size 13. Transferring t between two specified late roots preserves minimum 14 for 0 ≤ t ≤ 1/8. Exact rational prices prove existence, and independent packing scans and affine bounds prove the exclusions. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.CO"},{"scheme":"arxiv","code":"math.OC"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "set cover", "fixed-price perturbation"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:4f38af9e5f0a10125700d4d11cc29834be40dd536aee48d88164945e07050462","reason":"Base minimum and eight base witnesses."},
+    {"target":"sci:sha256:4979b2e6838f43798d9e4dbbb9001cfaff709c376cf7d56508b5dec645e610d4","reason":"Local price variation on the eight base witnesses."},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Exact two-slice support table."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Public machine reductions."},
+    {"target":"doi:10.1007/BF01584085","reason":"Nonnegative-price cover framework."}
+  ]
+}
