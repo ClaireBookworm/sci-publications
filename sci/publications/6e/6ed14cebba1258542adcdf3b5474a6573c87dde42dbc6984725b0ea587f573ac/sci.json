@@ -1,0 +1,12 @@
+{
+  "title": "Heavier middle skips lower two depth-five Antihydra gate thresholds",
+  "abstract": "In an Antihydra forward gate graph, require first failure at run five, three skips at runs one and j, two at the other tied run among the first three, and strict largest final weight at run one. With arbitrary positive middle weights, the least base is 12 for j=2 and 11 for j=3. The corresponding unit-middle minima are both 14. Affine integer cut examples attain the bounds at every gate parameter. A finite gap-order enumeration with two difference-bound solvers excludes all smaller bases, and the sign of each simple cycle is constant over the parameter range. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "difference constraints", "labelled graphs"],
+  "categories": [{"scheme":"arxiv","code":"math.DS"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:055c01d47766ee2a646d07c6374d9ecfd9176205549945d61fd7f3b2e540445f"},
+    {"target":"sci:sha256:620b559fa1c35bc2015825f93b64cc476ded56cdd29ebf67293259ae72321316"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
