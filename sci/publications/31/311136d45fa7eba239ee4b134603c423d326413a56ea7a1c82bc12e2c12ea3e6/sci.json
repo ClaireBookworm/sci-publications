@@ -1,0 +1,15 @@
+{
+  "title": "Two 33-test blocks repair endpoint parity in Antihydra triples",
+  "abstract": "For each canonical representative of 24 Antihydra triple offsets where a single guarded 33-test block forces the initial even pair difference to become odd, we examine two consecutive blocks on the same seeds. All 662 guarded first roots admit a guarded second block that restores even difference. Ordered differences modulo eight can be restored at every offset, but the least first root works at only 11. An affine lift matches the actual endpoint of the first block with the second root. Exact parity words give a separate obstruction to copying any length-T block twice at an initial difference of two for T at least three. Two enumerations and direct replays in both original machine reductions verify the finite results. Both blank tapes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "credit return", "exact lifting"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:14ca92da1c76b97406f6ef86b7ec754aaa54354fa324d3e6a2e5b5fbd23eb65d", "reason": "Exact one-block cover and 24 endpoint parity obstructions."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Exact macro rules and linked proof sources."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity residue correspondence."}
+  ]
+}
