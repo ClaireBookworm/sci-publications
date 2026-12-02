@@ -1,0 +1,10 @@
+{
+  "title": "One threshold certifies every reset-two path failure up to cap four",
+  "abstract": "Antihydra and a companion Busy Beaver holdout share an exact signed-counter credit rule. In a finite trace, consider paths of blocks that use at most two initial credit units, preserve boundary credit, and have length at most four. At the discounted eligibility cutoff 38/65, we prove that every unreachable terminal admits a closed cut formed by a whole time prefix and one subsequent height threshold interval. A local classification of overlapping edges gives the all-length proof. Independent enumerations agree through 24 digits. A known cap-five counterexample makes the boundary sharp. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "ordered reachability", "directed cuts", "exact arithmetic"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16e2998b8ea3e8f9260091879590427976adc13916ffb2731aff808222351a28"}
+  ]
+}
