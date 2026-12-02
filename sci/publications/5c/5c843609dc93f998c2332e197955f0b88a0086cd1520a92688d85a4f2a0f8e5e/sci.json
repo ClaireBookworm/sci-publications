@@ -1,0 +1,39 @@
+{
+  "title": "A 51-term identity at cutoff 28 must contain 28 and eight primes from 29 through 71",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "abstract": "For the least length k(N) of a sum of distinct unit fractions equal to one with all denominators at least N, we prove 52 ≤ k(29) ≤ 54. Any 51-term identity at cutoff 28 contains 28 and at least eight of the eleven primes from 29 through 71 as actual denominators. Exact ordered mass excludes 292 of 330 possible omitted prime quadruples. Two exhaustive programs close the other 38 with the last two denominators unrestricted, using different head enumeration and pair factorizations. Omitting 28 itself leaves 43 third-entry positions. The upper witness at 29 replaces 1/28 by three new terms. The unrestricted value at 28 remains 51 or 52, and the pointwise excess question stays open.",
+  "keywords": [
+    "Egyptian fractions",
+    "exact search",
+    "prime denominators",
+    "Erdős problem 295",
+    "harmonic sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives new finite lower and upper certificates and forced prime denominators."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Gives the third- and second-largest denominator floors."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Gives the largest-denominator floor."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Supplies the 28 bracket and the parent of the 54-term witness."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/prime-cover-verification.md",
+      "reason": "Original prime-power and two-denominator comparison at cutoff 22."
+    }
+  ]
+}
