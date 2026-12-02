@@ -1,0 +1,61 @@
+{
+  "title": "At cutoff 28 the least possible second-largest denominator is 122",
+  "abstract": "In a sum of distinct reciprocals equal to one with denominators at least 28, the least possible second-largest denominator is 122. Exactly one list attains it. It has 58 terms and ends at 84,654,238,670,352. With the largest denominator unrestricted, the minimum length is 58 at penultimate cap 122, 57 at 123–129, 56 at 130–155 and 55 at 156–161. At cap 161 exactly five lists are shortest, saving nine terms compared with bounding every entry by 161. Two searches agree on all 17,592 identities through penultimate cap 132. For any allowed subset through M with at most one extra denominator above M, pairing large and smaller primes gives an exact counting algorithm using exp(((log 3)/2+o(1))M/log M) bit operations. The unrestricted minimum at 28 remains either 51 or 52. The pointwise Erdős question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "penultimate denominator",
+    "exact enumeration",
+    "unit fractions",
+    "prime congruences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Studies how the permitted sizes of the final denominators affect the fewest terms."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gives the all-bounded height/length curve and the integer-target lcm grid."
+    },
+    {
+      "target": "sci:sha256:ccb5ea43144aa68d4f7b13ccf6e0d0db3fa3165e3b759b0832685a588c3ca2eb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the cofactor search that one route adapts and an earlier free-last certificate."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Gives the unrestricted bracket 51 to 52 at cutoff 28."
+    },
+    {
+      "target": "https://oeis.org/A294651",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The original bounded-endpoint lists provide a positive all-solutions check."
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Develops prime-adic enumeration for bounded sets and rational targets."
+    },
+    {
+      "target": "https://arxiv.org/abs/2111.14211v3",
+      "reason": "Studies the classical divisibility condition related to the singleton congruences."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Gives historical context for the unrestricted asymptotic problem."
+    }
+  ]
+}
