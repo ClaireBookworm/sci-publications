@@ -1,0 +1,50 @@
+{
+  "title": "Fourteen lifts are necessary and sufficient for the paired Antihydra cover obstruction",
+  "abstract": "For the finite 66-test Antihydra cover table, retain a common subset of the 32 lifts and allow prices to vary on the two archived six-root supports. Seventeen necessary hit conditions derived from exact price inequalities force at least 14 lifts. Of the 32 possible minimum-sized sets, exactly eight give strict cover price failures at both points. Their exact minimum prices are 559/5 and 223/2 below demand 112. The two blank-tape halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "set cover",
+    "hitting set",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:12a5d37eda322f5ce3fe38d8fc7f31d9d3b2858efa76af0e98bc3dafc3f3c23b",
+      "reason": "Prior shared deletion and separate repricing on the same supports."
+    },
+    {
+      "target": "sci:sha256:44dee7928a30f3b389a68b727dd7299ed70dea8427270cb0d703195ec3ff6e9e",
+      "reason": "Original 32-lift price study and both archived price assignments."
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Two-slice seed construction."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal machine reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative cover prices and blocking theory."
+    }
+  ]
+}
