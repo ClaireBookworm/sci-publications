@@ -1,0 +1,39 @@
+{
+  "title": "A shared fluence reference reduces the apparent X-ray rate effect in a perovskite diffraction peak",
+  "abstract": "For two 10 keV X-ray flux settings in CsFAMAPbI₃ films in air, product-peak traces differ by up to 0.285 at matched incident fluence on their published scales. Dividing each by its intensity at the first shared fluence reduces the maximum to 0.069. The two settings overlap from 9.0 × 10¹⁸ to 2.7 × 10¹⁹ photons/cm². Only one of six setting pairs overlaps within the published first-minute panel. At the highest setting a reading at or before 0.164 s is needed to reach the existing comparison window. A one-step change of time origin moves the corrected discrepancy above 0.10. The bounds apply to these displayed traces and nominal fluxes.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fluence.png",
+      "caption": "Air measurements at two flux settings over the same fluence interval. Both curves in the right panel are divided by their reading at 9.0 × 10¹⁸ photons/cm². Points mark measured times. Lines connect adjacent readings."
+    }
+  ],
+  "keywords": [
+    "perovskite diffraction",
+    "X-ray damage",
+    "incident fluence",
+    "grazing-incidence wide-angle X-ray scattering"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1107/S1600577526004303"
+    },
+    {
+      "target": "doi:10.1039/C7EE03013D"
+    },
+    {
+      "target": "doi:10.17863/CAM.20951"
+    }
+  ]
+}
