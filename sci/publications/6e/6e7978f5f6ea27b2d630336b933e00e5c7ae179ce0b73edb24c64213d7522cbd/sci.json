@@ -1,0 +1,32 @@
+{
+  "title": "How often Egyptian fractions can attain the harmonic lower bound",
+  "abstract": "Let h(N) be the first consecutive reciprocal block length reaching one and k(N) the minimum length of a distinct Egyptian fraction identity from N. At most O(log log log X) starts through X can attain k=h. For every ε>0 two sufficiently large equality starts satisfy log N₂>(log N₁)^(5/4−ε). At fixed A>0, among upper crossings with surplus at most A/N², only O_A(log log log X) starts can attain k≤h+1. For each positive integer j we construct infinitely many cutoffs where the surplus times the square of the block endpoint tends to j and k≥h+2. Separately, two exact computations exclude k=h at every cutoff from 4 through 10^(10^1000), without a denominator ceiling. The obstruction compares square and fourth powers of the multipliers of harmonic endpoint convergents and applies a transcendence measure for e². The pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic numbers",
+    "continued fractions",
+    "transcendence measures",
+    "Erdős problem 295",
+    "Erdős problem 314"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a"
+    },
+    {
+      "target": "sci:sha256:f2c665cac1fb4cd398495534a62b1f7b0113cea4fed370f10eab5a8f0c86a011"
+    },
+    {
+      "target": "sci:sha256:87fb7ff43e3d446d3be09422db006c1c064196b7c09a7d075404f64eed081169"
+    }
+  ]
+}
