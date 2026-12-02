@@ -1,0 +1,40 @@
+{
+  "title": "An early freezing rate underpredicted the liquid fraction by 17 points in one cellulose suspension",
+  "abstract": "At 250.212 K, 98.2% of droplets containing microcrystalline cellulose remained liquid at 6 s and 67.8% at 10 s. Extending that rate predicted 46.9% liquid at 14 s. The observed fraction was 64.3%. Across five held materials, 14 of 16 eligible cohorts were within ten percentage points. Both larger errors occurred in microcrystalline cellulose. The median signed error across materials was 1.1 points, below the five points predicted from kaolinite. The largest error fell to 9.9 points when all time marks moved one second later. These measurements bound short-term forecast accuracy. The source lacks the droplet records needed to identify the mechanism.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "immersion freezing",
+    "droplet survival",
+    "ice nucleation",
+    "microcrystalline cellulose",
+    "wind tunnel"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5194/acp-21-3289-2021"
+    },
+    {
+      "target": "doi:10.5281/zenodo.4436153"
+    },
+    {
+      "target": "doi:10.5194/acp-16-2083-2016"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/summary.png",
+      "caption": "Each dot is one held droplet cohort. Positive errors mean more droplets stayed liquid than the early rate predicted. The vertical bars mark material medians. Orange marks microcrystalline cellulose at 250.212 K."
+    }
+  ]
+}
