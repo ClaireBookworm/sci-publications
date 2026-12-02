@@ -1,0 +1,28 @@
+{
+  "title": "An internal beta line recovered omega peak locations in an archived Ti–26Nb scan",
+  "abstract": "The public Ti–26Nb diffraction archive has a reference scan in which the paper wavelength misplaces the omega windows. One internal beta line reduced the median position error of three higher beta lines from 0.7600° to 0.0015°. This recovered positive excess in both omega windows. All 22 profiles of a separate warming run passed the coordinate test, though none had a comparably large fixed-wavelength error. The archived short-age scan has zero intensity in all 1,253 rows, so it cannot test the published nonzero curve. An independent implementation checked the angle and archive results.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "340202"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "titanium niobium",
+    "omega phase",
+    "angle calibration",
+    "data provenance"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    }
+  ]
+}
