@@ -1,0 +1,40 @@
+{
+  "title": "Finer time sampling reveals a departure from a fixed two-band ratio in an isopropanol-quenched lead iodide film",
+  "abstract": "A weak diffraction band at 0.83 inverse angstrom changes with a solvate band in pure methylammonium lead iodide precursor films. A gain learned on an ordinary-coated film described nine broad time strips in four separate preparations within 0.62% of the displayed intensity scale per band, allowing a constant offset in each film. In the isopropanol film, 41 narrower time strips required at least 1.78% even after refitting the gain. A separate page reading gave 1.75%. Letting the two radial windows move independently by 0.003 inverse angstrom at each time reduced the lower bound to 0.79%. The result limits temporal prediction from the published bands. Phase identity needs independent measurements.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "in situ diffraction",
+    "methylammonium lead iodide",
+    "spin coating",
+    "solvate",
+    "time resolution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1021/acsami.5c18099"
+    },
+    {
+      "target": "doi:10.1021/acsami.5c18099.s001"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/trace.png",
+      "caption": "Solvate and candidate band contrasts in 41 time strips of the isopropanol film. The solvate contrast is multiplied by the discovery gain. Shading shows the allowed range due to the printed label."
+    }
+  ]
+}
