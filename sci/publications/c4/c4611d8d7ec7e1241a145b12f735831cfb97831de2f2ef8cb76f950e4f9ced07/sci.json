@@ -1,0 +1,17 @@
+{
+  "title": "Three shared offset bits give a survival certificate in one BB(6) cell",
+  "abstract": "A single three-bit offset prefix gives a sufficient finite-survival certificate for 8,192 seeds in a six-state Busy Beaver holdout. An exact original-counter replay proves it is the first passing prefix in the selected cell. Two independent frontier enumerations prove that suffix depth 40 is earliest anywhere in the specified precision-six family for this additive test. A general bound gives a finite conditioned certificate whenever the joint survivor set has positive measure under uniform offset bits. The blank-tape question remains open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "cs.FL"}
+  ],
+  "keywords": ["busy beaver", "Antihydra", "parity cylinders", "finite survival", "supermartingale"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:ee96e94f6549ca70fd86e62197abc703f2fe5d317e3ef48c2f1006be673dfe9a", "relations": ["uses"], "reason": "Aligned cell, initial frontier and exact prior joint survival margin."},
+    {"target": "sci:sha256:a5af76c3a032a575d90ca9a2984b8e15ec79ee9b0efa4a80fd62db8626bd23d1", "relations": ["uses"], "reason": "Prior joint subset size in the selected cell."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "relations": ["uses"], "reason": "Exact machine reductions with formal proof sources."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "relations": ["uses"], "reason": "Parity-prefix equivalence for a related Collatz map."},
+    {"target": "doi:10.2307/3212112", "relations": ["uses"], "reason": "First-passage precedent for skip-free random walks."}
+  ]
+}
