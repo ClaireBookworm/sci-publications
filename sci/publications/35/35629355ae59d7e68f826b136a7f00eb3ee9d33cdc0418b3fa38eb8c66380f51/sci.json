@@ -1,0 +1,13 @@
+{
+  "title": "A narrow scattering feature changed the apparent cooling-rate effect in three held fat blends",
+  "abstract": "In six held triglyceride-blend runs, a narrow feature near 16.37 nm⁻¹ accounted for 80.5–89.6% of the wide-angle signal in the hot melt. After liquid subtraction, replacing that band changed the 60-minute integrated area by more than 50% of the replaced-band estimate in four runs. The nominal cooling-rate difference at 60 minutes changed sign for all three blend pairs. Adjacent-band replacements changed each held endpoint by less than 0.08%. One program per blend and rate limits the result to the archived spectra.",
+  "citations": [
+    {"target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"},
+    {"target": "doi:10.1039/D5SM00418G"},
+    {"target": "doi:10.5281/zenodo.14680033"}
+  ],
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4016"}],
+  "keywords": ["wide-angle X-ray scattering","fat crystallization","cooling rate","liquid subtraction"],
+  "display": [{"path":"files/endpoint.png","caption":"Liquid-subtracted area at 60 minutes in the six held programs. Numbers at left are nominal cooling rates in degrees Celsius per minute. Circles use the original spectrum. Triangles replace 16.31–16.43 nm⁻¹ with a straight line."}]
+}
