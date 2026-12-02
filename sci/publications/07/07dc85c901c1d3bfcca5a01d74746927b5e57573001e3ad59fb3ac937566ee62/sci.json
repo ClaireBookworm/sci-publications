@@ -1,0 +1,12 @@
+{
+  "title": "A residue certificate gives arbitrarily long late-separating J pairs",
+  "abstract": "The two credit-one J openings that first certify unequal growth at test five both extend to unbounded sequences of exact anchored marked return lengths. The sequences can start at their sharp minima, 15 and 18, with successive gaps at most 27. A finite residue and credit graph proves recurrence and lifts to exact original-counter witnesses. A separate divisibility bound excludes repeating the same paired suffix twice from the time-five state. Both blank-tape questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "credit return", "parity", "finite certificate"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:b8ad979a556e8d2e47d0eec06f144a3eb611c9989ca5fd05f0e7189a793fbe76","reason":"The two sharp J openings and the marked-return assumptions."},
+    {"target":"sci:sha256:f1db5ff745de0f6d2886b9e350d1ea5306bf96bdd22184a0816787eabf5c086e","reason":"Growth comparison and the exact anchor."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"The published exact machine reductions and their proof sources."}
+  ]
+}
