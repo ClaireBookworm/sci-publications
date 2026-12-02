@@ -1,0 +1,57 @@
+{
+  "title": "The shortest Egyptian fraction sums at cutoffs 25 and 26 have 46 and 48 terms",
+  "abstract": "The minimum number of distinct unit fractions summing to one is 46 when the least allowed denominator is 25 and 48 when it is 26. Two unrestricted exclusions verify the new lower bound at 26. The corresponding minima lie in [49,50] at cutoff 27 and [51,52] at cutoff 28. For a specified core at each cutoff, retaining all but one of its members forces the last member at the displayed length. The four cores admit exactly 6, 3, 11 and 1 ordered terminal triples. Each triple starts with the unique denominator that minimizes the reduced numerator of the remaining sum. At least nine shortest lists occur at cutoff 26. These finite certificates leave the pointwise excess question open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "number theory",
+    "exact enumeration",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Tests how initial cores and terminal denominators control short Egyptian fraction identities."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the lower bound k(25)≥46 and the earlier fixed-triple exclusions."
+    },
+    {
+      "target": "sci:sha256:ccb5ea43144aa68d4f7b13ccf6e0d0db3fa3165e3b759b0832685a588c3ca2eb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the uncapped tail solvers and the single-large-denominator residue certificate."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the three-term gcd formula and the earlier cutoff witnesses."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Gives the exact cutoff-23 result."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    }
+  ]
+}
