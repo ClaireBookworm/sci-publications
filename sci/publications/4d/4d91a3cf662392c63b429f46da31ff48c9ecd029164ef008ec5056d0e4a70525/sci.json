@@ -1,0 +1,17 @@
+{
+  "title": "A shared Antihydra list needs at least 83 second roots across two lift slices",
+  "abstract": "Fix first root 332317836 in two guarded 33-test blocks for seeded Antihydra counters. A shared second-root list for both specified lift slices needs at least 83 roots. Matching integer certificates give a ceiling of 78 for the fractional model using groups of eight lifts, and 83 after adding the individual lift constraints. Local triangle constraints strictly improve the fractional bound and keep its ceiling at 83. Independent residue enumerations reproduce all support masks, and both original machine rules replay 8192 seeded witnesses. Both blank-tape questions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.NT"},
+    {"scheme": "arxiv", "code": "math.OC"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "residue classes", "fractional set cover", "integer certificates"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "The two complete slices and the first-root choice."},
+    {"target": "sci:sha256:d913860da75ebfc42bc393b385c39dbb60b7c40cda0699a90bfda6f7b32b953b", "reason": "High-lift parity repair and the original residue methods."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Exact macro transitions and formal blank-reduction sources."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity-to-residue correspondence."}
+  ]
+}
