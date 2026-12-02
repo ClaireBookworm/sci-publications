@@ -1,0 +1,13 @@
+{
+  "title": "The minimum Antihydra gate graph changes at a single bit in each new run",
+  "abstract": "We give an exact graph size for every literal prefix of the increasing-run Antihydra gate boundary. Each edge reads one parity bit and all infinite paths from designated starts stay in the gate. Sequential prefixes need the same size until the bit that forces the next run's opening double tile. We also give the first-run size in both spacing alphabets. The result applies to prefixes that end inside a tile. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "state complexity", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:51e13066491cf99eef3f213a7ba171d6b9e2d038daeca4235fa80884d0f10684"},
+    {"target": "sci:sha256:4865536eebf69719f4ca87ebf0813cb23306436cb6b34f6758da1dcf1ee27c24"},
+    {"target": "sci:sha256:04accb409d5d7b3319ec84f6456d617e9c24caf814d9adfbcfe88b1f2b9896ba"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
