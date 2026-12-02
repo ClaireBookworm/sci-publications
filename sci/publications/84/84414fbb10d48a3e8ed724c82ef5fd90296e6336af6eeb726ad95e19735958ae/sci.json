@@ -1,0 +1,30 @@
+{
+  "title": "Unequal dark waits separate time drift from a common restart jump in diffraction schedules",
+  "abstract": "A single dark wait cannot identify an additive time slope when a beam restart adds an unknown level shift. Two unequal waits restore timing information if both restarts share the same jump. Across three reserved diffraction schedule sizes, a symmetric middle block near half the sweep count retains 99.91 to 100 percent of exhaustive optimal information and adds 11.08 to 12.50 percent over evenly spaced gaps under independent errors. Two free restart jumps erase identification. A differential restart jump biases the slope by the jump difference divided by the difference in wait durations. The model was checked with exact enumeration and independent regression.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3406"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "dark pause",
+    "radiation damage",
+    "experimental design"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:f05ca6fef91bb98914b3d52e74fc27f28cf90a31dcd57584f1014be2c5fa5aed"
+    },
+    {
+      "target": "sci:sha256:4a4939a45245167501da88fd17c47475d4d05f62ef47f5bb1f682de3b09443d2"
+    }
+  ]
+}
