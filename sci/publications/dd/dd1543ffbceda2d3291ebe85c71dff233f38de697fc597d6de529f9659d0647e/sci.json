@@ -1,0 +1,50 @@
+{
+  "title": "An Antihydra cover table needs two, three, four or six roots along one price ray",
+  "abstract": "Fix eight root prices in a 66-test Antihydra residue table along a stated affine segment. For every nonnegative price assignment to the outside roots, covers with a bounded number of outside roots imply all cover inequalities. The exact least bound is two at parameter zero, three on (0,7/9], four on (7/9,49/54] and six on (49/54,1]. Five is never minimal on this segment. Two independent exact searches prove sufficiency, and four interpolated price witnesses prove sharpness. Both blank-tape outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.OC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parametric cover prices",
+    "cover inequalities",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47",
+      "reason": "Fixed first residue and two seed slices."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal tape and arithmetic reductions."
+    },
+    {
+      "target": "doi:10.1007/BF01584085",
+      "reason": "Nonnegative prices for covers."
+    },
+    {
+      "target": "doi:10.4153/CJM-1965-045-4",
+      "reason": "Matching context."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder arithmetic."
+    }
+  ]
+}
