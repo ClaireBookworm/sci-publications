@@ -1,0 +1,104 @@
+{
+  "title": "In matched 8-direction reaching, generic direction tuning reproduces much of the cross-individual sharing in people and monkeys; whether people share more depends on the person (3 people, 2 monkeys)",
+  "abstract": "Question: an earlier campaign draft found that, beyond a task-and-kinematics template, other BrainGate participants supply 17-30% of the held-out-condition structure that a session's own other half supplies, but monkey pairs only 0-6%. Why? Method: the same leave-one-condition-out template-floor assay (10 PCA latents, residual-permuted null, shared fraction f) on BrainGate 8-direction cursor data (T5, T6, T7, T10; Dryad) and on task-matched monkey 8-direction centre-out reaching (DANDI 000688), with a direction-tuning floor (von Mises bumps over the target direction, no neural data) and synthetic tuned source populations with no individual in them. Discovery on half the sessions; pre-registered confirmatory test on the other half of the BrainGate sessions and 20 new monkey sessions (3 informative people, 2 informative monkeys). Results: (1) with the task matched, monkeys share far more than 0-6% on the earlier floor (0.22 [0.09, 0.35]), inside the human range (0.18-0.50 per person); P1's monkey values were task-specific. (2) The direction-tuning floor removes 80% of the cross-person excess in T5 and 89% in monkeys (pre-registered), but only 41-46% in two other people; a synthetic tuned population supplies at least as much as the real other individual in every informative individual. (3) Whether people share more than monkeys beyond that floor depends on the person and the estimator: the pre-registered pooled estimator, dominated by T5, gives no difference at matched source size (+0.012 [-0.027, +0.055]); the pre-registered person-balanced estimator gives people more (+0.10 [+0.03, +0.23]); T5 shares at or below monkeys and T10 more, and T10's excess is reproduced by synthetic sources. The same individual keeps more: 4.6-7.8 times pooled, but per person 8.4x in T5 and only 1.4-1.6x in T6 and T10 (CIs include 1). Adding feedback features or screen position to the template does not remove the cross-person excess (discovery only: on the informative set -0.1% and +12.5%; feedback at most -23%, in T5; far below the pre-registered 50%); a direct open-loop test was not possible (the archives have almost no open-loop blocks; v1's 'open-loop' blocks were out-and-back closed-loop trials). Limits: few individuals, T8/T9/T11 not analysed, linear assay, no decoder trained; the pretraining recipe is exploratory.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "BrainGate",
+    "Utah array",
+    "motor cortex",
+    "cross-individual alignment",
+    "centre-out reaching",
+    "direction tuning",
+    "template floor",
+    "synthetic population null",
+    "pre-registered",
+    "brain-computer interface",
+    "pretraining",
+    "estimator sensitivity"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_floor_species.png",
+      "caption": "Shared fraction from another individual (left) and from the same individual's other sessions (right), BrainGate people (blue circles) vs monkeys doing 8-direction centre-out reaching (orange squares), on the earlier P1 floor and with the direction-tuning floor added, discovery and confirmatory halves. 95% bootstrap CIs over target sessions; informative individuals only. Pooled ratio-of-means estimator (pre-registered primary); it is dominated by T5 in people. The person-balanced estimator gives more sharing in people (README, sensitivity table)."
+    },
+    {
+      "path": "files/figures/fig3_what_is_shared.png",
+      "caption": "A: shared excess (source minus its residual null) by trial count of the other person's source session, direction-tuning floor (quartiles; discovery grey, confirmatory blue). B: T5 out-and-back trials (the cursor goes to the target and returns; called 'open loop' in v1, a mislabel) vs standard trials of the same sessions; not a test of feedback. C: epoch windows, direction-tuning floor."
+    },
+    {
+      "path": "files/figures/fig4_synthetic_calibration.png",
+      "caption": "Confirmatory calibration (Ramon): shared fraction from the real other individual on three floors, and from synthetic populations with no individual in them (von Mises or cosine tuning to another individual's own cursor/hand velocity and target direction, noise matched), people vs monkeys. Pooled values: a synthetic tuned population exceeds the real other individual on both floors on which it was run (P1 and direction-tuning floors)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa"
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789"
+    },
+    {
+      "target": "sci:sha256:3ab06216dd496d024770db28fa66b3cf459e910c7d157a7b9f0960c1368f8496"
+    },
+    {
+      "target": "sci:sha256:58fd8c3354c8922f9029ec0b231904b0daade22e46b6f229ae0ce34fc13b1c57"
+    },
+    {
+      "target": "sci:sha256:9a7a4d869a2956fd60cb9f7b96a34fa585147efe5c88cac3fa4af39097b7bf98"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000688",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000070",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06714-0"
+    },
+    {
+      "target": "doi:10.1038/s41593-019-0555-4"
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.09.030"
+    },
+    {
+      "target": "doi:10.48550/arXiv.2310.16046"
+    },
+    {
+      "target": "sci:sha256:3ea929a8be7393481b467d48c0f902a1c32d518ae8edb322b579820c292d20d1"
+    }
+  ]
+}
