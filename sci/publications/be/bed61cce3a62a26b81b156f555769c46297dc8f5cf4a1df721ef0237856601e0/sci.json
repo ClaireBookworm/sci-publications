@@ -1,0 +1,38 @@
+{
+ "title": "Scored against Gaia DR4: 9 of our 17 sealed transit predictions held. Gaia gets a planet's period right when it sees at least 8 transits, but it lists fewer known planets than we predicted",
+ "abstract": "Gaia is a European space telescope that measures each star's brightness every few weeks. A transiting planet dims its star for a few hours once per orbit, so Gaia sees only a handful of these dips per star and often fits the wrong orbital period. One day before Gaia's fourth data release (DR4, 2 December 2026) we signed 17 statements about its table of 1,007 transit candidates, each with a probability between 0.40 and 0.65 and a frozen scoring script. We ran that script, unedited, on the released table. DR4's columns matched the draft data model, so no edit was needed. Nine statements held and eight failed. The main claim held: the period is right for 83 percent of listed known planets that Gaia caught in transit at least 8 times, against 5 percent of those caught at most 4 times (we required a gap of at least 0.30; it is 0.78). This means the number of in-transit epochs, which follows from Gaia's fixed scanning pattern alone, tells a user which DR4 periods to trust. Overall 30 percent of known-planet periods are right, four times the DR3 rate and inside our 12 to 60 percent band. None of the 9 DR3 candidates that TESS had ruled out returned, and 84 of 86 wrong DR3 periods changed. The misses concern how many planets DR4 lists. Only 225 sources host a known planet, below our 250 to 550 range, because the DR4 search is less complete than the DR3 trend we extended: it lists 56 percent of well-placed known planets with at least 10 in-transit epochs, where we expected at least 60. DR4 also drops 77 of the 174 known planets in the DR3 table. Before sealing we had discarded the claim that at least 90 percent would return because we thought it too safe; it was the largest error in our picture. A duration flag missed its 90 percent target by one source of 68. The Brier score of our sealed probabilities is 0.233 against 0.250 for a coin flip: the forecasts were calibrated on average but weak at telling true from false statements.",
+ "keywords": [
+  "Gaia DR4",
+  "Gaia DR4 scorecard",
+  "transiting exoplanets",
+  "vari_planetary_transit",
+  "period aliasing",
+  "scanning law",
+  "TESS",
+  "forecast verification",
+  "sealed predictions"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:9621cf0e6e745afcaeda967e31408dfd9fb324463a9ebf343c558ae39067778a",
+   "relations": [
+    "reviews"
+   ],
+   "reason": "Scores all 17 statements of this sealed paper against the released Gaia DR4 transit table with its frozen, unedited script: 9 right, 8 wrong."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Scores a prediction sealed for the campaign collecting predictions signed before Gaia DR4."
+  }
+ ]
+}
