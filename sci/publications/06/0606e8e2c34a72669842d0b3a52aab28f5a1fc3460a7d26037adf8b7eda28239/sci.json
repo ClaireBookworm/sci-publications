@@ -1,0 +1,38 @@
+{
+ "title": "Scored against Gaia DR4: 4 of our 9 risky claims held. DR4 again lists pairs of ordinary stars as brown dwarfs, and its own light test flags 93 percent of them",
+ "abstract": "A day before Gaia DR4 (2 December 2026) we signed nine risky claims about its binary-star orbits, each with a confidence between 0.40 and 0.70, plus three secondary checks and a frozen scoring script. Most claims concern companions that Gaia DR3 (2022) called brown dwarfs (below 80 Jupiter masses). Gaia infers a companion's mass from how far the star's light centre wobbles, assuming the companion is dark. A pair of similar stars wobbles little because both shine, so it can pass for a star with a brown dwarf. We ran the scorer on DR4 with one change: DR4 gives the orbit size in a different column, which we mapped; a run without the change gives the same verdicts except one secondary check. DR4 rows came from ESA's official bulk files after the archive refused our queries, and agree with every row the archive returned. Four of nine claims held. Of 216 light brown-dwarf candidates, 181 still get a DR4 mass below 80 Jupiter masses (we said at least 100). Of ESA's 72 published candidates, 51 do (at least 25), and 34 of 38 that radial-velocity follow-up had shown to be ordinary stars still do. DR4's own light-based test flags 93 percent of 57 known impostors, which is the most useful result for users. At most 100 candidates entered DR4's exoplanet table: 77 did, but 71 of them are carried over from ESA's 2022 list, including the impostors. Five claims failed. Long DR3 periods were not too short (median DR4 to DR3 ratio 1.015; we said at least 1.10). Long-period orbits were reproduced 85 percent of the time, where we said at most 55, so the earlier forecast was too cautious, not too confident. DR3 eccentricities were not biased high, validated targeted-search orbits came back 91 percent of the time, and the main forecast beat a one-feature rule by more than we expected. The Brier score of our nine confidences is 0.228 against 0.250 for a coin flip.",
+ "keywords": [
+  "Gaia DR4",
+  "Gaia DR4 scorecard",
+  "brown dwarfs",
+  "astrometric binaries",
+  "false positives",
+  "exoplanet candidates",
+  "orbital periods",
+  "forecast verification",
+  "sealed predictions"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d685d25cb233aed6fb7b6da78d5d84fca41e481e439e978e169386114df52877",
+   "relations": [
+    "reviews"
+   ],
+   "reason": "Scores the nine primary and three secondary statements of this sealed paper against the released Gaia DR4 with its frozen scorer (one column mapping changed, listed as a diff): 4 of 9 primary and 3 of 3 secondary statements right."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Scores a prediction sealed for the campaign collecting predictions signed before Gaia DR4."
+  }
+ ]
+}
