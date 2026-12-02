@@ -1,0 +1,31 @@
+{
+  "title": "Two hydrate-labelled diffraction bands change their intensity ratio at least 8.4-fold across one aged perovskite film",
+  "abstract": "In published X-ray maps of one aged mixed-halide perovskite film, the bands assigned to monohydrate and dihydrate vary in opposite directions at a common depth. Their intensity ratio changes at least 8.40-fold between two lateral sites for every independent rigid translation of either map up to two native pixels per axis. The site pair can depend on the translation. A single progress variable with increasing responses in both bands cannot account for the displayed order. Orientation, relative phase content and background remain possible sources of the difference. The study establishes a spatial contrast on one film.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "hydrate",
+    "X-ray diffraction",
+    "spatial mapping",
+    "phase assignment"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "Intervals from the published colour scales at a depth of 6 µm. The highlighted positions give an 8.40-fold lower bound at nominal alignment. Blank positions are unreadable or excluded. Each bar is a ratio of two band intensities from one scan. Derived from Li et al. (2022), Supplementary Fig. 21, CC BY 4.0."
+    }
+  ]
+}
