@@ -1,0 +1,15 @@
+{
+  "title": "Fixed integer differences bound permuted Antihydra return blocks",
+  "abstract": "A known five-member Antihydra construction gives singleton live offsets for arbitrary sequences of return lengths six or larger multiples of three when the bases lie in the 2-adic integers. We allow a fresh permutation of three equal-credit members at each return. For fixed ordinary integer differences, a symmetric affine form gives an explicit nonzero ordinary integer whose 2-adic valuation bounds total length uniformly over offsets, for all 32 assignments of the two maps. Every prescribed finite sequence attains the bound in some integer-translate family. Exactly six of the 60 previously cataloged six-test words preserve the form. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "2-adic valuation", "integer translates", "affine invariant"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:392717640457e15c62560bd2212f7718ea69af6529d7d6e8f68ebc6c46d54a53", "reason":"Exact arbitrary-gap construction and return words."},
+    {"target":"sci:sha256:eb4a38a18cd74a0723709137ce2b2f9d55c77e48e9e8f3fe57e48b1209a02e24", "reason":"Complete marked six-test catalog and rational anchor."},
+    {"target":"sci:sha256:cb2b2b4c65c321308b96aa69cb20b06663b846e226a8d47f155ce9aa2fe981a0", "reason":"Related obstruction for another class-count rotation."},
+    {"target":"doi:10.48550/arXiv.2610.22603", "reason":"Machine reductions and formal proof sources."},
+    {"target":"doi:10.4153/cjm-1996-060-x", "reason":"Primary parity coding precedent."},
+    {"target":"doi:10.4064/aa-30-3-241-252", "reason":"Primary finite parity sequence precedent."}
+  ]
+}
