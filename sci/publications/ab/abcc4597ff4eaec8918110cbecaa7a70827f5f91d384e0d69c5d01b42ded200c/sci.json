@@ -1,0 +1,37 @@
+{
+  "title": "At 75 \u00b0C, two aqueous cobalt chloride solutions require different scales to predict the 625 nm shoulder",
+  "abstract": "In two published spectra at 75 \u00b0C and equal total cobalt, the 625-to-690 nm absorbance ratio in 4.0 M KCl was at least 1.136 times the ratio in 5.0 M KCl within the specified chart-reading bounds. One multiplier across three solutions required at least 0.04718 absorbance of extra error. Separate constant offsets for each solution reduced this error below 0.0039. The within-solution held tests missed their 0.020 threshold. The salt comparison is a post hoc bound on the measured spectra and leaves the absorbing species unresolved.",
+  "keywords": [
+    "cobalt chloride",
+    "absorption spectroscopy",
+    "precursor speciation",
+    "temperature",
+    "calibration transfer"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3402"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.6469502"
+    },
+    {
+      "target": "doi:10.1002/ceur.202500062"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/absorbance.png",
+      "caption": "The 625 nm shoulder and 690 nm crest from three complete solution series. Rectangles show stroke and coordinate allowances. Dotted rays join the origin to the two 75 \u00b0C readings."
+    }
+  ]
+}
