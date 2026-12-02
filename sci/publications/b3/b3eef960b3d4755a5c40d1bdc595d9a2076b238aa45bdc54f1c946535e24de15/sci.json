@@ -1,0 +1,39 @@
+{
+  "title": "Two edge scans miss a central diffraction maximum in one of three 1000 °C Ba–Zr–S–O films",
+  "abstract": "We tested whether diffraction at the two edges of a film can predict the signal across its composition gradient. On one sulfurized Ba–Zr–S–O film, the center ratio of the bands near 36° and 25° was 3.07. Its edge ratios were 0.84 and 1.55. Across four common angular windows, every mixture of the two edge scans missed at least one central band area by 31% or more, even with a free intensity scale. A frozen test on two further films annealed at 1000 °C gave center ratios within their edge ranges. The central enhancement is specific to one of the three measured gradients. Its physical origin remains unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "composition gradient",
+    "diffraction",
+    "chalcogenide perovskite",
+    "thin films"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1039/D6TC02611G"
+    },
+    {
+      "target": "doi:10.5281/zenodo.18759411"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/gradients.png",
+      "caption": "Common-window integrated area ratio across the five positions on each 1000 °C film. Positions run from the Ba-rich to the Zr-rich edge. Each curve represents one film."
+    }
+  ]
+}
