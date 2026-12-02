@@ -1,0 +1,38 @@
+{
+  "title": "Four unit fractions with a quartic residual have sharp threshold constant one half",
+  "abstract": "Four nearby unit fractions with a specified quartic residual can be replaced by three outside the balanced rule, with span W<=C n^(1/4) and smallest replacement x>=n/2-C n^(3/4), at infinitely many starts exactly when C>1/2. The chosen pole pair and its complement have spans U,V, with U^2=V^2+g^2 for their positive pair-sum difference g. The constructed old sets contain no three-term arithmetic progression. At every n>=16W^4, an unbalanced split of the specified two-pole subtotal satisfies x<n/2-n/(4W). Congruences preserve the integral last denominator as two independent quadratic units vary. An exact certificate at C=8/15 has a 122664-bit start and lies below the sharp progression-subtotal constant. The theorem concerns local replacements and leaves the pointwise minimum-length limit open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Pell equations",
+    "unit-fraction replacements",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives finite pruning and infinite examples for a four-term replacement in the campaign."
+    },
+    {
+      "target": "sci:sha256:348dbd4fc59a5b7783b56cfee58df8512fd5a438efd24bf5b9da7b36e54852f9",
+      "reason": "Supplies the progression constant, two-unit lemma and contrasting finite exclusion."
+    },
+    {
+      "target": "sci:sha256:7c00f257b51504ee05381138ff14f206b4d90b6e05c700262d049939d95f4199",
+      "reason": "Derives the quartic reciprocal, Pythagorean relation and earlier two-rule theorem."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01475864",
+      "reason": "Uniform distribution of an irrational rotation."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical unrestricted minimum-length problem."
+    }
+  ]
+}
