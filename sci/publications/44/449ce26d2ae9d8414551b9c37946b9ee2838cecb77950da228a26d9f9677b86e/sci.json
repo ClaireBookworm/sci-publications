@@ -1,0 +1,40 @@
+{
+  "title": "At 3% volume loss, two empty EMC-2 zeolite loads change shape in opposite directions",
+  "abstract": "At the same 3% loss of cell volume, the axial-to-basal length ratio fell in one empty EMC-2 zeolite load and rose in another. Their measured paths impose a minimum worst error of 0.218 log-percentage point on any single prediction of shape change at that volume loss under linear interpolation. Allowing twice the listed cell-fit errors and any shape between bracketing endpoint values leaves a minimum error above 0.157 point. The empty loads agreed within 0.005 point at 2% loss. Neither a guest-based nor a setup-based ordering transferred at the specified margin across four loadings. Pressure medium and beamline varied together.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.3390/molecules24030641"
+    },
+    {
+      "target": "doi:10.15125/BATH-00560"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "EMC-2 zeolite",
+    "axial strain",
+    "pressure medium",
+    "matched volume",
+    "powder diffraction"
+  ],
+  "display": [
+    {
+      "path": "files/shape.png",
+      "caption": "Change in c/a against cell volume loss in four pressure loadings. The bar at 3% joins the two empty loads."
+    }
+  ]
+}
