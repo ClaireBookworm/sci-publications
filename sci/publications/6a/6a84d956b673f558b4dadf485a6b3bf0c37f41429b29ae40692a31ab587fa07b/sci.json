@@ -1,0 +1,37 @@
+{
+  "title": "Stored one-second extrema extend acquired-grid ranges in two ReadyNeuro cortical samples",
+  "abstract": "ReadyNeuro often stores a brain scan at more time points than the scanner acquired. We tested whether the added times contain values outside the range of all retained acquisition-time values. In two reserved studies, 164 of 512 and 189 of 512 sampled cortical rows had a maximum or minimum beyond that range by at least two stored integer units. Both passed a frozen 5% threshold. Cubic replay of the acquisition-time values reproduced 98.0% and 99.2% of row classifications. Linear replay produced no range extensions. More samples alone also increase observed extrema, so this is not evidence that interpolation makes false neural events. It is a finite-array result about the range of the stored representation.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "cubic interpolation",
+    "extrema",
+    "quantization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:c02ec048a41f0ebb36bfa2c7ac3b59f160096ccf3b7cce31fd15cc97c61b0eb4"
+    },
+    {
+      "target": "sci:sha256:feefc863a34054f23050594661449e1f5e7ba50ffba8055e8403d67d957aac53"
+    },
+    {
+      "target": "doi:10.1109/ISBI.2015.7164131"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001894"
+    },
+    {
+      "target": "doi:10.1016/j.dib.2023.109669"
+    },
+    {
+      "target": "sci:sha256:52e2fec85c7595a07b3bd29959c51b575da1c681d475f14ee72bee6aa46f11d5"
+    }
+  ]
+}
