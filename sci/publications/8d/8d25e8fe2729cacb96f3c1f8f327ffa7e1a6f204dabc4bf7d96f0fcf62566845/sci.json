@@ -1,0 +1,37 @@
+{
+  "title": "Current paths reduce the minimum phase-fraction difference in a graded FeRh film",
+  "abstract": "In one graded iron–rhodium film, a parallel-layer model gives 10.71 percentage points more ferromagnetic material on cooling than on warming at 466 K. Letting the current paths change between branches reduces the minimum difference to 2.72 points. The native resistance plot gives 2.25 points at the same temperature. The converted plot permits a zero lower bound when each reading can move by one kelvin and one fraction point. In native ohms, the best fixed target across three tested temperature calibrations is 465 K. It requires less than 9.644 milliohms of independent error per resistance reading under shared pure-phase baselines accurate to 0.02 ohm and a one-kelvin coordinate allowance. The measurements describe one film during sweeps. They do not establish equilibrium path dependence.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "FeRh",
+    "resistance hysteresis",
+    "ferromagnetic fraction",
+    "effective resistivity",
+    "phase fraction bounds"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1063/1.4907282"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/gap.png",
+      "caption": "Upper panel shows the lower bound on the cooling excess from Figure 6 of Le Graët et al. (2015). Lower panel shows the resistance precision threshold from Figure 5 on the nominal temperature axis, with ±1 K coordinate allowance and ±0.02 ohm shared endmember errors."
+    }
+  ]
+}
