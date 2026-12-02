@@ -1,0 +1,16 @@
+{
+  "title": "The Antihydra gate needs the same graph size after one or all ones of a run",
+  "abstract": "We give the exact minimum number of vertices of a graph that realizes a prescribed prefix of the increasing-run Antihydra gate. Each edge reads one parity bit and every infinite path from a designated start stays in the gate. Completing one or all ones of the final run gives the same minimum. The proof uses two path splices, one unique suffix, and a cycle that starts inside a tile. It applies to binary spacings and all nonnegative spacings. The two blank-tape halting questions remain open.",
+  "keywords": ["Busy Beaver", "Antihydra", "finite graphs", "state complexity", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:4865536eebf69719f4ca87ebf0813cb23306436cb6b34f6758da1dcf1ee27c24"},
+    {"target": "sci:sha256:86c21dc662e1f1b6e3c7bb70df8d3e5dd497849d770f2cb751a1e1de30cc40f4"},
+    {"target": "sci:sha256:04accb409d5d7b3319ec84f6456d617e9c24caf814d9adfbcfe88b1f2b9896ba"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"},
+    {"target": "https://doi.org/10.1016/0020-0190(96)00095-6"},
+    {"target": "https://doi.org/10.1007/978-3-642-13089-2_22"}
+  ]
+}
