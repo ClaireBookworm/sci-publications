@@ -1,0 +1,19 @@
+{
+  "title": "Constant cortical signal support changes across runs in two selected ReadyNeuro participants",
+  "abstract": "ReadyNeuro stores one cortical mask for each participant. That mask does not guarantee time-varying signal in every run. In one discovery participant, 321 of 80,223 cortical rows switched between constant and variable signal across four runs. In an untouched auditory-study participant, 5,057 of 49,836 rows did so across two retained runs. Both exceeded a frozen 0.1 percent and 100 row threshold. All constant rows held zero codes and had zero stored pre-resampling standard deviation. This is a fixed-array support check, not evidence of brain inactivity or a population rate.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "cortical mask",
+    "constant signal",
+    "quality control"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1002/hbm.23182"
+    }
+  ]
+}
