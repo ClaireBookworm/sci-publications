@@ -1,0 +1,17 @@
+{
+  "title": "Four Antihydra seed groups can fail a joint cover when all triples pass",
+  "abstract": "In a finite 66-test Antihydra seed problem, eight roots of capacity one half give a unit cover mixture for every proper triple of four named groups. The full four-group maximum is exactly 7/8. A seven-lift price proof and a matching rational packing certify the gap. Each one-root deletion breaks a proper triple. A separate exact control shows that uniform scaling repairs all four groups at an archived vector. The result transfers through the common arithmetic rule of two machines. Both blank-tape outcomes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.CO"},
+    {"scheme": "arxiv", "code": "math.OC"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "fractional cover", "local consistency", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47", "reason": "Fixed first residue and two seed slices."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Formal tape and arithmetic reductions."},
+    {"target": "doi:10.1007/BF01584085", "reason": "Nonnegative cover prices and blocking duality."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Parity cylinder arithmetic."}
+  ]
+}
