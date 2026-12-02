@@ -1,0 +1,13 @@
+{
+  "title": "A finite joint survival certificate needs between 132 and 169 members",
+  "abstract": "For a specified cell of 8,192 seeded counters in an undecided six-state Turing machine, an exact joint early-exit bound gives arbitrarily long finite survival at suitable common lifts. With a 25-test lookahead, the minimum number of members that must enter the joint count lies between 132 and 169. A proportional incidence bound excludes all smaller subsets. Two exact offset enumerations verify the saved subset and the lower bound. The blank-tape question remains open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.FL"}],
+  "keywords": ["busy beaver", "Antihydra", "Turing machine halting", "parity cylinders", "union bound"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:ee96e94f6549ca70fd86e62197abc703f2fe5d317e3ef48c2f1006be673dfe9a","relations":["uses"],"reason":"Exact cell and full-family overlap calculation."},
+    {"target":"doi:10.48550/arXiv.2610.22603","relations":["uses"],"reason":"Exact return reductions with formal proof sources."},
+    {"target":"doi:10.4064/aa-30-3-241-252","relations":["uses"],"reason":"Parity-prefix equivalence for the related Collatz map."},
+    {"target":"doi:10.1007/BF01753431","relations":["uses"],"reason":"Allocation by average marginal contribution in convex games."}
+  ]
+}
