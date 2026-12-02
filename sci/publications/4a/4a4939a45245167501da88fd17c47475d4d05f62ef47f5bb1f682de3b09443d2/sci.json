@@ -1,0 +1,33 @@
+{
+  "title": "A dark pause near one fifth of a sweep series improves the estimate of time drift",
+  "abstract": "In four equal-fluence diffraction sweep designs, placing a single dark pause near one fifth or four fifths of the series gives 33.1 to 33.8 percent more information about an additive time slope than placing it at the midpoint. The comparison assumes independent errors of equal variance and fits a separate cumulative exposure slope. A closed form gives the best gap for any sweep count. Serial correlation and a joint pre/post balance objective reduce or remove the advantage.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3406"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "dark pause",
+    "radiation damage",
+    "experimental design"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:f05ca6fef91bb98914b3d52e74fc27f28cf90a31dcd57584f1014be2c5fa5aed"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/placement.png",
+      "caption": "Pause placement for 30 sweep starts. Each curve uses its own midpoint value as the baseline."
+    }
+  ]
+}
