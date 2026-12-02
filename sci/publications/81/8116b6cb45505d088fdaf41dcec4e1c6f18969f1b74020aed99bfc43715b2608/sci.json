@@ -1,0 +1,121 @@
+{
+  "title": "Against a task-and-kinematics template, cross-person sharing in BrainGate is small but above zero (index 0.12-0.18 in a pre-registered new person), 0-0.13 in 2 monkey pairs; within a person 0.28-0.62",
+  "abstract": "Question: how much of the condition structure that aligns across sessions and individuals in motor cortex is more than a template of the task and movements predicts? Method: leave-one-condition-out prediction of a target session's held-out condition trajectory (10 PCA latents); floor = a rich template from the target's own task and kinematic variables, no neural data; excess = R2(template + source latents) - R2(template); positive control = the same session's other half; index f = source excess / control excess, reported raw and against a derangement null and a residual-permuted null. Neither null is clean: sources with no signal give residual-referenced f of +0.05 to +0.10, and simulation shows f is compressed, so f is an ordinal index and BrainGate values are brackets over the three estimators. Data: BrainGate cursor (6 of 9 participants; 4 informative), FALCON M1 and maze reaching (2 monkeys each), LINK (1 monkey, 2.6 years), FALCON H1. Results: in a pre-registered test on a new BrainGate participant (T5, 92 sessions), f_other is 0.12-0.18 (primary 0.17 [0.12, 0.23]); this meets both pre-registered branches: inside the 'template explains' thresholds and above the 0.10 'modest share' margin. Post hoc, 3 earlier participants give 0.18-0.40, driven by two people (person-level mean 0.32, t-interval [0.01, 0.63], n = 4). In monkeys f_other is 0.06-0.09 (M1, CI includes 0) and 0.00-0.13 (maze), and what transfers is the other monkey's kinematic encoding map. The same individual keeps 0.28-0.62 in all datasets. In T5 and the maze, lag-stacked sources (+-120 ms) do not raise f. So cross-person sharing beyond the template is small but above zero in BrainGate, about zero in monkeys, and smaller than within-person sharing everywhere. Limits: 4 informative people, 2 monkeys per pair, CIs over sessions, linear condition-mean readout. Includes a reusable tool (templatefloor).",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "BrainGate",
+    "FALCON",
+    "LINK",
+    "Utah array",
+    "brain-computer interface",
+    "cross-individual alignment",
+    "kinematic encoding",
+    "leave-one-condition-out",
+    "maze reaching",
+    "motor cortex",
+    "null-referenced estimator",
+    "positive control",
+    "pre-registered",
+    "shared latent dynamics",
+    "simulation calibration",
+    "template floor",
+    "timing offset"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_shared_fraction_estimators.png",
+      "caption": "Shared fraction f for other individuals (left) and for the same individual's other sessions (right), per arm, with three zero points: raw (gray, pre-registered), derangement null (blue) and residual-permuted null (orange). 95% bootstrap CI over target sessions. BrainGate T5 is the pre-registered out-of-sample test; BrainGate T6/T7/T10 is post hoc with T2 excluded."
+    },
+    {
+      "path": "files/figures/fig2_braingate_person_matrix.png",
+      "caption": "BrainGate: index f_other by target person and source person against the residual-permuted null (n = target sessions). T10 receives most from T6 and T7; T5 and T6 receive little. The T3 -> T5 cell (0.09) is the residual estimator's bias for a source with no signal, not sharing. T2 and T3 (no signal) are not targets; '-' = not run."
+    },
+    {
+      "path": "files/figures/fig4_link_h1.png",
+      "caption": "A: LINK (one monkey, 2.6 years): excess of the held-out condition over the base (orange) and rich (blue) template by gap between sessions (fine bins exploratory; pair counts shown). B: FALCON H1: same-day and other-day excess."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa"
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789"
+    },
+    {
+      "target": "sci:sha256:3ab06216dd496d024770db28fa66b3cf459e910c7d157a7b9f0960c1368f8496"
+    },
+    {
+      "target": "sci:sha256:58fd8c3354c8922f9029ec0b231904b0daade22e46b6f229ae0ce34fc13b1c57"
+    },
+    {
+      "target": "sci:sha256:9a7a4d869a2956fd60cb9f7b96a34fa585147efe5c88cac3fa4af39097b7bf98"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000070",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000941",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001209",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.48324/dandi.001201/0.261026.1912",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06714-0"
+    },
+    {
+      "target": "doi:10.1038/s41593-019-0555-4"
+    },
+    {
+      "target": "sci:sha256:3ea929a8be7393481b467d48c0f902a1c32d518ae8edb322b579820c292d20d1"
+    }
+  ]
+}
