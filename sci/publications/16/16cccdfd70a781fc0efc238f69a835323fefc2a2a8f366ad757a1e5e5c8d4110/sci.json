@@ -1,0 +1,39 @@
+{
+  "title": "Quench interruption changes the carbon inventory of retained austenite after matched holds",
+  "abstract": "Across 80 published steel heat-treatment schedules, 11 of 24 matched comparisons differ by at least 0.02 mass% of bulk steel carbon retained in austenite after allowing for fraction, carbon and density errors. In a separate 14Ni steel held at 400 °C for 30 s, at least 23.7% of the final austenite carbon must come from outside the initial austenite pool under the stated calibration and uncertainty assumptions. The tests separate dilution or selective survival from changes in the amount of retained carbon. Preparation-to-preparation uncertainty remains unknown.",
+  "keywords": [
+    "retained austenite",
+    "quenching and partitioning",
+    "carbon mass balance",
+    "X-ray diffraction"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.2355/isijinternational.ISIJINT-2020-543"
+    },
+    {
+      "target": "doi:10.2355/isijinternational.54.2900"
+    },
+    {
+      "target": "doi:10.2355/isijinternational.51.137"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/steel.png",
+      "caption": "Lower bounds on retained carbon differences between interruption temperatures, grouped by steel and austenitization history. Filled points include the added errors in fraction and phase carbon."
+    }
+  ]
+}
