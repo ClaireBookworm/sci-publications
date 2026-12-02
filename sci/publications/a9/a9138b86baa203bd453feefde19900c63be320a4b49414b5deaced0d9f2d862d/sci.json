@@ -1,0 +1,16 @@
+{
+  "title": "A pair cover row exceeds two triple rows in a finite Antihydra test",
+  "abstract": "At the exact six-pair capacity vector for two Antihydra seed slices, all six pairs of four selected groups admit joint cover mixtures, and two triples fail. A wider exact check finds a failed pair on groups 699 and 969. Adding its row gives a certified fractional minimum above the upper bound for adding both older triple rows. Both models give the integral lower bound 83. The test covers 66 seeded arithmetic steps. The blank-tape halting questions remain open.",
+  "categories": [
+    {"scheme":"arxiv","code":"math.CO"},
+    {"scheme":"arxiv","code":"math.OC"},
+    {"scheme":"arxiv","code":"math.LO"}
+  ],
+  "keywords": ["Antihydra","Busy Beaver","fractional cover","blocking inequality","residue arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:57d69a2683910567df3531c07bb2be00b2eda50f64b21dc5990e09eecbf65b47","reason":"Exact fixed-first-root construction and seed slices."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Exact tape reductions and proof sources."},
+    {"target":"doi:10.1007/BF01584085","reason":"Blocking formulation for nonnegative cover prices."}
+  ]
+}
