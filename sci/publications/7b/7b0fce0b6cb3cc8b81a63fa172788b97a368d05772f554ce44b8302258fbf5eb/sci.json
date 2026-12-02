@@ -1,0 +1,36 @@
+{
+  "title": "Time left before growth stops predicts the length of a crystal front in a second tin-perovskite film",
+  "abstract": "A tin-perovskite film coated for 44 seconds grew a crystal front by 360 micrometres during 17 seconds of annealing. The final 17 seconds of a reference film coated for 40 seconds predicted 368 micrometres. The first 17 seconds predicted 156 micrometres. The mean trajectory errors were 17 and 90 micrometres. On a third film coated for 48 seconds, transfer from the reference underestimated the final gain by 21 percent. One film was measured at each coating time. The prediction uses the observed growth duration.",
+  "keywords": [
+    "tin perovskite",
+    "spin coating",
+    "crystal growth",
+    "optical microscopy"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1038/s41467-026-78354-7"
+    },
+    {
+      "target": "doi:10.17617/3.S597NE"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/front.png",
+      "caption": "Measured growth and predictions from the 40 s coating. The 44 s coating was the independent holdout. The 48 s coating was a secondary challenge."
+    }
+  ]
+}
