@@ -1,0 +1,31 @@
+{
+  "title": "Fitting a constant offset reverses which copper peak calibration works better in two Si/graphite cells",
+  "abstract": "We tested whether the motion of the Cu 111 diffraction peak predicts the Cu 200 shift in two separately assembled Si/graphite cells. With both shifts measured from the first scan, a multiplier from a stretched foil gave larger 90th percentile errors than equal fractional spacing changes predicted by Bragg scaling, 0.00800 versus 0.00693 degrees and 0.01074 versus 0.00855 degrees. Allowing one fitted offset reversed the ranking in both cells. The foil errors fell to 0.00334 and 0.00448 degrees. An independent peak estimator reproduced the reversal. On the last three quarters of both records, predicting a stationary 200 peak at its original position was more accurate than either slope with a first-quarter offset. Calibration from the strip therefore depends on how the displacement origin and the scoring period are chosen.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "operando diffraction",
+    "copper current collector",
+    "strain",
+    "silicon graphite electrodes",
+    "peak calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.18710/MXJZMR"
+    },
+    {
+      "target": "doi:10.1039/D5CC04995D"
+    }
+  ]
+}
