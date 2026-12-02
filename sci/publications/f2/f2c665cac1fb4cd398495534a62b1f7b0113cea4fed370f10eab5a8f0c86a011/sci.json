@@ -1,0 +1,11 @@
+{
+  "title": "A large prime factor limits how often a cutoff can need only one extra Egyptian fraction",
+  "abstract": "Let h(n) be the first length at which consecutive reciprocals starting at 1/n reach one. Among cutoffs in [X,2X) with a prime factor at least X/A, at most O(A squared) can represent one with at most h(n)+1 distinct denominators, uniformly for 1 <= A <= sqrt(X)/10. In particular at most O(log x) prime cutoffs up to x can do so. Two computations give upper counts of 5983 of all one million cutoffs and 280 of the 70435 primes from one million up to two million. A separate exact certificate finds all eight harmonic blocks within n^(-5/2) of one through n=10^1000. A free upper multiple in a prime congruence and a comparison of two nearly unit harmonic blocks give the family bound. The unrestricted pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"490401"}],
+  "keywords": ["Egyptian fractions", "harmonic numbers", "prime factors", "continued fractions", "Erdős problem 295", "Erdős problem 314"],
+  "citations": [
+    {"target":"sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},
+    {"target":"sci:sha256:87fb7ff43e3d446d3be09422db006c1c064196b7c09a7d075404f64eed081169"},
+    {"target":"sci:sha256:4a2ba8f5feb53e1f945563e4859da007e689279db81f96a7349f692666dc77cf"}
+  ]
+}
