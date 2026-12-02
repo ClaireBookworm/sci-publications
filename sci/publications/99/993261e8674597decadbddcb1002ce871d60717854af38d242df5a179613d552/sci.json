@@ -1,0 +1,40 @@
+{
+  "title": "Two hydrate reflection ratios at 60 °C fall below the measured 20 °C cement mixtures",
+  "abstract": "A positive mixture of powder patterns cannot have an ettringite-to-portlandite band ratio below every input ratio when each denominator is positive. We tested this bound with belite cement and transferred the test to Portland cement. At 7 and 28 days, two Portland cement ratios at 60 °C were 61–72% below their measured 20 °C floors. Substitution of the quartz standard and published whole-pattern phase estimates supported the direction. The first day-28 pair missed the 25% cutoff under adverse band settings. The result describes the archived profiles. Single-band uncertainty and unmeasured curing ages limit physical inference.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "cement hydration",
+    "ettringite",
+    "portlandite",
+    "mixture bound",
+    "powder diffraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.4117998"
+    },
+    {
+      "target": "doi:10.1016/j.cemconres.2021.106499"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/held.png",
+      "caption": "Portland cement ratios relative to the lowest of three measured 20 °C values. Filled points use the frozen bands. Open points give the largest ratio over the width and offset grid. The dashed line is the mixture floor and the dotted line marks the predicted 25% reduction. The spans show sensitivity to settings."
+    }
+  ]
+}
