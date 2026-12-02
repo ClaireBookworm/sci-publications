@@ -1,0 +1,37 @@
+{
+  "title": "Sub-bin centering of one peak reverses a diffraction model comparison in a heated Sn–Pb perovskite device",
+  "abstract": "We tested whether a low-angle diffraction peak could predict two high-angle peaks during heating of mixed Sn–Pb perovskite solar cells. On the complete held preparation, a detector-radius scale gave 0.46 native bins of mean absolute error, compared with 1.56 for a direct reciprocal-spacing scale. Changing only the low-angle center from its quadratic apex to a seven-bin centroid reversed the choice. Errors became 0.81 and 0.39 bins. Along the measured change between the two center rules, shifts of 0.23–0.37 bins at the four later times gave equal error. Both models were detectable under known shifts of the native profiles. This limit applies to the archived line cuts and does not establish physical detector motion or lattice strain.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/smll.202513081"
+    },
+    {
+      "target": "doi:10.14459/2026mp1840060"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "diffraction",
+    "peak position",
+    "thermal aging",
+    "calibration"
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "Mean absolute prediction errors across two high-angle peaks at four later times. High-angle centers are fixed at their quadratic apices. Changing the low-angle center reverses the model ranking in the held series. The template uses seven points."
+    }
+  ]
+}
