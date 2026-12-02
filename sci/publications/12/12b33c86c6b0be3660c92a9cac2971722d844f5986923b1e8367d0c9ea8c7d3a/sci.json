@@ -1,0 +1,49 @@
+{
+  "title": "A low-angle band advanced the all-feature diffraction onset by 27.9 seconds in one MAPbBr₃ film at a 5% threshold",
+  "abstract": "In one 40-second spin coat, a low-angle band supplied 99.45% of detected feature intensity before antisolvent addition. At 5% of the terminal product reference and ten-frame persistence, all features crossed at 3.9 s and product matches at 31.8 s. At 10% both crossed at 31.8 s. An exact threshold interval fixes the latter onset for every allowed assignment of unindexed intensity. Seven diffraction maps confirm the low-angle band and show later growth of two cubic product peaks. The experiment does not identify the origin of the band.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "crystallization",
+    "diffraction",
+    "antisolvent",
+    "detection threshold"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.6683659"
+    },
+    {
+      "target": "doi:10.5281/zenodo.6683626"
+    },
+    {
+      "target": "doi:10.5281/zenodo.6683617"
+    },
+    {
+      "target": "doi:10.1038/s41524-022-00778-8"
+    },
+    {
+      "target": "doi:10.1080/08940886.2022.2112499"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/timing.png",
+      "caption": "Left, total and product-matched feature intensities at 10 Hz. The horizontal line marks the primary threshold. Right, local contrast of three cubic Bragg shells in seven processed maps. The vertical lines mark the nominal antisolvent addition."
+    }
+  ]
+}
