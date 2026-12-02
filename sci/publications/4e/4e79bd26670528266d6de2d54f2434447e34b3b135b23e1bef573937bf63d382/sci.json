@@ -1,0 +1,36 @@
+{
+  "title": "One zone-axis view detects one of 20 consensus sites on an olivine dislocation wall",
+  "abstract": "Four diffraction band-edge views each detected 20 of 20 consensus locations on one olivine wall. A view at the [001] zone-axis centre detected one at the same 5% background calibration budget. Independent background corridors gave zero to five calls in 80 windows per view. A peak detector recovered all 20 sites after measured band-edge contrast was added to the zone-axis image, and seven at half amplitude. The five images cover one boundary. These counts quantify visibility in this field.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3705"
+    }
+  ],
+  "keywords": [
+    "olivine",
+    "electron channeling contrast imaging",
+    "dislocation wall",
+    "defect visibility"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1029/2026JB034771"
+    },
+    {
+      "target": "doi:10.5281/zenodo.20128369"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/visibility.png",
+      "caption": "Left, detected locations at equal background budget in four band-edge views and one zone-axis view (e). Right, recovery by the peak detector after equal-dwell band-edge contrast was added to view e."
+    }
+  ]
+}
