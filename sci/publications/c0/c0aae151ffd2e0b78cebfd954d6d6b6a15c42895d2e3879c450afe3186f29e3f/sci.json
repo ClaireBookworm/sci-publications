@@ -1,0 +1,40 @@
+{
+  "title": "A stopped cement paste released 3.50 g more mass above 550 °C per 100 g of residue",
+  "abstract": "Wet and solvent-arrested aliquots of a 50-day cement paste at water/cement 0.65 lost 3.38 and 6.88 g between 550 and 950 °C per 100 g remaining at 975 °C. Removing low-temperature water alone cannot explain the difference. Across three extrapolated baseline slopes and independent window shifts, the held difference stayed above 1.39 g. The smaller discovery difference at water/cement 0.45 could vanish under baseline correction. Treatment, specimen and measurement day remain confounded.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "cement hydration",
+    "thermogravimetry",
+    "solvent arrest",
+    "portlandite",
+    "mass balance"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.3390/ma14226953"
+    },
+    {
+      "target": "doi:10.5281/zenodo.5599198"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/loss.png",
+      "caption": "Arrested minus wet mass on the same 975 °C residue basis. The drop between the marked temperatures gives the excess late loss."
+    }
+  ]
+}
