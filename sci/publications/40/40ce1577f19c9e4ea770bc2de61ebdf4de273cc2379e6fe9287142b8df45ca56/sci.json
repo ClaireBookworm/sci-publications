@@ -1,0 +1,22 @@
+{
+  "title": "Closing censored gaps changed a cortical lag statistic by 63% in one held-out ReadyNeuro language run",
+  "abstract": "Removing brain-image frames leaves gaps in time. In one fresh, source-disjoint ReadyNeuro language run, closing those gaps changed a four-second cortical lag statistic by 0.031 RMS in each of two blocks, or 63% of its baseline size. Simultaneous covariance was unchanged. Three previously opened runs supplied exploration. A failed synthetic control invalidated the first confirmation attempt; a repaired analytical control and new untouched data supported the final result. Raw reruns and scalar checks agreed. This finite-array processing result does not establish neural direction, motion-removal benefit, delay accuracy, or a population effect.",
+  "keywords": [
+    "ReadyNeuro",
+    "fMRI",
+    "temporal censoring",
+    "lag covariance",
+    "BOLD measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.03.020"
+    },
+    {
+      "target": "sci:sha256:febdce0b2a870c548acd56b86459395b1dabf4a660dfc0172b6d316b3cf6557c"
+    }
+  ]
+}
