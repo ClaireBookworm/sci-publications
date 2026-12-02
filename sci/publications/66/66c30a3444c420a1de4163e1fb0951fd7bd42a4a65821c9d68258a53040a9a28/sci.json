@@ -1,0 +1,43 @@
+{
+  "title": "One constant-speed front from the buried interface cannot account for the product reflection in a printed FAPbI₃ film at the reported sampling depth",
+  "abstract": "In one seeded FAPbI₃ printing run, the product reflection rose from 20% to 80% in 46.2 s. A single constant-speed front starting at the substrate at or after deposition can spend at most 0.29 s on this rise at the reported thickness and sampling depth. Fitting both crossings requires an effective intensity depth of at least 472 nm. The archive gives 4.73 nm. Under the same assumptions, multiple fronts with a common speed would need a start-time span of at least 45.9 s. Texture, changing speed and a changing optical field remain possible.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "grazing-incidence diffraction",
+    "crystallization front",
+    "perovskite films",
+    "sampling depth",
+    "growth kinetics"
+  ],
+  "display": [
+    {
+      "path": "files/depth.png",
+      "caption": "Maximum time between the 20% and 80% levels for one constant-speed buried front in an 820 nm film reaching 20% by 34.07 s. The dashed line gives the measured duration."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1002/smll.202505895"
+    },
+    {
+      "target": "doi:10.14459/2025mp1793540"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1126/sciadv.abb2412"
+    }
+  ]
+}
