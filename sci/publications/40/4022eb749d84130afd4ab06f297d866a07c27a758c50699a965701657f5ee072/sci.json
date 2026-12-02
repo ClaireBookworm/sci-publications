@@ -1,0 +1,31 @@
+{
+  "title": "Square sums of two large Egyptian denominators force primes onto a third term",
+  "abstract": "Let h be the harmonic crossing length from N, fix a length allowance h+s, and set B=N+h+s−1. For every X≤N≤2X, one common prime set constrains any pair x,y>2B with x+y=M². Each marked prime dividing M must divide a further denominator above 2B. The set reaches down to a constant times X/(log X)² and sieves a fraction asymptotic to 2 log log X/log X of integer roots when only two terms are large. A separate valuation-one test at s=2 excludes all 15 positive cofactor sums at a single prime. At N=10000, s=6, five individually affordable primes jointly exclude square sums whose root they all divide. If all 153 tested primes divide the root and there is one further large term, at least 134 divide it. At cutoffs 3 through 10, requiring exactly two denominators above 2(N+k−1) with square sum raises the least length k by exactly one. The unrestricted pointwise excess question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "quadratic residues",
+    "harmonic sums",
+    "prime divisibility",
+    "Erdős problem 295"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:1d9d0194ebb5fb6df65217302c8c933da8529be86b6a34abab2ddf4e5d007f3b"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
