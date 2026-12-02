@@ -1,0 +1,40 @@
+{
+  "title": "Two fixed-rate steps from a common start miss the late volume drop of a spin-crossover crystal at 40 K",
+  "abstract": "At 40 K, a spin-crossover crystal held nearly constant unit-cell volume for about 150 minutes before a second drop. We derive a timing bound for an additive signal from a mixture of regions with arbitrary fixed rates. If each starts at the beginning of the hold and can take at most two successive exponential steps, the middle volume exceeds its permitted upper limit by 1.20 cubic angstroms per formula unit after the full plotted bars are allowed. Removing the most influential measurement leaves 0.30 cubic angstroms. Doubling all vertical allowances removes the exclusion. With time allowances of about half a scan interval, any two-step model with staggered starts needs some activation after 125 minutes. Twinning can change the volume readout independently of phase fraction. Eleven optical holds in another compound showed no corresponding violation.",
+  "keywords": [
+    "spin crossover",
+    "isothermal relaxation",
+    "unit-cell volume",
+    "thermal history",
+    "sequential reactions"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.86.064106"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.85.094101"
+    },
+    {
+      "target": "doi:10.1016/j.cplett.2021.138442"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/plateau.png",
+      "caption": "Measured volume bounds on the 40 K plateau and the upper volume permitted by a two-step common-start model between 58 and 248 min, shown at nominal times."
+    }
+  ]
+}
