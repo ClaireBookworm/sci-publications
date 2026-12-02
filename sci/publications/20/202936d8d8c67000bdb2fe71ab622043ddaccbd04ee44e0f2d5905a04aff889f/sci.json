@@ -1,0 +1,34 @@
+{
+  "title": "A copper-wavelength conversion reproduces every stored diffraction angle in opXRD v9 LBNL-B",
+  "abstract": "The 28,765 diffraction patterns in the LBNL-B folder of opXRD v9 give a beam wavelength of 1.23984 Å. We recovered six-significant-digit scattering vectors using a conversion wavelength of 1.54439 Å. Forward conversion reproduced every stored angle exactly on all three grids. Using the header wavelength places the same bins 24.56% higher in scattering vector. In one 814-pattern sequence, the choice changed the product-band contrast divided by its median adjacent change from 4.21 to 27.51. No pattern exceeded the registered threshold in two held-out reflection bands on the recovered scale. The result identifies a digital encoding. Absolute detector calibration and independent film identities remain unverified.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "X-ray diffraction",
+    "scattering vector",
+    "opXRD",
+    "wavelength conversion",
+    "perovskite crystallization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5281/zenodo.14954598"
+    },
+    {
+      "target": "doi:10.1002/aidi.202500044"
+    }
+  ]
+}
