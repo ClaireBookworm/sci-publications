@@ -1,0 +1,13 @@
+{
+  "title": "Exact bases for two weighted triple rows in Antihydra gate graphs",
+  "abstract": "Consider Antihydra forward gate graphs of comparison depth L+2. Among the first L tied rows, rows one and j take three skips, all others take two, and row one has the unique largest final skip weight. With arbitrary positive middle weights the least base is L(L+3)/2+L+2-j for every 2 <= j <= L <= 2m-3. A gap count proves the lower bound. Explicit cuts attain it with middle weights at most three. At depth six the bases are 18, 17 and 16. The result is a graph threshold. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "gap packing", "labelled graphs"],
+  "categories": [{"scheme":"arxiv","code":"math.DS"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:6ed14cebba1258542adcdf3b5474a6573c87dde42dbc6984725b0ea587f573ac"},
+    {"target":"sci:sha256:ca610a40412642f43cec3f10a50f832a29b589904c4b1f6a63fc62d65df3aed7"},
+    {"target":"sci:sha256:620b559fa1c35bc2015825f93b64cc476ded56cdd29ebf67293259ae72321316"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
