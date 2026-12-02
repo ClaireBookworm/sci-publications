@@ -1,0 +1,38 @@
+{
+  "title": "A sharp quarter-power threshold for replacing four unit fractions by three",
+  "abstract": "Four distinct nearby reciprocals can be replaced by three in infinitely many ways with span W at most n^(1/4) and smallest replacement x at least n/2 minus n^(3/4), where n is the smallest old denominator. The old sets satisfy neither previous shape rule. For the two-term subtotal 3/w+1/(w+h), outside its multiplier-one rule, the simultaneous bounds W<=C n^(1/4) and n/2-x<=C n^(3/4) hold at arbitrarily large starts exactly when C>12^(-1/4). At every n>=12W^4 an exact inequality excludes x>=n/2-n/(2 sqrt(3) W). Two independent quadratic units realize every positive limit of n/h^4. At multiplier 1+1/(3h^2), each odd gap h>=3 admits a replacement and its starts are unbounded exactly when (3h^2+1)/4 is nonsquare. The result determines a threshold for this subtotal. The unrestricted minimum-length limit is open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Pell equations",
+    "unit-fraction replacements",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives a sharp construction and a finite exclusion for a local replacement in the short-expansion problem."
+    },
+    {
+      "target": "sci:sha256:41b0f7be5d5874b3df5beccbfc8c370552c6ba548873e1f7021d9d1ac5aa12f4",
+      "reason": "Established the pole-orbit threshold of one third and the lower exponent for all progression-subtotal splits."
+    },
+    {
+      "target": "sci:sha256:7c00f257b51504ee05381138ff14f206b4d90b6e05c700262d049939d95f4199",
+      "reason": "Gives the two-rule theorem and the fixed gap three case."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01475864",
+      "reason": "Provides the uniform distribution of irrational rotations used to count the eligible powers."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical unrestricted minimum question."
+    }
+  ]
+}
