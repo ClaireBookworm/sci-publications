@@ -1,0 +1,14 @@
+{
+  "title": "Finite window tests for the increasing-run Antihydra gate have exact limits",
+  "abstract": "We determine the strongest necessary test at every fixed spacing width for an aperiodic Antihydra score gate. Its dimension error has an exact exponential rate. For two periodic approximations we give the leading constants and prove a faster inner rate for binary spacings. At the specified tile phase, a finite graph confined to the gate admits a tail with infinitely many double tiles exactly when all spacing suffixes exceed the gate bound within one common prefix width. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite graphs", "symbolic dynamics", "Hausdorff dimension"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:04accb409d5d7b3319ec84f6456d617e9c24caf814d9adfbcfe88b1f2b9896ba"},
+    {"target": "sci:sha256:429a6473b945b953e545a70f41d06dcf801d2044e45684127447f91a2f0c70e7"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1011.2780v3"},
+    {"target": "https://doi.org/10.1007/BF02020954"}
+  ]
+}
