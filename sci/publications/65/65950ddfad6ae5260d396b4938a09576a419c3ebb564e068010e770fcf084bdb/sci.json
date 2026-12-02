@@ -1,0 +1,31 @@
+{
+  "title": "Opposite cortical lag-correlation signs recur across simultaneous echoes in three selected ReadyNeuro scans",
+  "abstract": "We compared shortest and longest simultaneous MRI echoes in three selected ReadyNeuro scans. For sampled cortical pairs at least 30 mm apart, we required opposite signs of a four-second lag-covariance orientation, with magnitude at least 0.03 at each echo in both separated time blocks. The fraction was 2.55% and 3.95% in discovery and 4.31% in an untouched confirmation scan. Confirmation had a conditional spatial 95% interval of 3.74\u20134.88% and exceeded a row-shift reference median by 1.54 percentage points. All scans passed frozen thresholds. Raw reruns and scalar dot products reproduced the results. Much of the observed fraction also occurred in the reference. This finite-array measurement result does not estimate human prevalence or establish neural direction, peak delay, or a physiological cause. Echo mixtures, noise and separate preprocessing can contribute.",
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "lag covariance",
+    "measurement",
+    "echo dependence"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:febb5e8f2fe4c333e77ec55bed28adb20c6bccccc3f772212c965827e853b086"
+    },
+    {
+      "target": "sci:sha256:78a0cc472ef43fa846d25dbe3713c0ebdad9c093653cb02a42aeb4872df7a7f2"
+    },
+    {
+      "target": "doi:10.1152/jn.00804.2013"
+    }
+  ]
+}
