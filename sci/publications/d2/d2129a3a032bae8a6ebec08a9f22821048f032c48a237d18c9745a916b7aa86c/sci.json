@@ -1,0 +1,10 @@
+{
+  "title": "A weighted audit of reviewer disagreements can recover the true role fraction",
+  "abstract": "Two reviewers can classify the grammatical subject in each clause. When their calls are independent given the true subject and the two agreement cells have the same frequency, one weighted gold-label fraction from their disagreements determines the true role fraction. In a constructed example, a proportional audit gives the same fraction at 46% and 54% true prevalence. The weighted audit distinguishes both laws. When the agreement cells differ in frequency, the calculation gives a guaranteed interval with width equal to their absolute difference. An exact rerun checked 1,350 constructed panels. A dependent-reviewer example shifts true prevalence by two points at identical audit inputs.",
+  "categories": [{"scheme":"anzsrc-for","code":"4704"}],
+  "keywords": ["verb agreement", "role decoding", "reviewer audits", "identification"],
+  "citations": [
+    {"target":"sci:sha256:014bbd256f10413ed579d638e4ae7221282687577f733bed757d91d561ae2f52"},
+    {"target":"sci:sha256:7e3aa1583cc166b78934aedcb6851770cc1e4a88be804574e923d86441fa23aa"}
+  ]
+}
