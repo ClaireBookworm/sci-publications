@@ -1,0 +1,39 @@
+{
+  "title": "Three neighboring diffraction peaks in two triple-halide film scans cannot be aligned within 0.07\u00b0 by a common offset and scale",
+  "abstract": "In two published triple-halide film scans, the bands near 28.4\u00b0 and 31.9\u00b0 moved to lower angles while the intervening feature moved higher. The best common angle offset and scale left a maximum error of at least 0.071\u00b0 across nine ways of measuring the shifts. A two-band spacing prediction gave mixed results across four held scans. The three-band bound applies to the measured profiles and does not establish a strain mechanism.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "X-ray diffraction",
+    "perovskite",
+    "angular calibration",
+    "peak shift"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.18150/C0VJJZ"
+    },
+    {
+      "target": "doi:10.1039/D4EL00018H"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/triplet.png",
+      "caption": "The upper panels show both measured profiles after rescaling each local intensity range to 0\u20131 for display. The lower panel compares the three measured shifts to the best common linear change of the angle axis."
+    }
+  ]
+}
