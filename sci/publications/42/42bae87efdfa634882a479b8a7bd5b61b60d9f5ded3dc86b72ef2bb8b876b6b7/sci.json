@@ -1,0 +1,28 @@
+{
+  "title": "Acquisition-phase-preserving shifts induce squared-change correlation in two ReadyNeuro TR3 runs",
+  "abstract": "We tested a surrogate-data rule for fMRI stored at one-second intervals after acquisition every three seconds. A surrogate is a rearranged signal used as a comparison. We squared each cortical signal change, standardized it, and shifted each row independently. Shifts constrained to whole acquisition cycles retained mean pair correlation of 0.02390 and 0.00654 in two untouched studies. Unrestricted shifts had exact expected correlation zero. Both studies passed the frozen 0.005 effect threshold. Direct shift simulations reproduced the calculation. This is a finite-run calibration of a nonlinear null model, not evidence of synchronized neural activity or a population effect.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "temporal interpolation",
+    "surrogate data",
+    "squared increments"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2015.11.055"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0222796"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0141358"
+    }
+  ]
+}
