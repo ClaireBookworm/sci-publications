@@ -1,0 +1,55 @@
+{
+  "title": "One short refinement realizes every locally possible residue pair for the last two Egyptian fractions",
+  "abstract": "Fix a modulus m and a sum of distinct unit fractions. With O(1+log log(3m)) extra terms, one can keep all but the original greatest denominator and construct a common initial list whose last two terms realize every locally possible ordered residue pair. Every larger exact length works. The denominator n being split can have any prescribed residue. For a given n the local condition is m gcd(m,x−n,y−n) dividing xy−n(x+y). Full coverage holds exactly when the divisors f of C² with Rf<C cover all units modulo m, where n=RC and R contains the full prime powers over m. When m divides n this realizes the complete prime-power cover. The worst-case order in extra length is sharp. At cutoff 28, two 52-term witnesses with fixed first 50 terms have 8401 and one terminal completions. In the first case the ordered residue pair (0,11) modulo 42 has none and its reversal has two. The pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "residue classes",
+    "divisor sums",
+    "unit fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Determines exact ordered residue restrictions on a last pair and their length cost at every cutoff."
+    },
+    {
+      "target": "sci:sha256:245881339f4282cc28259266da6363f9c8af9a520d65c55d6ce55a7589677a9c",
+      "reason": "The largest-multiple bound supplies the short common starting expansion."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform length for a rational target and earlier use of divisor splits."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/prime-cover-verification.md",
+      "reason": "Established the prime-power cover for the finite search and the terminal factor checks."
+    },
+    {
+      "target": "https://arxiv.org/abs/1606.02117v1",
+      "reason": "Uses divisors in a congruence class to construct expansions with restricted denominators."
+    },
+    {
+      "target": "https://arxiv.org/abs/2512.22083v2",
+      "reason": "Studies a prescribed actual denominator at specified lengths."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "Supplies the first of the two full 52-term inputs."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Supplies the second full 52-term input and the unrestricted cutoff-28 bracket."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical source on the minimum number of terms at a cutoff."
+    }
+  ]
+}
