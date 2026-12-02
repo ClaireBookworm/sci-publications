@@ -1,0 +1,43 @@
+{
+  "title": "A split diffraction peak is visible on individual detector rows in one forming MAPbIBr₂ film",
+  "abstract": "Three exposures of one forming MAPbIBr₂ film show a split first-order diffraction peak before angular averaging. On the central detector row the raw counts at the same three pixels were 383–172–1121, 400–195–1088 and 413–205–1136. A single peak on these pixels requires relative changes of at least 33.7–38.0%. The smallest required tolerance among five adjacent rows and three exposures was 20.0%. A twofold angular contrast forecast failed, and moving the three sample columns by one pixel could erase the certificate. Angular averaging is unnecessary to produce this recorded split. A separate detector position and repeat deposition are needed to establish its physical origin.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite crystallization",
+    "grazing-incidence diffraction",
+    "detector pixels",
+    "peak splitting",
+    "angular averaging"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.14459/2022mp1688636"
+    },
+    {
+      "target": "doi:10.1039/D5EE05540G"
+    },
+    {
+      "target": "sci:sha256:986b128b8f25cd4e8bec2f3c3a15197b310d34a938c7c5251eee169e5b4c68e6"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/profile.png",
+      "caption": "Raw counts along one detector row. Three consecutive exposures contain a local maximum at radius 226, a valley at 229 and a second maximum at 232 pixels. The later frame 444 has one main reflection. Each marker is one pixel."
+    }
+  ]
+}
