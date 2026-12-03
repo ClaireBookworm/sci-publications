@@ -1,0 +1,15 @@
+{
+  "title": "The reduced square–pronic Hankel denominator still has cubic degree",
+  "abstract": "Positive square and pronic switch positions give the joint generating function with coefficients X^floor(j^2/4). Its direct alternating Padé system has a Hankel determinant and one replacement minor per coefficient. We compute their exact greatest common divisor at all widths. At even width n=2r the degree after cancellation is (r^3-r)/3, and the odd widths also have a cubic leading term. The proof combines consecutive determinant identities with a Gaussian-binomial rank calculation at roots of unity. The degree stays cubic after evaluating at Z=X^t for every integer t>=2. This rules out quadratic symbolic degree by this cancellation route. Rationality of the specialized 2-adic seed and both blank-tape halting decisions stay open.",
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}, {"scheme": "arxiv", "code": "cs.LO"}],
+  "keywords": ["Antihydra", "Hankel minors", "cyclotomic factor", "Pade approximation", "partial theta series"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:7109651beff887c76302add47c0d440e04b81c10b261915604472f64b9a40818", "reason": "Closest Antihydra obstruction for agreement with a single quadratic switch model."},
+    {"target": "sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a", "reason": "The cap-nine guarded symbolic loops define the ordinary-lift question."},
+    {"target": "https://arxiv.org/abs/math/0506086v1", "reason": "Closest single-series partial theta approximation method, in the real completion."},
+    {"target": "https://doi.org/10.1007/s10231-016-0602-7", "reason": "Primary source connecting Hankel determinants and p-adic Pade approximation."},
+    {"target": "https://doi.org/10.1016/0001-8708(92)90046-n", "reason": "Gaussian binomial congruences used in the root-of-unity rank proof."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Pinned published reductions for the two Turing machines."}
+  ]
+}
