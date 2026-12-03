@@ -1,0 +1,68 @@
+{
+  "title": "A translation test limits the possible low denominators in short Egyptian fractions",
+  "abstract": "Let h(N) be the first consecutive harmonic crossing length. Fix s and 0 < β < 1. At every sufficiently large cutoff N, a window of width O((log N)²) admits at least floor(exp((log N)^β)) repeated, balanced binary masks. With the other low entries fixed, at most one mask occurs in an exact expansion of length h(N)+s, even when all denominators above twice the consecutive endpoint are free. A rational translation bound prices their signed mass differences. For fixed period, a separate result permits windows of square-root width. A weighted sum of harmonic numbers at positive-leading integer polynomial endpoints has bounded signed unit length precisely when the integer weights cancel in each constant-shift class. At cutoffs 18 and 22 we certify a unique full optimum under specified low-exterior conditions. At 10⁹ all 322 tested candidates require at least six signed corrections. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fraction expansions",
+    "harmonic numbers",
+    "rational approximation",
+    "digamma function",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on extra terms in short sums of unit fractions."
+    },
+    {
+      "target": "sci:sha256:6556f5175dd096aa5adf219dfdbf8a29bb94fcaf902d4ffcdf47094640d4d16b",
+      "reason": "Closest contiguous-window theorem and monic endpoint classification."
+    },
+    {
+      "target": "sci:sha256:4c1ffe52a8c3821e976e38fc59f6272eca029ce6cc72b7d13a393323c0c23769",
+      "reason": "Earlier signed-run method."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Previous finite list of candidate numerical tail sums."
+    },
+    {
+      "target": "sci:sha256:0762cc67d87900d1ccea10c7ecbd9b930a6ff46494114ca2182cf3fdf442e812",
+      "reason": "Native final-pair algorithms and previous triple census."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent finite cutoff-22 minimum."
+    },
+    {
+      "target": "https://arxiv.org/abs/1203.4200v1",
+      "reason": "Translation orbits in rational summation."
+    },
+    {
+      "target": "https://arxiv.org/abs/2203.15047v4",
+      "reason": "Polynomially bounded structure containing the normalized log gamma function."
+    },
+    {
+      "target": "https://doi.org/10.1112/S0024611500012648",
+      "reason": "Multisummability and the gamma input."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, 1971."
+    },
+    {
+      "target": "https://dlmf.nist.gov/5.5",
+      "reason": "Digamma multiplication and recurrence."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Branch’s two 41-term lists."
+    }
+  ]
+}
