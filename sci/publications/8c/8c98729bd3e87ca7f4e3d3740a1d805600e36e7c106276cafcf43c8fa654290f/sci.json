@@ -1,0 +1,50 @@
+{
+  "title": "Sharp widths for changing a shortest Egyptian fraction expansion at the next cutoff",
+  "abstract": "In every large dyadic interval an explicit progression contains X^(1−o(1)) cutoffs n at which two shortest Egyptian fraction expansions at n and n+1 differ only at n and in a narrow interval around en. With at most R=floor(sqrt(log X)/(log log X)^2) other changes, the least radius is (n/R)(e|e−1−Δ|+O(1/R)), where the length jump Δ is one or two. For n=ap^v at fixed a and sufficiently large prime p, the exact least radius over complete switches removing n is p^v times a finite signed cofactor radius. At p≥149 removing p^v requires changing a denominator at least 6p^v. At any large cutoff with bounded excess the minimum lengths for a chosen family of nearby rational targets follow one rounded golden-ratio sequence for order log N/log log N steps in either direction. A separate counting argument gives natural densities e−2 and 3−e for increases and decreases in the number of unrestricted shortest lists. These results leave Erdős’s pointwise excess question open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Erdős problem 295",
+    "prime powers",
+    "Diophantine approximation",
+    "shortest representations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:bf3d83ef7934834cbd9d91cc14178428877471f1cbd6e579bfe5cb1b760dfb8c"
+    },
+    {
+      "target": "sci:sha256:17e00c7c497424bc425da95b7b7a63e94d80b7a4b97946beedabc1b0e9647b05"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:8b7302556ee83005828c9b3df36e92fc94c8e9de27251f53645905a37efa68d3"
+    },
+    {
+      "target": "sci:sha256:ec43027e6685dddc956340a101d3ae0e79a3f4ed93f0c17a9c622d930936bb2c"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    },
+    {
+      "target": "https://tenenb.perso.math.cnrs.fr/PPP/RST.pdf"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    }
+  ]
+}
