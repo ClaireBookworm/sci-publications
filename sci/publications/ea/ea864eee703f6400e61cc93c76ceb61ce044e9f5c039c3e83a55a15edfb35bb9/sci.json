@@ -1,0 +1,16 @@
+{
+  "title": "A rational orbit test for context-free Antihydra parity languages",
+  "abstract": "Fix an integer sum of two normalized Antihydra counters and a finite cap on primitive neutral credit returns for each. The allowed parity prefixes on one counter have an infinite context-free sublanguage exactly when a rational pair with that sum passes both rules forever and the selected counter stays in the real interval from minus one to zero. The resulting sublanguage can be regular. For a fixed cut of the seeded two-counter model, exact searches exclude all prescribed reduced odd denominators up to 2,047 and all periods of at most 30 tests beginning at the first return. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "context-free languages", "rational orbits", "2-adic integers"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:471192a986fe9ca19975825b3788fb782279affe8730233d27429d6c117178f0"},
+    {"target": "sci:sha256:7086358269d84aff55b4a5195ffcd3330c8b6ffed5ddd663cd7a9dbc2cf24a32"},
+    {"target": "sci:sha256:d96283a98f8ee576e44fc62a7a761a43d711f176a4bb647e82f5320a14312abe"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-X"},
+    {"target": "https://doi.org/10.1007/BF01694004"}
+  ]
+}
