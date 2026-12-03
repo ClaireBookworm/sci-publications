@@ -1,0 +1,28 @@
+{
+  "title": "One EuTe₄ device needs a 107 K temperature allowance to fit its 300 K post-pulse resistance",
+  "abstract": "The resistance after a 2.7 V pulse in one EuTe₄ device was 30.4 kΩ at a nominal 300 K. Its measured heating and cooling traces can account for that reading only with a temperature allowance of at least 107.04 K when a combined resistance factor of 1.20 is allowed. The result is specific to the measured thermal traces. An independent device gave 6.84 K and 16.55 K from its two starting histories, missing the forecast that both exceed 10 K. Scaling the second device’s traces to the zero-pulse values reduced both allowances to zero. The data constrain a temperature-error explanation for one reported transport endpoint. Structural phase fractions remain unmeasured.",
+  "keywords": [
+    "EuTe4",
+    "thermal hysteresis",
+    "resistance",
+    "temperature uncertainty",
+    "charge density wave"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
