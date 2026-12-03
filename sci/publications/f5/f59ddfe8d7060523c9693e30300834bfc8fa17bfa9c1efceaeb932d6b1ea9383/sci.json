@@ -1,0 +1,76 @@
+{
+  "title": "Parity of length changes in short Egyptian fraction expansions",
+  "abstract": "Keep the denominators outside ±1 modulo an odd m fixed in a shortest Egyptian fraction expansion at cutoff N. Throughout N^(1/3+ε) ≤ m ≤ N^(1/2−ε), one original donor can supply every positive even gain, while every odd gain is at least (1−o(1))m³/(4eN). The harmonic relaxation with the same exterior attains this threshold and changes to an exact count bound above the critical ratio m²/N = e²−1. At smaller primes p ≤ N^(1/8−ε), every gain attains its minimum donor count. At cutoff 22 the unrestricted minimum is 41. For changes modulo 17 the first odd gains are 13, 13 and 11 on three specified shortest lists. Every even and every subsequent odd gain occurs, with optimal donor counts. For every prime p ≥ 17 a separate certificate excludes a gain of one on all cutoff-22 optima. The original pointwise divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "congruences",
+    "parity",
+    "unit fraction identities",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on what forces extra terms in short reciprocal sums."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "1971 Erdős–Straus solution and the historical baseline."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Pointwise logarithmic upper bound and one-list harmonic loss."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Restricted-height results and comparisons of short cores."
+    },
+    {
+      "target": "https://arxiv.org/abs/1606.02117v1",
+      "reason": "Counts with fixed permitted residues."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected Round 6 report and original witnesses."
+    },
+    {
+      "target": "https://github.com/qorud02/erdos-295-k18/blob/f1edd92177bb2fda9910d802c2e4b018fb595d9b/EXTENSION.md",
+      "reason": "Two-reciprocal factorization and small-cutoff constructions."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "The two original 41-term cutoff-22 arrays."
+    },
+    {
+      "target": "sci:sha256:35467714491befdefe7342c68a1a06678ee9bcadbe069b466b4fffb8ef5b3f7c",
+      "reason": "Closest fixed-rank endpoint construction."
+    },
+    {
+      "target": "sci:sha256:edcd5b7698fc63bc12bcd2e2c93e97284688f9c6fa014e74ba9b39345ff2f24a",
+      "reason": "Related fixed-rank ternary refinements."
+    },
+    {
+      "target": "sci:sha256:f1e073897664427ca691381fb3b0f91d2620e2f3d5100227f2b9f7353421b6cf",
+      "reason": "Exact periodic length theorem used in the fixed-class argument."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent unrestricted k(22)=41 certificate."
+    },
+    {
+      "target": "sci:sha256:07f0c70758da577b72bf14752da53a1b0679c167e27551f4dc84804b3067f535",
+      "reason": "Third 41-term input at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:1de2dd3ad51e7f3fea54ba6d6eaa78f47ee14481252890ff3f4c7a6f0740d94b",
+      "reason": "Primitive Pell families and the 1068-site exterior at 559."
+    }
+  ]
+}
