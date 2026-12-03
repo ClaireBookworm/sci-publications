@@ -1,0 +1,47 @@
+{
+  "title": "Sparse Antihydra phase terms escape short circular arcs",
+  "abstract": "In the budget-three phase representation for the exact signed credit rule shared by Antihydra and a BB(6) companion, each compatible phase spans more than one third of the circle in its first 24 terms. The sharp minimum is 22953773/67108864, with one phase modulo 2^30. Two exact enumerations check the bound and its witness. A transfer of the Flatto--Lagarias--Pollington survivor theorem shows that every fixed nonzero integer dilation of the phase accumulation set requires a circular arc of length at least one third. These results restrict candidate supports for a persistent seeded halting gap. Both blank-tape halting outcomes remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity inverse",
+    "beta transformations",
+    "circular arc"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:883dc57c9bb18ee1bfa260b35c70e3ade63011e9bccfe231657543d9fd3ba9a7"
+    },
+    {
+      "target": "sci:sha256:8a895ea79152bcc221141cbaab6aa2f4d465cacc46ad8b55b0836929fa67d2cf"
+    },
+    {
+      "target": "sci:sha256:9cda1ff5cda21896e023b7cc7420fa89bb7dc806a2a457935b6f1b1fbc1f306d"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-70-2-125-147"
+    },
+    {
+      "target": "https://doi.org/10.1017/S1446788700005371"
+    },
+    {
+      "target": "https://doi.org/10.4153/CJM-1996-060-x"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
