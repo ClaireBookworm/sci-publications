@@ -1,0 +1,76 @@
+{
+  "title": "Extra terms determine how large each denominator can be in a restricted Egyptian fraction",
+  "abstract": "Fix a positive rational target and any nonempty set of residue classes for the denominators. At a cutoff N let h be the first length whose largest available harmonic sum reaches the target. At admissible length h+s, the maximal double logarithm of the j-th largest denominator is (s+1−j)₊ log 2 up to O(1+log(2N)+log(s+2)), for s above a fixed multiple of log(2N). One complete list attains all rank bounds at once. The construction allows boundedly many prescribed sites and deletion of fixed nonlinear polynomial images. Prime-power compatibility and one length congruence suffice. At fixed odd cutoff and target one, the maximum at odd length k is exp(Θ_N(2^k)). For odd denominators the exact minimum at cutoff 5 is 17, and the minimum at 22 is between 73 and 79. The earlier unrestricted k(22)=41 certificate was replayed. The pointwise divergence asked in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "odd denominators",
+    "congruences",
+    "denominator height",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the cost of extra terms in short reciprocal sums."
+    },
+    {
+      "target": "https://doi.org/10.2307/2299023",
+      "reason": "Fixed-length absolute maximum, and the odd-distinct question on page 381."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0502247v1",
+      "reason": "Independent proof of the sharp unrestricted underapproximation theorem."
+    },
+    {
+      "target": "https://mathweb.ucsd.edu/~ronspubs/64_01_unit_fractions.pdf",
+      "reason": "Qualitative restricted representations, including historical odd-denominator results."
+    },
+    {
+      "target": "https://arxiv.org/abs/1606.02117v1",
+      "reason": "Doubly exponential lower count with k/log k in the inner exponent for the classes ±1."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Unrestricted short lengths, counts and site coverage; smooth-numerator proof."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Original unrestricted uniform short-expansion result."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0305004126102102",
+      "reason": "Earlier result on reaching a specified denominator at an exact length."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus solution and classical cutoff asymptotic."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Logarithmic pointwise upper allowance and density-one excess."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite minima at cutoffs 17 to 21."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Earlier independent unrestricted cutoff-22 certificate, replayed here."
+    },
+    {
+      "target": "sci:sha256:d7c0046253c2ccaa63e3a7256b2c29954f44ca52cec088d7413168bb6de3ad40",
+      "reason": "Earlier common exterior for finite marks on unrestricted expansions."
+    },
+    {
+      "target": "sci:sha256:07f0c70758da577b72bf14752da53a1b0679c167e27551f4dc84804b3067f535",
+      "reason": "Earlier avoidance theorem for fixed nonlinear denominator images."
+    }
+  ]
+}
