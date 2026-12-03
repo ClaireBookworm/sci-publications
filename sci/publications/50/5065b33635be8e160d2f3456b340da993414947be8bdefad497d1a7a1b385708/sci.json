@@ -1,0 +1,67 @@
+{
+  "title": "All cutoffs in a dyadic interval can share prescribed large denominators at low extra cost",
+  "abstract": "Fix a height H≥7X. A single integer D between H and H² can be inserted into every shortest expansion of one at every cutoff in [X,2X], using at most ceil(log₂(log H/log X))+O(1) extra terms. For X^(1+ε)≤H≤exp(X^θ), 0<θ<1/2, D can be chosen within relative error X^(−η) above H for some η>0. A version retaining all but two original entries plants r common high denominators with O(r+1+log₂(log H/log X)) extra terms. Their reciprocals have 2^r−1 distinct nonempty subsums. The proof constructs disjoint equal-mass pairs at the maximal divisor exponent log 3. At cutoff 28, each of seven subtotals from the three largest terms of the published cutoff-29 optimum needs a full identity of at least 52 terms. All seven minima are attained. Exactly 148 shortest lists realize the full triple total. The unrestricted k(28) and the pointwise divergence question remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prescribed denominators",
+    "subset sums",
+    "divisors",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the terms needed in short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:c87afedcac1942ec5d9a69003fe6945ca81cdbaa89a46ee9b8a1777ca40055d2",
+      "reason": "Full high-sum separation and prior fixed-greatest and last-pair exclusions."
+    },
+    {
+      "target": "sci:sha256:8b7302556ee83005828c9b3df36e92fc94c8e9de27251f53645905a37efa68d3",
+      "reason": "Disjoint equal-mass rows in every optimum on a selected family of cutoffs."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "Disjoint repairs and occupancy in shortest lists."
+    },
+    {
+      "target": "sci:sha256:9a269de76f6a5adfea5f60d7e6272f8e98b1c60b73cf7a7655f3c5227cbe3c7d",
+      "reason": "Earlier maximal-order bound for the divisor count and exact subsum gaps."
+    },
+    {
+      "target": "sci:sha256:0fabc7ce41a5d102b99ef38ab1c96ed82d48828038006e749f0a66d3e66aed8a",
+      "reason": "Cutoff-29 minimum and three specified donor terms."
+    },
+    {
+      "target": "sci:sha256:f51d02ead4282a6917da3c131283a4e1ff824be4dbafc2e826df132c83d8168b",
+      "reason": "Unrestricted uniqueness of the original high triple."
+    },
+    {
+      "target": "sci:sha256:f74f3251133ea56deaa6b9d8101b9fcbd29c80b31fd5c7d66f06acd07a9ff6d3",
+      "reason": "Prior rank caps and ordered and exchange interval certificates."
+    },
+    {
+      "target": "sci:sha256:9fa18fc802d9d01c2bce84bec4fb905e7c07d2a830b15695a4f3ebf4b997d000",
+      "reason": "Compulsory initial entries at cutoff 28."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Uniform bound on unrestricted shortest length."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Preserving a specified denominator with unrestricted lower cutoff."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical cutoff result of Erdős and Straus."
+    }
+  ]
+}
