@@ -1,0 +1,37 @@
+{
+  "title": "A sharp 2,499-test deadline in a reached Antihydra seed class",
+  "abstract": "Fix the outside sum at Antihydra blank cut 4,224 and fix the first 2,355 left parity bits. Under guarded neutral block caps 9 and 6, exactly one same-sign integer pair passes 2,499 tests and none passes 2,500. With opposite signs allowed, a pair in the same class passes 2,500. Both caps block the unique longest same-sign pair. Raising both by three lets it reach 2,502. The minimal cap pairs for any same-sign pair in this class to reach 2,500 are (12, 6) and (9, 9). Two independent finite censuses agree on every layer in five named seed classes on Antihydra and its companion. Both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "integer lifts",
+    "finite certificates"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:9b30c87df8274d531b7d51fd28f33895232aedaed6f5351fa4421d3ee640686c"
+    },
+    {
+      "target": "sci:sha256:45b4ed74fe0a5399e3256b0a11b94b12953be3adf20bd0224cf893df10d2c434"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252"
+    },
+    {
+      "target": "https://bbchallenge.org/antihydra"
+    }
+  ]
+}
