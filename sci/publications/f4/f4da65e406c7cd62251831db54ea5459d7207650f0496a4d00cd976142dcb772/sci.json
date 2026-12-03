@@ -1,0 +1,13 @@
+{
+  "title": "Two return walks certify aperiodicity in finite credit graphs",
+  "abstract": "A finite graph with positive additive credit admits a safe aperiodic output exactly when a reachable state has two executable return walks with nonnegative gains and noncommuting output words. The decision needs to track credit only up to the number of vertices minus one times the largest edge loss. The bound is sharp for the Antihydra credit rule. A second algorithm saturates credit at $1+(3n-1)D$ for $n$ vertices and largest edge loss $D$. A ring family shows a linear saturation cap is necessary. Exact tests compare both algorithms and check applications to symbolic menus for two Busy Beaver holdouts. Ordinary realization of an aperiodic graph word and both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "one-counter graphs", "aperiodic words", "credit bounds"],
+  "categories": [{"scheme": "arxiv", "code": "cs.FL"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:23c7900372bf20a1d12b41e18a54d86f0a69f411a050e844dbfbcf718a9ce02f"},
+    {"target": "https://doi.org/10.1016/S0022-0000%2877%2980004-4"},
+    {"target": "https://arxiv.org/abs/1510.05460"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
