@@ -1,0 +1,14 @@
+{
+  "title": "Five Egyptian fractions near 5n/2 save three terms in every shortest list at selected cutoffs",
+  "abstract": "Let k(n) be the shortest distinct Egyptian fraction length at cutoff n. For each fixed 0<η<1/2 and every large X, at least X^(1/2−η) starts n in [X,2X] have a three-term saving in every optimum at n+2. Many disjoint sets of five denominators near 5n/2 each sum in reciprocals to 1/n+1/(n+1). The two-step jump on this family is three or four. For an ordered exchange that also inserts terms above its largest deleted denominator H, every large n requires H≥5n/2+c√n. If n or n+1 is a prime times a cofactor at most c₁(log n/log log n)², every such saving requires H≥3n+c₂ n^(1/120). At every prime p the height exceeds 3p, and its ratio to p tends to three on a relative density-one prime set. Exact checks include 16 disjoint rows at a 630680-bit cutoff. The pointwise excess question remains open.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "490401"}],
+  "keywords": ["Egyptian fractions", "Erdős problem 295", "reciprocal sums", "prime factors", "Chinese remainder theorem", "shortest representations"],
+  "citations": [
+    {"target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"},
+    {"target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"},
+    {"target": "sci:sha256:348dbd4fc59a5b7783b56cfee58df8512fd5a438efd24bf5b9da7b36e54852f9"},
+    {"target": "sci:sha256:3638cd17bbef67ea1ebfb573b88d07528c04d705219311d3cb5dac147ce7a3cc"},
+    {"target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"},
+    {"target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8"}
+  ]
+}
