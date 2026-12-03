@@ -1,0 +1,35 @@
+{
+  "title": "Squares and twice squares give the sharp number of near-equal pair splits in a short interval",
+  "abstract": "Count integers m in [n,n+h) for which 1/m is the sum of two different unit fractions with denominators from n+h to 2n+3√(nh). For X≤n<2X and h→∞ with h≤(log X)^(1/10000), the maximum count is (1+1/√2)√h−log(h)/(4 log(3+2√2))+O(1). An effective cubic bound permits only two square classes. A Pell orbit forces the logarithmic loss and scaling by an inert prime attains it. The number of starts with at least λ√h anchors has order h√X for fixed 0<λ<1 and order h² for 1<λ<1+1/√2. Both orders apply inside every shortest expansion when h/(log log X)² tends to infinity. A shared denominator at starts n,n+g requires height greater than n√(4+1/g), sharp for each fixed g. At g=1 exactly 33 starts through 10^12 allow a shared denominator through height en. The pointwise excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "Pell equations",
+    "short intervals",
+    "integral points",
+    "unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:216c3fa184a4992d2a9d3d37b44fa3a3f07e57d31e5656f302d40b486a085059"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:c87afedcac1942ec5d9a69003fe6945ca81cdbaa89a46ee9b8a1777ca40055d2"
+    }
+  ]
+}
