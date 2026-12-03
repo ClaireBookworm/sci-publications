@@ -1,0 +1,41 @@
+{
+  "title": "A binary tail residue sets an exact price for changing a harmonic block",
+  "abstract": "For every binary residue at a dyadic endpoint B=2^a, a digit rule gives the unique least-price signed edit when the insertion and deletion counts are free. It bounds the cost of the smaller terms at a fixed rank in an Egyptian fraction expansion. At cutoff floor(B/e)+2, consider balanced edits with prescribed normalized residue 2/3. At budgets from 3/5 up to but excluding 2/3 the least number of changed positions is log₂ a + O(1). At 2/3 one replacement suffices. A second family has critical prices tending to zero, a uniform count law, and an expansion for the minimum price through third order. The witnesses extend to complete identities of logarithmic excess. At 20 and 21 exactly four prime components identify the true core for the respective published last-three sums within its price. At 249 the first-stage tail candidate fails the binary price test. The pointwise unrestricted question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "binary residues",
+    "prime powers",
+    "signed unit fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:82e0c62312b66e62b3ed65d1038b329ea28847fa200882d85fe88e7d1687f40e"
+    },
+    {
+      "target": "sci:sha256:35e5fe4f5ed978921b55ebfe98d156a09fecfa324df6a2432e959ec628b357f8"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:301e855d3e5ad8284b08d886dd9038cd05afd983eb0e97d7968b8a3e8e354605"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    }
+  ]
+}
