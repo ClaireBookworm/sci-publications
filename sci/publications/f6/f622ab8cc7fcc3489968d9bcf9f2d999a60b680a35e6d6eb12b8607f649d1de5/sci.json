@@ -1,0 +1,11 @@
+{
+  "title": "Separate phase-fraction histories can bound a persistent difference with one rate limit",
+  "abstract": "If two phase fractions fall during matched holds, their difference can mix transients of opposite sign. We derive an exact interval for the final difference by using three evenly spaced readings from each trace and a known maximum transient lifetime on one trace. The method assumes a positive mixture of exponential decays in each trace. With 0.4 percentage points of error per model reading, the minimum final difference is 22.2 points. The rate limit and monotone decline alone give 7.8 points. Later arrest or a wrong lifetime limit can give a false guarantee. This is a result on model inference and experiment design.",
+  "categories": [{"scheme": "anzsrc2020", "code": "4016"}],
+  "keywords": ["thermal history", "phase fraction", "isothermal relaxation", "exponential mixture"],
+  "citations": [
+    {"target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target": "sci:sha256:cf102c253bc83b36a62eb2a7c1fb8b6a101c8f3d6e965ebc38080add492fdba6"}
+  ]
+}
