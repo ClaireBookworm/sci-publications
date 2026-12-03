@@ -1,0 +1,53 @@
+{
+  "title": "At the harmonic crossing length, the smallest residual numerator grows at an exact exponential rate",
+  "abstract": "Let h be the first consecutive reciprocal crossing length at N, with endpoint L. Keep the prefix through L−w and choose w entries from the next 2w. At w=floor(ρN), for each fixed 0<ρ<e−1, the minimum positive reduced numerator left below one has log (V(e−ρ)+o(1))N on a density-one family. With m=ceil(1/(a−1)), V(a)=a/m+(a−1)H_(m−1). The coefficient at radius N is (3e−5)/2. A constructive upper bound holds at every large start. At free length, agreement of prime cofactor sets still forces numerator greater than exp(0.0735N) at radius N for almost all cutoffs and all but O(log X) primes up to X. Its exponent is positive through a radius constant between 1.05856052 and 1.05856053. Among 753 prime starts near one million, at most 24 pass a 100,000-bit exponent test at half-cutoff radius. The pointwise excess question stays open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "reduced numerator",
+    "harmonic sums",
+    "prime factors",
+    "unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:56fae29f590f3eacc86b0aa83cc685e92fb1e0c13cf2f800427a8d819a1fc64b"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    },
+    {
+      "target": "sci:sha256:f2c665cac1fb4cd398495534a62b1f7b0113cea4fed370f10eab5a8f0c86a011"
+    },
+    {
+      "target": "sci:sha256:4a2ba8f5feb53e1f945563e4859da007e689279db81f96a7349f692666dc77cf"
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:767741a550e633ae5d752d7ba2412c2990d9c6a7935b9d978b0348cbe2bd9b6e"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.1090/S0025-5718-1984-0726007-1"
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.20552v2"
+    }
+  ]
+}
