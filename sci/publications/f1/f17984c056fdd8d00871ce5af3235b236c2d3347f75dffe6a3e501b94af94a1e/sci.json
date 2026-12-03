@@ -1,0 +1,37 @@
+{
+  "title": "A right-angle model predicts oxygen rotation within 0.54\u00b0 in two aluminum-bearing silica compositions under pressure",
+  "abstract": "A near-right O\u2013Si\u2013O angle gives a cell-only prediction of basal bond rotation in compressed silica. Fixing the mean oxygen coordinate in pure stishovite gave 2.73\u00b0 and 2.22\u00b0 at the endpoints of two aluminum-bearing compositions in one independent loading. The measured rotations were 2.2\u00b0 and 2.1\u00b0. Holding oxygen fixed in fractional coordinates gave only 0.57\u00b0 and 0.47\u00b0. The right-angle model missed its 0.5\u00b0 target in the first composition. Its worst error over nine orthorhombic refinements was 0.533\u00b0 at nominal values and below 0.710\u00b0 under a specified reading and parameter stress. A scale factor calibrated on pure silica gave smaller nominal errors.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "stishovite",
+    "octahedral rotation",
+    "ferroelastic transition",
+    "oxygen coordinate",
+    "high-pressure diffraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.2138/am-2022-8458"
+    },
+    {
+      "target": "doi:10.2138/am-2023-9257"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/rotation.png",
+      "caption": "Measured basal bond rotation and three predictions at every orthorhombic pressure. The two Al-bearing compositions shared one pressure cell. The vertical scale differs between discovery and confirmation."
+    }
+  ]
+}
