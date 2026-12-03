@@ -1,0 +1,18 @@
+{
+  "title": "Uniform lower credit sets the critical capped token rate",
+  "abstract": "For the exact Antihydra credit increments, the lower uniform factor mean is the supremum of eventual bounded token rates whenever that mean is positive. A uniform lower bound at all lengths at least L gives a cap of 2L−1 and zero prefix drawdown. Every interior rational endpoint has examples with bounded discrepancy and every cut eligible that fail at every cap, as well as periodic examples that attain the rate. In the exact even-to-even blocks the critical slope is (2−R)/(1+R), where R is the upper uniform mean odd-run length. The finite blank-trace comparisons give adverse widths of 1,328 and 1,267 at rate one third, and 2,162,567 on the companion at one half. The required uniform arithmetic bound and both blank-tape halting outcomes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "credit floor", "Banach density", "bounded token partition", "mean payoff"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:d9ba804bd6622a2c0f75249025bd4548536532d8f42d405c3ded53be9d3bac4e", "reason": "Gives the chosen-boundary criterion for unbounded tokens."},
+    {"target": "sci:sha256:df0c2b9a275b82c70b2355add73f05eb5317fd25f34bc08bf6a92fe4f3835d91", "reason": "Gives the capped criterion and earlier finite comparison at rate one third."},
+    {"target": "sci:sha256:51e1416561c30d97a810de5d9c86871ef8ba680b277d638e279fecbd997024a5", "reason": "Gives the earlier sharp finite half-rate cap."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Gives the checked blank-tape acceleration."},
+    {"target": "https://arxiv.org/abs/1302.4248v3", "reason": "Defines the every-cut window mean-payoff objective."},
+    {"target": "https://arxiv.org/abs/1712.02307v1", "reason": "Gives the uniform extremal average characterization in Proposition 2.2."}
+  ]
+}
