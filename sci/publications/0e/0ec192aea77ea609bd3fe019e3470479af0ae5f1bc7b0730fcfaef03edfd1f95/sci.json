@@ -1,0 +1,46 @@
+{
+  "title": "Short returns to Antihydra's minimum-length four-arc phases lose width",
+  "abstract": "Every ordinary positive-width entrance to a minimum-length four-arc Antihydra phase needs at least eleven spends after its last earn. A return block with at most five earns therefore lowers width. The fixed a=1/8 gap set does admit a one-earn seeded return. The sharp minimum pre-earn width is 714, with 7, 71 and 145 possible target residues at widths one, two and three. Two consecutive one-earn returns need an initial pre-earn width bounded below by a specified 722-bit integer. A Chinese remainder construction shows why fixed initial and terminal windows cannot improve the eleven-spend bound to twelve. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit descent",
+    "stationary supports",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:e2b3c307f3729475578f7ffcf6430ab97b3086e2d052567a4954a8080fe80cf0",
+      "reason": "Exact minimum-length four-arc phase classification and fixed seeded gap set."
+    },
+    {
+      "target": "sci:sha256:45f6eb0cfe378b0356d4fe80120eb024399bc6d63009ea398708501c485fa1a5",
+      "reason": "Prior finite-band lower bound for different certificate selectors."
+    },
+    {
+      "target": "sci:sha256:5faef4a0c9e03f7fa46cbfb4bf9d89c25b42f7e37758da0ea376da8db0a15bdf",
+      "reason": "Fixed two-arc control and finer-cell setup."
+    },
+    {
+      "target": "sci:sha256:a5aded4ae6641a3bf797a0ddb9c8074ed878b5f10b5818275fddccfc81a419cb",
+      "reason": "Different credit-descent tests for related aligned-cell certificates."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact published machine reductions and pinned formal source."
+    }
+  ]
+}
