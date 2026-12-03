@@ -1,0 +1,40 @@
+{
+  "title": "Over 55 million Antihydra parity classes have no positive lift at test 2,503",
+  "abstract": "Fix the outside sum at Antihydra blank cut 4,224, use primitive neutral return caps 9 and 6, keep the first 2,336 left parity bits of the published guide, and reverse its next bit. Exactly one positive pair passes 2,502 tests and none passes 2,503. Dropping positivity leaves 55,272,448 passing left residue classes modulo 2^2503 and 203,187,968 modulo 2^2516. At 2,503 the nearest mixed-sign split has a negative right seed with magnitude between 8.6% and 8.7% of the fixed sum. The best negative left seed exceeds the sum in magnitude. A mixed-sign integer witness passes 2,516. Literal and width-three rank traversals agree, and independent forward path counts reproduce the projections. The result has finite scope and both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "integer lifts",
+    "exact counting"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:f7c95940042f5ccc20facc4b1b5c31cad6b162448bf3e959ec699cef90b5fe5c"
+    },
+    {
+      "target": "sci:sha256:429a6473b945b953e545a70f41d06dcf801d2044e45684127447f91a2f0c70e7"
+    },
+    {
+      "target": "sci:sha256:45b4ed74fe0a5399e3256b0a11b94b12953be3adf20bd0224cf893df10d2c434"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://bbchallenge.org/antihydra"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252"
+    }
+  ]
+}
