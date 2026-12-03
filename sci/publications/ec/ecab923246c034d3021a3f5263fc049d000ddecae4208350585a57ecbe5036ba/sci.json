@@ -1,0 +1,13 @@
+{
+  "title": "Short words exclude weak factors of length 29 and 19 on two Antihydra blank traces",
+  "abstract": "A 54-test word on Antihydra excludes every factorization into nonnegative-credit factors of length at most 29 from every reached cut through 4,194,373. A 64-test word on its companion excludes cap 19 from every reached cut through 4,194,786. Both obstructions allow arbitrary incoming and outgoing fragments. The sharp caps for the 4,096-test windows at cut 2^22 are 30 and 20. In the general parity language every cap greater than one has arbitrarily long forbidden words whose proper subwords are allowed. Thus a fixed sliding window cannot characterize this language. The two blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity word", "finite certificate", "minimal forbidden word"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:47d0c43e47a21edd6a090fed7024870c301c472963db72367f546d4d7a554901","reason":"Exact blank traces, existential 4096-test cap thresholds, and the weak factor graph."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact verified blank-tape reductions."},
+    {"target":"https://arxiv.org/abs/1302.4248v3","reason":"A closely related fixed window objective that requires a crossing at every position."},
+    {"target":"https://doi.org/10.1016/S0020-0190(98)00104-5","reason":"General automata and minimal forbidden words."}
+  ]
+}
