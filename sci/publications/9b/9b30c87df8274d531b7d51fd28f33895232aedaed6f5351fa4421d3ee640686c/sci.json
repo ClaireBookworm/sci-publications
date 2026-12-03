@@ -1,0 +1,15 @@
+{
+  "title": "A sharp 330-test obstruction at a reached Antihydra companion cut",
+  "abstract": "Fix the companion blank orbit at normalized cut 2 and use repaired root 0 to set the outside sum. With guarded neutral block caps 9 and 6, exactly 679,477,248 outside parity word pairs pass 329 tests, and none passes 330. An ordinary negative pair attains 329. The failing sum lies in a gap modulo 2^330 in the infinite 2-adic outside sumset. Its parent class modulo 2^329 contains a rational 2-adic pair with a periodic tail. Increasing either cap by three permits a signed ordinary witness through 2,048. Three other fixed cuts on these two blank orbits admit ordinary same-sign pairs through 2,481. The result constrains this certificate family. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "2-adic sums", "parity words", "finite certificates"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:45b4ed74fe0a5399e3256b0a11b94b12953be3adf20bd0224cf893df10d2c434"},
+    {"target": "sci:sha256:8388a69503338469fb417c637b3ca3eb3bc3894295a172792391b914e969f1d0"},
+    {"target": "sci:sha256:3fa114a7f183b1836994729f069aa63d32071e3a88148504be68be6df805406e"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"},
+    {"target": "https://bbchallenge.org/antihydra"}
+  ]
+}
