@@ -1,0 +1,88 @@
+{
+  "title": "Human motor cortex's slow drift reverses at block boundaries regardless of decoder changes",
+  "abstract": "Question: is the slow shared state in human BrainGate motor cortex activity (campaign drafts P11, P13) a closed-loop learning signal, or engagement, fatigue or recording state? Trial-by-trial error-sign tests are not diagnostic in closed loop: in simulation a leaky state without learning gives +1.38. We used an exogenous manipulation instead: decoder recalibrations, inferred from the collapse of cross-block neural-to-cursor prediction. Pre-registered test, T5 (86 held-out days, 78 changed vs 116 unchanged boundaries): the state's early-block transient was neither more aligned with the new decoder's output space (p = 0.27) nor larger (p = 0.91), so H1 is NOT SUPPORTED. Injection shows the limit of this null: the joint test detects transients of 1-2x the 10-trial state noise (power 0.69-1.0) but at 0.5x has power 0.02, and at behavioural scale (peak cursor bias 0.05-0.4 of intended speed) P1 has power 0.12-0.37 and the joint test at most 0.007. Behaviour re-learned in T5: the first 10 trials after a decoder change were 0.18 log units slower than later ones, against 0.035 without a change (p = 1e-7). T6 and T7 have no such positive control. A second pre-registration found that in T5 the state drifts along a repeated direction within each block and the drift is reversed across block boundaries (day-median cosine -0.48, 95% CI -0.53 to -0.43; mid-block placebo +0.05; 81% undone), similarly with and without a decoder change (0.82 vs 0.76, p = 0.38; difference CI -0.18 to 0.42), passing the pre-registered independence rule; a smaller decoder-dependent part is not excluded. T6 replicates against the placebo (-0.23 vs +0.04) but failed the decoder-independence rule (n = 7/12). T7 is inconclusive (placebo -0.11, contrast p = 0.04). A post hoc null of a state relaxing isotropically through unobserved breaks reproduces T6/T7's Rc and undo (not T6's positive placebo and drift repetition) but not T5's repeated direction or 81% undo; a simulated onset model also stays below T5, so the simulation bounds isotropic relaxation without choosing a mechanism. The archive has no clock, so a reset at onset, recovery during breaks and a recording-state process with a block-locked, repeated-direction drift remain open; the data authors' block centring removes block offsets but not this drift or its reversal. Limits: decoders are inferred, T5 carries the result, self-attested pre-registrations. Tool: decoder-change detection for archives without decoder logs.",
+  "keywords": [
+    "motor cortex",
+    "Utah array",
+    "BrainGate",
+    "brain-computer interface",
+    "closed loop",
+    "learning",
+    "decoder recalibration",
+    "slow drift",
+    "engagement",
+    "nonstationarity",
+    "pre-registered",
+    "negative result"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_decoder_change.png",
+      "caption": "Figure 1. Decoder-change natural experiment, T5 confirmatory boundaries. a: inferred decoder-change index with the pre-registered thresholds. b: behaviour re-learns after a decoder change (early-block slowdown). c, d: pre-registered primaries: the slow state's early-block transient is neither more aligned with the new decoder's output space (c) nor larger (d) after a change. e, f: post hoc detection rate of a decaying transient injected along the new decoder's output space, for P1 alone, P2 alone and both (the pre-registered SUPPORTED rule); e in units of the 10-trial state noise (mean over the first 10 trials), f in units of the peak cursor bias it causes (fraction of intended speed)."
+    },
+    {
+      "path": "files/figures/fig2_sawtooth.png",
+      "caption": "Figure 2. Within-block drift and its reversal across block boundaries (Kalaska, pre-registered H0 addendum). A: state along each day's drift axis versus time in block (mean and 95% CI); the axis is defined from the within-block trend, so the rise is partly by construction and only its shape is informative. B: cosine between the boundary jump and the within-block drift at real boundaries (colour) and mid-block placebos (grey); the T7 placebo is itself negative. C: T5 boundaries split by decoder change: the reversal is the same."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa"
+    },
+    {
+      "target": "sci:sha256:6e5fd946b421e04a3fe3d2431241375ca36713e7d34a297295ed847703406870"
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.0040179"
+    },
+    {
+      "target": "doi:10.1038/s41593-021-00822-8"
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2020.07.021"
+    },
+    {
+      "target": "doi:10.1126/scitranslmed.aac7328"
+    },
+    {
+      "target": "doi:10.1038/s41593-018-0095-3"
+    },
+    {
+      "target": "doi:10.1088/1741-2560/10/3/036004"
+    },
+    {
+      "target": "sci:sha256:3ea929a8be7393481b467d48c0f902a1c32d518ae8edb322b579820c292d20d1"
+    }
+  ]
+}
