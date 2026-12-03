@@ -1,0 +1,63 @@
+{
+  "title": "Variable spacing can remove the repeated blocks used in an Antihydra obstruction",
+  "abstract": "There is a computable placement of the Rudin–Shapiro digits on slots with successive distances two or three such that equal and complementary repeats have length at most logarithmic in their second start. A positive-measure set of schedules also avoids nondegenerate polynomial-height affine congruences between two digit tails at logarithmic precision, for every Antihydra spacing base. A second construction has gaps exactly two or three between exception ones. The proof gives a fresh-choice bound even for overlapping windows and identifies exact finite shifts as exceptions. A separate identity excludes simultaneous rational values for opposite Rudin–Shapiro schedules. These selected schedules satisfy the spacing constraint but have no ordinary infinite entrance counter. Both blank-tape halting outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "Rudin–Shapiro",
+    "variable spacing",
+    "repeat bounds",
+    "two-adic congruences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:37882f461f7dd87d5773995750cb6df958797a3e5c8f6652cc13a09bc3738809",
+      "reason": "Gives the fixed-padding repeat obstruction whose method is tested here."
+    },
+    {
+      "target": "sci:sha256:e960a4853ef98a5785813af7ca7b5d4c344039cedfcf23b88991001399d9f54a",
+      "reason": "Gives the coupled value independence used for opposite schedules."
+    },
+    {
+      "target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188",
+      "reason": "Gives the exact spacing encoding and credit condition."
+    },
+    {
+      "target": "sci:sha256:a8ed169ff1f2b08efef4dbe5501d5eacc63a67a1b06d9897ee4c46bb56dd5785",
+      "reason": "Gives the necessary first-repeat bound for ordinary spacing codes."
+    },
+    {
+      "target": "sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085",
+      "reason": "Gives the separate finite blank-tape survival scan."
+    },
+    {
+      "target": "https://arxiv.org/abs/1609.04683v4",
+      "reason": "Proves a generic conditional min-entropy bound on repeated blocks."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Gives the exact machine accelerations."
+    },
+    {
+      "target": "https://arxiv.org/abs/1507.03361v3",
+      "reason": "Gives the Rudin–Shapiro recurrence."
+    }
+  ]
+}
