@@ -1,0 +1,41 @@
+{
+  "title": "Parity bounds the height of five Egyptian fractions with sum 1/n + 1/(n+1)",
+  "abstract": "For five distinct integers d≥n+2 with reciprocal sum 1/n+1/(n+1), their maximum exceeds 5n/2 by at least √(3n/32)+c n^(1/20) for even n and √(n/32)+c n^(1/20) for odd n, at all sufficiently large cutoffs. At additive height O(√n), the second-largest consecutive gap is Ω(n^(1/20)). The proof classifies four rational quadratic identities and excludes their integral specializations. Conversely, for every fixed 0<η<1/2, at least X^(1/2−η) starts in each large [X,2X] have many disjoint five-term rows within n exp(−c log n/log log n) of 5n/2 in every shortest list at n+2. Each row saves three terms and the true two-step jump on the family is three or four. An explicit degree-14 polynomial family gives additive error O(n^(13/14)). Exact searches through 10000 find 15 rows within 3√n. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "Diophantine approximation",
+    "integral points",
+    "polynomial parametrizations",
+    "Chinese remainder theorem"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:8b7302556ee83005828c9b3df36e92fc94c8e9de27251f53645905a37efa68d3"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:348dbd4fc59a5b7783b56cfee58df8512fd5a438efd24bf5b9da7b36e54852f9"
+    },
+    {
+      "target": "sci:sha256:d4e6aefcd50e879a36f96aaa443515e3b5911cb77c1eac039be9153a4b9edaff"
+    },
+    {
+      "target": "sci:sha256:c87afedcac1942ec5d9a69003fe6945ca81cdbaa89a46ee9b8a1777ca40055d2"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
