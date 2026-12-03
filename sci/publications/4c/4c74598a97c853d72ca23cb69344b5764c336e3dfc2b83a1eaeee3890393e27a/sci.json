@@ -1,0 +1,46 @@
+{
+  "title": "Antihydra words without markers gain at most one credit per eleven tests in the limit",
+  "abstract": "Consider allowed parity words built from factors of length at most nine and nonnegative credit gain. A word of length n with gain G and no intrinsic synchronization marker satisfies 11G minus n at most 114, with equality for 0001000. The maximum limiting gain per test is one eleventh. Two different returns in the exact automaton give an aperiodic word that attains this rate with shifted gain at least minus three on every prefix and passes the symbolic credit guard from zero. Independent literal residual pairs verify both bounds, and ordinary positive and negative counters realize finite prefixes. An infinite sequence of higher-gain blocks with allowed adjacent pairs gives a sufficient nonhalting condition on a genuinely reached suffix with enough credit. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "weak factorization",
+    "intrinsic synchronization",
+    "cycle mean"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:e8f2a731ad2a34b8843e42c3e7a3f267888cd15caa36ea00643d7f701a4e9987",
+      "reason": "Neutral marker-free word, fixed cuts, and the infinite chain theorem."
+    },
+    {
+      "target": "sci:sha256:47d0c43e47a21edd6a090fed7024870c301c472963db72367f546d4d7a554901",
+      "reason": "Weak factors and the two exact blank traces."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape reductions."
+    },
+    {
+      "target": "https://arxiv.org/abs/1304.0888v1",
+      "reason": "Intrinsic synchronization for renewal systems."
+    },
+    {
+      "target": "https://doi.org/10.1016/0012-365X(78)90011-0",
+      "reason": "Cycle mean characterization."
+    }
+  ]
+}
