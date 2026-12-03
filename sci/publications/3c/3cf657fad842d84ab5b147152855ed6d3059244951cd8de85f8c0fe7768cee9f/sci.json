@@ -1,0 +1,20 @@
+{
+  "title": "How long ordinary Antihydra counters can follow a graph of simple cycles",
+  "abstract": "A finite digit graph whose cyclic strongly connected components are simple cycles gives a computable logarithmic deadline for matching ordinary Antihydra strip blocks. When a cycle is reachable, the sharp leading rate is log base 8 of the initial normalized counter height. The leading-rate proof uses Schlickewei's Subspace Theorem and does not compute its threshold. An example from a sampled affine identity has an exact per-seed test: a valuation determines the unique possible change of cycle. Two exact implementations agree on 16 finite ordinary height caps. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "rational base", "finite automaton", "Subspace Theorem"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:6301e2903cb8deec1719010295762c39e025d1b70bd9c5a775e8aaf3b78306e6", "reason": "Sampled affine identities and the periodic ordinary-seed obstruction."},
+    {"target": "sci:sha256:b1de93bb2bc1728e7428a7f41c3e49b49e5397acd7bbe8e6bb5eb5fff26a1a4a", "reason": "Exact signed strip conversion."},
+    {"target": "sci:sha256:11cff0d9b9367217dc88138fe83368c65fe23f7b810ddf56a8608bb2f23ae74e", "reason": "Finite endpoint convention and ordinary finite lifts."},
+    {"target": "sci:sha256:ce712152001678ac70493de4e08202e2961fca47f0f4b2cc72366e45529dc5aa", "reason": "Closest machine application of the Subspace Theorem with a fixed number of exceptional tests."},
+    {"target": "https://hal.science/hal-00619782v1/document", "reason": "Finite graph presentations for periodically constrained words."},
+    {"target": "https://doi.org/10.1007/BF01220404", "reason": "Primary p-adic Subspace Theorem."},
+    {"target": "https://arxiv.org/abs/1008.2268v1", "reason": "Subspace Theorem form in Section 2, equation (2.2)."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Published accelerations and public machine proof sources."}
+  ]
+}
