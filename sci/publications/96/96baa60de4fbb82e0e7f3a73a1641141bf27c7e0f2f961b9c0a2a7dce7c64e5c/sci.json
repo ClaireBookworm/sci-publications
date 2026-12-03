@@ -1,0 +1,37 @@
+{
+  "title": "One doubling edit gap forces a large signed Antihydra return seed",
+  "abstract": "For a signed integer seed on the 357-branch fixed-credit return family, matching a two-letter Thue–Morse template between a+1 and 2a−1, where 256≤a<512, requires magnitude at least 2^112050. Two exact residue comparisons cover both signs, every ordered pair of distinct branches, and arbitrary earlier legal returns. This finite result applies to a doubling edit grid with an allowed site in the tested band and no extra edit inside its gap. Both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "Thue–Morse",
+    "integer residues",
+    "return codes"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:685c0163bc31c17ac07b82778c51f6d10a07ec67fb6fa74e98401a54f40427c5"
+    },
+    {
+      "target": "sci:sha256:7de9ff51f59124d0b8cd0de9e40238f2a6906e873afa1e61868c5e0f23923c96"
+    },
+    {
+      "target": "sci:sha256:fd88308b629519e3ec49cf4eb21a231c91d9fc31265d849ba7090c69423cd78a"
+    },
+    {
+      "target": "https://arxiv.org/abs/1510.00279v3"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
