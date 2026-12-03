@@ -1,0 +1,67 @@
+{
+  "title": "Shortest Egyptian fractions share a tail at logarithmic excess",
+  "abstract": "Let h(n) be the consecutive harmonic crossing length. For q up to (1/4−ε)log₂ X, one harmonic reference determines an exclusion or a common positive tail sum for every shortest identity with at most h(n)+q−1 terms across a window of width floor(cX/((q+1)4^q)). The tail sum is at most exp(−c′X/4^q). The result extends to each fixed distance above minimum with a logarithmic allowance. For all short paths the arithmetic exponent is governed by 2q+floor(q²/4). Matching rational examples determine the exponential base at fixed distance and the unrestricted quadratic coefficient. The proof compares two rational paths, splices at a canonical denominator threshold and applies directed Menger with a bound on the total cost of two disjoint paths. Fourth-power growth guarantees a shortest expansion and can admit exact ties at every length. At cutoff 249, the private primes 347 and 661 give incompatible singletons on the full cofactor list. At 21, two conditioned prime readings recover compatible tails in Bae’s optimum. Pointwise divergence remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "unit fractions",
+    "continued fractions",
+    "Menger’s theorem"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives a common exact tail at logarithmically growing near-minimum allowances and tests core compatibility."
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57",
+      "reason": "Closest previous common-suffix theorem with a square-root-logarithmic growing allowance."
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474",
+      "reason": "Supplies the 192 candidate divisors and the earlier held-out test at 249."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Original local-prime method, public control data and earlier Bae pair recovery."
+    },
+    {
+      "target": "sci:sha256:16286c1926e703b258644535823cf7667f88e1a17c65efbc142a2d70ba69fc2e",
+      "reason": "Computes the binary price for the complementary cores."
+    },
+    {
+      "target": "sci:sha256:7d471ccdeece7948259d0e0a3d435c0cadfa77ae62c08dba6abdd8bea07d5cb5",
+      "reason": "Earlier height iteration for signed approximations to short blocks."
+    },
+    {
+      "target": "sci:sha256:457e95d28ad5cf5797886a3a23e1e85e779a24d3cb4209127cf99f1977793220",
+      "reason": "Studies sparse signed approximations of harmonic deficits."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent historical cutoff-22 exclusion."
+    },
+    {
+      "target": "https://doi.org/10.4064/fm-10-1-96-115",
+      "reason": "Menger supplies the path separation theorem."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0502247v1",
+      "reason": "Classical extremal result for unit-fraction underapproximations."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Branch gives the logarithmic typical bounds and harmonic estimates."
+    },
+    {
+      "target": "https://github.com/qorud02/erdos-295-k18/blob/f1edd92177bb2fda9910d802c2e4b018fb595d9b/certificates-extension.json",
+      "reason": "Bae supplies the cutoff-21 control integers."
+    }
+  ]
+}
