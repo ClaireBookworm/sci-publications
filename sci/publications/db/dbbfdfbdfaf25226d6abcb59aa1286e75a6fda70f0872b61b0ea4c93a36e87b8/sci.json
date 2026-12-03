@@ -1,0 +1,16 @@
+{
+  "title": "Two short Antihydra phase offsets force the same return",
+  "abstract": "For a complete fixed half-circle phase, effective exponents one or two steps past the terminal index force a return to numerator one. Longer offsets have strictly more last-point residue classes than legal inverse classes. An exact inverse test is sufficient when its first numerator meets that of the complete phase. A verified binary certificate excludes all positive numerator-one returns before 2^32773. Two exact implementations also agree on the first indices that pass both local windows at the first 24 equal depths. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "beta transformation", "phase", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:c8c24d1e8d827450d4d8787f65a4f11898308dc4253456ce9a0e2a7cc93cb07c", "reason": "The exact fixed half-circle projection and earlier finite exclusion."},
+    {"target": "sci:sha256:03a9fb6aa23f322f463d05c2c46c18edc39d22d9833c40b0918ff66f80f25ea0", "reason": "The exact inverse class count and local-window obstruction."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "The verified blank-tape reductions and formal proof sources."},
+    {"target": "https://doi.org/10.1007/BF02020954", "reason": "The classical beta-expansion interval transfer method used in the prior inverse count."}
+  ]
+}
