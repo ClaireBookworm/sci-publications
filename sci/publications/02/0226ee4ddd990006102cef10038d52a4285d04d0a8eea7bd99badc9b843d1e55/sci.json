@@ -1,0 +1,13 @@
+{
+  "title": "Long neutral-prefix matches on Antihydra require unfinished returns",
+  "abstract": "At the first 4,194,305 cuts of each of two blank-tape orbits, a legal token boundary lies at most 134 bits after the marker start on Antihydra and 140 bits on its companion, within the observed traces. Yet 100,426 and 100,749 marked cuts match the uncapped neutral language for 4,096 bits. All these matches end inside an unfinished neutral word. At two previously studied marked cuts, completing that word would require a future credit drop of at least 2,095,596 and 2,104,079. An exact prefix-closure theorem explains the gap. Two exact trace and parser routes agree. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","credit","neutral returns","prefix closure","parity vector"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:596ded389fc48f5343c766d0186765ad67cb6cbff302fe777aa85a6bbaffce8f","reason":"Gives the sharp cap-one neutral-triplet prefix bounds."},
+    {"target":"sci:sha256:b6ef32fabb6678e0d381cb41d1ebfaf42a462aad8d69b64e9b3ac4707212ed41","reason":"Identifies the two reached markers for the long open token checks."},
+    {"target":"sci:sha256:134bf67c2343375d29a735984fd70b373e518187c10e4656ed921a21ed1dcc00","reason":"Bounds sparse ordinary first exits in real windows. The present work derives a separate return requirement."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Gives the exact machine reductions."}
+  ]
+}
