@@ -1,0 +1,37 @@
+{
+  "title": "A shared cell-strain coefficient misses Si–O bond splitting in two stishovite refinements by at least 0.0305 Å at their reported values",
+  "abstract": "A model calibrated on a 15 GPa compression of stishovite predicted the difference between basal and inclined Si–O bond lengths within 0.00154 Å at 29.1 GPa but missed by 0.03871 Å at 6.09 GPa in a separate study. Both cell aspect ratios increased, while the refined oxygen shifts had opposite signs. Even fitting the coefficient to both held-out endpoints leaves a minimum worst error of 0.03055 Å. A conservative floor of 0.0080 Å survives a specified oxygen-coordinate sensitivity test. These bounds apply to the deposited refinements and a linear oxygen response to logarithmic cell strain.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "stishovite",
+    "bond length",
+    "high pressure",
+    "diffraction",
+    "oxygen coordinate"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.2465/minerj.13.455"
+    },
+    {
+      "target": "doi:10.1007/s00269-002-0257-3"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/transfer.png",
+      "caption": "Refined and predicted Si–O splitting across each complete compression series. Each panel has its own pressure range. Ross endpoints set the response coefficient."
+    }
+  ]
+}
