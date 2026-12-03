@@ -1,0 +1,50 @@
+{
+  "title": "The sharp gain in Egyptian fraction length at a small quadratic ceiling",
+  "abstract": "Increasing the denominator ceiling from N²/log N to cN² saves (eπ²log(2)/3+o(1))N/[log N log²(1/c)] terms in the shortest complete Egyptian fraction for 1 with denominators at least N. The statement holds for both iterated extremal limits, N first and then c decreasing to zero. The same coefficient governs an unrestricted statistic that charges the reduced denominator of the remaining sum. A prime power larger than a short interval identifies the membership of its unique multiple. A smooth common denominator compresses the remaining choices. For local edit price g between zero and one, the typical log count of distinct rational sums has coefficient π√(2g log(2)/3) at scale √n. The largest equal-value class has the complementary coefficient with 1−log(2), and can occur in complete lists with a shared exterior at logarithmic excess. A finite common grid certifies a class of at least 2^27533 configurations. At price one, two independent enumerations certify all 2468 exceptional far-insertion pairs at endpoints 4 through 18. The unrestricted pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "short intervals",
+    "reciprocal subset sums",
+    "quadratic denominator ceiling",
+    "smooth numbers"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0e06895dbc39fb3510997914c30c9fd07ec5af5d30c24e8665b32556b9b9a0f2"
+    },
+    {
+      "target": "sci:sha256:9fb3565809423b144bba7a76800590e6d5ebfe8add1a3f820578e32d2eefcda2"
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:397878e4e5d75383b11ab2005106c276417739211bbf2a3c8f85b46380bab6df"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650"
+    },
+    {
+      "target": "https://doi.org/10.1090/mcom/4190"
+    },
+    {
+      "target": "https://arxiv.org/abs/1501.04585v3"
+    }
+  ]
+}
