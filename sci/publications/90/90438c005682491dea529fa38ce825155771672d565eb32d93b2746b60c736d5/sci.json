@@ -1,0 +1,13 @@
+{
+  "title": "Halting seeds can match linearly many leading counter bits in Antihydra histories",
+  "abstract": "Suppose a guarded window lies around a reached Antihydra cut at time t and its length is at most linear in t. Let A be the middle counter magnitude and P the spacing of the matched halting residues. When log2(A/P) minus twice the leading precision has a positive linear margin in t, a distinct halting seed matches that many leading magnitude bits at every cut for all sufficiently late such cuts. It also matches sign, bit length, tested parities, and credits through the window. The proof handles coincident boundaries by exact order preservation and separates distinct boundaries by the Subspace Theorem. Two exact checks agree on the maximum precision for the specified congruence class at ten reached windows. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "signed counter", "leading magnitude bits", "seeded halt", "Subspace Theorem"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:d7bcee99365ec727af3ab22e879ae573036becc212cd2eb57049a0ba40269c29", "reason": "Gives the preceding spacing theorem for signed bit lengths."},
+    {"target": "sci:sha256:4f50c271d82a1a1d7bff7cbc024ef76a4b1373cc3a34b37e0e86528e9cf880d9", "reason": "Derives the two-sided congruence class."},
+    {"target": "https://arxiv.org/abs/1008.2268v1", "reason": "Equation (2.2) supplies the separation of distinct rescaled boundaries."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Supplies exact blank-tape reductions."}
+  ]
+}
