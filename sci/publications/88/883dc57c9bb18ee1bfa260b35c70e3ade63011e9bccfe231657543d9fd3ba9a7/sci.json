@@ -1,0 +1,14 @@
+{
+  "title": "Sharp stride phases for repairing a sparse Antihydra halt gap",
+  "abstract": "For the exact signed credit rule shared by Antihydra and a BB(6) companion, use width n=c+1 for initial credit c, stride 3^h, and sum s=n+h. At any n at least 51 and h nonnegative, every block of 2^(n-1) consecutive seed indices contains a first halt with at most three earns if s is 121885 modulo 2^53. A width-51 counterexample rules out the containing class modulo 2^52. Width 55 admits the wider sharp class modulo 2^50. An exact interval query computes every first earn that splits an inherited gap. A second checker uses complete backward reconstruction. The result concerns seeded configurations. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "Collatz dynamics", "parity inverse", "halting gaps"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8a895ea79152bcc221141cbaab6aa2f4d465cacc46ad8b55b0836929fa67d2cf"},
+    {"target": "sci:sha256:6261a814d918511c43895519649dca8527b1be6a1ca933e7fe32c60e0d1c0584"},
+    {"target": "sci:sha256:9b310ca2cb21b664e9174a012b0e8811953161030fddf4aa1537a2685a73a7a4"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
