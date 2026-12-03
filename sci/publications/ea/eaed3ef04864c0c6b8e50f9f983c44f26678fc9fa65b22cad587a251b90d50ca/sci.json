@@ -1,0 +1,40 @@
+{
+  "title": "A common tail sum can force a logarithmic length jump at adjacent prime cutoffs",
+  "abstract": "Fix the sum T of the final terms in distinct Egyptian fraction expansions of one. For every J>0 and every sufficiently large prime p, a common T of order 1/p forces the minimum length to rise by at least J log p from cutoff p to p+1. Both constrained minima have logarithmic excess, and each suffix can be decomposed freely. Bounding its first denominator makes a modular condition on head cofactors an exact rational equality. For the natural deficit before the harmonic sum reaches one, the jump is exactly four on a prime family of relative density 3e/80. An effective check gives four at the prime 2^2281−1. For Bae’s actual last-three sum at 21, retaining the cofactor sum at seven at cutoff 22 gives least head height 126. A different 42-term witness reaches 105. The unrestricted pointwise question for k(n) remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "prime cofactors",
+    "denominator heights",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    },
+    {
+      "target": "sci:sha256:18f0ac8013cda3ee1fdcbe05c60937c6a44d4ae1cb5b5e234bd8f65d0d5ea8c2"
+    },
+    {
+      "target": "sci:sha256:0506a75e32d5a291e0b6266e6cacc94b721d21ee527a46f2d0c49c04bba686a2"
+    },
+    {
+      "target": "sci:sha256:038250e910680c5199527f47e1bfbc69947b811fd1acb907b3fb07c3684fbc30"
+    },
+    {
+      "target": "sci:sha256:82e0c62312b66e62b3ed65d1038b329ea28847fa200882d85fe88e7d1687f40e"
+    },
+    {
+      "target": "sci:sha256:16286c1926e703b258644535823cf7667f88e1a17c65efbc142a2d70ba69fc2e"
+    }
+  ]
+}
