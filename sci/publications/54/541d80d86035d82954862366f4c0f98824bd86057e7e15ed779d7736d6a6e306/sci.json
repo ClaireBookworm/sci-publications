@@ -1,0 +1,14 @@
+{
+  "title": "Four-term progressions fail in the unrestricted Antihydra mixed return code",
+  "abstract": "The unrestricted mixed fixed-credit return code for Antihydra and a BB(6) companion excludes all nonconstant four-term arithmetic progressions in its complete finite residue sets and in its infinite 2-adic starts. After four parity streams first differ, at most eight aligned triples can still fit the code, including the first differing triple. This bound is sharp on both signs. A common-prefix compression preserves every local parity and return boundary in a 27-test window and turns unrestricted block lengths into a verified finite check. The result constrains a sufficient condition for non-halting. Both blank-tape decisions and the existence of infinite aperiodic three-term progressions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "arithmetic progressions", "return words", "2-adic parity"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142"},
+    {"target": "sci:sha256:63fb7ea4f7b32c58cf69117790958e387f5f6490cb2afa3f38d27fb93a563506"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-X"},
+    {"target": "https://doi.org/10.1007/s11856-008-1056-4"}
+  ]
+}
