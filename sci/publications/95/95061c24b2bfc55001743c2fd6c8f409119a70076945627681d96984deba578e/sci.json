@@ -1,0 +1,14 @@
+{
+  "title": "Exact base thresholds for shared phase widths in Antihydra gate graphs",
+  "abstract": "Consider forward Antihydra gate graphs with the first comparison failure at run seven, skip counts 3, 3, 8, 2, 2 on the tied rows, and a unique final skip weight lead at row one. Fix the seam widths at rows three and four to sum to the full available width. When the row-four width is at most m, the exact minimum base is 24. Otherwise it is 25. A complete bucket catalogue and affine integer phase constraints prove the threshold for every allowed m. Splitting gaps attains both row capacities simultaneously. The blank-tape outcomes of Antihydra and its companion remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labelled graphs", "difference constraints"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:83adb350ac4bdea73e828a763c24acbaa53532633b71780027093cd93dadc164"},
+    {"target": "sci:sha256:d1ccc5948692e967b94f7117c8eb3f7b8347843bb967763a2dd0f7b805988036"},
+    {"target": "sci:sha256:ba796fd86f60322b8cff80bb5a4ea1dbb32ef91df9111170e89b317098233821"},
+    {"target": "sci:sha256:620b559fa1c35bc2015825f93b64cc476ded56cdd29ebf67293259ae72321316"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
