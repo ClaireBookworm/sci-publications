@@ -1,0 +1,51 @@
+{
+  "title": "Denominator height determines the cost of moving adjacent terms in short Egyptian fractions",
+  "abstract": "At every sufficiently large cutoff N and each fixed 0<β<1, we select m=floor((log N)^β) disjoint adjacent denominator pairs just above the harmonic crossing. For j changed pairs with arbitrary signs, the exact signed repair cost is 2j at height 3N and j at height 8N². With unbounded heights the cost has order log log N whenever j is at least a fixed positive power of m. All patterns occur in positive expansions of one of length h(N)+O(log N) with a common exterior. A second theorem gives exact unrestricted price three for every signed triple of disjoint adjacent pairs with first site n and span W whenever n>(W+10)^600. At cutoff 22 exactly one of 84 positive triple changes in a specified optimum admits two positive additions. Shifted moment determinants also supply a matching unrestricted order for growing groups of prime-cofactor changes. The pointwise excess of unrestricted shortest expansions remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "denominator height",
+    "signed unit fractions",
+    "Hankel determinants",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on extra terms in short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:461912f03d4ae36fa7baeb913b63a41f2f070b6c8d6b009dc7550bdedfa60008",
+      "reason": "Closest signed prime-cofactor price and prior unrestricted upper bound."
+    },
+    {
+      "target": "sci:sha256:6a0d15da8980f55aac8b0f0101e6b9fb8dd29f4f73ba93e9969e4a5e444b70aa",
+      "reason": "Rational separation for periodic boundary changes."
+    },
+    {
+      "target": "sci:sha256:7383b8d1e3ca440c03cd0ed4a2ff63503578caa92eb9973dd78834b850fadb2b",
+      "reason": "Source of exact optimum data and related prescribed-subtotal classification."
+    },
+    {
+      "target": "sci:sha256:855c909c7533b2f1c0a83b14b935456e2b9628e0c1776a6a2236619f8fa5c9da",
+      "reason": "Three local cofactor choices with a prescribed scalar."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical problem and bounds of Erdős and Straus."
+    },
+    {
+      "target": "https://doi.org/10.1145/322217.322225",
+      "reason": "Polynomial identity testing on a finite grid."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform bound on the number of positive unit fractions for any rational mass."
+    }
+  ]
+}
