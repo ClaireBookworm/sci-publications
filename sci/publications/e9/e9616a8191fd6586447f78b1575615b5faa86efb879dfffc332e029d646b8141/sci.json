@@ -1,0 +1,13 @@
+{
+  "title": "Backward credit restricts Antihydra affine transfers at credit one",
+  "abstract": "A same-length nonprefix centered spacing transfer that starts on either Antihydra blank orbit and has an ordinary integer image requires credit at least 2zQ, for target spacing z and reduced center denominator Q. A homogeneous cross-length transfer from m_s=q m_t at source credit at most one requires credit one, spacing two, support {0,2,...,2q-2}, and an earlier credit-zero common state. Both statements permit a fixed inverse word after the transfer. They concern transfer eligibility, and both blank-tape outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.DS"}],
+  "keywords": ["Antihydra", "Busy Beaver", "affine transfer", "parity word", "credit"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:b548db55436c8afc436d9cb30f01290356a7afc1207b8aeef3480416bfb9d7c8","reason":"Classifies the centered and homogeneous affine spacing transfers."},
+    {"target":"sci:sha256:7be116f21d8e890534f2ef9c02aab7fd4e56ebdb226354a63a5c94f70d43fd29","reason":"Gives the earlier same-length time obstruction."},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the literal sufficient spacing code and counter families."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Justifies the exact blank-tape reductions."}
+  ]
+}
