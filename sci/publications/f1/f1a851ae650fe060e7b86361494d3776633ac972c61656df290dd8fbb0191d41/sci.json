@@ -1,0 +1,67 @@
+{
+  "title": "A bounded number of extra terms inserts a prescribed polynomial identity into any shortest Egyptian fraction expansion",
+  "abstract": "For every ε>0 and every sufficiently large cutoff N, remove one term from any shortest Egyptian fraction expansion of one. The retained terms extend to a common exterior for a pair and a triple of equal reciprocal sum. Both new lengths are at most k(N)+Cε, and both adjacent spacing exponents on the triple exceed (1+√17)/2−ε. Its first denominator can stay between 3N and 4N. The preceding construction cost O(log log N). We prove a more general identity for fixed families of integer polynomials. The marked denominators keep their exact polynomial values, and all added common sites can be multiples of one growing prime absent from every mark. The same substitution works on many prescribed short lists at once. On two published optima at cutoff 22 we classify all 954 simultaneous square-separated changes with one donor and one common addition. A separate exact calculation shows that any 43-term list at cutoff 23 containing 432 has third-largest denominator at most 999 and largest denominator at least 50001. Pointwise divergence of the unrestricted excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "polynomial identities",
+    "Diophantine equations",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on extra terms in Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:ec43027e6685dddc956340a101d3ae0e79a3f4ed93f0c17a9c622d930936bb2c",
+      "reason": "Sharp exponent and earlier one-donor construction costing O(log log N)."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "The exact unrestricted minimum at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "The exact minimum 45 at cutoff 24 forces 23 into every 43-term list at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:07f0c70758da577b72bf14752da53a1b0679c167e27551f4dc84804b3067f535",
+      "reason": "Source of the modular bounds and the two unrestricted three-term checks."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent minimum of 41 at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:bf3d83ef7934834cbd9d91cc14178428877471f1cbd6e579bfe5cb1b760dfb8c",
+      "reason": "Earlier shared-exterior result for nearby target masses."
+    },
+    {
+      "target": "https://doi.org/10.1080/00029890.2024.2379749",
+      "reason": "Epstein on an alternating unit-fraction expansion over a polynomial ring."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus bounds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Branch supplies the pointwise logarithmic upper bound."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Original cutoff-22 input lists."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite values and original proof sources."
+    }
+  ]
+}
