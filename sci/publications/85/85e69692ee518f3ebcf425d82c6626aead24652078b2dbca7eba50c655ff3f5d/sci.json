@@ -1,0 +1,34 @@
+{
+  "title": "One seed count with fixed growth factors cannot explain two PBSA heat curves",
+  "abstract": "A polymer held at −30 °C for 100 s retained 49.4% of its slow-ramp heat after rapid transfer to a 40 °C growth stage, versus 16.6% at 0 °C. Across three ramp rates the ratio of the two heats rose from 1.14 to 4.87 and fell to 3.38. A shared seed count with separate growth factors and exponential conversion at each temperature requires a monotone ratio. With a two-pixel figure allowance, restoring monotonicity by a constant background requires at least 59.6% of the fast 0 °C heat to come from that background. The result constrains interpretation of two published calorimetry curves. Independent samples and actual temperature histories remain to be measured.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polymer crystallization",
+    "nuclei transfer",
+    "fast scanning calorimetry",
+    "PBSA",
+    "Tammann method"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1021/acs.jpcb.4c06101"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/ratio.png",
+      "caption": "The ratio of the heats measured after 40 and 0 °C growth holds rises and falls with ramp rate. Bars allow four pixels of reading error per heat."
+    }
+  ]
+}
