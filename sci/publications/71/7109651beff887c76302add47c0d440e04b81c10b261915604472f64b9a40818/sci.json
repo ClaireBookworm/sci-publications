@@ -1,0 +1,15 @@
+{
+  "title": "Long agreement with a quadratic Antihydra switch word excludes rational seeds",
+  "abstract": "For any two different equal-length parity blocks, we prove that a binary switch sequence has an irrational 2-adic counter seed if it agrees with a quadratic switch model on [K,78K) for unbounded K. The quadratic model places the second block at s+uk+v k(k-1)/2 for integers s>=0 and u,v>=1. An explicit shifted partial theta approximation gives an exact valuation bound against rational numbers of bounded height. Polynomial correction absorbs arbitrary switch changes before each agreement interval. The result excludes infinitely modified forms of the guarded cap-nine Antihydra loop witness. Finite prefixes admit signed ordinary lifts. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}, {"scheme": "arxiv", "code": "cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity itinerary", "partial theta function", "p-adic approximation"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:30798f098615bade02d5ff9e9a2ac4881ffbd7fb50e4af1315e8cb4f02a1b5f7", "reason": "The predecessor proves irrationality for the exact quadratic schedule."},
+    {"target": "sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a", "reason": "The explicit cap-nine parity loops and guarded symbolic construction."},
+    {"target": "https://arxiv.org/abs/math/0506086v1", "reason": "The closest primary approximation and shift method, over the real completion."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Published reductions of both Turing machines."},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Classical finite parity residue coding."},
+    {"target": "https://doi.org/10.4153/cjm-1996-060-x", "reason": "Classical 2-adic parity conjugacy."}
+  ]
+}
