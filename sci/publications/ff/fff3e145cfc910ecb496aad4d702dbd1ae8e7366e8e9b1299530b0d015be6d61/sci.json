@@ -1,0 +1,32 @@
+{
+  "title": "How many primes must be tested together in a short Egyptian fraction expansion?",
+  "abstract": "For reciprocal subset sums on [B−W,B], fix a finite set of primes and prescribe their full primary components. For each r≥2 up to the size of that set and every ε>0, all tests on r−1 primes suffice at sufficiently large B when W≥B^(1/r+ε). For any r specified primes, an infinite family at W of order B^(1/r) has a forbidden tuple whose every proper restriction occurs in a complete identity of common length (e−1)n+O(log n), with n=floor(B/e)+2. The upper theorem uses the p-adic Subspace Theorem and has an ineffective starting height. For 2,3,5 an infinite family has every pair image full and exactly one third of triples missing. At k(19)=36, three optimal expansions meet the three pairs of a forbidden triple on [63,72]. Two algorithms give the first exceptional endpoint at eight fixed widths. The unrestricted pointwise length question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "modular subset sums",
+    "Subspace Theorem",
+    "Chinese remainder theorem",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:cda1c6f8889b5750ab83624aa432912420d9263122c2a71ed96a13ca7f0457ce"
+    },
+    {
+      "target": "sci:sha256:1e1a36d2a5562b5dbfdddfa97c18eb3ea7e314a1c8a8f92726963ea1cfbcd2a8"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
