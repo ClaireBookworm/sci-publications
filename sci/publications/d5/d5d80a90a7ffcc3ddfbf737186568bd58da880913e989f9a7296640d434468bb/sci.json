@@ -1,0 +1,13 @@
+{
+  "title": "Two extra even counters in seeded halts with matching Antihydra histories",
+  "abstract": "At normalized cut 65,536 in two Busy Beaver holdouts, we compute the greatest balanced depths at which a different integer seed can match the actual past and future, then halt with exactly two extra even counters. The maxima are 1782 for Antihydra and 1911 for its companion with all signed sizes, or 1783 and 1912 with only the central signed size. A guarded circular pair sum and an independent word-center scan give exact exclusions. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity history", "modular pair sum", "integer dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:5d2d6cafcff1f299fdb874ef8ac17c6669c880dc7902bedd7f720477b8b6421b"},
+    {"target": "sci:sha256:7213d3d509dba7db68600003bffe3759fa65e54e46338b69ad6ec7c28f62175d"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"}
+  ]
+}
