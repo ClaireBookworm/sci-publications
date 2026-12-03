@@ -1,0 +1,71 @@
+{
+  "title": "All Rudin–Shapiro factor offsets fail by digit 147,598 in two Antihydra arithmetic windows",
+  "abstract": "Two exact sweeps of 2,097,152 offset presentations per orientation give a sharp common rejection depth of 147,598 for all Rudin–Shapiro factors in two signed Antihydra counter envelopes. At depth 147,597, thirteen positive-source and two negative-source presentations have bounded envelope pairs. Each orientation also has a witness in a pair of individual time windows, so the depth is sharp over the union of the formal windows. A dyadic scan keeps an exact odd modulus and uses outward rounding to certify each skipped full residue. An independent sweep changes the chunk size, weighted seed formula and counter endpoint formula. These finite exclusions assume the specified affine gate and a prescribed future. Both blank-tape halting outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DS"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "Rudin–Shapiro",
+    "automatic factors",
+    "interval arithmetic",
+    "modular residues"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:79f5463fd8e3dab1e8f8cc598c6889ccd4e0edab3e1891492d4d57dd6a2e5346",
+      "reason": "Proves the phase-zero envelope threshold and the first-256 shift screens."
+    },
+    {
+      "target": "sci:sha256:96eab311f66f2b08f07886dca66a531122c969815ae09eff33515d7dd4696816",
+      "reason": "Gives the paired congruence and the bounded two-generator representation interval."
+    },
+    {
+      "target": "sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae",
+      "reason": "Defines the length-133 to length-19 gate and the free background."
+    },
+    {
+      "target": "sci:sha256:e960a4853ef98a5785813af7ca7b5d4c344039cedfcf23b88991001399d9f54a",
+      "reason": "Excludes complete ordinary agreement with the chosen model."
+    },
+    {
+      "target": "sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085",
+      "reason": "Gives the separate finite blank-tape gate and survival check."
+    },
+    {
+      "target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188",
+      "reason": "Gives the sufficient credit and complete spacing condition."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Verifies the exact machine macro reductions."
+    },
+    {
+      "target": "https://arxiv.org/abs/1507.03361v3",
+      "reason": "Gives a primary proof of the Rudin–Shapiro digit recurrence."
+    },
+    {
+      "target": "https://arxiv.org/abs/1102.3698v2",
+      "reason": "Studies effective automatic factor queries."
+    },
+    {
+      "target": "https://doi.org/10.1007/s11155-005-6891-y",
+      "reason": "Gives background for directed interval arithmetic."
+    }
+  ]
+}
