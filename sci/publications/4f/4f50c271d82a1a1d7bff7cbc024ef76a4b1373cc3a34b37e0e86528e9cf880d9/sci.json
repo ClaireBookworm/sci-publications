@@ -1,0 +1,15 @@
+{
+  "title": "Two-sided parity and counter sizes still admit seeded Antihydra halts",
+  "abstract": "At two reached cuts in Antihydra and a related six-state machine, we find different ordinary seeds with the same credit and long matching parity words before and after the cut. Each seed can halt even if the signed counter size agrees at every matched step. Two exact counts give the sharp boundaries when the final halt tail has only odd counters. The blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "first halt", "integer dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:7213d3d509dba7db68600003bffe3759fa65e54e46338b69ad6ec7c28f62175d"},
+    {"target": "sci:sha256:ec425ae0b1c68b1ec09d30a48f500edb13ce4a75a18a964f83d0f477351cc04a"},
+    {"target": "sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4"},
+    {"target": "sci:sha256:96eab311f66f2b08f07886dca66a531122c969815ae09eff33515d7dd4696816"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
