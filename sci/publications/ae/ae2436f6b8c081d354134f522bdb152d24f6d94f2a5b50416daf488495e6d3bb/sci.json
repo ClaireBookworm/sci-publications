@@ -1,0 +1,75 @@
+{
+  "title": "Sharp spacing forces short Egyptian fraction expansions to split at every prescribed term",
+  "abstract": "For b extra terms put f(x)=x(x+1) and let u be f iterated b+1 times at x. If each next denominator exceeds u(u−1), every representation through length r+b splits into refinements of the r prescribed terms. This condition is sharp at every x≥2 and b≥0, independently of r. A signed prefix product inequality gives the terminal height bound. At every sufficiently large N there are two equal-length complete inputs with the same sign counts and local mass tests whose exact minima with their own exteriors fixed differ by 2r−2. Two 43-term examples at cutoff 22 have constrained minima 41 and 43. Exactly 37 of the 820 pairs in Branch’s direct 41-term optimum admit a joint replacement by three fresh sites. The unrestricted pointwise question is open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Diophantine equations",
+    "denominator bounds",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on extra terms in Egyptian fraction expansions at a cutoff."
+    },
+    {
+      "target": "sci:sha256:18f0ac8013cda3ee1fdcbe05c60937c6a44d4ae1cb5b5e234bd8f65d0d5ea8c2",
+      "reason": "Earlier sufficient fourth-power spacing theorem."
+    },
+    {
+      "target": "sci:sha256:9a269de76f6a5adfea5f60d7e6272f8e98b1c60b73cf7a7655f3c5227cbe3c7d",
+      "reason": "Sharp crossing at a single reciprocal."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent unrestricted minimum at cutoff 22."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, historical bounds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Pointwise logarithmic upper bound and typical logarithmic excess."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform short representation theorem used for the fixed exterior."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Bloom and van Doorn proof of the uniform length bound."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite records and original cutoff-17 certificate."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Source of the direct 41-term input at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:d7425598d76318656b2af73391b04dcabb6b05eccbf5607315daec88bc17467b",
+      "reason": "Earlier fixed-exterior signed-count examples."
+    },
+    {
+      "target": "sci:sha256:f1e073897664427ca691381fb3b0f91d2620e2f3d5100227f2b9f7353421b6cf",
+      "reason": "Periodic length theorem used for existence of an odd gain."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0502247v1",
+      "reason": "Product comparison for strict underapproximation."
+    },
+    {
+      "target": "https://arxiv.org/abs/1309.7967v1",
+      "reason": "Product-versus-tail inequalities for barycentric coordinates."
+    }
+  ]
+}
