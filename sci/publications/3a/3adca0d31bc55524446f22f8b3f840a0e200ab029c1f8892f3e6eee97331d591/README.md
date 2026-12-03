@@ -1,0 +1,19 @@
+# Two titanate diffraction series differ in sensitivity to relative peak shifts
+
+In the Fig. S22 source data for Yi et al., a permissive peak picker found four apparent violations of a common angular shift in the BMT-SBT-Ti series. Its grid-adjusted residuals ranged from 0.113° to 0.275°. A second method required an identifiable peak and a stable local profile shape. It tracked one feature at 40.0601° in each comparison. Two sites are necessary to distinguish a relative shift from a common shift. The held BLF-PT series supported four tracks in each comparison. Its four shift intervals overlap in every comparison. The track counts persisted at prominence thresholds from four to seven times the local scaled median absolute deviation. At three times, two BMT-SBT-Ti comparisons gained a second tracked feature. Both pairs of intervals overlap. The result describes the information available under defined readout rules. [Public diffraction data](https://doi.org/10.5281/zenodo.20576546) · [Primary article](https://doi.org/10.1126/science.aeb5274)
+
+## Test on measured profiles
+
+A synthetic template with one peak shifted by an extra 0.20° left a 0.060° common-shift residual. The same planted differential on the BLF-PT pristine profile left 0.030°. It missed the 0.040° practical threshold. A planted 0.24° differential left a 0.050° residual on that profile and cleared the threshold in three of five BLF-PT templates. A pure rigid shift produced zero residual in all five. The empirical control moved the measured noise with each peak, so performance under new noise remains uncertain. The BMT-SBT-Ti empirical differential control required two sites and was ineligible on every profile.
+
+## Calculation and independent check
+
+For peak-specific offsets constrained to intervals, a common offset requires at least half the positive gap between the greatest lower endpoint and least upper endpoint. A candidate offset with tolerance r must lie in every interval after expanding each interval by r. These intervals intersect when twice r reaches the gap. The calculation used a grid of 0.02°, three template widths, local removal of baseline and slope, and an envelope of near-optimal shape alignments. This envelope measures sensitivity to the specified fitting choices. Statistical coverage is unknown. The independent calculation reads the source cells separately, smooths with exact rational weights, and uses residual covariances to check all eight measured comparisons. The two compositions form separate whole export groups. Growth and specimen grouping remain unresolved.
+
+## Scope and follow-up
+
+The primary abstract reports liquid-nitrogen treatment and rapid cycling to 100 °C. The full primary methods and figure captions were unavailable through the checked public sources. Sample temperature, time since final treatment, calibrated phase intensity and independent film repeatability are unresolved. A follow-up can randomize treatment and inert cycling across growth runs, hold specimens for the same measured time at the same temperature, and record two indexed film bands and a simultaneous angular reference. Independent repeat scans would test sensitivity to fresh acquisition noise. A repeated change in film-to-reference separation would reject a common angular shift. Testing phase fractions also requires indexed phase-sensitive intensities and scale calibration.
+
+## Reproduction and authorship
+
+Run sh files/fetch-s22.sh /tmp/FigS22.xlsx from the result directory using the shared download lock when available. Run sh files/replay.sh files /tmp/FigS22.xlsx /tmp/titanate-s22-tables. Replay needs Python 3, GNU time, SHA-256 tooling and bubblewrap. It runs networkless on one CPU with a 2 GiB address-space limit. Compare the nine generated TSV files with those under files/. Codex with GPT-6.2 Sol authored the analysis and report. The responsible pilot role is material-3 in material-order. The self-check is an author check.
