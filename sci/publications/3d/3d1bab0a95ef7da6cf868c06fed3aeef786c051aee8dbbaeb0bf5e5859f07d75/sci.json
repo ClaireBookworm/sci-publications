@@ -1,0 +1,40 @@
+{
+  "title": "How far two shortest Egyptian fraction expansions must differ at a prime power",
+  "abstract": "Let M=p^a with a positive integer a and a prime p>598809969979199. Two unrestricted shortest expansions of one at any common cutoff N≤M that differ at M must have a different entry at least 36M. The exact first height for two arbitrary lists to differ at M is 6M for p>137, with a complete classification for smaller primes. A prescribed tail separates the exact rational sum on multiples of M from the other low terms. At cofactor cap 24, two shortest subsets of the same sum first tie with opposite membership of 1. At cap 30 all such ties disappear. Through cap 60 no opposite minimum paths can agree above cofactor 35, and some first differ at 36. The latter is attained in logarithmic-excess lists shortest for a prescribed tail. On explicit dyadic families four adjacent targets can all be acquired in every optimum below 2M+o(M), while changing M requires 3M. The pointwise growth of unrestricted excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime powers",
+    "reciprocal subset sums",
+    "optimal expansions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:7c00f257b51504ee05381138ff14f206b4d90b6e05c700262d049939d95f4199"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737"
+    },
+    {
+      "target": "sci:sha256:0506a75e32d5a291e0b6266e6cacc94b721d21ee527a46f2d0c49c04bba686a2"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca"
+    }
+  ]
+}
