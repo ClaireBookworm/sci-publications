@@ -1,0 +1,16 @@
+{
+  "title": "An exact short-arc exit bound and a count of compatible Antihydra starts",
+  "abstract": "For the residue phase from the exact credit rule shared by Antihydra and a BB(6) companion, every closed arc of length 1023/2048 misses a term among the first 23,614. A fixed shift and start give a matching 23,613-term prefix. Two exact calculations verify the deadline. A separate interval proof bounds the number of viable starts for any rational slope p/q and arc length L below 1/q, with unknown arc shift. The bound gives upper box dimension at most log(1+(p-q)L)/log(p/q) and a finite count on residue grids. The results constrain seeded confinement certificates. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "short arcs", "survivor sets", "upper box dimension"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a3600b62601af95dd1dd69b7ec034210014af2f2c2f46684360e3457e6412a0b", "reason": "Preceding exact single-arc deadlines and circle phase reduction."},
+    {"target": "sci:sha256:07201cbf7f65557e6818939f39185e1adad3802a514e20ada81b66b54efd9a71", "reason": "Short-prefix and accumulation-set bounds for compatible phases."},
+    {"target": "sci:sha256:1227c1448afcca5cfd0a05ecaf74e591250a55785d8d785218bcf6be486965d5", "reason": "Gives the exact seeded phase recurrence and the stationary tests."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Gives the exact Turing machine reductions."},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147", "reason": "Gives a scaled interval map and a count for ordinary fractional-part multipliers."},
+    {"target": "https://doi.org/10.1007/s10474-023-01337-3", "reason": "Studies the dimension and dynamics of intermediate beta transformations with holes."},
+    {"target": "https://doi.org/10.1007/s10955-024-03265-0", "reason": "Studies survivor sets and dimension for Lorenz maps with holes."}
+  ]
+}
