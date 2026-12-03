@@ -1,0 +1,41 @@
+{
+  "title": "A 10% conversion time anchor suppresses the fitted constant rate term in PTQ10 and D18 crystallization clocks",
+  "abstract": "Across ten PTQ10 fast-calorimetry programs, removing the constant term in the published modified Malkin law changed the predicted 10% to 50% conversion time by at most 36 ns. The observed intervals were 5.69\u201328.81 ms and both model forms matched all ten within 4.4%. Fourteen D18 discovery programs had even smaller shifts. At fixed other coefficients a 100 \u00b5s change relative to zero required at least 2,809 times the fitted constant in every program. These are limits for a timing comparison on published parameter sets. Independent specimen replication is unknown.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "fast scanning calorimetry",
+    "polymer crystallization",
+    "parameter sensitivity",
+    "Malkin model",
+    "PTQ10",
+    "D18"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/jacs.6c07715"
+    },
+    {
+      "target": "doi:10.5281/zenodo.21719796"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/clock.png",
+      "caption": "The change in predicted time to half conversion on removing the constant rate term. Each temperature is one PTQ10 program. The vertical scale is logarithmic."
+    }
+  ]
+}
