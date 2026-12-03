@@ -1,0 +1,12 @@
+{
+  "title": "One fixed middle leaves four Antihydra continuation states",
+  "abstract": "Fix an ordinary middle seed in a three-stream return grammar for the Antihydra counter rule. In the four-gate class at test 180, the fixed seed leaves 768 literal histories and four carry and parser states out of the earlier 361 states. Restricting each outside seed to be within 2^252 of the middle allows exactly seven more tests at best. At displacement at most 2^262 the exact maximum is twenty. Reproducing the prescribed 3,930-test suffix needs a displacement of bit length at least 4,173. Affine congruences and an independent bounded integer enumeration give the same results and attaining witnesses. These seeded bounds leave both blank-tape halting decisions open.",
+  "keywords": ["Antihydra", "Busy Beaver", "integer lifts", "return words", "parity congruences"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:2906c32e4a060a700f0b3c94ba45796c2516400bf647a160ea9a5b69a9fdbd40"},
+    {"target": "sci:sha256:fe842523886f22523339b7090fb365a027c356cddf7615f2fd8311c4e6d49f25"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
