@@ -1,0 +1,12 @@
+{
+  "title": "Three endpoint windows are forced past test 843 in a capped Antihydra grammar",
+  "abstract": "For three fixed credit-one histories with exact second difference −135, cap each first-common endpoint window at length 18. Keep adjacent sharing uncapped, allow unlimited distinct nines and at most one distinct twelve. Every schedule with a complete common cut past 843 must start its first three length-18 endpoint windows at tests 267, 369 and 681, with unique literal endpoint and middle words. The exclusion holds at unlimited count. The first gate at 267 admits 13 second gates, but all alternatives to the forced triple close by 843. A path with exactly three length-18 windows reaches 4,113 at both signs. The unrestricted auxiliary continuation and both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "carry graph"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a5fd7228c6aa2e98fd9a8c7a8e2314137eabbab7a3fa3a62ecb1d69cdcbc3693", "reason": "Prior length-cap and count thresholds and the first forced endpoint window."},
+    {"target": "sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142", "reason": "The three fixed eighteen-test histories."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and pinned formal proof sources."}
+  ]
+}
