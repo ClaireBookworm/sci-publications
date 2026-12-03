@@ -1,0 +1,15 @@
+{
+  "title": "Distinct Antihydra spacing lengths cannot occur on one orbit",
+  "abstract": "Literal Antihydra spacing certificates with two different length parameters cannot occur on one counter orbit. A marker proof gives the sharp length of a common finite parity factor for every pair of parameters. For the signed 133-to-19 affine transfer the maximum is 20 bits. Its 131-bit source gate and 112-bit target gate have only three compatible overlapping offsets, found by independent literal and residue calculations. A complete transfer between reached blank states must therefore use the two different traces. The result leaves ordinary background survival and both blank-tape outcomes open.",
+  "keywords": ["Antihydra", "Busy Beaver", "nonhalting certificates", "parity words", "symbolic dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188"},
+    {"target": "sci:sha256:b548db55436c8afc436d9cb30f01290356a7afc1207b8aeef3480416bfb9d7c8"},
+    {"target": "sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae"},
+    {"target": "sci:sha256:b3204dda9168507587f9031b04192367a9f42ddd118d1a0f552200ce257fcd60"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
