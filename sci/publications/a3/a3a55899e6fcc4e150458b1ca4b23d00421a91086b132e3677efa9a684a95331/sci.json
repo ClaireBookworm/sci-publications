@@ -1,0 +1,37 @@
+{
+  "title": "A prescribed tail residue costs 3.95855 terms per prime in a short Egyptian fraction expansion",
+  "abstract": "Let T be the reciprocal sum above an explicit split of order N^(4/3) in any expansion of one at cutoff N. Each prime p in [1.358N,1.360N] with p(1−T) congruent to 86641/84882 modulo p costs at least μ=168005/42441 in harmonic accounting, with no bound on the largest denominator. At every large N, take r=floor(sqrt N) primes nearest eN/2. A constructed high sum has constrained minimum length (e−1)N+(μ+o(1))r, and all 2^r membership patterns occur at that minimum. For actual optima of length at most h(N)+s sharing a high sum at a separate polynomial split, at most floor(s/μ) of the marked linear-size prime powers can vary. Here h is the first consecutive harmonic crossing length. At cutoff 22 the five false transported tails need 2,2,3,3,3 extra small primes in a head mass test with unbounded denominators. The first failure of a formerly valid capped test has last denominator 794702648377344. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime residues",
+    "tail sums",
+    "minimum length"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0f10008bd316ab648feb54558ade4daee5c2cffa74b16fec081cae8c081133df"
+    },
+    {
+      "target": "sci:sha256:301e855d3e5ad8284b08d886dd9038cd05afd983eb0e97d7968b8a3e8e354605"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    }
+  ]
+}
