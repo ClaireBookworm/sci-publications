@@ -1,0 +1,37 @@
+{
+  "title": "One Ge–O bond angle bends by 1.01° to 1.52° in five compressed GeO₂ refinements and by 0.06° in a separate refinement",
+  "abstract": "A rigid octahedron preserves the angle between two perpendicular bonds. In five CaCl₂-type GeO₂ refinements at 28–36 GPa, the full angle increased by 1.01° to 1.52°. In an independent CaCl₂-type refinement the same angle decreased by 0.062°, with a one-standard-uncertainty input enclosure of −0.446° to +0.315° for the change. The phase label alone did not predict the bending amplitude. Oxygen positions and cell lengths are both required for this test.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "germanium dioxide",
+    "octahedral tilt",
+    "pressure",
+    "bond angle",
+    "rutile"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1007/s002690000092"
+    },
+    {
+      "target": "doi:10.1107/S0108768103021761"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/angles.png",
+      "caption": "Changes in projected angle for the five Haines pressures and the independent Shiraki refinement. Crosses use cell strain alone. Lines vary each oxygen coordinate by ±0.005 for Haines and use one reported uncertainty on each input for Shiraki."
+    }
+  ]
+}
