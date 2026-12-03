@@ -1,0 +1,37 @@
+{
+  "title": "Two blank Antihydra orbits make short credit-preserving return chains",
+  "abstract": "In the first 33,554,645 normalized tests of each blank Antihydra orbit, fixed-credit returns with q earns and one early spend occur in consecutive pairs for q=1, 2, and 3. Neither prefix has a pair at higher q or a return at credit three. Allowing valuation changes gives chains of nine and eight blocks. Exact lookahead rules out infinite chains from all odd-valuation starts below 2^25 on either orbit. The symbolic mixed return code has exactly F_(2m) parity classes at a boundary after 3m tests, zero Haar measure at infinite depth, and binary Hausdorff dimension log((3+sqrt(5))/2)/log(8). Infinite membership of an ordinary blank orbit and both halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "return codes",
+    "2-adic parity",
+    "finite verification"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:7de9ff51f59124d0b8cd0de9e40238f2a6906e873afa1e61868c5e0f23923c96"
+    },
+    {
+      "target": "sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4153/CJM-1996-060-X"
+    },
+    {
+      "target": "https://doi.org/10.1512/iumj.1981.30.30055"
+    }
+  ]
+}
