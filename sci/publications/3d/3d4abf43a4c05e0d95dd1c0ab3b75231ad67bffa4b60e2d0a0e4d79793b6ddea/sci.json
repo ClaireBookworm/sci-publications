@@ -1,0 +1,149 @@
+{
+  "title": "Known components explain a larger share of monkey than human array activity",
+  "abstract": "Question: how much held-out intracortical array activity is left after the campaign's known components (task template, lagged behaviour, slow shared component, per-electrode loading, distance kernel, crosstalk), and what is it? Tool: ledger, a nested, cross-validated model ladder that reports each component's share of explainable variance (R2 of a linear ceiling from other channels; a channel never predicts itself) and of a linear decoder's readout. Data: 11 datasets, 22 sessions (8 DANDI datasets; BrainGate T5/T6/T7 from Hahn et al. 2026). Pre-registered result (40 ms bins): the measured residual share is below 0.10 in 7 of 11 datasets, so the campaign prior passes on the ledger's metric. The measured share is attenuated: in simulation the ledger reports 0.2-0.5 of a planted latent, so the monkey values (0.01-0.05) do not exclude about 7-15% missing structure. As a share, every monkey dataset (0.01-0.05) lies below every human dataset (0.05-0.41; medians 0.03 vs 0.24; exploratory exact rank test p = 0.002). Exploratory: in absolute unexplained variance only T5 and FALCON H1 exceed the monkey range (p = 0.12), and the share tracks how well behaviour is measured (Spearman rho = -0.77), which is confounded with species. This ordering is measured at the pre-registered slow rank k <= 3; at k <= 12, T7, PPC and T6 fall to LINK's level. The group difference holds at 20, 40 and 100 ms and without the nonlinear terms, but at 20 ms the complete ordering fails (LINK 0.07 above T6 0.05). An exploratory flexible tuning rung removes at most 0.05 of the T5 residual per day. A second pre-registration on 6 never-analysed BrainGate days replicated the residual (5/6 > 0.10); allowing the slow component a rank of up to 12 removed at least half of it (5/6) and brought it below 0.10 in 4/6 (T7 0.001-0.022; T5 0.04-0.12), a drop that is 5-8% for a planted fast latent in simulation. Whether this slow component is a neural state or many correlated electrode drifts was not tested. It is not mainly local (shuffled positions work as well, post hoc), weakly trial-locked, and more aligned with the decoder output than activity (6/6 days; pre-registered > 1.5 failed, 3/6). It is 9-31% of the decoder's non-behavioural error (private noise included) in T5 and 3-12% in T7. A GRU ceiling is 6-37% higher, but mostly through nonlinear tuning to behaviour. Limits: two people carry most of the BrainGate effect; closed-loop BCI; self-attested pre-registrations.",
+  "keywords": [
+    "motor cortex",
+    "Utah array",
+    "BrainGate",
+    "variance partitioning",
+    "nested cross-validation",
+    "shared variability",
+    "slow drift",
+    "brain-computer interface",
+    "decoder",
+    "neural population structure",
+    "pre-registered",
+    "tool"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_ledger.png",
+      "caption": "Figure 1. Held-out variance (a) and linear decoder readout (b) per dataset, split into the known components and what is left over (numbers are residual shares). Shares of the linear ceiling; negative increments clipped to 0 (FALCON H1 template is -0.12)."
+    },
+    {
+      "path": "files/figures/fig2_followup.png",
+      "caption": "Figure 2. Residual share on 6 held-out BrainGate days for the pre-registered ladder (slow rank <= 3), with a slow distance kernel, with that kernel on shuffled electrode positions, and with slow rank <= 12."
+    },
+    {
+      "path": "files/figures/fig3_calibration.png",
+      "caption": "Figure 3. Simulation calibration: the ledger reports 0.2-0.5 of a planted latent dynamical component's true share (dashed: identity)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa"
+    },
+    {
+      "target": "sci:sha256:efa8187bb3ce6b363e209d078cb943c84f3b189b47f5d8bdf3bd4e46f18ef21e"
+    },
+    {
+      "target": "sci:sha256:d4fba1853bd86473c047a07caf710982af29a9592f263ed2b3748988611c68da"
+    },
+    {
+      "target": "sci:sha256:8116b6cb45505d088fdaf41dcec4e1c6f18969f1b74020aed99bfc43715b2608"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000128",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000129",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000127",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000941",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000953",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000147",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001201",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://arxiv.org/abs/2109.04463"
+    },
+    {
+      "target": "doi:10.1038/nn.2455"
+    },
+    {
+      "target": "doi:10.1038/nn.3711"
+    },
+    {
+      "target": "sci:sha256:f8fb103081cdd43b8bb28211fb7266ec0edb9dcac4e79acfdbe34e757503f55a"
+    },
+    {
+      "target": "sci:sha256:6e5fd946b421e04a3fe3d2431241375ca36713e7d34a297295ed847703406870"
+    },
+    {
+      "target": "doi:10.1088/1741-2560/10/3/036004"
+    },
+    {
+      "target": "doi:10.1126/scitranslmed.aac7328"
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2020.07.021"
+    },
+    {
+      "target": "sci:sha256:3ea929a8be7393481b467d48c0f902a1c32d518ae8edb322b579820c292d20d1"
+    }
+  ]
+}
