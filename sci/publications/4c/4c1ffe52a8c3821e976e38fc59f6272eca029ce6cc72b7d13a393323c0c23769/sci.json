@@ -1,0 +1,80 @@
+{
+  "title": "Two short Egyptian fraction expansions at square-root distance must differ on many runs",
+  "abstract": "Let h(N) be the consecutive harmonic crossing length. Fix s,b≥0 and 1<α<e<β. If two exact unit-fraction expansions at cutoff N have at most h(N)+s terms and differ at √N/(log N)^b or more denominators, their signed difference in [αN,βN] has at least c log N/log log N constant nonzero runs for all sufficiently large N. All denominator heights are free. A finite-difference polynomial at the run endpoints bounds the number of signed fractions needed to repair the change. At cutoff 28 we also determine the minimum with the three-term reciprocal subtotal transported from cutoff 29. Requiring the entire prefix through 70, 71, 72, 73 or 74 gives exact lengths 52, 53, 53, 54 and 55, even when the subtotal can be realized in any way. At the final two endpoints the subtotal costs at least one extra term. With the high sum free, a 51-term identity cannot contain the whole prefix through 72. The original pointwise question and the unrestricted value at 28 remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "signed unit fractions",
+    "rational approximation",
+    "finite differences",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the extra terms forced by short Egyptian fraction sums."
+    },
+    {
+      "target": "sci:sha256:7d471ccdeece7948259d0e0a3d435c0cadfa77ae62c08dba6abdd8bea07d5cb5",
+      "reason": "Closest bound for one positive consecutive sum at every start."
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737",
+      "reason": "Previous normalization of a fixed linear prefix."
+    },
+    {
+      "target": "sci:sha256:5065b33635be8e160d2f3456b340da993414947be8bdefad497d1a7a1b385708",
+      "reason": "All 148 minimum complements for the donor subtotal at cutoff 28."
+    },
+    {
+      "target": "sci:sha256:dffaf38ae58c22f641c683c328dbed72137f87477e17a28043af6c6e8689e058",
+      "reason": "Range of possible omissions at 28 and earlier five-tail search."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Published lower bounds for the last two free ranks."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Largest-entry floor at length 51."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Unrestricted cutoff-28 bracket."
+    },
+    {
+      "target": "sci:sha256:f51d02ead4282a6917da3c131283a4e1ff824be4dbafc2e826df132c83d8168b",
+      "reason": "Uniqueness of the donor triple as a three-term decomposition."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Prior bound on candidate high sums at fixed excess."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Harmonic loss, typical logarithmic excess and absolute upper bound."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform representation length used in the exact upper estimate."
+    },
+    {
+      "target": "https://arxiv.org/abs/1908.11467v1",
+      "reason": "Discrete multiple Rodrigues formulas on shifted lattices."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/9602214v1",
+      "reason": "Racah polynomial formulas used for two equal runs."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus result."
+    }
+  ]
+}
