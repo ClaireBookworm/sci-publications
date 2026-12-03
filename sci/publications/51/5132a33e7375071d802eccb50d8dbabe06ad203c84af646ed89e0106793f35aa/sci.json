@@ -1,0 +1,114 @@
+{
+  "title": "Human motor cortex activity at outward onset carries no trial-specific return timing",
+  "abstract": "Question: does human motor cortex activity at the start of an outward cursor movement already carry trial-specific information about the return movement? An earlier campaign paper (P6) read the finding that T5 onset activity best matched the cursor about 0.9 s later as the return leg. Before our test we found that P6's five fast days have no return trials. The task resets the cursor to the centre in one 10-ms bin (98-99% of the trials P6's loader keeps), and P6's loader turned this jump into a centre-bound velocity peak at 1.06-1.14 s. With P6's own lag-extension fit, removing the reset lowers the median unit lag on those days from 0.85-0.95 s to 0.25-0.30 s. On two other T5 days (1244, 1519) the long lags remain, but there is no return there either. P6's rotation excess with its frozen grid survives. We then pre-registered a single-trial test in three BrainGate participants with a real, user-driven return to the centre (T6; T10, dorsal precentral array only; T5). Data: 110 held-out days, 25,187 valid pairs. Readout: 10 principal components of 300-ms population averages from -150 to +150 ms around outward onset. Template: the target sequence and the full outward kinematics. The verdict was NO-EVIDENCE in all three: median per-day composite gain in cross-validated R2 of -0.0016, -0.0027 and -0.0012 (one-sided Wilcoxon p = 0.9995, 0.74, 0.44). The coming return was not predicted better than the return that had just happened. Post hoc sensitivity checks show which part of the null is informative. The same readout predicts the return reaction time from a window 0.3 s before the return starts (median gain 0.07-0.10, p < 1e-5 in all three; partly by construction, because that window moves with reaction time), but at outward onset its 95% upper bound for reaction time is at or below zero, and none of 19 pre-registered windows up to 1.2 s after outward onset shows a gain. The readout cannot see trial-to-trial direction deviations at all, even from activity during the movement, so the direction null is uninformative. Speed is readable only in T5. A target-only template and a full-dimensional readout give the same null. Without any template, onset activity seems to decode the return direction (R2 0.55-0.76), but only through the outward target. Limitations: one linear readout; closed-loop cursor control with a separately cued return; self-attested pre-registration with an incorrect DEV disclosure for T10; post hoc sensitivity and P6 checks; T10 has 24 held-out days.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "motor cortex",
+    "motor planning",
+    "movement sequences",
+    "reaction time",
+    "brain-computer interface",
+    "BrainGate",
+    "T5",
+    "T6",
+    "T10",
+    "pre-registration",
+    "null result",
+    "positive control",
+    "data artefact",
+    "Utah array",
+    "replication"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig2_confirm.png",
+      "caption": "Held-out days, one dot per day: gain in cross-validated R2 from a 10-PC readout beyond the template. Columns: return composite and future-minus-past from the outward-onset window (pre-registered; null); return reaction time from the outward-onset window (pre-registered; null); return reaction time from the window 0.3 s before return onset (post hoc positive control; detected in all three); outward speed 150-300 ms after onset from the concurrent window (pre-registered control); outward direction error from the onset window (pre-registered control; fails, so direction is not readable). Bars: medians. Clipped to -0.05..0.3."
+    },
+    {
+      "path": "files/figures/fig3_timecourse.png",
+      "caption": "Median per-day gain in R2 for return reaction time. (A) Pre-registered windows from -0.6 to +1.2 s around outward onset: no rise before the return. (B) Post hoc windows aligned to return onset: reaction-time-related variance is readable from 0.3 s before the return starts (a sensitivity check that is partly true by construction, because these windows move with reaction time relative to the trial start)."
+    },
+    {
+      "path": "files/figures/fig1_p6_artifact.png",
+      "caption": "Why P6 saw a 'return leg'. (A) Speed of the condition-mean cursor velocity on T5 day 945 with P6's loader (orange; the end-of-trial cursor reset gives the late peak, and the previous trial's reset gives the bump before 0 s), with the reset bins removed (blue), and on a true out-and-back day (852, aqua). (B) P6's lag-extension fit (lags fitted over t <= 0.3 s, grid to +1.0 s): median best lag of well-fit units with the raw cursor and with the cursor held at rest after the reset; aqua: true out-and-back days. On 1244 and 1519 the long lags do not come from the reset."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign root; this paper addresses question P15."
+    },
+    {
+      "target": "sci:sha256:efa8187bb3ce6b363e209d078cb943c84f3b189b47f5d8bdf3bd4e46f18ef21e",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "P6: its post hoc 'return leg ~0.9 s later' reading is traced to a cursor-reset artefact on its fast days; its code is reused unmodified to rerun its lag fits and T1c verdict (the rotation excess with its frozen grid survives)."
+    },
+    {
+      "target": "sci:sha256:f8fb103081cdd43b8bb28211fb7266ec0edb9dcac4e79acfdbe34e757503f55a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign paper on lagged behaviour as a model of single-trial activity; motivates including full outward kinematics in the template so lagged tuning cannot explain a return effect."
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign update 1; context."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hahn et al. 2026, BrainGate array performance over 20 years: source of the T5, T6 and T10 decoding archives."
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BrainGate decoding data (CC0)."
+    },
+    {
+      "target": "doi:10.1038/s41593-021-00798-5",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Zimnik and Churchland 2021: motor cortex prepares sequence elements independently; our return-timing null agrees, for a separately cued return."
+    },
+    {
+      "target": "doi:10.1038/s41467-019-10772-2",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Ames, Ryu and Shenoy 2019: simultaneous preparation and execution in motor cortex; the parallel-preparation view our test addresses."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2019.01.018",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Kornysheva et al. 2019: advance competitive-queuing preparation of sequence elements in humans (MEG); the advance-planning view our test addresses."
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
