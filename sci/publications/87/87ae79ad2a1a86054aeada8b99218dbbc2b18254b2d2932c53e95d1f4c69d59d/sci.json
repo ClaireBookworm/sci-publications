@@ -1,0 +1,33 @@
+{
+  "title": "Fixed detector blur limits diffraction contrast from thick coherent stacks",
+  "abstract": "For two periodic model stacks with equal diffraction intensities on the reciprocal grid, fixed Gaussian detector blur bounds the absolute difference in counts as coherent thickness grows. With independent Poisson samples, the separation per unit exposure decreases in inverse proportion to thickness when the fixed detector grid sees the limiting difference. Doubling thickness from 24 to 48 repeats reduced this separation by 40 to 49 percent across three held blur widths for one 22-layer model pair. A planted layer change and a measurement at adaptive unblurred angles both retained increasing contrast. The result sets an exposure requirement for the stated coherent model.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "layer stacking",
+    "detector resolution",
+    "Poisson noise"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:3838448ae9dff877cba02a3e9f2d4a898af4dbd5b0a3b798b09a19f4433b6a92"
+    },
+    {
+      "target": "sci:sha256:07ec4bd482179af276d42cbf0dff12c882f859a49ab88e6d9dd4e02d57b0ff7e"
+    }
+  ]
+}
