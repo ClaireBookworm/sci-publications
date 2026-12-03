@@ -1,0 +1,49 @@
+{
+  "title": "One extra term can accommodate logarithmically many interchangeable Egyptian fraction pairs",
+  "abstract": "Let P=6^a and fix 1<ρ<2. At cutoff N=floor(ρP/e), the greatest number of pairs of sum 1/P that can share one exterior within a single term of the true shortest length k(N) is asymptotic to 2a log(1/(ρ−1))/log 3. The proof places P into an optimum at no length cost. At the centered cutoff ρ=2, a budget R with log a=o(R) and R=o(a) permits asymptotically sqrt(8aR/log 3) options on a convergent subfamily. For arbitrary comparable N and P, a weighted sum of the reserved sites gives the extra length relative to k(N) to O(log(2m)+log log N) for m specified pairs. At cutoff 17 all three eligible pairs of sum 1/12 appear in a 32-term optimum, but sharing one exterior among them takes between 35 and 37 terms. The unrestricted pointwise divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "divisors",
+    "Diophantine approximation",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:850916fb07cf7cba307ba258205ccabb62efd38c21c7c77fd6cf50ae9f24aeee"
+    },
+    {
+      "target": "sci:sha256:8b7302556ee83005828c9b3df36e92fc94c8e9de27251f53645905a37efa68d3"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:d7425598d76318656b2af73391b04dcabb6b05eccbf5607315daec88bc17467b"
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf"
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01475864"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    }
+  ]
+}
