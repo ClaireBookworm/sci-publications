@@ -1,0 +1,13 @@
+{
+  "title": "Three 18-test endpoint windows replace the 24-test adjacent window",
+  "abstract": "From the specified seeded Antihydra three-stream cut at test 699, cap adjacent windows at 21 tests. With zero, one or two extra length-18 first-common endpoint windows, the sharp last common cuts are 1,590, 2,175 and 3,078. Three extra endpoints attain 4,110. Two exact graph enumerations and signed ordinary seed replays give the minimum count. At adjacent cap 24, one extra endpoint also permits a 4,110 path with a different first length-24 adjacent window. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "return windows", "carry graph"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:89e966106bb3ddf533f8e36038fcce67164c5fe8227c4aef630caa8ebaaf9760","reason":"The cap-15 endpoint model and forced length-24 adjacent window."},
+    {"target":"sci:sha256:09b3144bbc469387df0ef547c584f0800d27eeec6a6c507a20ad16debbe9aaa7","reason":"The closed zero-use adjacent-cap-21 graph."},
+    {"target":"sci:sha256:fe842523886f22523339b7090fb365a027c356cddf7615f2fd8311c4e6d49f25","reason":"The partner's exact gate classes and motivation for ordinary exit-state checks."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Machine reduction and formal proof sources."}
+  ]
+}
