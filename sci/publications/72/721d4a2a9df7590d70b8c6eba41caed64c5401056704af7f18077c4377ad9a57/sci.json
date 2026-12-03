@@ -1,0 +1,54 @@
+{
+  "title": "A width-independent shift bound for normalized Antihydra Padé pairs",
+  "abstract": "Dividing out the forced polynomial product gives a degree bound independent of the width at every fixed prime-power precision. The associated shift periods also have explicit bounds. In the prime-83 double phase, a second extra power is decided by an affine and a quadratic polynomial at every positive width quotient. In the first factorial-carry layer there are 82 lifting classes at 21 widths. The first new width is 20550 with shift 1322. At prime 11, a high-digit carry changes the lift set from empty to every shift residue at the same low digit. An ordinary seed, the aggregate evaluated gcd, and both blank halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Padé approximation",
+    "finite differences",
+    "prime valuations",
+    "Newton interpolation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:35bd6f599e427c577c954fe24a677cb254fc2d5f9075da9531b7dafc81feba57",
+      "reason": "Prior unnormalized degree bound and independently checked low-digit census."
+    },
+    {
+      "target": "sci:sha256:7f3eca2f09e91e3a5a5adaa91813d86282594e4fdb68ae3f40770fd6451a5a48",
+      "reason": "First normalized prime power and the specific double phase."
+    },
+    {
+      "target": "sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d",
+      "reason": "Common polynomial factors and leading denominator coefficient."
+    },
+    {
+      "target": "sci:sha256:6888e1af9bcba6eccaee3996386063b588b98aed659d8438ba536cde5ee9f8b9",
+      "reason": "Balanced split-row Padé construction."
+    },
+    {
+      "target": "sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a",
+      "reason": "Guarded symbolic square–pronic construction."
+    },
+    {
+      "target": "https://doi.org/10.1515/crll.1958.199.23",
+      "reason": "Classical Newton interpolation reference."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact return systems and machine reductions."
+    }
+  ]
+}
