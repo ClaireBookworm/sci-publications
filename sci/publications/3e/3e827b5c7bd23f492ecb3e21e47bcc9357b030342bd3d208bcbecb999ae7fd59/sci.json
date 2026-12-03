@@ -1,0 +1,140 @@
+{
+  "title": "Attempted speech in human area 6v partly reuses orofacial articulator dimensions",
+  "abstract": "Question: does attempted speech in premotor cortex reuse the neural dimensions of non-speech orofacial movements? Data: participant T12 (ALS; Willett et al. 2023), area 6v: 33 non-speech face movements, 39 phonemes the same day and 5 days later, 50 words 12 days later, 7 words on 16 days, sentences on 24 days. Method: reuse index R = share of condition-dependent speech variance inside the orofacial subspace (k = 9), scaled between a floor (max of a shuffled-condition null, a label-only template and random noise dimensions, each about 0.10) and speech's own subspace. R recovered planted shares. Pre-registered result (self-attested): R = 0.33 (jackknife 95% CI 0.26-0.40) same day, 0.33 at +5 days and 0.18 for words; the prior R >= 0.5 failed in all three. With a fairer, post hoc ceiling built from held-out speech conditions, R = 0.43 (raw jackknife CI 0.33-0.53) and 0.41 (0.31-0.51); these intervals are conservative by an unknown factor, so whether 0.5 is excluded is unresolved. The superior 6v array gives 0.53-0.54 (CIs 0.37-0.70; 0.45-0.47 under the pre-registered ceiling). Sharing is above every null and larger for jaw, lip, tongue and larynx than for eye, brow and cheek movements (100% of draws, also at matched signal-to-noise). Calibration test: a decoder trained only on lip pucker vs smile separated rounded from spread vowels zero-shot (AUC 0.92 and 0.88; p = 0.004 and 0.008; above random orofacial axes p = 0.005 and 0.014; mean activity alone 0.81; loudness also differs), and a jaw axis ordered 12 vowels by height (rho 0.87, 0.57; 0.41 with loudness partialled). The pre-registered tongue axes did not transfer: tongue roof vs back of teeth gave 0.40 and 0.56 for velar vs alveolar consonants (descriptive, 3 vs 3 conditions), and the lips-vs-tongue axis gave 0.57 (p = 0.17) and 0.62 (p = 0.046, not specific) for labial vs lingual consonants, although speech-trained decoders reach 0.96; post hoc, after removing a shared overall-activity direction, it gave 0.71 and 0.82 (specificity p = 0.06 and 0.02; mean activity alone 0.66 and 0.76). Pre-registered transfer to words 12 days later failed. Sentences gave R = 0.12-0.32, with a plateau near 0.12-0.21 from day 30 to day 126; near-zero cross-session values occur only in the condition-dependent measure on a 7-word task. Limitations: one person, unmeasured movements, one orofacial session, drift, R depends on the ceiling, post hoc consonant result, self-attested pre-registrations.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "speech motor control",
+    "premotor cortex",
+    "area 6v",
+    "orofacial movement",
+    "subspace overlap",
+    "neural population",
+    "brain-computer interface",
+    "speech neuroprosthesis",
+    "zero-shot decoding",
+    "T12",
+    "Utah array",
+    "template floor",
+    "pre-registration",
+    "ALS"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_overlap.png",
+      "caption": "Overlap test (area 6v, k = 9). A: share of speech condition-dependent signal variance in the floor (max of three nulls), the orofacial subspace and speech's own subspace. B: pre-registered reuse index R (jackknife 95% CI) and, post hoc, R with a held-out-condition ceiling (diamonds; raw jackknife CI, conservative by an unknown factor, includes 0.5 for phonemes); squares: same task, early vs late blocks. C: R across subspace size k (flat for phonemes, falling for words)."
+    },
+    {
+      "path": "files/figures/fig2_zeroshot.png",
+      "caption": "Decoders trained only on non-speech orofacial movements, scored on single speech trials. A: pre-registered axes; lip and jaw axes read vowel rounding and opening; the lips-vs-tongue axis transfers weakly to consonant place, which speech-trained decoders read at AUC 0.96 (black ticks). B: post hoc, the lips-vs-tongue axis with the overall-activity direction removed, per array; transfer to words 12 days later is at chance."
+    },
+    {
+      "path": "files/figures/fig3_days.png",
+      "caption": "Pre-registered extension. A: attempted sentences (lag-covariance signal estimate, keeps condition-invariant activity): R stays below 0.5 and settles near 0.12-0.21 from day 30; orofacial and phoneme subspaces explain sentences about equally. B: seven diagnostic words (condition-dependent measure, 7 conditions): R near zero for all reference subspaces, speech ones included."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign root; this paper addresses question P19."
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign update 1; context for the human motor cortex questions."
+    },
+    {
+      "target": "sci:sha256:efa8187bb3ce6b363e209d078cb943c84f3b189b47f5d8bdf3bd4e46f18ef21e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Calibrated template floors and the mode-reuse test (cursor modes captured little handwriting variance); we apply the floor lesson to speech vs orofacial subspaces."
+    },
+    {
+      "target": "sci:sha256:8116b6cb45505d088fdaf41dcec4e1c6f18969f1b74020aed99bfc43715b2608",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sharing measured against a task-and-kinematics template; the reason we report a label-only template floor and shuffled-condition null."
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789",
+      "relations": [
+        "supports"
+      ],
+      "reason": "A template with no neural data matched decoder transfer; same lesson that apparent sharing needs a floor."
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06377-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Willett et al. 2023: source study of all T12 recordings analysed."
+    },
+    {
+      "target": "doi:10.5061/dryad.x69p8czpq",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Dryad release (CC0) of tuningTasks, diagnosticBlocks and competitionData."
+    },
+    {
+      "target": "doi:10.1038/ncomms13239",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Elsayed et al. 2016: alignment index and covariance-matched random-subspace baseline that our variance-share measure follows."
+    },
+    {
+      "target": "doi:10.7554/eLife.46015",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Stavisky et al. 2019: speech and orofacial movement tuning overlap at the electrode level in dorsal motor cortex. Our population-level overlap above nulls agrees with their electrode-level overlap."
+    },
+    {
+      "target": "doi:10.1038/nature11911",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Bouchard et al. 2013: articulator organisation of speech in ventral sensorimotor cortex (ECoG). Our finding that speech shares articulator-specific (not upper-face) dimensions is consistent with this articulator organisation."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.04.031",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Chartier et al. 2018: articulatory kinematic trajectories encoded in vSMC. Our finding that speech shares articulator-specific (not upper-face) dimensions is consistent with this articulator organisation."
+    },
+    {
+      "target": "doi:10.1056/NEJMoa2314132",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Card et al. 2024: rapidly calibrating speech neuroprosthesis; we use it to frame the calibration question (decoding without training sentences)."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Hahn et al. 2026: gradual, partial loss of BrainGate tuning similarity over months in 7 other participants; stability context for our cross-session results."
+    },
+    {
+      "target": "sci:sha256:a829a5978a4f57c4b5d632f88748570061c578453aabdd9cf36cc1cbfbbed700"
+    }
+  ]
+}
