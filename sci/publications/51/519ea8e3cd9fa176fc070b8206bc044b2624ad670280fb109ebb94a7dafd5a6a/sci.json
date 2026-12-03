@@ -1,0 +1,38 @@
+{
+  "title": "A congruence determines where adjacent shortest Egyptian fraction expansions can differ",
+  "abstract": "Let k(n) be the shortest length of an Egyptian fraction expansion of one with distinct denominators at least n. Fix a modulus m. At almost every cutoff, all changed sites apart from n can lie in class b between two actual adjacent optima exactly when g=gcd(n,m) divides b and m/g divides (b/g)(b/g−qn/g), where q=1+k(n+1)−k(n). Failure excludes a signed change at every individual cutoff. On the density-one family each permitted class attains the sharp relative width (e|e−q|+O(1/R))/R with at most R=(log log n)^alpha other changes, for fixed 0<alpha<0.35332. A separate local test covers different prescribed classes and real locations. When mR²/n tends to a positive constant, lattice spacing increases the necessary leading width. In a complete finite census at cutoffs 2 through 8 the largest realized modulus is 11. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "residue classes",
+    "divisors in short intervals",
+    "local conditions",
+    "shortest expansions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:8c98729bd3e87ca7f4e3d3740a1d805600e36e7c106276cafcf43c8fa654290f"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:17e00c7c497424bc425da95b7b7a63e94d80b7a4b97946beedabc1b0e9647b05"
+    },
+    {
+      "target": "sci:sha256:3d1bab0a95ef7da6cf868c06fed3aeef786c051aee8dbbaeb0bf5e5859f07d75"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
