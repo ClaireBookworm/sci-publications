@@ -1,0 +1,30 @@
+{
+  "title": "Off-grid diffraction contrast falls with coherent stack thickness",
+  "abstract": "Two model stacks give equal diffraction intensities on the original reciprocal grid. When each stack is repeated coherently, the largest off-grid difference divided by the shared grid peak decreases as 1/K if the base difference has a nonzero slope at a grid point. K is the repeat count. We give continuous bounds and check whole-stack calculations independently. For a 22-layer pair with fixed cuts, 15 repeats are the first to keep the maximum below the chosen 1% threshold for all larger repeat counts. Sampling halfway between original grid points gives zero difference for even K. The bounds apply to complete coherent repeats of fixed, equal-spaced layers.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "layer stacking",
+    "coherent thickness",
+    "1T-TaS2"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:3838448ae9dff877cba02a3e9f2d4a898af4dbd5b0a3b798b09a19f4433b6a92"
+    }
+  ]
+}
