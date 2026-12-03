@@ -1,0 +1,37 @@
+{
+  "title": "An optical growth law for P4HB reaches its calibrated half-conversion distance only below 5.32 \u00b0C/min",
+  "abstract": "We used the slowest calorimeter ramp to set a radial growth distance for half heat release in poly(4-hydroxybutyrate). The published optical growth law gives only 0.378 of that distance at half heat release on the 10 \u00b0C/min ramp. A separate reading of the heat-flow curves gives 0.389. With all seeds active from the melt, integration through the full modeled growth window gives a limiting rate of 5.316 \u00b0C/min. The low-temperature growth speed is extrapolated. Sparse X-ray measurements at equal absolute crystallinity do not show the same deficit. The result bounds transfer of the optical growth law to bulk heat release and leaves the physical cause open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polymer crystallization",
+    "spherulite growth",
+    "cooling rate",
+    "differential scanning calorimetry",
+    "optical microscopy"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.3390/molecules24152840"
+    },
+    {
+      "target": "doi:10.3390/ma12152488"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/radius.png",
+      "caption": "Integrated growth distance at half heat release for six cooling rates. A common distance gives a ratio of one. The three curves use the published temperature dependences from different measurements."
+    }
+  ]
+}
