@@ -1,0 +1,14 @@
+{
+  "title": "Context-free prefix languages cannot preserve an exact Antihydra pair sum at unbounded depth",
+  "abstract": "Fix any ordinary integer sum of two normalized Antihydra counters and two finite caps of primitive neutral credit returns. Every context-free sublanguage of the admissible pair prefixes is finite, including after projection onto the sum of the two parity bits. Pumping would produce an eventually periodic exact digit word. The exact integral sum recurrence only permits constant digit cycles, while neutral returns force mean digit two thirds. An independent affine calculation checks the cycle step. This obstruction leaves both blank-tape decisions open.",
+  "keywords": ["Antihydra", "Busy Beaver", "context-free languages", "pumping lemma", "parity words", "credit guards"],
+  "categories": [{"scheme":"arxiv", "code":"math.DS"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:90992439fe136a418bde3ace170e684efc569ca51b625aff76f6bcada126ed75"},
+    {"target":"sci:sha256:f7c95940042f5ccc20facc4b1b5c31cad6b162448bf3e959ec699cef90b5fe5c"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"},
+    {"target":"https://doi.org/10.1007/BF01694004"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
