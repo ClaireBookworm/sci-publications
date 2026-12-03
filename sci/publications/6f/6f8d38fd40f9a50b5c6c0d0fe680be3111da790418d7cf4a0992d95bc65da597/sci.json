@@ -1,0 +1,12 @@
+{
+  "title": "Fixed-precision carry policies fail for three capped Antihydra parsers",
+  "abstract": "For three streams of the Antihydra mixed return grammar, no nonempty one-step invariant uses carry classes modulo 2^18 when each block has at most three earns. The invariant may retain all three parser phases and a move may read one further carry bit. The same exclusion holds through precision 15 for caps four and five. Independent exact solvers agree at every deletion round. Separately, direct residue replay certifies dead lifts in 267 distinct classes modulo 512 and in the rooted class modulo 4096. The exact rooted carry and both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "controlled invariant", "2-adic dynamics", "parity words"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142"},
+    {"target": "sci:sha256:7086358269d84aff55b4a5195ffcd3330c8b6ffed5ddd663cd7a9dbc2cf24a32"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
