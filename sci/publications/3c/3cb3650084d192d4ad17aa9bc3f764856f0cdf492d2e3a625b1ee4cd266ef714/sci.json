@@ -1,0 +1,12 @@
+{
+  "title": "Four parity observations select the Antihydra carry states in a four-gate class",
+  "abstract": "In the four-gate class of a three-counter Antihydra return grammar, the archived middle parity bits at repaired tests 158, 160, 172 and 180 leave exactly four carry and parser states at cut 180. These are the states selected by the full archived trace, out of 361 unrestricted states. Four observations are necessary. The only shortest consecutive window is tests 158 through 180, and the shortest prefix is the full 180 bits. Two exact graph calculations agree. Ordinary integer witnesses exclude every shorter window and every candidate three-bit observation set. The result is limited to the stated finite grammar. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "finite state reachability", "integer lifts"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:1c327af6a0c03fe6bc854a27d36ea74857364c6a991eefa5cd84cdeb19d54751"},
+    {"target": "sci:sha256:fe842523886f22523339b7090fb365a027c356cddf7615f2fd8311c4e6d49f25"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
