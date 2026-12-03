@@ -1,0 +1,76 @@
+{
+  "title": "Two height thresholds govern which Egyptian fraction splits can share one short expansion",
+  "abstract": "For fixed t≥3, one complete expansion at every large cutoff N can permit every one-to-t split through AN at excess O(1+k(N)−h(N)) when t<A<e(t−1)/(e−1). Here h is the consecutive harmonic crossing length. Above this ratio, simultaneous availability costs at least a constant times N extra terms. The first height where no common list exists is (2t−1)N+Θ(√N). Conflicting splits give matching certificates. At cutoff 22 one 47-term identity permits all 40 ternary splits through 129, no list of at most 43 terms does, and no list of any length permits all splits through 130. A separate infinite family splits 1/a into three units of maximum denominator 3a+√(a/2)+(√3/2^(11/12)+o(1))a^(5/12). A Pell factorization classifies all rational graphs reaching the leading square-root constant. We count the cutoffs admitting the previously identified quartic extremizers. The unrestricted pointwise minimum-length question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shortest expansions",
+    "unit fractions",
+    "Pell equations",
+    "matching certificates",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length and arithmetic of short unit sums."
+    },
+    {
+      "target": "sci:sha256:35467714491befdefe7342c68a1a06678ee9bcadbe069b466b4fffb8ef5b3f7c",
+      "reason": "Closest theorem on legal splits, the trace-one cubic, extremal quartic, local controls and prime-price programs."
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737",
+      "reason": "Common-list construction from a prescribed initial interval and an absent exterior interval."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent proof of the unrestricted minimum at 22 and prime integrality bounds."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Later exact value at 23."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Candidate high tails of expansions at given excess."
+    },
+    {
+      "target": "sci:sha256:4585d06eacdeaa1c2d5e086f6c77c162b79603b2eae8a289d8816b0c64f30e84",
+      "reason": "Earlier constructive numerator-reduction search used to find the new finite witness."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Classical problem and historical estimates of Erdős and Straus."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Pointwise upper bound and density-one logarithmic excess."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Completion of a positive small rational above the height cap."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Round 6 finite table and public proof sources."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/prime-cover-verification.md",
+      "reason": "Original prime-power search and explicit cutoff-22 witnesses."
+    },
+    {
+      "target": "https://doi.org/10.1007/s00017-004-0214-7",
+      "reason": "Classical background on polynomial Pell equations."
+    },
+    {
+      "target": "https://arxiv.org/abs/1301.7168v1",
+      "reason": "Effective height bound behind the earlier off-family ternary estimate."
+    }
+  ]
+}
