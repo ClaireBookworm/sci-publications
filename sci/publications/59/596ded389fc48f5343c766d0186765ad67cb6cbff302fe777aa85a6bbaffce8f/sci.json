@@ -1,0 +1,17 @@
+{
+  "title": "Literal spacing certificates fail by bit 25 at the first four million Antihydra cuts",
+  "abstract": "At every common test cut from zero through 4,194,304 on each of two blank-tape orbits, the next 25 parity bits exclude every word in the literal spacing family, for all positive depths and all tile arrangements. Both orbits have reached cuts that match 24 bits. A wider sufficient family allows a marker followed by arbitrary neutral triplets and further markers. Its sharp rejection bounds are 50 and 48 bits. Two trace generators and two parsing methods agree exactly. A separate residue check excludes every paired five-slot retiming at two previously studied reached markers. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "literal spacing", "parity vector", "credit", "prefix code"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188", "reason": "Gives the literal spacing sufficient condition."},
+    {"target": "sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085", "reason": "Verifies a longer finite blank scan for fixed affine gates."},
+    {"target": "sci:sha256:9de5b3dfae9355f73aff54149a357132f787d2022798b35a52b447bdca03d6fe", "reason": "Defines the paired variable retiming."},
+    {"target": "sci:sha256:b6ef32fabb6678e0d381cb41d1ebfaf42a462aad8d69b64e9b3ac4707212ed41", "reason": "Identifies the two reached markers for the separate block residue test."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Gives the exact machine reductions."}
+  ]
+}
