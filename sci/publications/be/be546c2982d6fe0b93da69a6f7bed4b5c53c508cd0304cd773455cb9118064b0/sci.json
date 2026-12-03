@@ -1,0 +1,35 @@
+{
+  "title": "Odd squares and twice odd squares give a sharp height bound for simultaneous unit-fraction merges",
+  "abstract": "Let h=K(K−1) grow with h≤(log X)^(1/10000). To split K distinct reciprocals 1/m, n≤m<n+h, into pairs with denominators at least n+h, the largest donor must reach 2n+d/2+√(dn+d²/4), where d is the K-th smallest odd square or twice an odd square. Equality occurs at order h starts in every [X,2X). The least leading width in 2n+C√(nh) that suffices in every shortest expansion at some cutoff is 4−2√2 when log log X=o(√h). At this width a floor test excludes half the block indices K in natural density. At width 3 the number of qualifying starts is asymptotic to (18 log 2/π²)h² log h. At h=30 exactly 1,941 starts in [10^30,2·10^30) admit six merges at width 3 and four attain the sharp integer height. These results concern pair replacements. The pointwise length question in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "unit fractions",
+    "quadratic forms",
+    "geometry of numbers",
+    "short intervals"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:9da55fc1d7267cbec932805e9ab3d89cc0bba2e3723db4ea703b9dc674391d55"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:216c3fa184a4992d2a9d3d37b44fa3a3f07e57d31e5656f302d40b486a085059"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
