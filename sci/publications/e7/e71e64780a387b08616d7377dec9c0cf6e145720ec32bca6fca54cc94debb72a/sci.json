@@ -1,0 +1,33 @@
+{
+  "title": "In one Ti₃O₅ scan, the β(204) peak core recovered relative to its wider area while the wider area lost intensity",
+  "abstract": "In SwissFEL scan 161, the median core deficit of the β(204) diffraction line after line-shift correction was 6.07% of the initial broad-window area at 45–55 ps and −0.16% at 10.0375 ns. Median broad-window loss rose from 7.16% to 27.17%. The changes retain opposite signs when the peak is recentered and background and readout allowances change. The comparison was selected after viewing one complete scan of one pellet.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "Ti3O5",
+    "time-resolved powder diffraction",
+    "peak shape",
+    "pump-probe"
+  ],
+  "display": [
+    {
+      "path": "files/scan161-window-loss.png",
+      "caption": "Rows from one complete SwissFEL series. Each horizontal segment marks the median for its group. The two panels show different area contrasts."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    }
+  ]
+}
