@@ -1,0 +1,13 @@
+{
+  "title": "A signed seed box stops Antihydra's unrestricted middle blocks by test 777",
+  "abstract": "Fix the archived 717-test history of a three-counter Antihydra experiment. Allow primitive credit-one blocks of any length on the middle rail and arbitrary live suffixes on the outside rails. For initial middle magnitude at most $2^{759}$, the sharp latest completed middle cuts are 777 on positive inputs and 774 on negative inputs. Two enumerators compare all 2,917,605 eligible inputs per sign and every fixed ordinary cutoff. Both maxima have literal ordinary witnesses. Restoring the cap-21 window rules gives sharp cut 741 for each sign. The exact forward and inverse block tests also apply to other odd multipliers. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra","Busy Beaver","ordinary seed height","credit return","valuation"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:0ab0e5e2dd857026da9c290baf5b3e93315e66c4be555e10f24bf070874582ab","reason":"The archived root and closest height bound under target-trimmed outside window rules."},
+    {"target":"sci:sha256:3ff96e6987db56997a1614318fb3123904148dd69338a79a192f7c01d49b41a9","reason":"An exact ternary decoder of prior parity words."},
+    {"target":"sci:sha256:45b4ed74fe0a5399e3256b0a11b94b12953be3adf20bd0224cf893df10d2c434","reason":"Separate archive with multiple exact outside futures and signed height bounds."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Published exact machine reductions."}
+  ]
+}
