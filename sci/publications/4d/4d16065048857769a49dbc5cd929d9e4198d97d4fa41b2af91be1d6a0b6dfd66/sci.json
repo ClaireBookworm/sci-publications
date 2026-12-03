@@ -1,0 +1,31 @@
+{
+  "title": "A five-point transmission cutoff changes hold-entry status in five of 20 observations in one salt run",
+  "abstract": "In one Crystal16 run of sodium chloride in heavy water, five repeated observations on one channel switched from after to before the 25 \u00b0C hold when the sustained transmission cutoff rose from 50% to 55%. The number eligible at hold entry fell from 17 to 12 of 20 channel-cycles. This exploratory cutoff range reproduced with both programmed and measured temperature entry. The registered prediction of persistent channel order passed in only one of two held condition files. The optical data alone cannot separate a vial effect from a detector effect.",
+  "keywords": [
+    "sodium chloride",
+    "induction time",
+    "crystallization",
+    "transmission",
+    "heavy water"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.15129/6bccdd95-1767-4245-88a0-6fa97fb43829"
+    },
+    {
+      "target": "doi:10.3390/cryst13091388"
+    }
+  ]
+}
