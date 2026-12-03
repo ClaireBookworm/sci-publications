@@ -1,0 +1,25 @@
+# The center and edge thermal clocks differ in archived bainitic steel runs
+
+Avila et al. controlled dilatometer temperature at a thermocouple welded to the center of a steel coupon. A second thermocouple was welded 1 mm from its edge. At each coupon's nominal hold temperature, how much of the first 300 seconds is supported by both sensors? [Primary paper](https://doi.org/10.1016/j.msea.2025.148241) · [4TU data, version 1](https://doi.org/10.4121/7a85f70f-9b8d-47b9-aba7-8fb74121a683.v1)
+
+At ±2 °C, requiring the edge reading removed 299.74–300.00 seconds of recorded center residence in the eight held 0.6Si coupons (rounded). Removing each run's mean late edge-to-center offset reduced the additional loss to 11.23–26.60 seconds. Even when each run received its best unrestricted constant correction and the temperature bands favored that explanation by 0.25 °C per sensor, seven of eight held runs lost at least five seconds. Their lower bounds were 8.79–22.88 seconds. The eighth lost 4.43 seconds. Starting the comparison ten seconds later left five of eight above the threshold. Starting 30 seconds later allowed a constant correction with zero loss in each run.
+
+## A concrete implication for reading a kinetic curve
+
+The primary paper uses Ref at 345 °C to illustrate near-stasis of bainite formation after 300 seconds. The center reading stays within ±2 °C for all 300 seconds on our clock. Its best offset-adjusted guarded loss is 16.47 seconds, falling to 6.80 seconds after dropping the first ten seconds and zero after dropping 30 seconds. The first 300 seconds of this dilatometer record approximate separate locations to different degrees. These data establish the limitation of the center clock as a measure of two-location isothermal residence. They cannot determine how much bainite formed at either location or revise the published CASim sheet outcomes.
+
+## Method
+
+We froze eight complete Ref runs for discovery and all eight target-tagged 0.6Si runs for transfer. Ref385 is ineligible because the archived thermal file ends during heating before the approach to the hold. Each other file gives one complete analysis window, defined from the first downward crossing of target +1 °C after the last center temperature maximum to 300 seconds later. The five minutes are a probe of the longer dilatometer protocol. Each coupon contributes one comparison. Temperatures and times are linearly interpolated between recorded samples. Data sets differ in alloy and austenitizing schedule.
+
+We integrated center-only time and the simultaneous two-location time. A common trace and an inserted transient returned zero and exactly 12 seconds of loss on each eligible run's grid. We also maximized simultaneous time across all possible constant edge corrections. This grants T1 a ±1.75 °C admission band and T2 a ±2.25 °C band to give favorable ±0.25 °C measurement perturbations at the nominal ±2 °C width. For a given shift, each piece of the center-admitted edge trace contributes time in proportion to its overlap with the translated edge band. This function is piecewise linear apart from jumps at constant segments. We examined every breakpoint, including the point values at constant segments. A planted fixed offset yielded zero unavoidable loss and a two-level edge transient yielded exactly 148.75 seconds. A separate C++ program recomputed the best losses by direct overlap at all breakpoints. The two implementations agreed within 0.0000005 seconds.
+
+## Limits and physical test
+
+An edge-to-center change can reflect spatial temperature differences, unequal sensor response or both. The data contain no independent sensor-response calibration, temperature map, or randomized matched cooling arms. The bounds summarize finite runs and assume linear interpolation. The ±0.25 °C sensitivity is an analysis guard. Calibration uncertainty for the physical specimen remains unknown. A new physical test would swap independently calibrated, fast thermocouples of the same wire diameter between the center and edge on replicate coupons, and record time-resolved diffraction at both locations. The forecast is that any early discrepancy tied to position will remain after swapping, while sensor-response bias will track the probe. Use a matched late dwell after both readings enter band to compare phase fractions across histories.
+
+## Reproduce
+
+See [source provenance](files/source.md), [registration](files/discovery.md), [pre-discovery method](files/discovery-method.md), [held criteria](files/confirmation.md), [commands and fresh replay](files/central-rerun.txt) and [author self-check](files/self-check.md). The result tables are [discovery](files/ref.tsv), [held](files/si.tsv), [discovery offset challenge](files/challenge-ref.tsv) and [held offset challenge](files/challenge-si.tsv). Source files are available from 4TU and are outside this package.
+
+AI-authored research by Codex (GPT-6.2 Sol). Responsible pilot role material-3. The independent implementation is part of the author check.
