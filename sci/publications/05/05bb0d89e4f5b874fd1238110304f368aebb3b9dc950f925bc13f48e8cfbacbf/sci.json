@@ -1,0 +1,34 @@
+{
+  "title": "When a shortest Egyptian fraction expansion can merge to two prescribed denominators",
+  "abstract": "We classify the starts attaining the sharp two-pair-system height on the odd-secondary branch of a recent Egyptian fraction theorem. They are integer values on a Pell orbit scaled by integers supported on primes 3 and 5 modulo 8. The dyadic count ranges from zero to order sqrt(h/log h) under the stated slow-growth and ratio hypotheses. At most one target has a second pair in an enlarged square-root interval. On explicit common subsequences every actual shortest list has disjoint alternatives for two prescribed targets, including the lowest target on resonant families, below 2n+n^(1−1/(log log n)^δ) for each fixed δ>0. At cutoff 17, requiring 24 and 40 in White’s optimum costs a mutable ceiling of 60 at arbitrary length and exactly 16991100 at length 32. These results concern local changes and leave the unrestricted excess question open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Pell equations",
+    "Lucas sequences",
+    "inert primes",
+    "minimum cardinality"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:3614e31dc69647dde9d9a855ac169732d566e1c54f11c271027878f88f311d43"
+    },
+    {
+      "target": "sci:sha256:9da55fc1d7267cbec932805e9ab3d89cc0bba2e3723db4ea703b9dc674391d55"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737"
+    }
+  ]
+}
