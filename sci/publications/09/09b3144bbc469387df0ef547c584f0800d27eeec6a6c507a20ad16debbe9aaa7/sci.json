@@ -1,0 +1,12 @@
+{
+  "title": "Equal-time carry residues fail to determine Antihydra return traces",
+  "abstract": "Two carries reached at the same cut in a seeded three-stream Antihydra grammar agree modulo 2^22 and have equal exception flags. They admit distinct adjacent-length sets. After a common 15-test literal window, a second 15-test literal window is possible from only one carry. Thus an exact trace summary cannot use just the cut time, the exception flag and a carry residue of at most 22 bits on these states. With adjacent lengths capped at 21 after the exact third endpoint gate, the graph closes at cut 1,590. Cap 24 gives a signed witness through 1,596. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "return traces", "carry residues"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:e52571d097dffb912ea7b90c2331ed7edc351bd1ee3ec9f1c9681b34a58a8318","reason":"Exact three prescribed endpoint gates and cap-15 tail."},
+    {"target":"sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142","reason":"Three fixed eighteen-test histories."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact blank-tape reductions and public proof sources."}
+  ]
+}
