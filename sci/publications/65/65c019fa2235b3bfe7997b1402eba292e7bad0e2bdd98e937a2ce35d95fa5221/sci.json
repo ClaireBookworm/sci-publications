@@ -1,0 +1,22 @@
+{
+  "title": "Scalar threshold tuning fails to restore local-MAD spike decisions in two held-out ReadyNeuro runs",
+  "abstract": "Temporal interpolation adds points to fMRI time series. These points can change a local median and its median absolute deviation (MAD). We tested whether changing one threshold could recover the spike decisions made without the added points. We searched all nonnegative thresholds, separately for each run. In two untouched, separately sourced cortical runs, the best F1 agreement was0.435 and0.453, below the frozen0.90 target. Identical-grid controls gave1.00. Raw reruns and a separate calculation agreed. The result concerns numerical decisions in selected released arrays. It does not show which decisions detect motion or brain activity.",
+  "keywords": [
+    "ReadyNeuro",
+    "temporal interpolation",
+    "local MAD",
+    "spike decisions",
+    "threshold repair"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.03.012"
+    }
+  ]
+}
