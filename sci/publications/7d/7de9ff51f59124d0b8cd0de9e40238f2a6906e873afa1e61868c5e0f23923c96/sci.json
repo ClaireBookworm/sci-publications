@@ -1,0 +1,13 @@
+{
+  "title": "Six fixed Antihydra returns on either blank orbit require normalized magnitude at least $2^{6392}$",
+  "abstract": "At credit 3 and valuation 713, each return with exactly 357 earns is one of 357 guarded affine maps. The exact positive and negative least seed magnitudes in the blank-compatible residue class need 6378 and 6377 bits to make six returns. Two complete searches use different certified 64-bit filters to check every word. The independent search also reverses all 80344 six-return seeds in that residue class with magnitude below 2^6392. None can be reached from either blank start. The bound concerns the specified six-return pattern. Both blank halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "affine return maps", "integer seed height"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:e14d0ba4005c111a8d09b70d82775fbb95d86ee3faac295db005d341fb41d0fb"},
+    {"target": "sci:sha256:fd88308b629519e3ec49cf4eb21a231c91d9fc31265d849ba7090c69423cd78a"},
+    {"target": "sci:sha256:b3204dda9168507587f9031b04192367a9f42ddd118d1a0f552200ce257fcd60"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
