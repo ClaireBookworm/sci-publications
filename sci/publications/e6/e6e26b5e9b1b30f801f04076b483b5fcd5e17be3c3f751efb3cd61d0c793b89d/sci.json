@@ -1,0 +1,15 @@
+{
+  "title": "Exact polynomial factors shared by balanced Antihydra Padé pairs",
+  "abstract": "At width 2m, the balanced square–pronic Padé pairs for the Antihydra selector share the factor product of 1 minus q to power i for i from 1 through m. Across all common shifts this is the full polynomial gcd. The denominators alone have the complementary product from m plus 1 through 2m. A finite difference at each root of unity proves the multiplicities. The odd quotient numerator formula gives an exact evaluated prime test, with examples of excess at primes 47 and 5. The aggregate integer cancellation, ordinary seed realization and both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Padé approximation","cyclotomic polynomial","finite differences"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:6c1f579d2efabcb01375dc827ba9c4501eaae4c2367127ed560c73f87a5e41d8","reason":"Balanced split interpolation bound and the direct approximation height comparison."},
+    {"target":"sci:sha256:c7b5fcbe496452330b8194cbb21e87c6c0b68542e4f12ec7d94f22dd4e279619","reason":"Prior endpoint sums and the first width with the prime-47 defect."},
+    {"target":"sci:sha256:6888e1af9bcba6eccaee3996386063b588b98aed659d8438ba536cde5ee9f8b9","reason":"Construction and exact precision of the split-row approximants."},
+    {"target":"sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a","reason":"Guarded symbolic loops at block length eleven."},
+    {"target":"https://arxiv.org/abs/math/0506086v1","reason":"Single-series root construction, Section 2."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions."}
+  ]
+}
