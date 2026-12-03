@@ -1,0 +1,17 @@
+{
+  "title": "Six-earn renewals of Antihydra reduce to one six-word integer rule",
+  "abstract": "Every infinite ordinary renewal through minimum-length four-arc Antihydra phases with at most six earns per block eventually stays within one adjacent width pair. Infinite seeded renewal is equivalent to a compatible phase after eleven trailing spends and an infinite integer orbit in six fixed affine maps. Two exact searches exclude eleven or twelve trailing spends at effective exponent below 2^2048 for the entire four-arc equality family. In the separate affine recurrence, exactly nine eligible signed seeds of absolute value below 2^96 survive six blocks and none survive seven. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "credit descent", "stationary supports", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:0ec192aea77ea609bd3fe019e3470479af0ae5f1bc7b0730fcfaef03edfd1f95", "reason": "Prior strict width descent through five earns and fixed-window obstruction."},
+    {"target": "sci:sha256:e2b3c307f3729475578f7ffcf6430ab97b3086e2d052567a4954a8080fe80cf0", "reason": "Exact four-arc equality classification and phase formula."},
+    {"target": "sci:sha256:8f5a34acc436260dd4d39af3fe900f5a9f1cb45fa048dfbe9cc15de8ef25d44d", "reason": "Prior finite exponent-band bounds for different selectors."},
+    {"target": "sci:sha256:1bae626a812680e77f538dc806067dd3f2f60df1d81a91ae404ce6f34520229f", "reason": "Real and 2-adic rational value transfer for automatic series."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Published exact blank-tape reductions and formal source."}
+  ]
+}
