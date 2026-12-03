@@ -1,0 +1,72 @@
+{
+  "title": "Shortest Egyptian fractions at cutoffs a power of log N apart have different high tail sums at almost every start",
+  "abstract": "For a shortest sum of distinct unit fractions equal to one, compare the rational sums above the same height at two cutoffs. Write L=log X. Outside O(X/L^δ) starts N in [X,2X], every optimum at N and every optimum at N+t have different high sums already for t of order L^2.1. Through height exp(ct/log(2t)) the reduced denominator of the difference is at least exp(bt). The same exceptional set works for all pairs of cutoffs on opposite sides of the strip in a fixed-width fraction of X and a range of displacements. We use short-interval semiprimes and two successive prime reductions. At cutoff 28, requiring a subtotal equal to the last reciprocal of the known 53-term optimum at 29 forces a minimum of 52 terms. We give the witness and independent exhaustive exclusions. The unrestricted value at 28 is 51 or 52. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shortest expansions",
+    "short intervals",
+    "semiprimes",
+    "unit fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the terms needed in short expansions of one."
+    },
+    {
+      "target": "sci:sha256:0506a75e32d5a291e0b6266e6cacc94b721d21ee527a46f2d0c49c04bba686a2",
+      "reason": "Signed cofactor congruences and the quadratic edit cost."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "One-step common tails and occupancy at moderate height."
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018",
+      "reason": "Earlier prime-loss results in one bounded core."
+    },
+    {
+      "target": "sci:sha256:0fabc7ce41a5d102b99ef38ab1c96ed82d48828038006e749f0a66d3e66aed8a",
+      "reason": "Exact donor list and minimum at cutoff 29."
+    },
+    {
+      "target": "sci:sha256:f74f3251133ea56deaa6b9d8101b9fcbd29c80b31fd5c7d66f06acd07a9ff6d3",
+      "reason": "Penultimate ceiling and finite interval generators."
+    },
+    {
+      "target": "sci:sha256:9fa18fc802d9d01c2bce84bec4fb905e7c07d2a830b15695a4f3ebf4b997d000",
+      "reason": "Compulsory initial entries through 47."
+    },
+    {
+      "target": "sci:sha256:e6e97dfa1e4bd05409297474c63f9e8722de698f6185ec7c1ab3d3d7bc95476f",
+      "reason": "Earlier gcd bound on a single harmonic block."
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57",
+      "reason": "Common rational tails at nearby cutoffs."
+    },
+    {
+      "target": "https://doi.org/10.1090/tran/8869",
+      "reason": "Quantitative supply of products of two primes in short intervals."
+    },
+    {
+      "target": "https://doi.org/10.4007/annals.2016.183.3.6",
+      "reason": "Short averages of multiplicative functions for the polynomial displacement result."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Uniform and typical length bounds and earlier endpoint comparison."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Classical cutoff problem and bounds."
+    }
+  ]
+}
