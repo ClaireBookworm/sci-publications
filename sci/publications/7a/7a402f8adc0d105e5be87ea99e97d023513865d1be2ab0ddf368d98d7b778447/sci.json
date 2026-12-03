@@ -1,0 +1,45 @@
+{
+  "title": "Three shared labels are necessary and sufficient through Antihydra test 660",
+  "abstract": "Keep the fixed prefix menus through test 561 for seeded triples in two BB(6) holdouts. Add even-first labels at test 594 and require ordered blocks at 627 and 660. Three paid labels at 594 are necessary and sufficient across all 26 sites. At one site, a third ordered block at 693 is possible only with one of two odd-first labels at 594. Both blank-tape outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "finite survival"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:56e37b5d3ecc0032832eecbef8f686787fa85c886856c3686b9836b7d0cb7383",
+      "reason": "Gives the exhaustive five two-label menus at test 627 and the predecessor controls."
+    },
+    {
+      "target": "sci:sha256:8dd1accc33802de0890fad5f005b3642d1d104b270b8ad77a6db91eb1f82508d",
+      "reason": "Gives the fixed menus through 561 and the four singleton repairs at 594."
+    },
+    {
+      "target": "sci:sha256:60ddd91506a309bea59a1e9ddc45981635daa0993a4240343ed34c32630a33e4",
+      "reason": "Supplies the fixed prefix seed policy."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Gives the formal machine reductions."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Gives the finite parity-word residue correspondence."
+    }
+  ]
+}
