@@ -1,0 +1,36 @@
+{
+  "title": "Two blank traces miss bounded-credit marker certificates through 33,554,432 starts",
+  "abstract": "We check the exact blank-tape parity and credit rules of Antihydra and a six-state companion. No start before 33,554,432 normalized tests can begin an infinite marker sequence with zero-net gaps confined to relative credit between minus two and plus 32. This includes starts inside a gap or marker. The longest complete chains contain five and four gaps, respectively. Independent exact scans agree and verify literal witnesses. Both machines survive the tested interval. Their halting outcomes remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity word",
+    "nonhalting certificate"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085"
+    },
+    {
+      "target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188"
+    },
+    {
+      "target": "https://wiki.bbchallenge.org/w/index.php?title=Antihydra&oldid=7477"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4153/CJM-1996-060-X"
+    }
+  ]
+}
