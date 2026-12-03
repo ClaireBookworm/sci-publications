@@ -1,0 +1,14 @@
+{
+  "title": "Sparse three-gain blocks restrict Antihydra carries to a Haar-null set",
+  "abstract": "For three asynchronous Antihydra return streams with at most three gains per block, the 2-adic carries supporting a cumulative average of at most one three-gain start per 2400 tests for all sufficiently long prefixes form a Haar-null set. At zero density the Hausdorff dimension is at most log(6239/2)/log(4096). An exact affine overlap gives a strict bound at the critical raw growth rate. From exact repaired carry −436036628991, budget five on completed three-gain blocks gives a sharp last compatible prefix of 146 tests. Two exact methods agree and signed ordinary witnesses preserve the earlier 72 tests. Infinite continuation at the exact carry and both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "p-adic dimension", "return words", "affine projections"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:d114d15afd63d64f655ddfcb4172b343e447b4d21dbef5265eb24288d2b0fd31"},
+    {"target":"sci:sha256:96a7d9010727f66629d4bcf9915f4a46812c52a51732da5de7819fd8da754204"},
+    {"target":"sci:sha256:42e1b992e7db413cb1fcc0336bda2598c950b7969e6ac421ae4a97316d053feb"},
+    {"target":"https://arxiv.org/abs/1210.2478v1"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
