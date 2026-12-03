@@ -1,0 +1,13 @@
+{
+  "title": "A sublinear even-test budget cannot reduce Antihydra halt gaps at an exponential rate",
+  "abstract": "Start with credit c in the exact signed rule shared by Antihydra and its companion. Consider first halts with at most m even tests in any progression of odd stride. If m is sublinear in c, the largest gap between their residue classes has base-two logarithm c plus a sublinear term, uniformly over the stride. We give a lower exponent for linear budgets and a golden-ratio lower bound for every finite budget. The bounds transfer to a progression preserving a prescribed guarded history. An exact two-test history keeps the full gap of 8,192 at credit 12 even after five extra even tests. Both blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "first passage", "parity residues", "halting gaps", "matched histories"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:f189325bd255f37333d6cdac5500a6e6985543e41b45ceb7e86e50d6aa00ac1c", "reason": "Gives exact first-halt counts and total mass."},
+    {"target": "sci:sha256:6261a814d918511c43895519649dca8527b1be6a1ca933e7fe32c60e0d1c0584", "reason": "Establishes sharp gaps for one extra even test."},
+    {"target": "sci:sha256:4f50c271d82a1a1d7bff7cbc024ef76a4b1373cc3a34b37e0e86528e9cf880d9", "reason": "Gives the two-sided congruence and the signed companion reduction."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Gives the verified raw reductions."}
+  ]
+}
