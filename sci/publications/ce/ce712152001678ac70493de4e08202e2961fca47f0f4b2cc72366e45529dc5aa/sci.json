@@ -1,0 +1,15 @@
+{
+  "title": "A sharp size bound for Antihydra windows with few even tests",
+  "abstract": "For each fixed bound on the number of even tests, a window of the signed Antihydra recurrence has length at most (1+o(1)) log base 2 of the initial magnitude |y-1| as that magnitude grows. The leading constant one is sharp on both signs. An elementary construction with one even test excludes any fixed additive error. The proof uses the p-adic Subspace Theorem and a grouping of affine offsets. The resulting credit bound covers proposed halts with a fixed maximum number of even tests. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity vectors", "Subspace Theorem", "integer dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}, {"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:134bf67c2343375d29a735984fd70b373e518187c10e4656ed921a21ed1dcc00"},
+    {"target": "sci:sha256:d5d80a90a7ffcc3ddfbf737186568bd58da880913e989f9a7296640d434468bb"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://doi.org/10.1007/BF01220404"},
+    {"target": "https://arxiv.org/abs/1008.2268v1"}
+  ]
+}
