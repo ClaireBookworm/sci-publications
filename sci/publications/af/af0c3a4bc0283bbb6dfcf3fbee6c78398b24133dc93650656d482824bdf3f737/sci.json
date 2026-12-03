@@ -1,0 +1,72 @@
+{
+  "title": "A prescribed harmonic prefix preserves bounded excess in short Egyptian fractions",
+  "abstract": "Let h(n) be the consecutive harmonic crossing length and k(n) the shortest exact length. Fix 1<λ<e<μ<K. Compel every denominator from n through λn and clear the interval from μn through Kn. After any t=o(n) reversals of this template, the restricted minimum minus h(n), plus one, has order 1+k(n)−h(n)+t. Thus the pointwise Erdős problem is equivalent to its prescribed-prefix form. For each bounded-excess input on [X,2X], order X/(log X)² primes p in [6.3X,6.6X] can be inserted with two companion multiples of height at most p√p(1+1/log X) at bounded edit cost. At height O(p^(3/2+ε)) a positive proportion work on every shortest input, with seven extra terms. On 148 known 52-term lists at 28, the first failed least-height carrier pair starting at prime 97 is at 761 if two other new denominators are unrestricted, or at 509 if all new terms count toward the ceiling. Three auxiliary terms repair every input at both primes. The original limit and k(28) remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "shifted primes",
+    "divisors in short intervals",
+    "exact arithmetic",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the extra terms forced by short unit-fraction expansions."
+    },
+    {
+      "target": "sci:sha256:9fb3565809423b144bba7a76800590e6d5ebfe8add1a3f820578e32d2eefcda2",
+      "reason": "Closest two-companion obstruction and earlier global capped construction."
+    },
+    {
+      "target": "sci:sha256:dfe3181f0ad3bc5f35271fc85ce5b9a9cc4a7d707dfea51f15a0cda355c6884c",
+      "reason": "Previous pointwise comparison for a chosen high cluster."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Prior candidate-tail theorem at bounded allowance."
+    },
+    {
+      "target": "sci:sha256:945baeea5e9b8d91121f99e278b80a935bc61723064f22bbccad503566998872",
+      "reason": "Earlier construction of one common high denominator."
+    },
+    {
+      "target": "sci:sha256:5065b33635be8e160d2f3456b340da993414947be8bdefad497d1a7a1b385708",
+      "reason": "Source of the 148 lists in the finite study."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent cutoff-22 comparison certificate."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Absolute logarithmic upper bound and harmonic comparison."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Short expansion verified for arbitrary rational deficits."
+    },
+    {
+      "target": "https://arxiv.org/abs/0905.0163v3",
+      "reason": "Short-interval estimates for shifted primes with a divisor in a specified interval."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0401223v5",
+      "reason": "Order of the divisor-in-interval count and positive proportion argument."
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300005313",
+      "reason": "Distribution of primes in arithmetic progressions on average."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Monthly problem and historical bounds."
+    }
+  ]
+}
