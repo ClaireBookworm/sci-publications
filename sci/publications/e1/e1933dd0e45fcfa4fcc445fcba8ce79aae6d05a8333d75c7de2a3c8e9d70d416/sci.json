@@ -1,0 +1,84 @@
+{
+  "title": "Centered three-term Egyptian fraction splits in every shortest expansion",
+  "abstract": "Let s be the excess of the shortest exact expansion length over the consecutive harmonic crossing length at cutoff N. Every shortest list permits a legal one-to-three split of trace one with middle output exactly 3a and greatest output at most 3N+O((1+s)√N). For √N log N=o(D) and D=o(N), blocking all m centered splits through 3N+D costs (1−e/3+o(1))m terms above the crossing. Away from the center a single sextic family exhausts all middle shifts of order at most a^(1/3), up to finitely many exceptions for each fixed constant. Near the least greatest output, an individual-split descent gives every power-saving exponent at bounded reduced slope denominator. Outside every Pell graph the secondary gap obeys a sharp square-root-logarithmic bound, attained in order by explicit even slopes. At cutoff 22 two 41-term optima admit different numbers of trace-one moves. The first trace-one source outside three explicit families is 4320. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fraction identities",
+    "shortest expansions",
+    "Pell equations",
+    "integral points",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length and arithmetic of short unit sums."
+    },
+    {
+      "target": "sci:sha256:35467714491befdefe7342c68a1a06678ee9bcadbe069b466b4fffb8ef5b3f7c",
+      "reason": "Previous arbitrary ternary split bound in every shortest list and the trace-one surface."
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737",
+      "reason": "Common-list construction from a prescribed initial interval and an absent exterior interval."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent proof of the unrestricted minimum at 22 and prime integrality bounds."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Later exact value at 23."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Candidate high tails of expansions at given excess."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Classical problem and historical estimates of Erdős and Straus."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Pointwise upper bound and density-one logarithmic excess."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Completion of a positive small rational above the height cap."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Round 6 finite table and public proof sources."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/prime-cover-verification.md",
+      "reason": "Original prime-power search and explicit cutoff-22 witnesses."
+    },
+    {
+      "target": "https://doi.org/10.1007/s00017-004-0214-7",
+      "reason": "Classical background on polynomial Pell equations."
+    },
+    {
+      "target": "https://arxiv.org/abs/1301.7168v1",
+      "reason": "Theorem 2.2 applied to the nonsingular cubic for the middle shift."
+    },
+    {
+      "target": "sci:sha256:edcd5b7698fc63bc12bcd2e2c93e97284688f9c6fa014e74ba9b39345ff2f24a",
+      "reason": "Closest prior result, the fixed rational Pell graphs and simultaneous realization in complete near-short lists."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0703519v1",
+      "reason": "Primary antecedent for real quadratic orders with a regulator of order the square of the parameter logarithm."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Denominator-restricted lower bounds and prime-based harmonic omission prices."
+    }
+  ]
+}
