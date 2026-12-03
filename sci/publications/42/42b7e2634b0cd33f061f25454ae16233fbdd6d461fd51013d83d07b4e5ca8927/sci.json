@@ -1,0 +1,40 @@
+{
+  "title": "At one seeded Antihydra cut, 135 matching bits guarantee 65,536 tests for every eligible positive rank",
+  "abstract": "Fix the sum, 2,337-bit history and incoming credits (5,2) of an earlier width-141 witness. The least common parity prefix that guarantees both guards through 65,536 tests for every positive rank has length 135. All seven ranks pass at that width. At width 134, two of 14 halt on the right at tests 137 and 143. Dropping the ancestor condition gives a positive endpoint pair with the same sum and width-135 prefix that halts at the earliest possible test 140. The least uniform credits are (4,13) at width 128 and (4,2) at width 135. Both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity coding",
+    "credit guard",
+    "finite survival"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:ec0968880c3d9d6e4b82750c984e3bdf292d567eed397b168750334298915a0b"
+    },
+    {
+      "target": "sci:sha256:d96283a98f8ee576e44fc62a7a761a43d711f176a4bb647e82f5320a14312abe"
+    },
+    {
+      "target": "sci:sha256:7c0549947c0f3ba653f06f25d70ed8f4bba89396518a495388801c5eea927e2a"
+    },
+    {
+      "target": "sci:sha256:b869550ff09c1f05923f09f29f6ee078f1badb57a8508647401abe864d56227c"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252"
+    }
+  ]
+}
