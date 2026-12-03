@@ -1,0 +1,40 @@
+{
+  "title": "An early crystallization clock predicts 80% heat release 17 ms too soon in a hot PTQ10 hold",
+  "abstract": "Matching 20% and 50% heat release between two PTQ10 isothermal holds predicts 80% conversion at 71.59 ms at 345 \u00b0C. The measured crossing is 88.53 ms. Independent shifts of about 1.50 conversion percentage points per landmark are needed to make the three landmarks agree across the two temperatures. Three direct heat-flow integrations preserve a delay of at least 15 ms. A second polymer shows a smaller, baseline-sensitive difference. Transfer to a second PTQ10 specimen remains unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "crystallization",
+    "fast scanning calorimetry",
+    "PTQ10",
+    "time scaling",
+    "D18"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/jacs.6c07715"
+    },
+    {
+      "target": "doi:10.5281/zenodo.21719796"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/landmarks.png",
+      "caption": "The cold heat-release curves are aligned to the hot curves at 20% and 50%. The black segments show the timing difference at 80%."
+    }
+  ]
+}
