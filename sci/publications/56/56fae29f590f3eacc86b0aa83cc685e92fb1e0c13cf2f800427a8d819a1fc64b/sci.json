@@ -1,0 +1,54 @@
+{
+  "title": "Near-one Egyptian fraction heads need more than j empty reflected pairs at density 1/(4j)",
+  "abstract": "Let h be the first consecutive harmonic crossing length and L its endpoint. Keep the h-term head fixed below a nearly minimal square-root window about L. For each fixed j≥1, the cutoffs requiring more than j empty reflected pairs to reach one from below with deficit less than exp(−log²(L+1/2)/300) have natural density 1/(4j). An empty pair has neither denominator present. An integer first moment and two real moments give the lower bound. Equal-size dilated Thue–Morse choices attain it. At polynomial precision we determine the minimum radius for each j up to a bounded additive error. At N=100000000000000002134 and radius 2147888886, exactly 24 empty pairs are necessary and sufficient at the stated polynomial tolerance. A hypothetical complete identity of length h+1 must pass the head obstruction after deletion of its exponential last denominator if the remaining entries fit the window. The unrestricted pointwise excess stays open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "unit fractions",
+    "Thue–Morse sequence",
+    "equidistribution",
+    "displacement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:87fb7ff43e3d446d3be09422db006c1c064196b7c09a7d075404f64eed081169"
+    },
+    {
+      "target": "sci:sha256:855c909c7533b2f1c0a83b14b935456e2b9628e0c1776a6a2236619f8fa5c9da"
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:7383b8d1e3ca440c03cd0ed4a2ff63503578caa92eb9973dd78834b850fadb2b"
+    },
+    {
+      "target": "sci:sha256:457e95d28ad5cf5797886a3a23e1e85e779a24d3cb4209127cf99f1977793220"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.aim.2020.107068"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.crma.2018.11.007"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.11354"
+    }
+  ]
+}
