@@ -1,0 +1,14 @@
+{
+  "title": "A cut at 4,110 requires an Antihydra middle seed above $2^{3300}$",
+  "abstract": "In the fixed Antihydra cap-21 grammar from test 699 with at most three additional primitive endpoint charges, any ordinary route to a common cut at or beyond 4,110 needs an initial middle magnitude greater than $2^{3300}$. Two exact finite-language compilers and two residue computations find 441 fixed signed middle inputs in this box at the screened first crossing of 3,300. Their latest completed grammar cuts are 3,306 positive and 3,315 negative. Fixed ordinary triples attain both. Dropping the suffix window rule leaves 244 middles guard-safe through 4,110, and ordinary triples witness both signs. The outside initial heights are unrestricted. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra","Busy Beaver","ordinary seed height","finite language","exact residue sieve"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:7c256cdc3d599705913e7c98d92455e4dc5fe6b980ee37af21d8a3e2b4de5609","reason":"The closest ordinary height exclusion and exact 164-seed benchmark."},
+    {"target":"sci:sha256:f788392cbb8766013c6441327d91905262a02f16026717da91568e66656470fd","reason":"The complete incoming middle residue spectra through the named gates."},
+    {"target":"sci:sha256:6c134f659e0f21cf9d3d61af748dce684b5cc99efb0fd193c04381e333a0296b","reason":"The exact classification of third windows that can reach 4,110."},
+    {"target":"sci:sha256:19268780ae241fdab3a65bb0ec7c2e3b5fa9129c02a162448e3800921dddd9fd","reason":"A separate archived tail where a grammar constraint and the credit guard give different finite deadlines."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Published exact machine reductions."}
+  ]
+}
