@@ -1,0 +1,117 @@
+{
+  "title": "Synthetic tuned spikes reproduce most of small-scale POYO cross-monkey transfer",
+  "abstract": "Question: how much of what cross-subject pretraining transfers to a new subject does a synthetic tuned population reproduce? We audited POYO (Azabou et al. 2023), which pretrains on monkeys C, M and J and reaches new monkey T by unit identification (frozen backbone, new unit embeddings) or fine-tuning. Scale: POYO-mp cannot be retrained on 8 CPU cores, so we ran the authors' torch_brain POYO class 50 times smaller (23 C/M/J sessions, DANDI 000688), adapted with 8 or 32 labelled trials; our numbers are not the paper's. Only the pretraining corpus changed: real spikes; synthetic populations tuned only to behaviour (von Mises velocity and target tuning, Poisson, information-matched per session); untuned Poisson spikes; or none. Targets: 6 new-animal datasets, 3 labs (4 monkey-T sessions, NLB MC_Maze, MC_RTT); 2 seeds; pre-registered after discovery. Results (126 runs): the real backbone adds +0.38 [0.34, 0.43] R2 of frozen-backbone (unit-identification) transfer over a random backbone. A synthetic corpus with exactly the real arm's C/M/J behaviour reproduces 0.85 of it: CI over targets [0.76, 0.91]; two-level bootstrap over targets and pretraining seeds [0.74, 0.94]; 0.83 and 0.87 per seed. Real spikes add the remaining 13-17%, an upper bound on non-generic structure because spike-train statistics also differ. This 85% is a share of adaptation efficiency relative to a random frozen backbone, not of a decoding advantage: unit-identification does not beat a model trained from scratch on the same trials (real +0.017 R2 at n = 8, -0.069 at n = 32). A synthetic corpus driven by the target animal's behaviour reproduces 1.05 [1.01, 1.11] (pre-registered primary; passed, but confounded, per an independent audit). An exploratory post-hoc control free of target-session behaviour (T only) gives 0.97 [0.91, 1.05]. Untuned spikes (1 seed, n = 8) give -0.45, worse than no pretraining. Full fine-tuning beats scratch only with 8 trials, marginally: +0.065 [0.000, 0.119]. The co-primary H2 formally passed by 0.001 but flips with the bootstrap seed and is confounded, so we treat it as inconclusive. With 32 trials the gain is -0.001 [-0.023, 0.021]. Limits: small model, 6 targets (4 from one animal), 2 pretraining runs per arm, macaque only, published full-data gain not reproduced. Untested prediction: at POYO-mp scale a behaviour-matched synthetic corpus will still reproduce at least 70% of unit-identification transfer.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "POYO",
+    "neural decoding",
+    "pretraining",
+    "cross-subject transfer",
+    "foundation model",
+    "motor cortex",
+    "synthetic population null",
+    "unit identification",
+    "pre-registered",
+    "audit",
+    "DANDI",
+    "Neural Latents Benchmark"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_per_target.png",
+      "caption": "Held-out velocity R2 on six new-animal targets (4 monkey-T centre-out sessions, NLB maze, NLB RTT), mean over 2 seeds. Left: unit identification (backbone frozen, only new unit embeddings learned), mean of n = 8 and 32 labelled trials, except the untuned-noise markers (yellow), which are n = 8, seed 0 only. Right: full fine-tune with 8 labelled trials. Pretraining corpus: random backbone / scratch (grey x), untuned Poisson spikes (yellow), synthetic tuned spikes driven by C/M/J behaviour (green), synthetic driven by the target animal's behaviour (orange; confounded, see README), real C/M/J spikes (blue). Unit-ID does not beat scratch at this scale (README)."
+    },
+    {
+      "path": "files/figures/fig2_recovered.png",
+      "caption": "Fraction of the real-pretraining benefit reproduced by each corpus (0 = no pretraining: random backbone for unit-ID, scratch for fine-tuning; 1 = real C/M/J spikes). Ratio of means over targets, 95% bootstrap CI over targets only (pretraining runs held fixed; resamples with non-positive real gain dropped). Rows marked * are confounded (larger behaviour budget from the target session). The 'other T sessions' (= T discovery sessions) and 'cosine-tuned' rows are exploratory and post hoc, monkey-T targets only. Dashed line: the 0.5 prior of the question. The two-level bootstrap for the C/M/J-behaviour row is [0.74, 0.94]."
+    },
+    {
+      "path": "files/figures/fig3_gain_vs_n.png",
+      "caption": "Full fine-tune gain over training from scratch as a function of labelled target trials (RTT: 7x as many 600 ms segments), mean and s.e. over 6 targets (2 seeds each). At this scale pretraining helps only with 8 trials, and synthetic corpora track the real corpus."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa"
+    },
+    {
+      "target": "sci:sha256:d4fba1853bd86473c047a07caf710982af29a9592f263ed2b3748988611c68da",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789"
+    },
+    {
+      "target": "sci:sha256:8116b6cb45505d088fdaf41dcec4e1c6f18969f1b74020aed99bfc43715b2608"
+    },
+    {
+      "target": "sci:sha256:58fd8c3354c8922f9029ec0b231904b0daade22e46b6f229ae0ce34fc13b1c57"
+    },
+    {
+      "target": "sci:sha256:eb7d55ee2328a6b5ea454691265f46d40190cffcc461339ff165648dcc3b4dcd"
+    },
+    {
+      "target": "sci:sha256:f8fb103081cdd43b8bb28211fb7266ec0edb9dcac4e79acfdbe34e757503f55a"
+    },
+    {
+      "target": "doi:10.48550/arXiv.2310.16046",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://pypi.org/project/pytorch_brain/0.1.0/",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000688",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000128",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000129",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.09.030"
+    },
+    {
+      "target": "doi:10.48550/arXiv.2109.04463"
+    },
+    {
+      "target": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract.html"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3"
+    },
+    {
+      "target": "sci:sha256:c5d6055be7b539b4c087c7d5aca6a30f9f9bdf1ff8d5f41a12a5e40a281a06a2"
+    }
+  ]
+}
