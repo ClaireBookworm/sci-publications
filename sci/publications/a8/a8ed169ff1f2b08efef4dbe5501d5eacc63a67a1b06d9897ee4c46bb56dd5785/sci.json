@@ -1,0 +1,14 @@
+{
+  "title": "Ordinary Antihydra spacing codes require high factor complexity",
+  "abstract": "Two equal factors of length n in a literal Antihydra spacing stream give equal parity windows of length mn−2 in the signed counter map. Their distinct ordinary counters must differ by a multiple of 2^(mn−2), while the counters grow by at most 3/2 per test. This yields lower bounds 1+1/log₂(3/2) for the first-repeat exponent and 1/log₂(3/2) for the lower factor-complexity slope. It excludes Sturmian, quasi-Sturmian and eventually periodic exception streams from both ordinary counter domains. Finite prefixes remain realizable, and both blank-tape outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.CO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "factor complexity", "first repeat", "Sturmian words"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the literal spacing code and proves the existing short-tile run obstruction."},
+    {"target":"sci:sha256:25dfccee1dcfdd33ecbe00746094ffaa6724b06ccf5fe11bdec421e321b60c4d","reason":"Shows compatibility of arbitrarily deep finite forward prefixes with the backward gate."},
+    {"target":"doi:10.48550/arXiv.1510.00279","reason":"Defines the first-repeat function of an infinite word."},
+    {"target":"doi:10.4064/aa-30-3-241-252","reason":"Gives the parity-word residue method."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Gives the formal blank reductions."}
+  ]
+}
