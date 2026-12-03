@@ -1,0 +1,13 @@
+{
+  "title": "Three paid labels with one odd-first label suffice through Antihydra test 693",
+  "abstract": "For the fixed prefix through test 561, three shared paid labels at test 594 are necessary and sufficient for ordered blocks at tests 627, 660 and 693 at all 26 seeded sites. One paid odd-first label is necessary and sufficient in an optimal menu. Two exact residue methods agree on every decisive cut. Signed replay verifies 478 paths and gives a three-label all-site cover. Both blank-tape halting outcomes stay open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.CO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "finite survival"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:7a402f8adc0d105e5be87ea99e97d023513865d1be2ab0ddf368d98d7b778447","reason":"Gives the nearest fixed-policy minimum and the initial local cut."},
+    {"target":"sci:sha256:8dd1accc33802de0890fad5f005b3642d1d104b270b8ad77a6db91eb1f82508d","reason":"Gives the fixed menus through 561."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Gives formal blank-tape reductions."},
+    {"target":"doi:10.4064/aa-30-3-241-252","reason":"Gives the finite parity-word correspondence."}
+  ]
+}
