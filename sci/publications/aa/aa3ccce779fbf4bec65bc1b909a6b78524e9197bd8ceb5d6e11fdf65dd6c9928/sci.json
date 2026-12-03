@@ -1,0 +1,11 @@
+{
+  "title": "A 10 °C temperature error leaves a large gap in two DE11 basalt susceptibility records",
+  "abstract": "We tested a temperature error explanation for published heating and cooling loops in two preparations of DE11 basalt. A separate gain and offset and up to 10 °C of temperature discrepancy at every cooling point still require equal susceptibility errors of 19–27% of the heating range in the later loops. The later DE04 comparison admits the same model with zero added error. This test bounds a measurement explanation for the archived readouts.",
+  "categories": [{"scheme": "anzsrc2020", "code": "3705"}],
+  "keywords": ["basalt", "thermal hysteresis", "magnetic susceptibility", "temperature lag"],
+  "display": [{"path":"files/branches.png","caption":"Cooling susceptibility and the permitted heating range after the best common offset and up to 10 °C temperature discrepancy. All ordinates use the heating range of the panel's cycle."}],
+  "citations": [
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ]
+}
