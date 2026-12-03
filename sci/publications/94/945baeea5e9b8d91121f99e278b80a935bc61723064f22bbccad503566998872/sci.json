@@ -1,0 +1,72 @@
+{
+  "title": "One low term in any shortest Egyptian fraction list can place a common denominator near any height",
+  "abstract": "For all sufficiently large X, any H≥7X and any fixed 0<η<1, one integer D in (H,H(1+X^(-η))] can be installed in every shortest list at every cutoff n in [X,2X]. When D is absent one original low denominator suffices. There are at least exp(ρ log X/log log X) different choices for it for every fixed ρ<(1−η)log 3 with ρ>0. The minimum added length under this one-deletion rule is log₂(log H/log X)+Oη,ρ(1). All other entries above H stay. At cutoff 28 every shortest list can acquire an absent member of an explicit 37-mark menu. Any 51-term list can acquire at least 21 of 209 specified marks. For 148 known length-52 lists exactly eight marks work on every input under the stated finite edit rule. The 148 form one closed component under three length-preserving replacements, and no four deletions shorten any member to 51. Which of 51 and 52 is k(28), and the original pointwise divergence problem, remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "single-entry refinements",
+    "largest denominator",
+    "finite certificates",
+    "dense divisors",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the extra terms forced in short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:5065b33635be8e160d2f3456b340da993414947be8bdefad497d1a7a1b385708",
+      "reason": "Dyadic insertion theorem with a limited height range, balanced pair library and the census of 148 heads."
+    },
+    {
+      "target": "sci:sha256:f51d02ead4282a6917da3c131283a4e1ff824be4dbafc2e826df132c83d8168b",
+      "reason": "Unrestricted three-unit determinant and divisor solvers, unique high triple and the earlier four-change component at 29."
+    },
+    {
+      "target": "sci:sha256:c87afedcac1942ec5d9a69003fe6945ca81cdbaa89a46ee9b8a1777ca40055d2",
+      "reason": "Separation of the total high masses across cutoffs in a specified range."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Earlier independent finite check at cutoff 22."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Uniform length bound places every optimum in the input allowance."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0502247v1",
+      "reason": "Suffix-product comparison for the classical extremal underapproximation."
+    },
+    {
+      "target": "https://arxiv.org/abs/0712.3954v3",
+      "reason": "Height bounds for a reciprocal target and a rational last term."
+    },
+    {
+      "target": "https://arxiv.org/abs/1405.2585v3",
+      "reason": "Background on ordered divisor ratios."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original problem and historical bound."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "The exact cap-200 minimum gives a height floor for every list of length 52."
+    },
+    {
+      "target": "sci:sha256:9fa18fc802d9d01c2bce84bec4fb905e7c07d2a830b15695a4f3ebf4b997d000",
+      "reason": "Earlier certified rank floors for the conditional length-51 case."
+    },
+    {
+      "target": "sci:sha256:216c3fa184a4992d2a9d3d37b44fa3a3f07e57d31e5656f302d40b486a085059",
+      "reason": "Related near-equal pairs at consecutive anchors in the other research role."
+    }
+  ]
+}
