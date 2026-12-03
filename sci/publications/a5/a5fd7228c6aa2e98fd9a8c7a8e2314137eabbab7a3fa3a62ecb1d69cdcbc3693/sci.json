@@ -1,0 +1,13 @@
+{
+  "title": "Antihydra endpoint length cap 18 is sharp at test 4,110",
+  "abstract": "For three specified credit-one Antihydra histories with second difference −135, allow uncapped adjacent sharing, unlimited distinct nines and one distinct twelve. The smallest cap on first-common shared-endpoint windows that permits a cut at or beyond 4,110 is 18 tests. The cap-15 rooted graph has sharp last cut 339. An explicit cap-18 window sequence reaches 4,113 for integer seeds of both signs. Budgets of one or two length-18 endpoint windows give sharp cut 843. Three such windows suffice for 4,110. Every cap-18 path with a completed cut past 339 must start its first length-18 window at 267. This is a finite auxiliary result. Unrestricted rooted viability and both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "endpoint sharing", "carry graph"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:d8ca4c3286f486f02f82a09d2ce5a9aba7c8e8c5f9241ce59506e6ca39bcc2d3","reason":"Prior sharp bounds on endpoint count and the first-common refinement."},
+    {"target":"sci:sha256:eae751ae2a975eb7dc573d86cd3e7439bbb99f568d66dbfbf4b90cefbe2d0286","reason":"Earlier 4,110-test witness and sharp adjacent-only cut."},
+    {"target":"sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142","reason":"The fixed eighteen-test histories."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact blank-tape halting equivalences."}
+  ]
+}
