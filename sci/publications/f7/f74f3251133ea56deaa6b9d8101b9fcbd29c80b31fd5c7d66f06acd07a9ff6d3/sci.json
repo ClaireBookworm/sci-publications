@@ -1,0 +1,67 @@
+{
+  "title": "Any 51-term Egyptian fraction identity at cutoff 28 has third-largest denominator below 10⁹ and second-largest below 10¹⁵",
+  "abstract": "If 51 distinct integers at least 28 have reciprocal sum one, then every integer from 28 through 44 occurs. The third-largest denominator is below 10⁹ and the second-largest is below 10¹⁵. We exclude every three-term completion of the five 48-term prefixes with deficit at most 10⁻⁹. They account for 1,126,750 of the 1,133,649 candidates for a 49-term prefix with deficit at most 2·10⁻¹⁵. All 6,899 remaining final-pair tests are empty. For a general reduced rational a/b, our method recovers every subtracted unit fraction that leaves positive reduced numerator at most P. A prime-power block B can be recovered from principal convergents when 2PB<a or from principal and extreme intermediate convergents when PB<a. Two explicit families show sharpness for these lists. Separate implementations check the finite results. The minimum at cutoff 28 remains either 51 or 52.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "continued fractions",
+    "rational reconstruction",
+    "exact enumeration",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Restricts near-minimal Egyptian fraction identities and proves an exact method for checking possible tails."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Provides the unrestricted 51-to-52 bracket at cutoff 28."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Provides the rank floors of 91 and 401 used only by the omission calculation."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Supplies the lower bound for the largest denominator in the omission calculation."
+    },
+    {
+      "target": "sci:sha256:dffaf38ae58c22f641c683c328dbed72137f87477e17a28043af6c6e8689e058",
+      "reason": "Gives the preceding three-to-eight omission range and related pair algorithms."
+    },
+    {
+      "target": "sci:sha256:56470f6247c38dec8674a89a3bdeba0586c6b1c72a9463b1ea518f9bdd47f249",
+      "reason": "Earlier Farey comparison for a complementary pair sum."
+    },
+    {
+      "target": "https://archive.org/details/comptesrendusheb139acad/page/1019/mode/1up",
+      "reason": "Fatou states the unit-constant criterion and identifies the two extreme intermediates."
+    },
+    {
+      "target": "https://arxiv.org/abs/cs/0402052v1",
+      "reason": "Gives the classical approximation context and wider determinant bounds."
+    },
+    {
+      "target": "https://arxiv.org/abs/1303.2965v2",
+      "reason": "Rational reconstruction and the convergent criterion."
+    },
+    {
+      "target": "https://arxiv.org/abs/1805.02945v1",
+      "reason": "General three-term decompositions by relative gcds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/prime-cover-verification.md",
+      "reason": "Primary cutoff-22 prime-cover and terminal pair calculation."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical minimum-length problem."
+    }
+  ]
+}
