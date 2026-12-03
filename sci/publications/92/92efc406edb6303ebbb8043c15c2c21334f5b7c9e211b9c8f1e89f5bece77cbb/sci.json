@@ -1,0 +1,15 @@
+{
+  "title": "Ordinary Antihydra return codes must differ from Thue–Morse in growing windows",
+  "abstract": "An exact Padé approximant forces a mismatch in each sufficiently large dyadic window of a fixed-width Antihydra return code. The compared template uses any two distinct packets of equal length. The proof counts the common powers of three in the denominator of the approximant and the arbitrary earlier edits. It gives an explicit seed bound for each window and excludes templates edited only at powers of five. Two exact replays check the arithmetic on both signed counter domains. The return rules and mismatch bounds leave both blank-tape decisions open.",
+  "keywords": ["Antihydra", "Busy Beaver", "Thue–Morse", "Padé approximation", "return codes"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:7de9ff51f59124d0b8cd0de9e40238f2a6906e873afa1e61868c5e0f23923c96"},
+    {"target": "sci:sha256:fd88308b629519e3ec49cf4eb21a231c91d9fc31265d849ba7090c69423cd78a"},
+    {"target": "sci:sha256:1bae626a812680e77f538dc806067dd3f2f60df1d81a91ae404ce6f34520229f"},
+    {"target": "sci:sha256:d4f1ea4dd2575d9016c0db98de9fd222e957b6b2b5c704a050a5ed77f23acb5c"},
+    {"target": "https://arxiv.org/abs/1407.3182v2"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
