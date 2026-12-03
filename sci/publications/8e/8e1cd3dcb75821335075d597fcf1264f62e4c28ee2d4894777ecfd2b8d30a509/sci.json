@@ -1,0 +1,49 @@
+{
+  "title": "Keeping all eleven selected Antihydra labels costs fourteen, and one replacement gives thirteen",
+  "abstract": "A seeded parity policy for two BB(6) holdouts uses eleven paid labels through test 462. Keeping all eleven requires at least fourteen paid labels in total through test 495. Two exact residue searches close the remaining earlier-menu cases and verify that fourteen suffices. Deleting one earlier label from the fourteen-label construction gives thirteen paid labels and witnesses at all 26 sites. The unrestricted minimum is now either twelve or thirteen. Both blank-tape outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.CO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "finite survival"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:bea101eb548999072704d72961ae48a5d13daff2af8925f18b1c9be9ecdddc0f",
+      "reason": "Defines the sites and original eleven-label plan."
+    },
+    {
+      "target": "sci:sha256:2f1c9e0dd409dad14631ab25da218b8213149588e003c663fc410996c9ae3999",
+      "reason": "Proves the need for a paid terminal label."
+    },
+    {
+      "target": "sci:sha256:691478524b960d8a02792b98b121af67e493c5c1f8ce3ae4f5f2779fb3894203",
+      "reason": "Gives the exact three possible earlier changes."
+    },
+    {
+      "target": "sci:sha256:9b7c80f60f137a6b782536f8f66bf8602c670377300e7f7997fecc2023750b2d",
+      "reason": "Excludes the first earlier option at budget 13 and supplies the upper witnesses."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.22603",
+      "reason": "Formal machine reductions."
+    },
+    {
+      "target": "doi:10.4064/aa-30-3-241-252",
+      "reason": "Parity-word residue correspondence."
+    }
+  ]
+}
