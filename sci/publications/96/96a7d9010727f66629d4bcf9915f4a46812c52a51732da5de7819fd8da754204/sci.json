@@ -1,0 +1,20 @@
+{
+  "title": "Three Antihydra returns must lose synchrony at carry −1539",
+  "abstract": "At the exact three-counter Antihydra carry −135, one mixed return block on each counter can finish together only at six tests. The carry then equals −1539, from which a synchronized next block of any length is impossible. The shortest next common return takes nine tests with unequal individual block endings. Exact signed ordinary progressions realize both joins after the original 18-test histories. Cancellation gives a transferable bound on any synchronized length or a shared terminal spend run. The set of 2-adic carries that allow indefinitely many synchronized blocks has Haar measure zero and Hausdorff dimension between log(32/9)/log 8 and log(25/6)/log 8. Both blank-tape decisions and unrestricted infinite continuation from the exact carry remain open.",
+  "categories": [
+    {"scheme":"arxiv","code":"math.DS"},
+    {"scheme":"arxiv","code":"math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "mixed returns", "synchrony", "2-adic dimension"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142","reason":"First mixed return progression and original histories."},
+    {"target":"sci:sha256:42e1b992e7db413cb1fcc0336bda2598c950b7969e6ac421ae4a97316d053feb","reason":"Exact rooted carry and the prior adjacent shift result."},
+    {"target":"sci:sha256:7086358269d84aff55b4a5195ffcd3330c8b6ffed5ddd663cd7a9dbc2cf24a32","reason":"Closest census of later common returns and periodic locks."},
+    {"target":"sci:sha256:3fa114a7f183b1836994729f069aa63d32071e3a88148504be68be6df805406e","reason":"Signed-digit carry and two locked DED controls."},
+    {"target":"sci:sha256:63fb7ea4f7b32c58cf69117790958e387f5f6490cb2afa3f38d27fb93a563506","reason":"Mixed-return grammar."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact blank-tape machine reductions and source proofs."},
+    {"target":"https://arxiv.org/abs/1706.08266v3","reason":"Rational-base residues and positional evaluation."},
+    {"target":"https://doi.org/10.1512/iumj.1981.30.30055","reason":"Self-similar dimension methods."}
+  ]
+}
