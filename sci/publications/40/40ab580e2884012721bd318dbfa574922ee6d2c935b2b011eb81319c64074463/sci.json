@@ -1,0 +1,48 @@
+{
+  "title": "The number of shortest Egyptian fractions grows or falls by a power of log N at almost every cutoff",
+  "abstract": "Let A(N) be the number of shortest unit-fraction expansions of one with distinct denominators at least N. For 0<η<log 3−1, increases of A(N) across N to N+1 by a factor of at least (log N)^(log 3−1−η) have density e−2. Decreases by that factor have density 3−e. The directed count bound holds in every class with the same denominators above 4N. In each subinterval of [X,2X] the two counts have additive error Oη(X exp(−cη√(log log X))). A deterministic criterion applies on powers of every integer having at least two prime factors. Separately, at every prime p a shortening of three across two cutoffs is impossible by deleting entries through 3p and inserting p,p+1 and any number of terms above or equal to 3p. The pointwise excess problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shortest expansions",
+    "unit fractions",
+    "divisor ratios",
+    "natural density",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Unrestricted shortest expansion counts on neighboring cutoffs."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "Closest theorem on length increments, occupancy and forward transfers."
+    },
+    {
+      "target": "sci:sha256:0762cc67d87900d1ccea10c7ecbd9b930a6ff46494114ca2182cf3fdf442e812",
+      "reason": "Actual optimum tails at cutoff 21."
+    },
+    {
+      "target": "sci:sha256:3638cd17bbef67ea1ebfb573b88d07528c04d705219311d3cb5dac147ce7a3cc",
+      "reason": "Compulsory denominators and costs of blocked replacements."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0305004110000411",
+      "reason": "Estimates for coprime divisors of small ratio."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Uniform logarithmic excess bound."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/025.md",
+      "reason": "Short expansions of arbitrary rationals."
+    }
+  ]
+}
