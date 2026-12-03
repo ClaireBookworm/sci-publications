@@ -1,0 +1,53 @@
+{
+  "title": "Three independent choices at each prime in shortest Egyptian fractions with one prescribed tail sum",
+  "abstract": "On a cutoff family of density one third, we construct one numerical tail sum T for which all shortest expansions have exactly three possible lists of head multiples at each of r=floor(log N) marked primes. All 3^r assignments occur. The quadratic ceiling admits all marked prime products, yet none occurs in any shortest head. The same constrained minimum holds from a ceiling O(N log N) to about e²N²/3, with exact counts as each quadratic option becomes available. All three choices are attained on a larger density-one family. A separate construction realizes two previously unresolved cheap cofactor switches simultaneously at zero length cost. The attainable maximum number of selected entries 3p is one or two on specified phase intervals. Four 24-digit cutoffs have certified head ranks, including an exhaustive four-prime graph test with exactly 81 assignments. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime residues",
+    "minimum length",
+    "prescribed tail sum",
+    "shared prime factors"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:397549624018bf93d0ad7091b7d9943ddec13d732a839fc29695b8301d58c2f7"
+    },
+    {
+      "target": "sci:sha256:3efbf42277f54efbf1cba34aba5ebb88bed58ffa1eef29b9614e93f417493cba"
+    },
+    {
+      "target": "sci:sha256:15d0a8c48ae5ebee35eb3141c0e4750bea723d163271f31093e3430847994f49"
+    },
+    {
+      "target": "sci:sha256:a3a55899e6fcc4e150458b1ca4b23d00421a91086b132e3677efa9a684a95331"
+    },
+    {
+      "target": "sci:sha256:0f10008bd316ab648feb54558ade4daee5c2cffa74b16fec081cae8c081133df"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:30a872591bb9f9aa7548efbba3c5643fddf4208d047028270500887fa6d4f12d"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300005313"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    }
+  ]
+}
