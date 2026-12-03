@@ -1,0 +1,11 @@
+{
+  "title": "An integer size bound delays centered affine transfers from the Antihydra blank orbits",
+  "abstract": "For the specified same-length centered nonprefix transfers with inverse word length 19 and target spacing 2, both Antihydra blank orbits have no ordinary integer image through common test index 119,562,117,935 wherever a state exists. An integer image requires a nonzero multiple of a large power of three in the source numerator. The exact bound follows from counter growth and allows any fixed inverse-word prefix. Both halting questions stay open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "affine transfer"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the literal spacing family and its two-adic parity lift."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Gives the formal blank-tape reductions."}
+  ]
+}
