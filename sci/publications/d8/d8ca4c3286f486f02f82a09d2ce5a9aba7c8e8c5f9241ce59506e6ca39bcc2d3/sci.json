@@ -1,0 +1,46 @@
+{
+  "title": "Four endpoint windows give a sharp Antihydra cut at test 549",
+  "abstract": "For three Antihydra streams with specified credit-one pasts and exact carry −135, allow adjacent word sharing, unlimited distinct nine-test windows and at most one distinct twelve-test window. The sharp last common cuts for zero through four windows with equal endpoint words and a different middle are 99, 282, 300, 438 and 549. Two exact enumerations agree, and signed integer seed progressions attain every bound. Requiring each endpoint window to end at its first common return lowers the four-window limit to 474. Both blank-tape decisions and unrestricted exact-root viability remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "carry graph",
+    "mixed returns",
+    "finite windows"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:eae751ae2a975eb7dc573d86cd3e7439bbb99f568d66dbfbf4b90cefbe2d0286",
+      "reason": "Sharp adjacent-only bound and a 4,110-test witness with endpoint sharing."
+    },
+    {
+      "target": "sci:sha256:426c77748a3d3da97475f44d472181909559cf3616a1ed0c8be21defa239d483",
+      "reason": "Exact uncapped paired graph and parity projection."
+    },
+    {
+      "target": "sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142",
+      "reason": "Original three 18-test histories."
+    },
+    {
+      "target": "sci:sha256:05112965859d9f521a711e6646ad0abdf9404071ec39b57094659141a8857bf0",
+      "reason": "The distinct cap-three count and its cap-two menu used as a control."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Machine reductions and formal-source versions."
+    }
+  ]
+}
