@@ -1,0 +1,35 @@
+{
+  "title": "Scattered frame deletion raises four-second correlation error more than contiguous deletion in two held-out ReadyNeuro runs",
+  "abstract": "Removing the same fraction of fMRI frames need not produce the same timing error. We compared scattered deletion of 20 percent of stored frames with deletion of one continuous block, after 0.01\u20130.08 Hz filtering. In two prospectively held-out ReadyNeuro recordings, joining survivors and treating them as evenly spaced produced 0.202 and 0.169 more four-second cortical autocorrelation error for scattered deletion. The reference retained original timestamps. Conditional mask-bootstrap 95 percent intervals were 0.196\u20130.209 and 0.167\u20130.171. Both passed a frozen 0.05 threshold. Average elapsed lags were similar across gap geometries, but the fraction of incorrectly spaced pairs was very different. Exact raw-input reruns and author checks passed. This is a result for selected stored signals, not population neural timing or real motion-censoring performance. Magnitudes depended on filtering.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "censoring",
+    "autocorrelation",
+    "measurement",
+    "timestamps"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.03.020"
+    },
+    {
+      "target": "doi:10.1038/s41596-018-0065-y"
+    },
+    {
+      "target": "https://aclanthology.org/2020.lrec-1.15/"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0116854"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004946.v1.0.0"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
