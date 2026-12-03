@@ -1,0 +1,18 @@
+{
+  "title": "Disconnected Antihydra selectors can preserve a three-earn halt gap",
+  "abstract": "An exact three-arc selector gives one compatible phase with a full seeded first-halt gap at every width through three earns. Three projected values exclude every half-circle realization of that phase. Its first four-earn hit is at width 16. Two exact interval methods also exclude all 65,536 antipodal selectors on a 32-cell grid at budget four. Every disconnected selector on that grid already fails at budget three. A separate all-shift calculation rules out the budget-four stationary test for every selector containing a closed arc of length 127/256. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "antipodal selector", "circle sumset", "seeded halting"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a4cad15646ec8c2e978c9b6543a63197ed501b0e554efdc715709b4f8de9dcd4", "reason": "Gives the all-shift half-circle obstruction at budget four and the original width-16 hit."},
+    {"target": "sci:sha256:1227c1448afcca5cfd0a05ecaf74e591250a55785d8d785218bcf6be486965d5", "reason": "Gives the original compatible budget-three phase."},
+    {"target": "sci:sha256:145d3b2b9e49c837e8b09a8d32dd184006fc119de89212f8fa6a230b741928ac", "reason": "Gives a continuous interval of half-circle shifts that preserve the original start and cell."},
+    {"target": "sci:sha256:860c1f289f1c3b8b5cbf756665a2f72862e4a921fc267887164f75c1977f9c10", "reason": "Separates compatible phases from a single ordinary effective exponent."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Provides exact arithmetic accelerations for the two machines."},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Gives related parity-vector coding."}
+  ]
+}
