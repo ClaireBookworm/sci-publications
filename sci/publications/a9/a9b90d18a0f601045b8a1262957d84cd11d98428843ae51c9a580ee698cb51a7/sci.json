@@ -1,0 +1,17 @@
+{
+  "title": "An Antihydra phase has an exact first-return time law",
+  "abstract": "For the fixed four-arc Antihydra phase quotient, we compute the exact fraction of initial points in its compulsory interval whose first return takes more than m steps. For m at least twelve, this fraction is (2/3)^m times (m minus 4/5) at even m and (m minus 1/5) at odd m. First returns can have two long alternating episodes. The law gives logarithmic gaps after late visits for Lebesgue-almost every starting point. For the fixed dyadic seed, an exact trace through 65,536 steps has maximum completed gap 32 and a general dyadic estimate is linear in precision. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "expanding maps", "first return times"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:4cd08d65b3a61d5030f2c6830edf6b81992bef58f51d351088aff24658c72e4e"},
+    {"target": "sci:sha256:0ec192aea77ea609bd3fe019e3470479af0ae5f1bc7b0730fcfaef03edfd1f95"},
+    {"target": "sci:sha256:4a6424632080a57009cedc52fc394ac3fe4a1d254f53490bccb0c486a56d6979"},
+    {"target": "sci:sha256:e2b3c307f3729475578f7ffcf6430ab97b3086e2d052567a4954a8080fe80cf0"},
+    {"target": "sci:sha256:d5f7282464ec7ccde5ba68d968f321a6bdb7d76227ad1aad6b116ca9db166874"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/2404.04008"},
+    {"target": "https://arxiv.org/abs/2508.21429"}
+  ]
+}
