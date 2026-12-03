@@ -1,0 +1,17 @@
+{
+  "title": "Binary automatic streams cannot encode an ordinary Antihydra orbit",
+  "abstract": "A rational p-adic value of an integer automatic series at a rational point of both unit disks equals the real value of the same series. We prove this by reducing the polynomial kernel to an independent rational Mahler system and transferring from a regular point later in the power orbit. The exact Antihydra parity series has two-adic value $3y$ for integer seed $y$, while its real value lies in $[0,3]$. This excludes automatic continued parity words for both blank entries. A rational value common to both completions forces eventual periodicity for binary digits at a prime-power numerator. This excludes every automatic literal spacing code. The published affine free class and the rational base $3/2$ minimal word also fail the same value test. Both blank-tape halting outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "automatic sequences", "Mahler systems", "rational base", "two-adic values"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:e960a4853ef98a5785813af7ca7b5d4c344039cedfcf23b88991001399d9f54a","reason":"Gives the integral polynomial p-adic proof and a specific coupled obstruction."},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the exact literal spacing code and sufficient credit."},
+    {"target":"sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae","reason":"Defines the affine free class and proves the exact residue of its rational remainder."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Gives exact blank-tape machine accelerations."},
+    {"target":"https://arxiv.org/abs/2210.14528v1","reason":"Gives the complex relation-matrix proof."},
+    {"target":"https://arxiv.org/abs/1508.07158v2","reason":"Gives functional field regularity and the complex singular-point treatment."},
+    {"target":"https://arxiv.org/abs/2609.19007v2","reason":"States the minimal word question and gives its exact two-adic value."},
+    {"target":"https://doi.org/10.1006/jnth.1994.1093","reason":"Relates regular series to rational Mahler systems."}
+  ]
+}
