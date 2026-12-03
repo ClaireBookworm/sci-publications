@@ -1,0 +1,50 @@
+{
+  "title": "One shortest Egyptian fraction list attains a rounded bound for many prescribed subsums",
+  "abstract": "At every sufficiently large cutoff N, choose an explicit integer P near eN/φ, where φ is the golden ratio. For every j up to c(log N/log log N)^(1/4), the greatest number of terms of sum j/P in a shortest unit expansion is floor(φj+γ) for one phase γ. One shortest list attains all these bounds. Erasing any of its specified subsets gives a shortest expansion of the reduced target 1−j/P. Bounded excess over the first harmonic crossing extends the required run to order (log N)^(1/3). This yields an exact extra-term cost for m simultaneous pairs of sum 1/P and permits at most two in a shortest list. A single centered integer grid has a sharp cube-root range. At cutoff 6 one of the four optima realizes five target drops. At cutoff 8 the difference in two minimum lengths can exceed the largest attainable subset rank. The unrestricted pointwise divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Diophantine approximation",
+    "subset sums",
+    "Sturmian sequences",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:17e00c7c497424bc425da95b7b7a63e94d80b7a4b97946beedabc1b0e9647b05"
+    },
+    {
+      "target": "sci:sha256:8b7302556ee83005828c9b3df36e92fc94c8e9de27251f53645905a37efa68d3"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:397549624018bf93d0ad7091b7d9943ddec13d732a839fc29695b8301d58c2f7"
+    },
+    {
+      "target": "sci:sha256:d7425598d76318656b2af73391b04dcabb6b05eccbf5607315daec88bc17467b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.2307/2371431"
+    }
+  ]
+}
