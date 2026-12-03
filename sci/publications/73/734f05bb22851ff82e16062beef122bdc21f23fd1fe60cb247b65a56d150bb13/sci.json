@@ -1,0 +1,13 @@
+{
+  "title": "Two short Antihydra clusters give spaced offsets from the last early event",
+  "abstract": "In a signed Antihydra arithmetic window with two short clusters of even tests, the offset from the last early test to the final even test has explicit spacing across different shapes of both clusters. At sufficient excess over the initial bit length, each late shape occurs at most once per relative offset for a fixed event count. A sharp pair on each sign shows that the absolute final offsets can differ by one even with arbitrarily large excess and an arbitrarily long legal past shared at the original seeds. Exact enumeration checks one five-event first-halt family at selected reached cuts. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "integer dynamics", "parity inverse", "even tests"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:7c4ab53f473ff07f4a15c2b19d8654b95fcd0f57016fe778c1e80e7119221fee"},
+    {"target": "sci:sha256:c3419eb539b0a200cd3624787e648a9b013c0f049c3d1c63327be77fee44bb1a"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
