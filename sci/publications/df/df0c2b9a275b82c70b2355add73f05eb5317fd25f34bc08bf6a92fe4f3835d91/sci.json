@@ -1,0 +1,43 @@
+{
+  "title": "One local factor explains each rate-1/3 cap obstruction in two observed Antihydra traces",
+  "abstract": "The first 4,198,400 common tests contain one minimal local barrier in each of two Antihydra traces at rate 1/3. The Antihydra barrier has length 1,416 and rejects token cap 565. The companion barrier has length 1,178 and rejects cap 377. Both grant all entrance and exit phases. Two exact scans agree on every minimal barrier in the stated post-marker intervals. Each barrier transfers with a single residue class of the signed counter. We also characterize eventual capped token paths by the absence of barriers in a suffix. For arbitrary words, we prove that minimal failures have unbounded length exactly when a legal token can contain a one. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit floor",
+    "mean payoff",
+    "forbidden factors",
+    "residue class"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:d9ba804bd6622a2c0f75249025bd4548536532d8f42d405c3ded53be9d3bac4e",
+      "reason": "Defines positive-rate tokens and gives the closest exact caps with fixed endpoints."
+    },
+    {
+      "target": "https://arxiv.org/abs/1302.4248v3",
+      "reason": "Defines the related fixed window mean-payoff objective."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Gives formally verified machine reductions."
+    },
+    {
+      "target": "https://doi.org/10.1007/3-540-60922-9_45",
+      "reason": "Gives the minimal forbidden-word setting in symbolic dynamics."
+    }
+  ]
+}
