@@ -1,0 +1,76 @@
+{
+  "title": "Short Egyptian fractions can avoid the values of any fixed nonlinear polynomials",
+  "abstract": "Every proper rational a/q has an Egyptian fraction expansion of length O(1+log log(3q)) whose distinct denominators avoid the positive integer values of any fixed finite family of rational polynomials of degrees at least two. A positive Hilbert identity and integer rounding refine each unrestricted term. At cutoff N the minimum cost of deleting or prescribing polynomial sites is their summed harmonic loss, up to O(log N), even when all further polynomial sites must be absent at every height. For a degree-k integer polynomial on nonnegative inputs, deletion costs an explicit positive multiple of N^(1/k). Blocking every centered trace-one split costs 0.1479203…√N+O(log N). At cutoff 22 three optima block all trace-one splits. The sharp third-largest denominator among centered-split-blocking optima is 85,180,914. A source-free 42-term list could contain none of 16 specified numerical subtotals. The unrestricted pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "polynomial values",
+    "Hilbert identities",
+    "harmonic sums",
+    "distinct unit fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on the cost of extra terms in short expansions."
+    },
+    {
+      "target": "sci:sha256:e1933dd0e45fcfa4fcc445fcba8ce79aae6d05a8333d75c7de2a3c8e9d70d416",
+      "reason": "Closest result for centered splits and the short-window avoidance price."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Unrestricted uniform O(log log q) theorem used on the scaled residual."
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Martin and Shi algorithm for a prescribed finite multiset."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus problem and classical bound."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Pointwise upper bound and logarithmic typical excess."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Harmonic loss identity and exceptional-set bounds."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Updated exact small-cutoff report."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Original cutoff-22 witness arrays."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent k(22)=41 certificate and modular score method."
+    },
+    {
+      "target": "sci:sha256:5dba4da0e8ca24898f12740cc46c259e337049febac7d2c8bd370ac26cedaeff",
+      "reason": "Ordered reciprocal interval and unrestricted terminal triple methods."
+    },
+    {
+      "target": "sci:sha256:7383b8d1e3ca440c03cd0ed4a2ff63503578caa92eb9973dd78834b850fadb2b",
+      "reason": "Earlier full optimum determined by a specific numerical tail."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Later exact cutoff-23 result."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01450405",
+      "reason": "Positive even-power identity in Satz II, page 283 of the 1909 original. The binary case is proved directly here."
+    }
+  ]
+}
