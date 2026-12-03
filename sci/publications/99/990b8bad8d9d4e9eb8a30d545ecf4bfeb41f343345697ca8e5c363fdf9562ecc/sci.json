@@ -1,0 +1,33 @@
+{
+  "title": "Chain spacing alone leaves at least 10 meV per VO₂ unit of error on a calculated strain grid",
+  "abstract": "On a published vanadium dioxide strain grid, the rutile and M1 energy difference changes by five contour bands between two cells with the same 2.900 Å chain spacing. Allowing one full band of reading error per value, every predictor using chain spacing alone has a maximum error of at least 10 meV per formula unit. Doubling that allowance leaves 3.33 meV. This bound applies to one constrained electronic-structure calculation.",
+  "keywords": [
+    "vanadium dioxide",
+    "epitaxial strain",
+    "phase stability",
+    "density functional theory"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.24435/materialscloud:bt-ah"
+    },
+    {
+      "target": "doi:10.48550/arXiv.2510.11480"
+    },
+    {
+      "target": "doi:10.1063/1.1446215"
+    }
+  ]
+}
