@@ -1,0 +1,44 @@
+{
+  "title": "Two magnetite diffraction series bound the error needed to hide a proposed oxygen displacement at 7 GPa",
+  "abstract": "A M\u00f6ssbauer pressure law predicts an abrupt decrease of 0.001256 in the fractional oxygen coordinate of magnetite. One independent X-ray record gives the same coordinate at 6.6 and 8.3 GPa. Fitting the law to both values requires at least 0.000656 error per coordinate even after a free offset. A separate discovery series requires 0.001057. A matched neutron pair near 287 K shows a decrease but admits both the proposed jump and zero under the plotted uncertainty and reading stress. The X-ray limits apply to deposited mean coordinates. The records lack coordinate uncertainties. They specify the precision needed to test this structural explanation of the spectroscopic anomaly.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "magnetite",
+    "oxygen coordinate",
+    "pressure",
+    "M\u00f6ssbauer spectroscopy",
+    "neutron diffraction",
+    "spinel"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.73.104110"
+    },
+    {
+      "target": "doi:10.2138/am.2011.3862"
+    },
+    {
+      "target": "doi:10.2138/am-2000-0413"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.77.012411"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/magnetite.png",
+      "caption": "Measured changes in oxygen coordinate (blue) and the published pressure law (orange), both relative to the last observation below 7 GPa. The two X-ray series were collected at room temperature. The two neutron points were collected near 287 K. The vertical scale is in thousandths of the fractional coordinate."
+    }
+  ]
+}
