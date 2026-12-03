@@ -1,0 +1,47 @@
+{
+  "title": "Exact signed repair costs for prime choices in short Egyptian fractions",
+  "abstract": "At every sufficiently large cutoff N we construct m of order log N / log log N prime choices in exact expansions with h(N)+O(log N) terms and a common high tail above N². If two choices differ at j prime positions, the numerical compensation for their specified switches requires exactly 2j signed unit fractions when each compensating denominator is at most KN, for every fixed K≥3. With no height limit all differences need O(log log N) terms. An average bound on common prime powers preserves the reduced denominator of every signed subsum. For two switches in the same direction at close primes with gap o(p^(1/8)), even two unrestricted signed terms cannot compensate the pair. At N=2^460, all 6,560 signed combinations for eight certified primes pass the exact price test. The pointwise excess of unrestricted shortest expansions remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shifted primes",
+    "least common multiples",
+    "signed unit fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on extra terms in short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:6a0d15da8980f55aac8b0f0101e6b9fb8dd29f4f73ba93e9969e4a5e444b70aa",
+      "reason": "Translated-mask exclusion and the unconditional numerical triple census."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus result."
+    },
+    {
+      "target": "sci:sha256:397549624018bf93d0ad7091b7d9943ddec13d732a839fc29695b8301d58c2f7",
+      "reason": "Published congruence allowing an alternative cofactor set."
+    },
+    {
+      "target": "https://arxiv.org/abs/1112.3013v2",
+      "reason": "Typical lcm for random subsets of an integer interval."
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300004708",
+      "reason": "Brun–Titchmarsh bound in the prime selection."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform short expansion for the common high residual and unrestricted changes."
+    }
+  ]
+}
