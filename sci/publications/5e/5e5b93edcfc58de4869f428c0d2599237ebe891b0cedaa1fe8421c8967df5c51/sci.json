@@ -1,0 +1,12 @@
+{
+  "title": "Reached first-return certificates need 946 and 949 odd runs to match 4,096 tests",
+  "abstract": "For Antihydra and its companion, check every positive-credit cut through 2^22 of their exact signed blank-tape reductions. A 4,096-test prefix needs a cap of at least 946 and 949 odd runs per guard-safe first return, respectively. Both bounds are sharp. A one-unit reserve raises each cap by six. With no run bound, the sharp minimum factor-length caps are 5,682 and 5,721, including a shortest possible completion for an open final factor. The uncapped literal primitive language matches at most 45 and 44 tests. Independent exact traces, parsers, and endpoint sweeps check the results. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","first return","parity word","finite certificate"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:0226ee4ddd990006102cef10038d52a4285d04d0a8eea7bd99badc9b843d1e55","reason":"The closest earlier reached neutral-prefix bound uses marked tokens with a different reserve and size bound."},
+    {"target":"sci:sha256:b585e2cba6e012e0891d4d0e0ef5206fafae0f0339fde9df858194e2c162cd66","reason":"The literal primitive block family has exact arithmetic witnesses on seeded rails."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact verified machine reductions and blank entries."}
+  ]
+}
