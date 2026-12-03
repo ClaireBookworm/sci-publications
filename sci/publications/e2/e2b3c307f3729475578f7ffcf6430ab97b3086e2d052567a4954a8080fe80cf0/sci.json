@@ -1,0 +1,51 @@
+{
+  "title": "Four arcs of minimum length have one exact family and finer Antihydra gaps",
+  "abstract": "Every union of four nondegenerate closed circle arcs of total length 1/8 with 3B contained in 2B is the specified forced preimage of a two-arc minimizer. Exact slot and tile elimination proves the missing equality case. For one four-arc support, exact closed interval covers give 67 aligned open cells on a 4096 grid and 5104 on a 32768 grid that exclude first halts through three earns at every compatible width. Two occupied shifted points have sharp first-halt earn counts five and eight at all larger compatible widths. Both Antihydra blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "stationary supports",
+    "exact linear elimination",
+    "first halt",
+    "seeded residue cells"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:fc838bb92071c5321572bed67ce4aa6d870a907201c50b57386d896e74ee90d9",
+      "reason": "Four-arc minimum, the explicit equality family, and its sharp width-53 coarse obstruction."
+    },
+    {
+      "target": "sci:sha256:e0d70f6be5aa793d7adae4a1f9af09a4aeb51e95ef3a8048e7f2257e41e707e0",
+      "reason": "Three-arc equality proof, forced predecessor and exact phase correspondence."
+    },
+    {
+      "target": "sci:sha256:8c443f9c5ee0c69b8f8a105430f4007ffdca6be2d331224b911527816b565d49",
+      "reason": "Two-arc quarter-length equality classification."
+    },
+    {
+      "target": "sci:sha256:5faef4a0c9e03f7fa46cbfb4bf9d89c25b42f7e37758da0ea376da8db0a15bdf",
+      "reason": "Finer open-cell and shifted-point method on a distinct quarter-length phase."
+    },
+    {
+      "target": "sci:sha256:dd2fb62b346912b40d6810de1ea96bde71295d1cf8499e4e01471b8d8fcb8933",
+      "reason": "Point descent and higher earn counts for a distinct two-arc phase."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal exact machine reductions and public source."
+    }
+  ]
+}
