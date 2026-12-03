@@ -1,0 +1,16 @@
+{
+  "title": "Equal Antihydra phase numerators have exponentially separated widths",
+  "abstract": "In a fixed half-circle phase for two six-state Busy Beaver holdouts, two visits to the same odd numerator must differ in index by a multiple of an exponential in the earlier index. Thus any fixed numerator has at most an iterated-logarithmic number of hits. After removing factors of 3, only two residues modulo 24 can occur. The exact terminal reverse test for numerator 1 gives one residue class per admissible inverse branch of a rational beta map. Each class joins the initial phase test. This proves false hits persist when both end windows grow logarithmically and the middle is unchecked. Two exact implementations reproduce the counts and witnesses. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "beta expansion", "exact arithmetic", "residue class"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:c8c24d1e8d827450d4d8787f65a4f11898308dc4253456ce9a0e2a7cc93cb07c", "reason": "Closest prior result. The fixed half-circle recurrence and its previous linear gap bound."},
+    {"target": "sci:sha256:b3deb923eecf530ec1bbfb76e6323f5398338b9ba1b658754de5fd751f2cce68", "reason": "Related terminal-window arithmetic on a different support."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and formal proof sources."},
+    {"target": "https://doi.org/10.1007/BF02020954", "reason": "Classical beta-expansion transfer method."}
+  ]
+}
