@@ -1,0 +1,14 @@
+{
+  "title": "Four stationary Antihydra arcs still need total length one eighth",
+  "abstract": "A union of at most four nondegenerate closed circle arcs with 3B contained in 2B has total length at least 1/8. This is sharp with four components and with three. A lifted slot reduction and exact linear elimination prove the new lower bound, and a separate periodic encoding agrees. In an explicit family of four-arc minimizers, every fixed seeded Antihydra halt cell is hit through three credit earns by width 53, with a sharp witness. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.DS"}],
+  "keywords": ["Antihydra","Busy Beaver","closed arcs","stationary supports","Fourier–Motzkin elimination","seeded halts"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:e0d70f6be5aa793d7adae4a1f9af09a4aeb51e95ef3a8048e7f2257e41e707e0","reason":"Previous four-arc interval, three-arc minimum, five-arc witness and exact seeded phase correspondence."},
+    {"target":"sci:sha256:8c443f9c5ee0c69b8f8a105430f4007ffdca6be2d331224b911527816b565d49","reason":"Exact two-arc minimizers used to construct the four-arc equality family."},
+    {"target":"sci:sha256:5779b4a28acc386ac01a814ca322cc79caf6809e0e1f02ce19beaebbb9458fdc","reason":"Prior all-width seeded certificates with quarter-length supports."},
+    {"target":"sci:sha256:d5f7282464ec7ccde5ba68d968f321a6bdb7d76227ad1aad6b116ca9db166874","reason":"Partner's distinct ordinary entrance and guard tests for two-arc supports."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact blank-tape reductions."}
+  ]
+}
