@@ -1,0 +1,17 @@
+{
+  "title": "Deep half-circle pullbacks admit every finite Antihydra phase",
+  "abstract": "Every finite residue phase shared by two six-state Busy Beaver holdouts is contained in stationary supports of arbitrarily small total length. An explicit half-circle pullback tower gives this construction. From depth four, the prescribed phase root forces a fixed half-circle and exactly one effective exponent residue class at each width. Two ordinary trailing-spend diagonals occur in adjacent pairs with logarithmically many pairs through width X. Two exact computations exclude these pairs below shifted exponent 2^8192. The depth-three eleven-spend case is equivalent to one of the same diagonals. The previous four-arc equality family has a one-window phase test by projection. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "stationary support", "rational base", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:e2b3c307f3729475578f7ffcf6430ab97b3086e2d052567a4954a8080fe80cf0", "reason": "Classification of the four-arc minimum family."},
+    {"target": "sci:sha256:e0d70f6be5aa793d7adae4a1f9af09a4aeb51e95ef3a8048e7f2257e41e707e0", "reason": "Forced stationary predecessors and the earlier geometric length bounds."},
+    {"target": "sci:sha256:8bcaf41a041f151deeb7f0c03f982b50e68d1de6e09f5b2d715a6f6406591ea0", "reason": "Previous moving-half-circle projection and subpolynomial sparse-width result."},
+    {"target": "sci:sha256:8d0fb7510f79c827217adee869c063bc9670fb201093a78c5c0c9e222c3b7446", "reason": "Exact phase and six-earn reduction for the depth-two family."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and formal proof sources."}
+  ]
+}
