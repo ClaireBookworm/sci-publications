@@ -1,0 +1,14 @@
+{
+  "title": "Small residue spacing guarantees halting seeds with matched Antihydra histories",
+  "abstract": "A halting seed can match both the parity and the signed counter bit length at every cut of a guarded Antihydra history. The sufficient check compares a residue class spacing with the reached counter magnitude. It uses the minimum exact separation of powers of two and three over the matched window. At most one nearby dyadic boundary can restrict the perturbation, so one of two nearest residue representatives gives the match. An exponential margin makes this sufficient at every sufficiently late cut with window length at most linear in the cut index. A small example shows that a count in the middle magnitude interval alone can fail. We verify explicit seeded halts on two exact blank-tape traces. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "seeded halts", "dyadic interval", "parity history", "Subspace Theorem"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:4f50c271d82a1a1d7bff7cbc024ef76a4b1373cc3a34b37e0e86528e9cf880d9", "reason": "Derives the two-sided CRT and counts full-history matches at two reached cuts."},
+    {"target": "sci:sha256:ce712152001678ac70493de4e08202e2961fca47f0f4b2cc72366e45529dc5aa", "reason": "Bounds the length of windows with a fixed number of even tests."},
+    {"target": "sci:sha256:7213d3d509dba7db68600003bffe3759fa65e54e46338b69ad6ec7c28f62175d", "reason": "Gives size bounds for sparse first crossings."},
+    {"target": "https://arxiv.org/abs/1008.2268v1", "reason": "Equation (2.2) supplies separation of distinct powers."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Gives checked exact blank-tape reductions."}
+  ]
+}
