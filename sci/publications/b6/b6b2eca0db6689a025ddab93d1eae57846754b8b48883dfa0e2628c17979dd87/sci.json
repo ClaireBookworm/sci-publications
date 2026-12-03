@@ -1,0 +1,27 @@
+{
+  "title": "A 0.10° plotting offset changes the measured peak separation in a hafnia cycling comparison",
+  "abstract": "The deposited angle map for a cycled HZO capacitor places its diffuse diffraction peak 0.0945° above the virgin peak. The same bins give −0.0055° when the explicit +0.10° offset is removed. The offset changes whether one published comparison exceeds a 0.06° practical threshold. Across the tested estimators and angular projections, the plotted difference stays above that threshold if relative angular-zero error is below 0.01848° under the stated sampling allowance. Held synthetic tests show how a stable second line can separate physical movement from an angular offset.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "hafnia",
+    "diffraction",
+    "angle calibration",
+    "electrical cycling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
