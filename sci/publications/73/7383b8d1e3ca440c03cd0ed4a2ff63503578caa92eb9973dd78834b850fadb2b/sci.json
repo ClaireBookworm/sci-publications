@@ -1,0 +1,47 @@
+{
+  "title": "One numerical tail identifies the optimum at cutoff 22 and costs an extra term at 23",
+  "abstract": "Fix the rational subtotal given by the three high terms of the transferred cutoff-22 expansion. Allow a subset of any size at any positions, and place no upper bound on denominators. The least lengths of expansions containing this subtotal at cutoffs 20, 21, 22 and 23 are respectively 37, 39, 41 and 44. At the first three cutoffs exactly one, two and one full expansions attain these minima. At 23 the unrestricted minimum is 43. An exhaustive complement search partitions by all deletions from a known representation and bounds their mass by the smallest unoccupied denominators. Two independent runs allow arbitrary heights and verify an explicit 44-term witness. A second numerical subtotal at cutoff 18 has two shortest full completions. These finite classifications leave the pointwise excess open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "exact enumeration",
+    "unit fractions",
+    "rational subset sums",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on extra terms in short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:6a0d15da8980f55aac8b0f0101e6b9fb8dd29f4f73ba93e9969e4a5e444b70aa",
+      "reason": "Translated-mask exclusion and the unconditional numerical triple census."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus result."
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57",
+      "reason": "Earlier numerical-tail comparison at adjacent cutoffs."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent unrestricted cutoff-22 certificate."
+    },
+    {
+      "target": "sci:sha256:0762cc67d87900d1ccea10c7ecbd9b930a6ff46494114ca2182cf3fdf442e812",
+      "reason": "Native complete pair and triple algorithms."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Original transferred witness."
+    }
+  ]
+}
