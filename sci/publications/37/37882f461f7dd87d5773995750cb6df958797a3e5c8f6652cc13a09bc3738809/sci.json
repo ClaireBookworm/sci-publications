@@ -1,0 +1,23 @@
+{
+  "title": "Every Rudin–Shapiro factor-limit word has an irrational two-adic value at Antihydra's spacing bases",
+  "abstract": "If every prefix of a binary word occurs in Rudin–Shapiro, its digit series at $(2/3)^m$ is irrational in the two-adic field for every positive integer $m$. The same holds for each fixed zero padding and all its phases. Rational tails bound the length of equal and complementary repeats. A finite graph covers successive dyadic ancestors that evade these bounds. Two exact constructions find the same two loops and two two-cycles. Their full shift relations force fixed Rudin–Shapiro tails or complements, covered by the prior Mahler specialization. The obstruction applies at arbitrary entrance times to these models for both exact Antihydra reductions. Both blank-tape halting outcomes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.NT"},
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "Rudin–Shapiro", "factor language", "two-adic irrationality", "repeat bounds"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:e960a4853ef98a5785813af7ca7b5d4c344039cedfcf23b88991001399d9f54a", "reason": "Gives the fixed-word p-adic specialization used for the exceptional cycles."},
+    {"target": "sci:sha256:ff1ef4da1caecf99fc6fdbce6f5121122a181d3a5c191a2dee0db4d980f2023c", "reason": "Gives sharp finite exclusions in two specified unions of formal windows."},
+    {"target": "sci:sha256:a8ed169ff1f2b08efef4dbe5501d5eacc63a67a1b06d9897ee4c46bb56dd5785", "reason": "Gives the ordinary equal-repeat bound for Antihydra spacing codes."},
+    {"target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188", "reason": "Defines the exact literal spacing code and sufficient survival condition."},
+    {"target": "sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae", "reason": "Defines the exact affine free class."},
+    {"target": "sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085", "reason": "Provides the separate blank-tape finite survival check."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Gives the exact machine accelerations."},
+    {"target": "https://arxiv.org/abs/1507.03361v3", "reason": "Gives the Rudin–Shapiro recurrence and functional independence theorem."},
+    {"target": "https://arxiv.org/abs/1510.00279", "reason": "Gives the first-repeat framework."},
+    {"target": "https://arxiv.org/abs/1102.3698v2", "reason": "Gives prior automata methods for automatic factor queries."}
+  ]
+}
