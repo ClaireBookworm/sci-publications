@@ -1,0 +1,37 @@
+{
+  "title": "A 1% change in laboratory rate fits permits a 39,200-year growth time for magnesium sulfate hydrate at 100 K",
+  "abstract": "Raman measurements of magnesium sulfate hydrate growth cover 195\u2013225 K. A published single-barrier extrapolation gives a lower characteristic time of 38 million years at 100 K. A second growth process with a 30 kJ/mol barrier can change the central model rate by at most 1% across the full measured interval and give 39,187 years at 100 K. To guarantee 38 million years with that barrier floor, the allowed extra rate at 195 K must be below 10.3 parts per million of the central rate. These are conditional limits on growth after onset. The data do not establish a second process.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "meridianiite",
+    "crystallization kinetics",
+    "Arrhenius extrapolation",
+    "Europa",
+    "Raman spectroscopy"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.3847/PSJ/aca8ef"
+    },
+    {
+      "target": "doi:10.22002/D1.20281"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/comparison.png",
+      "caption": "The two growth-rate predictions nearly coincide in the 195\u2013225 K Raman series. Their calculated post-onset times separate on cooling. The 38-million-year reference is the lower-slope extrapolation discussed in the primary paper."
+    }
+  ]
+}
