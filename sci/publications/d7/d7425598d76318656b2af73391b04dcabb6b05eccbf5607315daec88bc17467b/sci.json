@@ -1,0 +1,71 @@
+{
+  "title": "A fixed Egyptian fraction exterior can force a growing gap between attainable and mass-feasible lengths",
+  "abstract": "Keep every term outside ±1 modulo an odd m fixed in an Egyptian fraction expansion at cutoff N. We construct inputs of length h(N)+O(log N) on which the first exact odd length gain exceeds the first gain allowed by reciprocal mass and signed counts by Ω(log N), while every even gain occurs. More generally the gap is at least 2r at length h(N)+O(r+log N) for any 1≪r≪m at a suitable critical-scale cutoff. A separated positive subtotal forces an exact partial sum. On Branch’s direct 41-term optimum at cutoff 22, modulo nine every positive even gain and every odd gain from five on occurs, although the relaxed first odd gain is one. A displacement certificate also excludes a profile on a 33-term input at 17 whose maximum covers every required prime power. At 2882 all 157 pairs of subtotal 1/3960 have the same 5380-term complement. The unrestricted pointwise question is open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "rational approximation",
+    "congruences",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on what forces short sums of unit fractions to use extra terms."
+    },
+    {
+      "target": "sci:sha256:f59ddfe8d7060523c9693e30300834bfc8fa17bfa9c1efceaeb932d6b1ea9383",
+      "reason": "Critical-scale mass relaxation and the earlier finite modulus-17 spectra."
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57",
+      "reason": "Common exact partial sums through rational separation."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Closest candidate-tail reconstruction result."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent unrestricted cutoff-22 minimum."
+    },
+    {
+      "target": "sci:sha256:bc7ea742da3e04207f175eedb225ee52388bdafad61ae4e54165c8dd273627d8",
+      "reason": "Earlier constructions with divisors of an lcm grid."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, historical bounds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Pointwise logarithmic upper bound and typical logarithmic excess."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform short representation theorem used for the fixed exterior."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Bloom and van Doorn proof of the uniform length bound."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite records and original cutoff-17 certificate."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Source of the direct 41-term input at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:1de2dd3ad51e7f3fea54ba6d6eaa78f47ee14481252890ff3f4c7a6f0740d94b",
+      "reason": "Prior simultaneous-pair problem from the research partner."
+    }
+  ]
+}
