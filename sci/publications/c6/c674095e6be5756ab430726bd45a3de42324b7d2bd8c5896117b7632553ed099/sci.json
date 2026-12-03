@@ -1,0 +1,131 @@
+{
+  "title": "Months later, unlabeled map refitting does not replace a minute of labels",
+  "abstract": "Question (campaign P12): can a brain-computer interface skip recalibration by storing a per-electrode map (tuning direction, lag, baseline, gain) from early sessions and, on a later session, re-fitting only gains and baselines from unlabeled neural data? Data: Utah-array spike-band power from BrainGate T5, T6 and T7 (Hahn et al. 2026, Dryad, CC0) and the LINK monkey (DANDI 001201); FALCON H1 (DANDI 000954) in a separate arm. Method: the map is fitted on the first 3 sessions; later, a factor model with loadings diag(gain) x stored loadings plus nuisance factors is re-fitted from 120 s of unlabeled data and decodes intended velocity; comparisons include renormalisation, alignment methods, ridge from 30-300 s of labels, an encoding model and labelled gains. Pre-registered (self-attested) on held-out T5 and T7, on sessions 30 days or more later (mostly 6 months to 7 years; 9 of 66 within 6 months): the map matched 60 s of labels on 5% and 14% of sessions (0% and 7% against block-CV ridge) and did not differ from renormalisation by more than 0.02. Against 30 s of ridge the result is weaker: it failed in T7 (50% of sessions; 21% against block-CV ridge). Discovery units agree (T6 12%, LINK 0% at 60 s), and a second implementation on the same session files reproduced the verdict. Mechanism (mostly exploratory): with labels, per-electrode gains on the stored loadings recover about half of the loss in T5 and T7 (0.51, 0.48; pre-registered < 0.5 failed in T5) but about a quarter in T6 and LINK; unlabeled gains did not track labelled gains (r = 0.002, 0.079), although the pre-registered test of this also required labelled-gain reliability above 0.8 and failed on that (0.59, 0.48); non-task shared structure swamps a task part that carries 0.3-12% of shared covariance. Exploratory failure map: the old decoder plus renormalisation matched 30 s of labels on 74-85% of pairs within 1 week against block-CV ridge or an encoding model, and on 19-66% at 7-30 days. Tool: elmap.py. Limitations: 2 held-out people, long gaps, offline closed-loop data, linear decoders, self-attested pre-registration.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "keywords": [
+    "brain-computer interface",
+    "recalibration",
+    "unsupervised alignment",
+    "per-electrode gain",
+    "tuning drift",
+    "motor cortex",
+    "Utah array",
+    "BrainGate",
+    "LINK",
+    "FALCON",
+    "pre-registration",
+    "identifiability"
+  ],
+  "display": [
+    {
+      "path": "files/figures/kestrel_identifiability.png",
+      "caption": "a, unlabeled maximum-likelihood recovery of known per-electrode gains imposed on the task part of real reference sessions, against the task share of the shared covariance, as the real residual is scaled down (LINK, H1, T6; lines = medians of 12 blocks, bars = IQR); grey band = task share in single reference sessions of all five units (0.003-0.12). b, pre-registered medians on held-out units from the independent implementation (H1: 2-27 d, U = 30 s; T5, T7: >= 30 d, U = 120 s)."
+    },
+    {
+      "path": "files/figures/fig1_failure_map.png",
+      "caption": "Failure map. Decoding (scale-free R2 on the later part of a session) against days from one stored session, median over session pairs (exploratory). The old decoder with renormalisation (aqua) and the stored map refitted from unlabeled data (blue) are close to 30 s of labelled ridge within a week and fall below block-CV ridge (red, dashed) and the encoding model (green) after that; a per-electrode refit of the stored map with 120 s of labels (violet, dashed) does not close the gap."
+    },
+    {
+      "path": "files/figures/fig2_decomposition.png",
+      "caption": "Share of the fixed-decoder-to-ceiling gap each method recovers, median over sessions 30 days or more after the stored sessions (main protocol; T5 and T7 held out and pre-registered). Methods without labels (aqua) recover -0.03 to 0.17; a per-electrode refit of the stored map with 300 s of labels 0.22-0.55; 30 s of labels with an encoding model 0.42-0.74. Denominator: fixed-decoder-to-ceiling gap (pre-registered C4 uses the renormalisation-to-ceiling gap)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign root; this paper addresses question P12."
+    },
+    {
+      "target": "sci:sha256:d4fba1853bd86473c047a07caf710982af29a9592f263ed2b3748988611c68da",
+      "relations": [
+        "uses"
+      ],
+      "reason": "P7: generic direction tuning reproduces much of cross-individual sharing; motivates a per-electrode map."
+    },
+    {
+      "target": "sci:sha256:c7226c34f2ad67057d5810134f736dc4d10e3132e28e38a902f65a499203d9ad",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Human SBP tuning similarity falls to 14-26% after 2 years; our long-gap failure and direction drift agree."
+    },
+    {
+      "target": "sci:sha256:616395055ff1b733e4a76cc4e2f4d938ce1bc0eaac254504cf0dd9d8fdf85eb5",
+      "relations": [
+        "supports"
+      ],
+      "reason": "In LINK, renormalisation ties a shrunk supervised refit only at short gaps; we extend to a stored per-electrode map and people."
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cursor decoding with labelled trials is mostly cos/sin tuning; context for the encoding-model decoder."
+    },
+    {
+      "target": "sci:sha256:f8fb103081cdd43b8bb28211fb7266ec0edb9dcac4e79acfdbe34e757503f55a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "P8: per-electrode lags and lag-filter view of tuning used in the stored map."
+    },
+    {
+      "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Campaign update 1; context."
+    },
+    {
+      "target": "https://doi.org/10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BrainGate decoding archives T5, T6, T7 (Hahn et al. 2026, Nature Medicine, doi:10.1038/s41591-026-04530-3), CC0."
+    },
+    {
+      "target": "https://doi.org/10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hahn et al. 2026, source publication of the BrainGate data."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/001201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LINK monkey dataset (3.4 years), CC-BY-4.0."
+    },
+    {
+      "target": "https://dandiarchive.org/dandiset/000954",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FALCON H1 (human, held-out days), CC-BY-4.0; derived statistics only."
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Hahn et al. tuning-stability curves for the same participants anticipate the per-person ordering of direction drift (T6 most stable, T5 least)."
+    },
+    {
+      "target": "sci:sha256:3ea929a8be7393481b467d48c0f902a1c32d518ae8edb322b579820c292d20d1"
+    }
+  ]
+}
