@@ -1,0 +1,17 @@
+{
+  "title": "Sharp bounds for sampled affine identities in the Antihydra strip",
+  "abstract": "Impose a fixed integer affine identity on the counter at every second bounded-credit block in Antihydra. If both boundary phases occur in the identity, an aperiodic symbolic path needs coefficient absolute sum at least 550 in the signed counter and 54 in the normalized counter. A second rational root gives the signed-counter bound. At each threshold, arbitrarily long finite ordinary paths satisfy the identity, with seeds of either sign. A separate sharp formula holds for every larger stride and every integer gain with unit spends. The results exclude some conditional permanent strips. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "rational root", "sampled affine identity", "periodic finite type"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:b1de93bb2bc1728e7428a7f41c3e49b49e5397acd7bbe8e6bb5eb5fff26a1a4a", "reason": "Exact signed bounded-credit strip and power intervals."},
+    {"target": "sci:sha256:11cff0d9b9367217dc88138fe83368c65fe23f7b810ddf56a8608bb2f23ae74e", "reason": "Exact finite endpoint residue test."},
+    {"target": "https://hal.science/hal-00619782v1/document", "reason": "Finite graph presentations for periodically constrained words."},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147", "reason": "Known integer and fractional recurrences for rational bases."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Published exact machine acceleration and public Lean proof sources."}
+  ]
+}
