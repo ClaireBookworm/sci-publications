@@ -1,0 +1,18 @@
+{
+  "title": "The Mahler seeds of negative Antihydra phases miss both blank orbits",
+  "abstract": "A negative effective exponent gives an exact Mahler condition on 3^M/16 for the fixed Antihydra half-circle phase. Any candidate that passes the first projected transition has a signed integer seed that neither blank-tape orbit can reach at any credit. A three-step inverse proves the exclusion modulo 81. A raw tape witness shows that modulus 27 is too coarse. A separate gap condition gives sufficient initial reserve for a related arithmetic rule that earns one credit and spends two. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "Mahler Z-numbers", "exact arithmetic", "parity", "credit"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:c8c24d1e8d827450d4d8787f65a4f11898308dc4253456ce9a0e2a7cc93cb07c", "reason": "The exact canonical half-circle phase and effective exponent."},
+    {"target": "sci:sha256:dbbfdfbdfaf25226d6abcb59aa1286e75a6fda70f0872b61b0ea4c93a36e87b8", "reason": "The signed finite exponent exclusion and earlier fixed phase controls."},
+    {"target": "sci:sha256:b3204dda9168507587f9031b04192367a9f42ddd118d1a0f552200ce257fcd60", "reason": "The prior inverse-source method on a different affine transfer."},
+    {"target": "https://doi.org/10.1017/S1446788700005371", "reason": "The original Z-number problem and the integer and fractional parity recurrences."},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147", "reason": "The beta-map decoupling and classical fractional-part range result."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "The exact tape reductions and their formal proof sources."}
+  ]
+}
