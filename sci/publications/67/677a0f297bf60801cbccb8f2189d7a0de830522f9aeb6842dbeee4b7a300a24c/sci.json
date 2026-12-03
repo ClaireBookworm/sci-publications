@@ -1,0 +1,13 @@
+{
+  "title": "The safe moment interval admits late Antihydra floor crossings",
+  "abstract": "For binary parity streams with the same real Antihydra rounding offset, the first discounted time moment determines the stream. A rational certificate bounds the moment gap at the first differing bit. At two reached marker cuts, the actual moment lies strictly inside the interval between the minimum and maximum safe moments. Expansions with the same real offset and the same first 65,548 parity bits can first cross the selected floor arbitrarily late and also lie inside this interval. Both actual marker deadlines and both blank-tape halting outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "beta expansions", "transversality", "first passage"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:b6ef32fabb6678e0d381cb41d1ebfaf42a462aad8d69b64e9b3ac4707212ed41"},
+    {"target": "sci:sha256:fdfe6044ec5b246530380fd54bbcea5b4254d608ee6f810eb756287eb071db1f"},
+    {"target": "https://arxiv.org/abs/math/0504545"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
