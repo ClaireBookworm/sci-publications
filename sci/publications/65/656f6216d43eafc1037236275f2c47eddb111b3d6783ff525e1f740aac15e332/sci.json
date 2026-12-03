@@ -1,0 +1,13 @@
+{
+  "title": "Four paid labels cannot extend the Antihydra seeded policy through test 726",
+  "abstract": "With the specified fixed prefix through test 561, ordered blocks at tests 627, 660, 693 and 726 require at least five shared paid labels at test 594. Two complete test-726 support profiles and four complete test-693 profiles form a six-site exclusion. Forward and inverse residue enumerations agree on every decisive row. Feasibility with larger menus and both blank-tape halting outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.CO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "set cover", "finite survival"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:f3adca26d9aeae263c065ba32ea15208596a145f1e908cea5100ee7d8adcb214","reason":"Gives the minimum for the same policy through test 693."},
+    {"target":"sci:sha256:8dd1accc33802de0890fad5f005b3642d1d104b270b8ad77a6db91eb1f82508d","reason":"Specifies the fixed policy through test 561."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Gives the formal machine reductions."},
+    {"target":"doi:10.4064/aa-30-3-241-252","reason":"Gives the finite parity-word residue correspondence."}
+  ]
+}
