@@ -1,0 +1,40 @@
+{
+  "title": "One steel rod gave the same temperature reading 34 seconds apart during cooling",
+  "abstract": "A thermocouple in a 23 mm steel rod read 508.6 \u00b0C at both 346 and 380 seconds. Any single time predicted from that reading must have an error of at least 17 seconds at one visit. With continuous temperature and up to 2 K error per reading, two downward crossings of 520 \u00b0C were at least 30 seconds apart. Both channels in the held-out 8182 series failed the crossing test. A simultaneous fall in the other discovery rod leaves the cause of the rise unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "steel",
+    "thermocouple",
+    "cooling",
+    "recalescence",
+    "transformation timing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.17863/CAM.7169"
+    },
+    {
+      "target": "doi:10.1080/02670836.2017.1282693"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/paired.png",
+      "caption": "Two channels from the same cooling session. Open circles mark two identical 23 mm rod readings. Vertical lines span the two seconds in which the readings moved in opposite directions. Each panel has its own temperature scale."
+    }
+  ]
+}
