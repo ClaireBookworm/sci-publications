@@ -1,0 +1,15 @@
+{
+  "title": "One extra gap lowers the exact shared-width base by one",
+  "abstract": "For forward Antihydra gate graphs with first comparison failure at run seven, take tied-row skip counts 3, 3, 8, 3, 2 and a strict final weight lead at row one. Prescribe seam widths (0,0,x,2m-8-x,0), where m is at least 19 and is 1 modulo 6. The exact minimum base is 23 for x at least m-8 and 24 otherwise. Both minima are one below the corresponding minima with two skips in row four. Complete bucket catalogues, affine integer constraints and explicit graphs verify the result. The two blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labelled graphs", "difference constraints"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:95061c24b2bfc55001743c2fd6c8f409119a70076945627681d96984deba578e"},
+    {"target": "sci:sha256:83adb350ac4bdea73e828a763c24acbaa53532633b71780027093cd93dadc164"},
+    {"target": "sci:sha256:d1ccc5948692e967b94f7117c8eb3f7b8347843bb967763a2dd0f7b805988036"},
+    {"target": "sci:sha256:ba796fd86f60322b8cff80bb5a4ea1dbb32ef91df9111170e89b317098233821"},
+    {"target": "sci:sha256:620b559fa1c35bc2015825f93b64cc476ded56cdd29ebf67293259ae72321316"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
