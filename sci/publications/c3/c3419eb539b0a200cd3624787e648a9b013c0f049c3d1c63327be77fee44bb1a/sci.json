@@ -1,0 +1,13 @@
+{
+  "title": "Sparse Antihydra witnesses have spaced first blocks",
+  "abstract": "In the signed Antihydra recurrence, fix the bit length of the starting magnitude and a window with just two even tests. Possible first block lengths have an explicit minimum gap that grows with the excess of window length over bit length. At fixed positive relative excess this gives a uniform bound on the number of signed seeds per bit length. A common relative suffix gives the same bound for more even tests. Two exact inverse methods agree on 229 selected size bands. The result does not decide either blank-tape run.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity inverse", "even returns", "integer dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:ce712152001678ac70493de4e08202e2961fca47f0f4b2cc72366e45529dc5aa"},
+    {"target": "sci:sha256:7213d3d509dba7db68600003bffe3759fa65e54e46338b69ad6ec7c28f62175d"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
