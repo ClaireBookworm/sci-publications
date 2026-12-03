@@ -1,0 +1,67 @@
+{
+  "title": "Twenty compulsory denominators at cutoff 28 and a sharp threshold for two ordered Egyptian-fraction tails",
+  "abstract": "Every 51-term Egyptian fraction identity at cutoff 28 would contain all integers from 28 through 47. Two exhaustive searches exclude 45, 46 and 47 as first omissions. The minimum remains 51 or 52. For a proper reduced rational a/b, we also determine the largest b admitting two different largest denominators in ordered triples of unit fractions when each two-term subtotal has reduced denominator at most H. It is H²(H−2)−H for primes H≥5 and H²(H−1)−H for composite H≥6. Both maxima have explicit triples. A separate gcd-class algorithm excludes all subtotals of reduced denominator at most 6·10¹⁵ at one cutoff-28 head, reducing 2,666,812 first positions to 791. For a prime-power target denominator the full denominator-decreasing list is read from the base-p digits of a modular inverse.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Farey fractions",
+    "prime powers",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Gives finite necessary conditions for short identities and an ordered-tail reconstruction theorem."
+    },
+    {
+      "target": "sci:sha256:f74f3251133ea56deaa6b9d8101b9fcbd29c80b31fd5c7d66f06acd07a9ff6d3",
+      "reason": "Supplies the compulsory interval through 44, earlier rank proof and terminal routines."
+    },
+    {
+      "target": "sci:sha256:0fabc7ce41a5d102b99ef38ab1c96ed82d48828038006e749f0a66d3e66aed8a",
+      "reason": "Earlier sharp threshold for an arbitrary bounded-denominator subtotal."
+    },
+    {
+      "target": "sci:sha256:56470f6247c38dec8674a89a3bdeba0586c6b1c72a9463b1ea518f9bdd47f249",
+      "reason": "Gives the gcd-refined Farey predecessor theorem and its determinant bound."
+    },
+    {
+      "target": "sci:sha256:dd249bda5e4d1c0d2551ca4359d6bfbf35947a8957a5d7b257db93325f2136da",
+      "reason": "Supplies the two smaller rank floors."
+    },
+    {
+      "target": "sci:sha256:66458e15a95ae63084e263ca698aca6fa8af7dee7fdf0854438cd39ff02724d7",
+      "reason": "Supplies the lower bound on the largest entry."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Gives the unrestricted bracket at cutoff 28."
+    },
+    {
+      "target": "sci:sha256:dffaf38ae58c22f641c683c328dbed72137f87477e17a28043af6c6e8689e058",
+      "reason": "Restricts the total omissions at cutoff 28."
+    },
+    {
+      "target": "https://arxiv.org/abs/1303.2965v2",
+      "reason": "Background for the principal-convergent computation."
+    },
+    {
+      "target": "https://arxiv.org/abs/1805.02945v1",
+      "reason": "Prior methods for general three-term decompositions."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical minimum-length question and excess bounds."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent finite cutoff-22 search and historical controls."
+    }
+  ]
+}
