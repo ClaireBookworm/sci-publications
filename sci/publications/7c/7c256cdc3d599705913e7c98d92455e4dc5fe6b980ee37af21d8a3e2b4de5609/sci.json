@@ -1,0 +1,12 @@
+{
+  "title": "A cut at 4,110 requires an Antihydra middle seed above $2^{2820}$",
+  "abstract": "Keep the fixed Antihydra cap-21 return grammar from test 699, with at most three extra primitive endpoint windows of length 18. Any ordinary route to a completed cut at or beyond 4,110 needs initial middle magnitude greater than $2^{2820}$. Two exact residue joins find 164 signed ordinary middle inputs that reach the first cut of 2,820 or more through the nine possible third windows. All stop by cut 2,823. Fixed ordinary triples attain 2,823 in the common positive and common negative boxes of height $2^{2820}$. Sharpness at 2,823 is only through those nine windows. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra","Busy Beaver","ordinary seed height","exact residue sieve"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:f788392cbb8766013c6441327d91905262a02f16026717da91568e66656470fd","reason":"The prior height bound, fixed grammar and complete incoming residue method."},
+    {"target":"sci:sha256:6c134f659e0f21cf9d3d61af748dce684b5cc99efb0fd193c04381e333a0296b","reason":"The classification of third windows that can reach 4,110."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"The published exact machine reductions."}
+  ]
+}
