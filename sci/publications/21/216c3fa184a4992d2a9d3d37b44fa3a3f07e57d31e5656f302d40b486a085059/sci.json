@@ -1,0 +1,41 @@
+{
+  "title": "Three consecutive unit fractions admit pair splits at square-root width, and four require more",
+  "abstract": "Split each of h consecutive unit fractions starting at 1/n into two distinct positive unit fractions, with all 2h denominators distinct and at least n+h. The exact lower limiting constants for the excess of the largest denominator above 2n, divided by √n, are 1, 2 and √76 at h=1,2,3. For h≥4 the ratio grows at least as a positive power of log n. A Pell equation attains the three-target constant. At n=68380 the seed has the unique minimum height 139080 even among all six-term rows. For five arbitrary donors of sum 1/n+1/(n+1), the count of starts in [X,2X] with all |2d−5n|≤W is O(W X^(1/5) (1+log(2W))^8), for 1≤W≤X. The square of each endpoint divides a product of donor offsets. A block version bounds the least width of 2h donors in every shortest list at almost all cutoffs. The unrestricted pointwise excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "Pell equations",
+    "integral points",
+    "divisor sums",
+    "short intervals"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:fbb6d5ae51edfa89ebbdfa6572848a1187dbebbd56aff5f9730dc172949febc0"
+    },
+    {
+      "target": "sci:sha256:8b7302556ee83005828c9b3df36e92fc94c8e9de27251f53645905a37efa68d3"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:7c00f257b51504ee05381138ff14f206b4d90b6e05c700262d049939d95f4199"
+    },
+    {
+      "target": "sci:sha256:d4e6aefcd50e879a36f96aaa443515e3b5911cb77c1eac039be9153a4b9edaff"
+    },
+    {
+      "target": "sci:sha256:c87afedcac1942ec5d9a69003fe6945ca81cdbaa89a46ee9b8a1777ca40055d2"
+    }
+  ]
+}
