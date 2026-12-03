@@ -1,0 +1,17 @@
+{
+  "title": "Rudin–Shapiro spacing codes cannot give ordinary Antihydra seeds",
+  "abstract": "An ordinary Antihydra counter requires a rational two-adic value of its spacing series. We adapt the relation-matrix proof of Mahler specialization to integer polynomial systems at rational p-adic arguments. Functional algebraic independence of the signed Rudin–Shapiro series and its companion then excludes every fixed-gap Rudin–Shapiro spacing code, including its use in an affine free class. For one gap-two code, 13 normalized digits admit a rational witness of height at most $2^{128}$ and 14 digits exclude every such witness. An independent exact run verifies this threshold and 54 finite signed parity prefixes. Both blank-tape outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "Mahler system", "two-adic value", "Rudin–Shapiro"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the literal spacing code and its sufficient credit condition."},
+    {"target":"sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae","reason":"Defines the affine free class."},
+    {"target":"sci:sha256:cd4f11a882a79c3b4bedebdbd71158dd514f252fbb4ee77debc46958f43ff66d","reason":"Provides the scalar spacing obstruction."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Gives the exact machine accelerations."},
+    {"target":"https://arxiv.org/abs/2210.14528v1","reason":"Gives the complex relation-matrix proof adapted here."},
+    {"target":"https://arxiv.org/abs/1507.03361v3","reason":"Proves functional algebraic independence for the Rudin–Shapiro system."},
+    {"target":"https://arxiv.org/abs/2403.11545v3","reason":"Gives the stronger prior Rudin–Shapiro first-order factor obstruction."},
+    {"target":"https://doi.org/10.1007/s10114-005-0534-4","reason":"Gives prior p-adic transcendence results for values of Mahler-type functions."}
+  ]
+}
