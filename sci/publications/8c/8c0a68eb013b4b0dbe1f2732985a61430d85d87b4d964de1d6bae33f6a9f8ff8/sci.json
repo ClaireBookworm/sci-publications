@@ -1,0 +1,37 @@
+{
+  "title": "Matching the intensity rise leaves a 12.66 nm emission peak error in two MAPbBr₃ coatings",
+  "abstract": "In two forming methylammonium lead bromide films, a time shift and scale matched the normalized emission intensity rise to a median absolute difference of 0.011. The pristine film then predicted the ligand-treated film’s emission peak with a median absolute error of 12.66 nm. Subtracting the late peak wavelength of each film reduced this error to 1.14 nm. The test uses one complete recording per preparation.",
+  "keywords": [
+    "MAPbBr3",
+    "film formation",
+    "photoluminescence",
+    "crystallization",
+    "amino acid"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1002/adom.202402441"
+    },
+    {
+      "target": "doi:10.11588/DATA/C7GKR8"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/transfer.png",
+      "caption": "The vertical guides mark the 20% and 80% intensity crossings. Dots mark the sparse pristine samples. Lines connect the reported samples in each film. The treated film emits at shorter wavelengths throughout this interval."
+    }
+  ]
+}
