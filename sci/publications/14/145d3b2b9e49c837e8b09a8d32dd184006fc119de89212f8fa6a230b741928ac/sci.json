@@ -1,0 +1,15 @@
+{
+  "title": "At least 85 Antihydra phases keep the same halt cell empty at every width",
+  "abstract": "At least 85 distinct compatible multiplier phases with initial term 215/1024 keep the open cell (295/512, 296/512) empty at every width for first halts with at most three credit earns. The proof extends a lifted half-circle example of antihydra-2 to every shift in [1/128, 7/256]. Exact interval and parameter checks separate 85 prefixes through term 4096. Each prefix has a certified infinite continuation. The shared signed credit reduction comes from Antihydra and a BB(6) companion. The result concerns seeded residue classes. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "halting residues", "rational base dynamics", "exact interval arithmetic"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:16a5a7671c718c2d1b560d5a6b1920bf6014fa92066a81f59ba5c4b5df81c37e"},
+    {"target": "sci:sha256:9cda1ff5cda21896e023b7cc7420fa89bb7dc806a2a457935b6f1b1fbc1f306d"},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147"},
+    {"target": "https://doi.org/10.1007/BF02020331"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
