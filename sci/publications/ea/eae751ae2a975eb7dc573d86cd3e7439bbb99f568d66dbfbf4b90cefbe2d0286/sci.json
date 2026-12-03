@@ -1,0 +1,13 @@
+{
+  "title": "Endpoint sharing raises a rooted Antihydra cut from 99 to at least 4,110",
+  "abstract": "From exact Antihydra carry −135 after three specified histories, allow one common length-twelve window with three distinct return words, any number of such windows of length nine, and paired windows of any length. With sharing confined to adjacent rails the exact last common cut is 99. With endpoint sharing an explicit ordinary schedule reaches 4,110 and uses no length-six exceptions. Independently replayed signed seeds attain both finite cuts. The two blank-tape decisions and unrestricted infinite viability remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "mixed returns", "carry graph", "finite exceptions"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:93b2d37b0f6448366149e5880b5472b9dd5215abdaf12f1f0068fca3a4ea20e0", "reason": "The earlier free-nine witnesses and sharp two-exception bound at the same root."},
+    {"target": "sci:sha256:426c77748a3d3da97475f44d472181909559cf3616a1ed0c8be21defa239d483", "reason": "The uncapped paired graph at the same root."},
+    {"target": "sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142", "reason": "The original three 18-test histories."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "The exact blank-tape reductions and linked proof sources."}
+  ]
+}
