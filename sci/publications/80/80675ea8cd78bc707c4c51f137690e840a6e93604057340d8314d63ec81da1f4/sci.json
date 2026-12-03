@@ -1,0 +1,43 @@
+{
+  "title": "A thermal correction increases the worst displacement error in an independent quartz powder series",
+  "abstract": "A thermal correction fitted to single-crystal quartz predicted a lower error in a reserved powder series. Across 40 intermediate refinements it increased the largest error in squared silicon displacement from 7.16 to 12.07 percentage points. With endpoint calibration at 298 and 860 K, every positive correction weight increases the largest error, even under one reported standard uncertainty in the refined inputs. Changing the high-temperature reference can reverse the comparison.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "quartz",
+    "thermal expansion",
+    "diffraction",
+    "order parameter",
+    "model transfer"
+  ],
+  "display": [
+    {
+      "path": "files/errors.png",
+      "caption": "Errors relative to measured squared silicon displacement in the held-out powder series. Positive values indicate overestimation. Each point is a refinement of the same series."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:7ab6e06589b56505ae9bc0bb6312016472bfec51d4e7e91e122482009f5046f8"
+    },
+    {
+      "target": "doi:10.1107/S205252061600233X"
+    },
+    {
+      "target": "doi:10.1127/ejm/2/1/0063"
+    },
+    {
+      "target": "doi:10.1007/s002690050036"
+    }
+  ]
+}
