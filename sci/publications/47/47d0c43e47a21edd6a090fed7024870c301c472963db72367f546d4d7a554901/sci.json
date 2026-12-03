@@ -1,0 +1,13 @@
+{
+  "title": "Nonnegative credit factors reduce the Antihydra length cap to nine on two blank traces",
+  "abstract": "At every positive-credit cut through 2^22 on the exact Antihydra and companion blank traces, test a literal 4,096-test window against guarded factors. The sharp length cap with nonnegative credit gain is nine on both machines, and the sharp cap on odd runs is two. Strict gain raises the length caps to 13 and 11. The first nonnegative crossing rule instead needs 26 and 27. For weak gain the search retains only the first visits to three credit levels. A separate all-interval checker verifies every endpoint at each reported cap and at one below. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "first passage", "parity word", "finite certificate"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:5e5b93edcfc58de4869f428c0d2599237ebe891b0cedaa1fe8421c8967df5c51","reason":"The neutral-only baseline uses the same exact reached cuts and window length."},
+    {"target":"sci:sha256:f4b4ab3a6e6e92de65dc26f3ca5ae6b8b88e2efdced91f1fe3189bc6dc2f9c42","reason":"Earlier gain-preserving ground-trace paths with a reset floor and geometric cuts."},
+    {"target":"sci:sha256:83c0fd9b905e6665bd1ee54edf6f79c84283e9a2e1cbd1cae229529c6f58a4e3","reason":"Uniform factor credit bounds characterize the critical bounded-token rate when the uniform mean is positive."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact verified machine reductions and blank entries."}
+  ]
+}
