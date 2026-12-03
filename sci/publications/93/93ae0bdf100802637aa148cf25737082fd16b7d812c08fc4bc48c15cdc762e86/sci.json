@@ -1,0 +1,35 @@
+{
+  "title": "A rate scale transfers from neat PEEK to six carbon-fiber composite cooling ramps, but a temperature correction increases the error in all six",
+  "abstract": "We integrated archived crystallization rates over six cooling programs in neat PEEK and six held carbon-fiber/PEEK programs. A rate scale selected on neat PEEK recovers the increase from 10% to 90% conversion in every held ramp within 0.062% relative error. A temperature correction trained on neat PEEK worsens local conversion errors on all six held ramps. Allowing both a common gain and a temperature term to vary still requires a worst local error of 1.4611% across the two materials. Separate fits need less than 0.224%. The result tests the archived rate and fraction columns. Its physical cause requires independent time and temperature measurements.",
+  "keywords": [
+    "PEEK",
+    "crystallization",
+    "carbon fiber",
+    "cooling rate",
+    "calorimetry",
+    "rate integration"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.17632/wmpxmfmvrh.1"
+    },
+    {
+      "target": "doi:10.1002/pen.760262208"
+    },
+    {
+      "target": "doi:10.1038/s41598-025-01018-x"
+    }
+  ]
+}
