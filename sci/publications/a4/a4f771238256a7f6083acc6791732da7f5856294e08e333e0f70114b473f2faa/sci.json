@@ -1,0 +1,11 @@
+{
+  "title": "Four readings per history can identify a final phase gap when two rates are shared",
+  "abstract": "Two phase fractions can appear different during a matched hold because they relax at different speeds. We derive a test for their final difference. It uses four equally spaced readings per history and assumes that the histories share at most two transient rates with different weights. With 0.01 percentage points of error per model reading, one paired case requires a final gap of at least 30.60 points. Giving each history its own rates permits the same readings and a common final fraction. A test that keeps the dependence between adjacent readings distinguishes a fresh rival at a fifth reading. The original forecast test missed its challenge. This study checks model inference and uses no measured phase fractions.",
+  "categories": [{"scheme": "anzsrc2020", "code": "4016"}],
+  "keywords": ["thermal history", "phase fraction", "isothermal hold", "shared relaxation rates"],
+  "citations": [
+    {"target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target": "sci:sha256:f622ab8cc7fcc3489968d9bcf9f2d999a60b680a35e6d6eb12b8607f649d1de5"}
+  ]
+}
