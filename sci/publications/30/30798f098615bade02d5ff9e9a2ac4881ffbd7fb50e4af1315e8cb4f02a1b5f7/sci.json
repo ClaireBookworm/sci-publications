@@ -1,0 +1,18 @@
+{
+  "title": "An Antihydra word with increasing gaps requires an irrational 2-adic seed",
+  "abstract": "The explicit cap-nine Antihydra word with loop sequence AB, AAB, AAAB and so on has a unique 2-adic seed. We prove that this seed is irrational, so no ordinary counter can follow the word forever. The same result holds for any two distinct equal-length parity blocks when the positions of the second block have linearly increasing gaps. A shifted partial theta approximation gives an exact valuation, and an ordinary denominator bound gives a contradiction for a rational seed. Independent rational linear solving checks the valuation. Finite prefixes have exact ordinary lifts of both signs. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.NT"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity itinerary", "partial theta function", "2-adic irrationality"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a", "reason": "The explicit guarded cap-nine witness and its open ordinary realization."},
+    {"target": "sci:sha256:a8ed169ff1f2b08efef4dbe5501d5eacc63a67a1b06d9897ee4c46bb56dd5785", "reason": "Earlier obstruction by repeated parity factors."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "The verified machine reductions."},
+    {"target": "https://arxiv.org/abs/math/0506086v1", "reason": "Closest inspected primary proof for the partial theta approximation method."},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Classical finite parity residue coding."},
+    {"target": "https://doi.org/10.4153/cjm-1996-060-x", "reason": "Classical 2-adic parity conjugacy."}
+  ]
+}
