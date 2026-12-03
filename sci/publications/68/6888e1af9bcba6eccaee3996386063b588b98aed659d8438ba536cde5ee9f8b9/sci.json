@@ -1,0 +1,14 @@
+{
+  "title": "Sharp precision bound for split square–pronic Padé rows",
+  "abstract": "We analyze common Padé denominators for the two partial theta sums at the positive square and pronic switch positions in a guarded Antihydra word. The denominators use separate moment row ranges of total width n and allow independent head shifts. Ordering the root parameters gives the exact 2-adic residual order and exact ordinary clearing degree. Their ratio has sharp limiting upper bound (1+sqrt(17))/4 for every sequence of row allocations and shifts as n grows. Balanced rows and equal shifts attain it. The result excludes the natural common-denominator height comparison at q=(2/3)^d for this family. Numerical odd gcd cancellation remains open. A finite exact census exhibits one primitive fraction with precision above its bit height. Ordinary infinite realization and both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Padé approximation","partial theta series","2-adic precision"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:1289d46224c6e01ca55fa9564b4cd26cfa1de0349fc5e5060af8411680d93a79","reason":"The closest earlier obstruction works with the interleaved Hankel construction."},
+    {"target":"sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a","reason":"The guarded selector belongs to this symbolic two-loop construction."},
+    {"target":"https://arxiv.org/abs/math/0506086v1","reason":"Single-series primary approximation construction."},
+    {"target":"https://doi.org/10.1016/j.jnt.2008.03.003","reason":"Related real linear independence theorem."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Machine reduction rules and proof sources."}
+  ]
+}
