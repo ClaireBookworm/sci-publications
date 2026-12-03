@@ -1,0 +1,13 @@
+{
+  "title": "Shortest synchronization markers for bounded weak Antihydra factors",
+  "abstract": "Let a parity factor of length at most L be weak when zeros gain two credits, ones cost one, and its total gain is nonnegative. Put m = floor(2L/3) and r = ceil(m/2). For L at least two, the shortest intrinsically synchronizing word in the arbitrary-context factor language has length 2r. The all-zero word is the unique shortest marker except at cap two, where 11 also synchronizes. The all-zero marker is the unique shortest universal bridge. Gaps between disjoint zero markers yield a guarded weak factorization under a sharp uniform midpoint reserve of 2m - 2r when the gap condition holds at arbitrary depth. At cap nine, exact prefixes of 4,198,400 tests contain 6,231 rejected gaps on Antihydra and 6,121 on its companion. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity word", "renewal system", "intrinsic synchronization"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:ecab923246c034d3021a3f5263fc049d000ddecae4208350585a57ecbe5036ba","reason":"The same weak parity language and its finite and sliding-window obstructions."},
+    {"target":"sci:sha256:47d0c43e47a21edd6a090fed7024870c301c472963db72367f546d4d7a554901","reason":"Weak factor parsing and exact blank traces."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verified blank-tape reductions."},
+    {"target":"https://arxiv.org/abs/1304.0888v1","reason":"Intrinsic synchronization and border points in renewal systems."}
+  ]
+}
