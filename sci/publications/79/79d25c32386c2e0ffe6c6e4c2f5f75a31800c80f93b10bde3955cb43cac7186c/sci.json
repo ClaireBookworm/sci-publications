@@ -1,0 +1,30 @@
+{
+  "title": "Eight equal exposures control linear phase and gain drift in two-peak diffraction",
+  "abstract": "When two phase peaks are measured in separate time windows, the signal gain and the phase fraction can change between readings. In a deterministic count model, the eight-window order ABBABAAB is the shortest equal-exposure, equally spaced schedule that exactly recovers the simultaneous gain-weighted phase fraction for all linear gain and fraction curves. It matches the first two time moments of both phase groups. Two held linear cases gave exact agreement, while contiguous acquisition produced errors of 10 and 14 percentage points. A third-derivative bound controls higher-order error under affine gain. The weighted fraction can differ from the fraction at the center of the block. No measured phase fractions are reported.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "phase fraction",
+    "diffraction",
+    "gain drift",
+    "scan order"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:3f1d3c378af9d7e38531cb3de5c4f3a2b39340bfa9375bc34d45ee8675deea29"
+    }
+  ]
+}
