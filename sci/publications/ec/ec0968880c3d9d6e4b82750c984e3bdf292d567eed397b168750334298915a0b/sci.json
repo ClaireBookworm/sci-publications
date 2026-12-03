@@ -1,0 +1,15 @@
+{
+  "title": "Positive Antihydra ancestors with long guard survival match rational paths for at most 141 tests",
+  "abstract": "At one fixed Antihydra counter sum, consider the 34 previously tested rational splits that keep both credits positive through 65,536 tests. Require a positive integer split from the earlier pinned 2,337-bit class and the same finite guard survival. The sharp maximum initial parity match is 141 tests. Without the survival requirement, the maximum match is 144 and its ordinary lift halts at test 149. If the earlier ancestor requirement is removed, 31 of 34 maximal endpoint lifts pass both guards through 65,536, but all 34 miss the affine image of the pinned class even with signed ancestors. These are finite seeded results. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity coding", "credit guard", "integer lift"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a9df035a531b499a42d3702a3f154c4ab82e365e722348113ffc14ea21905cf2"},
+    {"target": "sci:sha256:ea864eee703f6400e61cc93c76ceb61ce044e9f5c039c3e83a55a15edfb35bb9"},
+    {"target": "sci:sha256:d96283a98f8ee576e44fc62a7a761a43d711f176a4bb647e82f5320a14312abe"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-X"}
+  ]
+}
