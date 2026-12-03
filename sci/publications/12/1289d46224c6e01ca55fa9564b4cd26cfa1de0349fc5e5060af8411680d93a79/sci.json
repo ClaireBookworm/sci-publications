@@ -1,0 +1,50 @@
+{
+  "title": "The evaluated square–pronic Padé gcd has quadratic logarithmic size",
+  "abstract": "The square–pronic Antihydra switch schedule gives an exact 2-adic partial theta pair. The usual consecutive Padé approximants retain cubic polynomial degree after symbolic common-factor cancellation. We prove that the odd integer gcd after specialization at q=(2/3)^d and Z=q^t divides an explicit product of logarithmic size O_d(n^2). Synthetic division reduces a simultaneous scalar congruence to a second kernel vector. Divided differences and binomial coordinates give the required rank control in every odd characteristic. Along widths divisible by six and at q at most 1/16, for each fixed t>=2 the primitive rational height remains cubic in logarithm while the exact 2-adic precision is quadratic. An exact numerator-degree formula after returning to the original value makes the obstruction uniform for shifts that grow with the width. The square–pronic selector rationality and both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Padé approximation",
+    "Hankel minors",
+    "partial theta series",
+    "2-adic precision"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:3f974e7b9bfd23d8e3cad199da6698d4abe2d8ddb912fa5ae0391ab01c45b975",
+      "reason": "Exact symbolic gcd and specialized degree for the same Hankel system."
+    },
+    {
+      "target": "sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a",
+      "reason": "The guarded symbolic loops give the ordinary-realization question."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01890574",
+      "reason": "Padé approximants for a single partial theta series in the complex setting."
+    },
+    {
+      "target": "https://doi.org/10.1007/s10231-016-0602-7",
+      "reason": "Primary p-adic Hankel and Padé comparison."
+    },
+    {
+      "target": "https://doi.org/10.1016/0001-8708(92)90046-n",
+      "reason": "Gaussian binomial Lucas congruences."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Pinned published reductions for both Turing machines."
+    }
+  ]
+}
