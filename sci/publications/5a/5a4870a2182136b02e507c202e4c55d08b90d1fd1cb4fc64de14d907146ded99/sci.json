@@ -1,0 +1,46 @@
+{
+  "title": "Three arcs give an infinite Antihydra phase gap for exactly three earns",
+  "abstract": "Two compatible stride phases in the shared Antihydra credit rule have fixed progression cells missed at every width by first halts with exactly three even tests. A rational three-arc support excludes cells 52 through 67 on one phase and cells 54 through 67 on the other. First halts with one or two even tests fill these cells by width 20. A stationary closed arc union that permits a successor at every point and avoids the one-even cell projection needs at least four positive-length arcs. The unrestricted budget-three phase question and both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "2-adic phase",
+    "circular sumset",
+    "halting gaps"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:9cda1ff5cda21896e023b7cc7420fa89bb7dc806a2a457935b6f1b1fbc1f306d",
+      "reason": "Gives the phase recurrence and the width-114 full-budget witness."
+    },
+    {
+      "target": "sci:sha256:07201cbf7f65557e6818939f39185e1adad3802a514e20ada81b66b54efd9a71",
+      "reason": "Checks strict subthird arc confinement and the raw blank reductions."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Provides verified accelerations and the original Antihydra return forms."
+    },
+    {
+      "target": "https://doi.org/10.4064/fm-56-1-51-68",
+      "reason": "Supplies the connected compact group sumset inequality."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-70-2-125-147",
+      "reason": "Primary strict subthird confinement result for the predecessor study."
+    }
+  ]
+}
