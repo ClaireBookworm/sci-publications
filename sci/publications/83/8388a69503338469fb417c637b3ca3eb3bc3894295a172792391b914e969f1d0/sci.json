@@ -1,0 +1,43 @@
+{
+  "title": "Sharp signed middle seed bounds for the repaired Antihydra grammar",
+  "abstract": "In the repaired Antihydra grammar, exactly seven signed ordinary middle seeds of magnitude at most 2^4465 can complete 249 tests past the entrance. The sharp last depths are 251 for positive middle seeds and 256 for negative middle seeds, with arbitrary outside heights and signs. Two exact searches give the same seeds and construct ordinary witnesses. The two eligible entrance states have 4,681 and 14,029 middle words of length 249. Their longest common prefix has length one. The bounds concern the fixed seeded grammar. Both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "integer seed",
+    "parity word",
+    "finite language"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:45b4ed74fe0a5399e3256b0a11b94b12953be3adf20bd0224cf893df10d2c434"
+    },
+    {
+      "target": "sci:sha256:19268780ae241fdab3a65bb0ec7c2e3b5fa9129c02a162448e3800921dddd9fd"
+    },
+    {
+      "target": "sci:sha256:7c256cdc3d599705913e7c98d92455e4dc5fe6b980ee37af21d8a3e2b4de5609"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252"
+    },
+    {
+      "target": "sci:sha256:2689774991404988401eb833cedf8403da2d9853ecc7a02eb90d063be930e909"
+    },
+    {
+      "target": "sci:sha256:b650d4b09a758821d98dec97b93a493556ed451a48101d5eab588b3b1263adc6"
+    }
+  ]
+}
