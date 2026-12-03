@@ -1,0 +1,12 @@
+{
+  "title": "A 24-test Antihydra window is forced at test 1,377",
+  "abstract": "From the specified seeded three-stream Antihydra cut at test 699 with adjacent cap 24 and endpoint cap 15, any completed cut beyond 1,590 requires its first length-24 adjacent window at 1,377. Exactly two literal gates, up to outside reflection, share the exact source and destination. Both reach 4,113 using only one length-24 window, with ordinary seed witnesses of both signs. A finite first-crossing graph verifies the restriction for arbitrary later window counts. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "return windows", "carry graph"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:09b3144bbc469387df0ef547c584f0800d27eeec6a6c507a20ad16debbe9aaa7","reason":"The exact test-699 adjacent-cap-21 graph and prior cap-24 witness."},
+    {"target":"sci:sha256:e52571d097dffb912ea7b90c2331ed7edc351bd1ee3ec9f1c9681b34a58a8318","reason":"The exact third length-18 endpoint destination."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Machine reduction and formal proof sources."}
+  ]
+}
