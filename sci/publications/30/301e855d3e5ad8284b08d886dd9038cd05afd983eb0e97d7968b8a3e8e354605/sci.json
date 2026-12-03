@@ -1,0 +1,31 @@
+{
+  "title": "The costs of prescribing prime powers in an Egyptian fraction tail add with a sharp square-root error",
+  "abstract": "For a fixed finite set of primes, let D be the least total cost of holes in [N,B] with prescribed prime components of their reciprocal sum. A hole d costs B/d−1. At width at least a constant times √B, all separately attainable targets coexist. D differs from the sum of the separate minima by O(1/√B), uniformly in the targets. For two and three both signs attain this error order on one infinite family. Compatibility can fail on intervals of width asymptotic to 5√(2B/3). At B=2^a and N=floor(B/e)+2, take every exponent with 1.33≤B/3^j<4/3. If h is the harmonic crossing length, every identity through h+1 has reduced tail denominator divisible by 2^(a−1)3^(j−1). Through h+3 either 2^(a−4) or 3^(j−3) divides it. Thus a tail denominator prime to six needs at least h+4 terms. The first exponent is 86. At cutoff 18, with B=floor(eN), the least six-coprime length is 36 or 37. The unrestricted pointwise Erdős question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "reciprocal sums",
+    "Erdős problem 295",
+    "modular obstructions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:35e5fe4f5ed978921b55ebfe98d156a09fecfa324df6a2432e959ec628b357f8"
+    },
+    {
+      "target": "sci:sha256:1e1a36d2a5562b5dbfdddfa97c18eb3ea7e314a1c8a8f92726963ea1cfbcd2a8"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
