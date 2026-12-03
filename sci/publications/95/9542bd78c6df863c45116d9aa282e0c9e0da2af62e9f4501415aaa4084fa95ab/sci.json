@@ -1,0 +1,44 @@
+{
+  "title": "Three clustered holes cannot replace one far unit fraction",
+  "abstract": "At price one, an Egyptian fraction row can add a single denominator t above n(n+1) to the consecutive block ending at n, optionally omitting n. Suppose a bounded row has the same reciprocal sum. After cancellation let r count the remaining holes, D be the span of the 2r ordinary sites, and x their minimum. If r is at least three, an exchange requires x ≤ (2+D)^(Cr) for an absolute C. The proof uses a strict moment inequality, a two-pole divisibility test and the reduced denominator of the ordinary loss. Two holes give explicitly classified quintic families. The exact maximal t is eventually a degree-five polynomial on each residue class modulo 110880, with 18 leading coefficients from 1/184320 to 1/45. A fixed span of 55 attains every maximum, and 54 fails. This holds for any edit count up to a span of o(log n/loglog n) growing from 55, or for at most five changes up to span n^(1/5)/4. Without a span restriction the five-change height is O(n^(29/5)). Every large original cutoff admits two complete expansions with one common length h(N)+O(log N) realizing the maximizing exchange. Exact certificates cover 84 small centers and three cutoffs near one trillion. Unrestricted pointwise divergence of the shortest length remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "rational functions",
+    "unit fraction identities",
+    "unimodal moments"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:2fa5ecc87f465fa01e7282bd83141a6dffc7632ba4d92ea8dc14944fa7adf2a7"
+    },
+    {
+      "target": "sci:sha256:fa51529ad1495d1ce894241c9696d9007389a90c71721a0ef83cd57941a120d9"
+    },
+    {
+      "target": "sci:sha256:c99c04a97a6fea1779726fa8f05645610275ab2f56969326e4bffd26633bd0e5"
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.2307/1425885"
+    }
+  ]
+}
