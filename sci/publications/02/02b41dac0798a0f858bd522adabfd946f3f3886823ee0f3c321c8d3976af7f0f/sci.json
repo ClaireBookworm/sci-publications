@@ -1,0 +1,14 @@
+{
+  "title": "Finite bounds for ordinary prefixes of Antihydra credit graphs",
+  "abstract": "For a finite binary credit graph that has no safe aperiodic output from a specified start, we bound all matching ordinary prefixes in terms of the initial bit height, credit and graph size. A reachable credit product in a component with literal choices has cyclic components that project injectively to original vertices. A periodic mismatch valuation then bounds each passage. The result is linear in initial bit height at fixed credit when no reachable legal closed walk gains credit. A five-vertex graph shows why the general periodic-piece count must depend on more than graph size and starting credit. Verified machine reductions give applications to a symbolic certificate class for two Busy Beaver holdouts. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "one-counter graphs", "periodic parity", "finite attachment bounds"],
+  "categories": [{"scheme": "arxiv", "code": "cs.FL"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:f4da65e406c7cd62251831db54ea5459d7207650f0496a4d00cd976142dcb772"},
+    {"target": "sci:sha256:01f5cb9339ce37bfb0a3052876debd1ccda95142b155e57bf24995e9ea4cb6a6"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-X"},
+    {"target": "https://arxiv.org/abs/1510.05460"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
