@@ -1,0 +1,13 @@
+{
+  "title": "Effective bounds for two even blocks of Antihydra",
+  "abstract": "A two-block window starting at an even counter in the signed Antihydra recurrence can exceed a fixed relative size bound only if both adjacent odd cofactors have sufficiently large bit length. Explicit estimates follow from Yu's theorem at 2 and 3. For fixed input cofactor, the additive overhead is bounded outside two classes modulo 24. In these classes it has sharp order log log of the initial magnitude along an unbounded sequence. The sequences give two-even first halts on either sign. The blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "p-adic logarithms", "even returns", "integer dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}, {"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:ce712152001678ac70493de4e08202e2961fca47f0f4b2cc72366e45529dc5aa"},
+    {"target": "https://doi.org/10.4064/aa-89-4-337-378"},
+    {"target": "https://doi.org/10.1006/jnth.1996.0152"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
