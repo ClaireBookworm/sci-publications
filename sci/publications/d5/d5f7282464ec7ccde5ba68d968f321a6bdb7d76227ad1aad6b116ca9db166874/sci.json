@@ -1,0 +1,17 @@
+{
+  "title": "Quarter-length Antihydra phases fit at 57 spends, with a stationary halt gap at 520",
+  "abstract": "For a moving two-arc family of length one quarter, ordinary phase entrance needs at least 57 spends after an earn. Its stationary exclusion of halts through three earns needs at least 520 spends. Both bounds are sharp below effective exponent 328561500176457114315. At the first entrance, the stationary test fails every open cell, while 311 cells have a literal three-earn gap. Both signed seeds can halt with five earns in the first stationary cell. Both blank runs survive and miss the phase test through 33554432 normalized tests. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "exact arithmetic"],
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:5779b4a28acc386ac01a814ca322cc79caf6809e0e1f02ce19beaebbb9458fdc"},
+    {"target": "sci:sha256:c15d86db070645b02c3968315567adeb2057ff1bb180ec3e1a348127b75e7740"},
+    {"target": "sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147"}
+  ]
+}
