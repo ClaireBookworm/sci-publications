@@ -1,0 +1,17 @@
+{
+  "title": "Some high-complexity Antihydra spacing codes cannot have ordinary seeds",
+  "abstract": "An ordinary Antihydra counter needs a rational two-adic value of its binary spacing series at the exact inverse macro slope. A scalar Mahler equation with a nonzero multiplier at every iterated evaluation point excludes this rational value for transcendental series. We give a length-128 binary substitution whose spaced stream meets both earlier complexity bounds and is excluded by the new condition. An independent replay checks its finite phase certificate and 90 finite surviving prefixes in both signed domains. Both blank-tape outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "Mahler equation", "two-adic value", "first repeat"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the literal spacing code and supplies its sufficient credit condition."},
+    {"target":"sci:sha256:a8ed169ff1f2b08efef4dbe5501d5eacc63a67a1b06d9897ee4c46bb56dd5785","reason":"Gives the earlier first-repeat and factor-complexity bounds."},
+    {"target":"sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae","reason":"Gives the affine example with one free compressed class."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Gives the exact machine accelerations."},
+    {"target":"https://arxiv.org/abs/2609.19007v2","reason":"Gives related complexity results for a rational-base orbit, with a real rationality hypothesis."},
+    {"target":"https://arxiv.org/abs/1510.00279","reason":"Defines the first-repeat function and gives the Thue–Morse control."},
+    {"target":"doi:10.1007/BF02418579","reason":"Gives the formal series rationality or transcendence dichotomy for finite integer alphabets."},
+    {"target":"doi:10.4171/dms/8/13","reason":"Introduces the auxiliary-function method for Mahler equations."}
+  ]
+}
