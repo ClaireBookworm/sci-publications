@@ -1,0 +1,14 @@
+{
+  "title": "Exact spacing gaps and backward credit for homogeneous Antihydra transfers",
+  "abstract": "For homogeneous affine transfers between literal Antihydra word lengths with ratio q, the least possible source gap for target gap z is z when gcd(z,q)=1 and z+1 otherwise. The unique shortest integer-compatible support ends at z(q-1)+gcd(z,q)-1. Its span forces an exact backward parity and credit bound at any eligible source on either blank orbit. At word lengths 133 and 19, target gap three requires 228 preceding common tests and at least three credits. Signed seeded controls attain the bounds over finite histories. Both blank-tape outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"math.DS"}],
+  "keywords": ["Antihydra", "Busy Beaver", "affine transfer", "parity word", "credit", "residue system"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:b548db55436c8afc436d9cb30f01290356a7afc1207b8aeef3480416bfb9d7c8","reason":"Classifies homogeneous spacing embeddings and gives the geometric-sum congruence."},
+    {"target":"sci:sha256:e9616a8191fd6586447f78b1575615b5faa86efb879dfffc332e029d646b8141","reason":"Gives the credit-one obstruction and the two ordinary backward boundaries."},
+    {"target":"sci:sha256:87523e4bf3a669f1f98bc49789d7db62d9ec5d0c2a06c21ec88f6dddca9ef445","reason":"Gives the cyclic count lattice and bound for nonstandard counts."},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the literal sufficient spacing code."},
+    {"target":"doi:10.48550/arXiv.2610.22603","reason":"Gives the exact blank-tape reductions."}
+  ]
+}
