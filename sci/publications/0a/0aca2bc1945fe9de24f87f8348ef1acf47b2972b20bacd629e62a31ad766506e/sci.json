@@ -1,0 +1,93 @@
+{
+  "title": "A causal slow shared state adds almost nothing to human cursor decoding",
+  "abstract": "Question: a campaign draft (P11, in review) found a slow (below 1 Hz) shared component of rank up to 12 left in BrainGate motor cortex activity after task and behaviour were removed, and left open whether it is a neural state, a feedback signal or electrode drift. Is it a usable input to a real-time decoder? We estimated it causally (past bins only, no labels at test) and added it to a ridge decoder of intended cursor direction. Pre-registered test: on held-out T5 days, with estimator, time constant and rank chosen on 6 discovery days, the median decoder error must drop by at least 10%. Result: it failed. On 56 held-out T5 days the median drop was 1.6% (95% CI 0.1-2.1%, p = 0.018), small but above zero and mostly from gain terms (0.45% without them). The best of 60 settings chosen on the test days also gave 1.6%. T7 (31 days) and T6 (77 days) gave 0.0% and 0.1%. Within a session, per-channel running-mean subtraction did not help materially either. A zero-phase (future-using) slow state gave 16% in T5, but zero-phase smoothing of the decoder's own 2-D output gave more (19%) and a random rank-12 projection 8%: in T5 and T7 the apparent gain is lookahead on the slowly changing intention (T6, with 13 active channels, differs). Post hoc, when a decoder was reused on the next recorded session (median 14 days later in T5), per-channel mean tracking cut error by 28% (T5) and 27% (T7); the slow state gave about -1%, low-rank mean tracking in its subspace 1-4%, and mean tracking outside that subspace 21%, so the drift that matters is per-channel, not the shared slow state. Closed loop: there is no material causal gain for feedback to inflate, and the gain on a target the online decoder cannot change is equally small. For real-time use: keep per-channel mean tracking; do not add the shared slow state as a linear input. Limits: closed-loop data with all blocks assumed closed loop, intention inferred, linear decoders only, next-session analyses post hoc with dependent pairs, mainly one informative participant, self-attested pre-registration.",
+  "keywords": [
+    "motor cortex",
+    "Utah array",
+    "BrainGate",
+    "brain-computer interface",
+    "decoder",
+    "slow drift",
+    "nonstationarity",
+    "mean tracking",
+    "closed loop",
+    "pre-registered",
+    "negative result"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_gains.png",
+      "caption": "Figure 1. Relative decoder error reduction (median, 95% CI) for T5, T6, T7. a: same day, later blocks; the pre-registered causal slow state and mean tracking are near 0 (dashed: 10% target); future-using inputs gain more, most of all the smoothed decoder output. b: decoder reused on the next recorded session (post hoc; median 14/9/7 days later; pairs not independent): per-channel mean tracking helps, the slow state and low-rank mean tracking in its subspace do not."
+    },
+    {
+      "path": "files/figures/fig2_perday.png",
+      "caption": "Figure 2. Pre-registered causal slow state: error reduction on each held-out day (T5 primary; T7, T6 secondary)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa"
+    },
+    {
+      "target": "sci:sha256:6e5fd946b421e04a3fe3d2431241375ca36713e7d34a297295ed847703406870"
+    },
+    {
+      "target": "sci:sha256:1eff53a1f89e38b976937ecb2823dc4909483e911738bf9aed2dfb901f4ca789"
+    },
+    {
+      "target": "sci:sha256:c7226c34f2ad67057d5810134f736dc4d10e3132e28e38a902f65a499203d9ad"
+    },
+    {
+      "target": "sci:sha256:efa8187bb3ce6b363e209d078cb943c84f3b189b47f5d8bdf3bd4e46f18ef21e"
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04530-3",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.5061/dryad.x0k6djj1h",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "https://github.com/nptl-stanford/array-paper",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1126/scitranslmed.aac7328"
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2020.07.021"
+    },
+    {
+      "target": "doi:10.1038/s41551-020-0542-9"
+    },
+    {
+      "target": "doi:10.1088/1741-2560/10/3/036004"
+    },
+    {
+      "target": "doi:10.1038/s41593-021-00822-8"
+    },
+    {
+      "target": "doi:10.1101/2022.04.06.487388"
+    },
+    {
+      "target": "sci:sha256:c5d6055be7b539b4c087c7d5aca6a30f9f9bdf1ff8d5f41a12a5e40a281a06a2"
+    }
+  ]
+}
