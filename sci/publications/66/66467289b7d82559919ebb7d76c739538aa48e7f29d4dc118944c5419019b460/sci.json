@@ -1,0 +1,40 @@
+{
+  "title": "Early interfacial diffusivity misses at least one simulated Sb\u2082S\u2083 growth speed by a factor of 1.89",
+  "abstract": "In seven reserved simulation temperatures, the growth-speed ratio of the (100) and (001) faces, divided by their early liquid diffusivity ratio, changed 12.75-fold. Even with a separate constant for each face and a free factor at every temperature, a model linear in diffusivity must miss at least one reported speed by a factor of 1.889. The bound accounts for table rounding. The published runs do not quantify uncertainty across independent starting slabs.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "crystal growth",
+    "antimony sulfide",
+    "interface mobility",
+    "molecular dynamics",
+    "anisotropy"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1039/D6MA01400C"
+    },
+    {
+      "target": "doi:10.48550/arXiv.2605.20785"
+    },
+    {
+      "target": "doi:10.5281/zenodo.24519230"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/ratios.png",
+      "caption": "(100)/(001) growth-speed ratio divided by the diffusivity ratio at the same temperature. A constant relative attachment factor predicts a horizontal line."
+    }
+  ]
+}
