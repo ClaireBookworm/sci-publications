@@ -1,0 +1,39 @@
+{
+  "title": "Two spin-echo instruments bound the frequencies of diffuse scattering in PMN\u201330%PT",
+  "abstract": "At 400 K at least 36.8% of the normalized diffuse intensity at Q = (0.98, 0.02, 0) must fall below 0.3 GHz or above 20 GHz if two published spin-echo scans sample a common spectrum within the stated error box. The certificate combines the cosine responses of the two instruments and allows general nonnegative spectra. An 87% line at 40.88 GHz fits a grid consistent with the printed long-window times, but the short-window data cap the weight near that frequency at 28.3% with added gain error. A separate frozen test at 290 K requires at least 55.4% with damping time at least 0.157 ns under a positive envelope model.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1103/PhysRevB.81.144127"
+    },
+    {
+      "target": "doi:10.1143/JPSJ.79.033601"
+    },
+    {
+      "target": "doi:10.5940/jcrsj.53.130"
+    }
+  ],
+  "keywords": [
+    "neutron spin echo",
+    "relaxor ferroelectrics",
+    "diffuse scattering",
+    "frequency bounds"
+  ],
+  "display": [
+    {
+      "path": "files/certificate.png",
+      "caption": "Weighted spin-echo response at 400 K. The red line is the measured lower limit after the larger error allowances. The blue curve bounds the response in each plotted frequency bin. The continuous-band calculation uses finer intervals."
+    }
+  ]
+}
