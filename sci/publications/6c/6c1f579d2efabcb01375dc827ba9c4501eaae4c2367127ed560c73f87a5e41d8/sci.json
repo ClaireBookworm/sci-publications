@@ -1,0 +1,15 @@
+{
+  "title": "Two interpolation errors determine scalar Padé cancellation outside a short divisor",
+  "abstract": "We study gcd cancellation in the balanced split-row Padé approximations for the square–pronic Antihydra selector. The gcd with both component numerators divides a short product of power differences. The gcd with their sum can contain primes outside this product, including prime 89 at width six and three primes at exactly specified optimal-shift profiles. We show that this summed gcd and the gcd of two explicit Gaussian-binomial sums have equal valuations outside the short product. At primes in the product the valuation difference is bounded by its valuation. This reduces the remaining height comparison to bounding an explicit gcd. An exact finite test finds no outside prime at block length eleven through width 160 and prime 10,000. Ordinary realization and both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Padé approximation","Gaussian binomial","2-adic precision"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:6888e1af9bcba6eccaee3996386063b588b98aed659d8438ba536cde5ee9f8b9","reason":"Same balanced split pair and the exact natural precision and clearing degrees."},
+    {"target":"sci:sha256:1289d46224c6e01ca55fa9564b4cd26cfa1de0349fc5e5060af8411680d93a79","reason":"Closest evaluated gcd bound for a different moment system."},
+    {"target":"sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a","reason":"Guarded two-loop symbolic construction of length eleven."},
+    {"target":"https://arxiv.org/abs/math/0506086v1","reason":"Single-series primary root construction."},
+    {"target":"https://dlmf.nist.gov/17.2","reason":"Gaussian-binomial identities."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions."}
+  ]
+}
