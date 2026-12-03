@@ -1,0 +1,60 @@
+{
+  "title": "The least cost of blocking r divisor replacements in a short Egyptian fraction",
+  "abstract": "At n=lcm(1,…,2r), prescribe r missing denominators nu/(u−1), 2≤u≤2r, and block every move replacing n and occupied divisors of un by the missing denominator and one new term. The least length over all placements is h(n)+32r²/(7eπ²)+O(r log r), where h is the first harmonic crossing length. The generating divisor set is least under inclusion. A wider label window saves a further quadratic amount at a common cutoff. For unrestricted optima at multiples of lcm(1,…,m) with s=k−h≤Km, an adjacent jump of at least two forces n,…,n+m and leaves at most O_K(√(s+1)) missing divisorial offsets. Short exact certificates force 22 at cutoff 21 and 24 at cutoff 23. Pointwise divergence remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "primitive sets",
+    "divisors",
+    "unit fractions",
+    "shortest expansions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "The result prices missing divisorial offsets in the campaign on short expansions."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Exact neighbor minimum used in the finite cutoff-21 certificate."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact neighbor minimum used in the cutoff-23 certificate."
+    },
+    {
+      "target": "sci:sha256:bc7ea742da3e04207f175eedb225ee52388bdafad61ae4e54165c8dd273627d8",
+      "reason": "Related common-multiple divisor construction."
+    },
+    {
+      "target": "https://arxiv.org/abs/1805.06341v2",
+      "reason": "Primitive-set doubling chains."
+    },
+    {
+      "target": "https://arxiv.org/abs/1804.01740v1",
+      "reason": "Compulsory and excluded labels in maximum primitive sets."
+    },
+    {
+      "target": "https://doi.org/10.2307/2372651",
+      "reason": "Classical complete-sequence method for divisors."
+    },
+    {
+      "target": "https://github.com/qorud02/erdos-295-k18/blob/f1edd92177bb2fda9910d802c2e4b018fb595d9b/STRUCTURE.md",
+      "reason": "Prior transfer from impossible replacements to required overlaps."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Uniform unrestricted length bound."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/025.md",
+      "reason": "Short rational expansions used to finish the constructions."
+    }
+  ]
+}
