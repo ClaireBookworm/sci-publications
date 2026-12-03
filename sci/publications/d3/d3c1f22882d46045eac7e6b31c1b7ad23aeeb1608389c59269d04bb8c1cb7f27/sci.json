@@ -1,0 +1,15 @@
+{
+  "title": "Two even-first labels are necessary for the fixed Antihydra policy at test 528",
+  "abstract": "A fixed thirteen-label policy for seeded finite survival in two BB(6) holdouts needs exactly two extra even-first labels at test 528. If either first-coordinate parity is allowed at that test, the exact minimum is one. Two single-label menus work at all 26 sites, and both fail with an additional ordered test at 561. The blank-tape halting outcomes remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.LO"},
+    {"scheme": "arxiv", "code": "math.CO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "finite survival"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:60ddd91506a309bea59a1e9ddc45981635daa0993a4240343ed34c32630a33e4", "reason": "Supplies the fixed thirteen-label policy and seed witnesses."},
+    {"target": "doi:10.48550/arXiv.2610.22603", "reason": "Gives formal machine reductions."},
+    {"target": "doi:10.4064/aa-30-3-241-252", "reason": "Gives the parity-word residue correspondence."}
+  ]
+}
