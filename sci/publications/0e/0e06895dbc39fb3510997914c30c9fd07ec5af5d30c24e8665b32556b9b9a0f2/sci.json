@@ -1,0 +1,41 @@
+{
+  "title": "Cheap cofactor changes determine the length gain at small quadratic Egyptian fraction ceilings",
+  "abstract": "For complete Egyptian fraction expansions with minimum denominator N, increasing the maximum from N²/log N to cN² saves order N/[log N log²(1/c)] terms. The constants are absolute for small c, with N tending to infinity first. The same gain holds for an unrestricted minimum that charges the reduced denominator of the remaining sum. The obstruction counts affordable edits at each prime. The construction uses common prime divisors to control pairs of inverse residues among exponentially many edited cofactor sums. At every large cofactor endpoint n, the best normalized inverse has scale exp(−Θ(√n)) outside an exponentially small fraction of exterior classes. With three prescribed tail denominator bounds, the unknown normalized length at N²/400 is within 0.0000176535 of the sharp coefficient at N²/300. Equality would require a positive density of terms carrying two late-canceled large primes. A complete identity at cutoff 20000 realizes 44 edited one-term corrections below one million. The unrestricted pointwise divergence remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "quadratic denominator ceiling",
+    "harmonic sums",
+    "modular inverses",
+    "prime factors"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:fca2660be7e4ce74bd8aae18b9757a5f5724fe74897197a64592de5453b14ed8"
+    },
+    {
+      "target": "sci:sha256:2f8df3aba75a4171f3f1a583bf56c1fa525a4cae84493365c65628b7dd7ec813"
+    },
+    {
+      "target": "sci:sha256:9fb3565809423b144bba7a76800590e6d5ebfe8add1a3f820578e32d2eefcda2"
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    }
+  ]
+}
