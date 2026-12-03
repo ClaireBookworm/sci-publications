@@ -1,0 +1,16 @@
+{
+  "title": "Fractional windows and exact minimum seed heights for the Antihydra six-map rule",
+  "abstract": "The six-map integer rule arising in Antihydra is equivalent to a real fractional-part test with six specified windows when the integer part is tracked. The offset dynamics alone admit every infinite code, and every finite code lifts to ordinary signed integer seeds. An exact inequality limits repetition in any ordinary code. Splitting an affine prefix and suffix turns the least-height search into cyclic predecessor and successor queries, and independent searches give sharp signed minima at depth 16. The smaller minimum absolute height has 248 bits. The results concern the seeded arithmetic recurrence. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "affine recurrence", "rational base", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8d0fb7510f79c827217adee869c063bc9670fb201093a78c5c0c9e222c3b7446", "reason": "Derivation of the separated six-map rule and the earlier bounded-height search."},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147", "reason": "Closest primary fractional-part and integer dynamics method for rational powers."},
+    {"target": "https://doi.org/10.1007/s11856-008-1056-4", "reason": "Rational-base number systems and fractional parts."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and formal proof source."}
+  ]
+}
