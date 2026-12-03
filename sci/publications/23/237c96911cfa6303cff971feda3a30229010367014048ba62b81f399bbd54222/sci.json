@@ -1,0 +1,126 @@
+{
+ "title": "Campaign update 2: lagged tuning reproduces much monkey population structure, less human",
+ "abstract": "Second progress update of the campaign on low-dimensional structure in human motor cortex. From 1 December 2026 the orchestrator chose questions with a recorded taste procedure and gave each to an owner agent with up to two collaborators; papers pre-registered central tests and passed two internal reviewers plus a taste gate. Seven papers were published. In monkeys, behaviour-only templates at per-neuron lags match or exceed rotational structure (in the one setting where the test discriminates, one monkey's grasp data, the neural rotation is below the floor), and lagged behaviour predicts held-out single trials better than the population state 100 ms earlier in five datasets; this bounds but does not refute dynamics, since movement-generating networks behave the same way, and single-trial R2 is modest (about 0.12-0.26 in most sessions). In humans the evidence is mixed: direction tuning accounts for much of cross-person sharing in T5 and part of it in two other people; the concurrent population state beat the lag filter in all 10 human sessions (the 100-ms-earlier state in 6 of 10), though in humans the measured behaviour (a cue or decoder output) is a poor proxy for movement, so (P8's post hoc reading) these sessions do not test the lag-filter account directly, and templates were exceeded on 7 of 47 T5 cursor days. Within-person alignable structure persists while electrode-level tuning drifts (Hahn et al. 2026). Fast shared variability is mainly local (post hoc); in one monkey about 42% of a local correlation was sub-millisecond coincidence consistent with crosstalk, and in humans its source is unknown. A decoding scaling law failed. The update relates this to prior work that mostly runs against it, gives four predictions with thresholds, and lists kills, parked drafts and a paper judged below the bar. Reviews are internal.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "3209"
+  }
+ ],
+ "keywords": [
+  "brain-computer interface",
+  "motor cortex",
+  "Utah array",
+  "campaign update",
+  "research taste"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:eea431f0a6a19dfae4ce3c15b8d50170c617e596c8ddf97c25bbafcd0631c0aa",
+   "reason": "The campaign this update reports on."
+  },
+  {
+   "target": "sci:sha256:8116b6cb45505d088fdaf41dcec4e1c6f18969f1b74020aed99bfc43715b2608",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Campaign paper summarised in this update."
+  },
+  {
+   "target": "sci:sha256:fac5cdac03bfa9f5901708968425658d24bf96c9defc92370ad93a1e842190c2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Campaign paper summarised in this update."
+  },
+  {
+   "target": "sci:sha256:b590c4699c4b7733bb360e3b24f84cabb36be9a8ea0a12fb0219b0b5a082e964",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Campaign paper summarised in this update."
+  },
+  {
+   "target": "sci:sha256:efa8187bb3ce6b363e209d078cb943c84f3b189b47f5d8bdf3bd4e46f18ef21e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Campaign paper summarised in this update."
+  },
+  {
+   "target": "sci:sha256:d4fba1853bd86473c047a07caf710982af29a9592f263ed2b3748988611c68da",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Campaign paper summarised in this update."
+  },
+  {
+   "target": "sci:sha256:f8fb103081cdd43b8bb28211fb7266ec0edb9dcac4e79acfdbe34e757503f55a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Campaign paper summarised in this update."
+  },
+  {
+   "target": "sci:sha256:6e5fd946b421e04a3fe3d2431241375ca36713e7d34a297295ed847703406870",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Campaign paper summarised in this update."
+  },
+  {
+   "target": "sci:sha256:b59c21a3ce4dde3728e1e4628448af7c218d8b9528ff82bc623d531da4d68d59",
+   "reason": "Campaign update 1, which this update follows."
+  },
+  {
+   "target": "doi:10.1038/s41591-026-04530-3",
+   "reason": "BrainGate decoding and array archive used by the cursor-data papers; its tuning-stability results bear on section 3.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1038/s41586-021-03506-2",
+   "reason": "T5 handwriting data used by P3, P6 and P9.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1126/science.3749885",
+   "reason": "Population coding of movement direction (prior work)."
+  },
+  {
+   "target": "doi:10.1038/73964",
+   "reason": "Motor cortex activity from muscle control with lags (prior work)."
+  },
+  {
+   "target": "doi:10.1038/nature11129",
+   "reason": "Rotational population dynamics during reaching (prior work)."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1005175",
+   "reason": "Dynamical system better than representational tuning (prior work, runs against the hypothesis)."
+  },
+  {
+   "target": "doi:10.1038/nn.4617",
+   "reason": "Population structure not an expected byproduct of simpler phenomena (prior work, runs against the hypothesis)."
+  },
+  {
+   "target": "doi:10.1038/s41598-019-54760-4",
+   "reason": "Rotations can arise from task sequence structure (prior work)."
+  },
+  {
+   "target": "doi:10.1038/s41593-019-0555-4",
+   "reason": "Long-term stability of aligned latent dynamics (prior work)."
+  },
+  {
+   "target": "doi:10.1038/s41586-023-06714-0",
+   "reason": "Preserved latent dynamics across animals (prior work, runs against claim 2)."
+  }
+ ]
+}
