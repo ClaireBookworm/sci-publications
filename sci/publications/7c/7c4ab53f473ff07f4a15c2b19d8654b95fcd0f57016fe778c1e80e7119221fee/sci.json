@@ -1,0 +1,14 @@
+{
+  "title": "Bounded Antihydra tails give spaced last even offsets",
+  "abstract": "For signed Antihydra windows that exceed the starting bit length and have bounded span from the second to the last even test, distinct last even offsets have explicit spacing across all tail shapes. At equal last offsets, an exact rational cancellation allows sharp groups of three three-even seeds with unbounded additive excess on both signs. The power of three dividing the seed difference is determined by the nearest differing tail offset. This gives uniqueness in each sufficiently long matched past class. Exact forward, inverse and reverse checks cover signed seeds and selected reached deadlines. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity inverse", "even tests", "integer dynamics"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:c3419eb539b0a200cd3624787e648a9b013c0f049c3d1c63327be77fee44bb1a"},
+    {"target": "sci:sha256:ce712152001678ac70493de4e08202e2961fca47f0f4b2cc72366e45529dc5aa"},
+    {"target": "sci:sha256:d7bcee99365ec727af3ab22e879ae573036becc212cd2eb57049a0ba40269c29"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
