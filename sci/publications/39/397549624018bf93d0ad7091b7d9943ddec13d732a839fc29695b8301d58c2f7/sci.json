@@ -1,0 +1,53 @@
+{
+  "title": "One tail sum gives two exact drops in the minimum length of an Egyptian fraction",
+  "abstract": "For a density-one family of cutoffs N, we construct one rational T whose prescribed minimum length drops by exactly 2r and then r when the head ceiling moves from N^(4/3)/log N to N^(3/2)(log N)^A and then N²/1000, where r=floor(log N) and A is fixed. T is the sum above each ceiling. All three lengths have logarithmic excess. On a subfamily of density 1/200, every shortest quadratic head contains r explicit denominators p(p−42441)/20341. For suitable primes, forbidding any 19 or fewer costs one term each. A separate construction gives all 2^J restricted minima on J marks for every fixed J. At every sufficiently large cutoff another scalar gives leading excesses 4r, 2r and r with r=floor(sqrt N). An 81-digit cutoff has exact successive rank drops of six and three. The unrestricted pointwise question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prescribed tail sum",
+    "prime residues",
+    "minimum length",
+    "quadratic denominators"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:a3a55899e6fcc4e150458b1ca4b23d00421a91086b132e3677efa9a684a95331"
+    },
+    {
+      "target": "sci:sha256:0f10008bd316ab648feb54558ade4daee5c2cffa74b16fec081cae8c081133df"
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737"
+    },
+    {
+      "target": "sci:sha256:9fb3565809423b144bba7a76800590e6d5ebfe8add1a3f820578e32d2eefcda2"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0401223v5"
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300005313"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    }
+  ]
+}
