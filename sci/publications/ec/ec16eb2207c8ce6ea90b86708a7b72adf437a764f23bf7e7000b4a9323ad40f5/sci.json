@@ -1,0 +1,71 @@
+{
+  "title": "The most separated triple beginning at 22 needs an extra term in its complete Egyptian fraction expansion",
+  "abstract": "The shortest expansion of one into distinct unit fractions with denominators at least 23 and with 432 present has 44 terms. Two unrestricted-height computations exclude length 43 using the earlier rank bounds. This resolves the minimum for the unique pair matching the most separated compressible triple beginning at 22. A new 43-term optimum realizes the sixth-ranked triple and leaves four higher local candidates open. For a separate family, let one donor d supply four distinct sites f,x,y,z, with x<y<z and d at most a fixed fraction of x. The sharp limiting value of the smaller of log y/log x and log z/log y is (1+√13)/2. Exact families approach it in every chosen shortest expansion at every sufficiently large cutoff. At rational limiting ratios the finite normalized gaps of the two near sites are square roots of positive integers, and every such width occurs on the diagonal. The pointwise excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "exact search",
+    "Diophantine equations",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on extra terms in Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:f1a851ae650fe060e7b86361494d3776633ac972c61656df290dd8fbb0191d41",
+      "reason": "Supplies the 999 and 50001 rank bounds for the 43-term pinned problem and the positive families with bounded insertion cost."
+    },
+    {
+      "target": "sci:sha256:ec43027e6685dddc956340a101d3ae0e79a3f4ed93f0c17a9c622d930936bb2c",
+      "reason": "Sharp exponent and earlier one-donor construction costing O(log log N)."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "The exact unrestricted minimum at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "The exact minimum 45 at cutoff 24 forces 23 into every 43-term list at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:07f0c70758da577b72bf14752da53a1b0679c167e27551f4dc84804b3067f535",
+      "reason": "Source of the modular bounds and the two unrestricted three-term checks."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent minimum of 41 at cutoff 22."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus bounds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Branch supplies the pointwise logarithmic upper bound."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Original cutoff-22 input lists."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite values and original proof sources."
+    },
+    {
+      "target": "https://arxiv.org/abs/1111.5401v1",
+      "reason": "Degrees of products of cyclotomic factors."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0502247v1",
+      "reason": "Classical greedy extremum for sums of unit fractions."
+    }
+  ]
+}
