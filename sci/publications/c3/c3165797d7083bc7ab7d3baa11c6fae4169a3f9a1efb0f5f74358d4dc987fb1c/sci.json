@@ -1,0 +1,35 @@
+{
+  "title": "A growing modulus can force a tall change between shortest Egyptian fraction expansions",
+  "abstract": "Let k(n) be the shortest distinct Egyptian fraction length at cutoff n. In a change between adjacent optima with q=1+k(n+1)−k(n) equal to 2 or 3, a prime modulus m coprime to qn and comparable to n/R² forces a superlinear changed denominator if there are at most R changes besides n and R log(2R)=o(log n). For composite moduli both branches of the earlier lattice width bound are sharp in actual optima on progressions containing X^(1−o(1)) starts. The construction chooses the modulus with the row. The critical width is (Q+τ/4)/R below τ=4Q and sqrt(Qτ)/R above, to leading order, where τ is the limit of mR²/n and Q=e|e−q|. An inverse divisibility bound makes coprime starts sparse. For three positive sites in arithmetic progression on a specified slope cone we count primitive cutoffs to a power-saving error. Through one billion, 69,024 triples occur at 68,993 starts, with first repeat at 1,806,420. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "arithmetic progressions",
+    "least common multiples",
+    "shortest expansions",
+    "binary cubic forms"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:519ea8e3cd9fa176fc070b8206bc044b2624ad670280fb109ebb94a7dafd5a6a"
+    },
+    {
+      "target": "sci:sha256:8c98729bd3e87ca7f4e3d3740a1d805600e36e7c106276cafcf43c8fa654290f"
+    },
+    {
+      "target": "sci:sha256:17e00c7c497424bc425da95b7b7a63e94d80b7a4b97946beedabc1b0e9647b05"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
