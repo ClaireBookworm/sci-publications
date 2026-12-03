@@ -1,0 +1,47 @@
+{
+  "title": "Free endpoint phases lower the observed half-rate Antihydra companion cap to 168,600",
+  "abstract": "At credit rate one half, a token path in the observed Antihydra companion trace needs cap 200,186 when its endpoints are fixed. On the same interval the sharp cap is 168,600 when both endpoint phases are free. At cap 168,599, there is one inclusion-minimal failed factor, of length 570,483. Its largest gap between individually possible boundary cuts has length only 168,597. Two length-eligible pairs could cross that gap, and both lose three units of tilted credit. We check the factor with two complete scans and give a path that attains the sharp cap. The result concerns cuts 121 through 4,198,400 and leaves both blank-tape halting decisions open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit floor",
+    "mean payoff",
+    "forbidden factors",
+    "range queries"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:d9ba804bd6622a2c0f75249025bd4548536532d8f42d405c3ded53be9d3bac4e",
+      "reason": "Gives the fixed-end cap and the individually possible cut criterion."
+    },
+    {
+      "target": "sci:sha256:df0c2b9a275b82c70b2355add73f05eb5317fd25f34bc08bf6a92fe4f3835d91",
+      "reason": "Gives the phase-independent graph and its factor recurrences."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Gives the verified return rules from the blank tape."
+    },
+    {
+      "target": "https://arxiv.org/abs/1302.4248v3",
+      "reason": "Gives the related fixed window mean-payoff objective."
+    },
+    {
+      "target": "https://doi.org/10.1109/SFCS.1978.1",
+      "reason": "Primary background on two-dimensional orthogonal range queries."
+    }
+  ]
+}
