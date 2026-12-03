@@ -1,0 +1,12 @@
+{
+  "title": "Exact seed height thresholds for nine Antihydra return gates",
+  "abstract": "From the fixed Antihydra cut at test 699, keep adjacent cap 21 and allow three extra primitive length-18 endpoint windows. An ordinary route that reaches a common cut at or beyond 4,110 needs middle seed magnitude greater than 2^1743 on either sign. Two exact methods give the complete middle residue sets through all nine possible third windows. Fixed ordinary integer witnesses establish the least joint power-of-two seed box for each window on both signs. Sharpness applies through the named window. All 144 bounded middle inputs at the earliest third window have no legal successor. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra","Busy Beaver","integer seed height","parity words","exact residue sets"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:6c134f659e0f21cf9d3d61af748dce684b5cc99efb0fd193c04381e333a0296b","reason":"The exact target-compatible charged literals."},
+    {"target":"sci:sha256:1c327af6a0c03fe6bc854a27d36ea74857364c6a991eefa5cd84cdeb19d54751","reason":"Fixed-middle congruences for a different return grammar."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"The published machine reductions and credited rule."}
+  ]
+}
