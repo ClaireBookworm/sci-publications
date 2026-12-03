@@ -1,0 +1,55 @@
+{
+  "title": "One rounding recovers every two-term Egyptian fraction repair above an explicit symmetric-width threshold",
+  "abstract": "For coprime integers T>c≥2, replace the denominators T−c and T+c by T. If T²≥4c³, rounding the inverse remaining mass gives the only possible smaller denominator of any signed two-unit repair. This test also holds at T≥εc^(3/2) eventually for every fixed ε>0. An explicit Pell orbit gives positive repairs with T/c^(3/2) tending to 2+√2. On the branch 2hT+h²−4c²=−1, h=T−x, this limit is sharp over rational rules on all fixed Pell conics v²−Dh²=1 with positive rational D. On every rational graph over h, even with the branch free, the power 3/2 is an upper bound. A degree-seven equation improves the previous off-curve ceiling by a logarithmic factor. Two exact certificates find four rounding failures at all widths 2 through 528 with center unrestricted. A separate branch census finds 6,195 pairs through shift 2047. Logarithmically many individually unique trades coexist in near-short expansions of one. The pointwise Erdős excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Diophantine equations",
+    "Pell equations",
+    "hyperelliptic integral points",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on extra terms in short unit-fraction expansions."
+    },
+    {
+      "target": "sci:sha256:fa51529ad1495d1ce894241c9696d9007389a90c71721a0ef83cd57941a120d9",
+      "reason": "Closest three-curve theorem, earlier off-curve 12/7 bound and source of the moving profile."
+    },
+    {
+      "target": "https://arxiv.org/abs/1301.7168v1",
+      "reason": "Bérczes, Evertse and Győry, Theorem 2.2 on hyperelliptic integral points."
+    },
+    {
+      "target": "sci:sha256:461912f03d4ae36fa7baeb913b63a41f2f070b6c8d6b009dc7550bdedfa60008",
+      "reason": "Earlier independently selectable changes in full short expansions."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent proof for the cutoff-22 optimum."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Subsequent exact result at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:e4bfe6f805b8a80f6f1c9bb4a0f78cd6f94f77f9ea387930411808fd1c816eb0",
+      "reason": "Related prescribed rational-function replacements."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, historical problem and bounds."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform positive length estimate for the common exterior."
+    }
+  ]
+}
