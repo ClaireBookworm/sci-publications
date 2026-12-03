@@ -1,0 +1,19 @@
+{
+  "title": "Compatible Antihydra phases give full halt gaps at every width",
+  "abstract": "For each initial credit n-1 with n at least one, a power-of-three progression stride has a gap of size 2^n between consecutive seeds whose first halt uses at most three even tests. One explicit compatible 2-adic phase gives this gap at every width. A second phase gives eight gaps at every width. Two rational arc covers with exact dyadic starts certify every required one-, two- and three-term sum, including the early offsets. A stationary arc cover satisfying the one-earn projection requires at least 12 positive-length components. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "2-adic phase", "circular sumset", "halting gaps"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:9cda1ff5cda21896e023b7cc7420fa89bb7dc806a2a457935b6f1b1fbc1f306d", "reason": "Gives the finite full-gap witness and the compatible phase recurrence."},
+    {"target": "sci:sha256:5a4870a2182136b02e507c202e4c55d08b90d1fd1cb4fc64de14d907146ded99", "reason": "Gives infinite gaps when exactly three even tests are required."},
+    {"target": "sci:sha256:16a5a7671c718c2d1b560d5a6b1920bf6014fa92066a81f59ba5c4b5df81c37e", "reason": "Gives a different compact-support obstruction in three slots."},
+    {"target": "sci:sha256:8a895ea79152bcc221141cbaab6aa2f4d465cacc46ad8b55b0836929fa67d2cf", "reason": "Checks the raw blank entries and a bounded-history half-gap theorem."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Provides verified accelerations for the original return rules."},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147", "reason": "Primary circle-confinement work for three-halves powers."},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Primary source for finite parity classes."}
+  ]
+}
