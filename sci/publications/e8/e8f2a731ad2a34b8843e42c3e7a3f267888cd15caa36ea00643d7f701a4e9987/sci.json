@@ -1,0 +1,42 @@
+{
+  "title": "Overlapping Antihydra markers can conflict while their windows still certify a suffix",
+  "abstract": "A complete weak parity factor has bounded length and nonnegative credit gain. For every cap at least two, two overlapping synchronization markers can each have a fixed cut but cannot both be cut in the same parse. An infinite ordered chain of accepted adjacent windows still yields a complete factorization from the first fixed cut, with no restriction on the later boundaries. Starting credit at least floor(2L/3) then preserves the Antihydra guard for cap L. Exact finite-state closure proves that every intrinsic marker has a fixed cut at caps two through twelve, for all word lengths. The neutral periodic word 011 has a complete factorization and no intrinsic marker, at every cap admitting that triple. The sufficient criterion transfers to the two public blank-tape reductions when the chain hypothesis holds on a reached suffix. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "weak factorization",
+    "renewal system",
+    "intrinsic synchronization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:919de8b8e824cd3ccc7caea2fb606b99757858354d6ce8eed69dc513fcbf76de",
+      "reason": "Shortest markers, padding, forced anchors, and exact blank-prefix gaps."
+    },
+    {
+      "target": "sci:sha256:47d0c43e47a21edd6a090fed7024870c301c472963db72367f546d4d7a554901",
+      "reason": "Capped weak factors and both exact blank trajectories."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Verified blank-tape reductions."
+    },
+    {
+      "target": "https://arxiv.org/abs/1304.0888v1",
+      "reason": "Intrinsic synchronization and border points in renewal systems."
+    }
+  ]
+}
