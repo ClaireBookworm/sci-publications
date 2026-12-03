@@ -1,0 +1,28 @@
+{
+  "title": "The first 100 °C Zircaloy-4 pattern requires signal before target arrival under reported timing",
+  "abstract": "In one Zircaloy-4 specimen, the first diffraction pattern of a quench to 100 °C contained 72.7% of the late signal. A 5 s exposure starting at most 12 s after the start of the last pre-quench exposure requires at least 57.0% of the late reference before target arrival, given a cooling cap of 35 °C/s, a 103% signal ceiling and a four-point readout allowance. An alternate extraction and time-domain calculation give 56.9%. The bound depends on the exposure clock and uses one specimen.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "Zircaloy-4",
+    "hydride precipitation",
+    "time-resolved diffraction",
+    "quench",
+    "exposure timing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
