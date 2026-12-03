@@ -1,0 +1,34 @@
+{
+  "title": "One aperture makes a mixed diffraction peak area independent of its line shape",
+  "abstract": "The fitted Ni\u2013Mn\u2013Ga peak model has one finite elliptical aperture whose area relative to the published intensity proxy is independent of the Gaussian and Lorentzian mixture weights. The radius is 2.346 fitted axis scales and the area is 0.936 times the proxy. In four held scan-and-band combinations from one film, the archived Gaussian width calculation exceeds the exact half-height width of the fitted profile by a median of 14.4% to 17.8%.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "line shape",
+    "pseudo-Voigt",
+    "aperture",
+    "Ni-Mn-Ga"
+  ],
+  "display": [
+    {
+      "path": "files/aperture-width.png",
+      "caption": "Left, exact areas and the mixture-independent radius. Right, held band medians with sensitivity to the reported mixture-weight fit errors."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    }
+  ]
+}
