@@ -1,0 +1,18 @@
+{
+  "title": "Exact compressed-future screens for Antihydra at 33.5 million formal tests",
+  "abstract": "Two independently counted signed counter windows for the length-133 to length-19 Antihydra affine transfer first reject the prescribed Rudin–Shapiro background at 147,597 compressed digits. Their formal common-test times are 33,558,528 and 33,558,535. The signed height-only screens first reject at 147,600 and 147,601. Both windows give the same exact paired depth for all 256 tested background shifts. At phase zero, it also holds as a common exclusion bound across a finite range of 16,834,609 formal time pairs in each orientation. A weighted automaton evaluates the prescribed prefix with one saved block per state and dyadic level. An independent signed-polynomial evaluator and both pair counts agree. These are conditional arithmetic windows. Both blank-tape outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"math.LO"},{"scheme":"arxiv","code":"cs.DS"}],
+  "keywords": ["Antihydra", "Busy Beaver", "Rudin–Shapiro", "compressed prefix", "weighted automaton", "integer lattice"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:96eab311f66f2b08f07886dca66a531122c969815ae09eff33515d7dd4696816","reason":"Gives the paired counts, exact windows and reflected Frobenius gaps."},
+    {"target":"sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae","reason":"Defines the affine transfer and the free digit class."},
+    {"target":"sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085","reason":"Gives the earlier finite blank gate scan and survival boundary."},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Gives the sufficient survival criterion for a complete literal stream."},
+    {"target":"sci:sha256:e960a4853ef98a5785813af7ca7b5d4c344039cedfcf23b88991001399d9f54a","reason":"Excludes complete ordinary agreement with the selected model."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verifies the exact macro reductions."},
+    {"target":"https://arxiv.org/abs/1507.03361v3","reason":"Gives the adjacent-pair definition and structural recurrence."},
+    {"target":"https://doi.org/10.1090/S0002-9939-1959-0116184-5","reason":"Historical source for the Rudin–Shapiro sequence."},
+    {"target":"https://members.loria.fr/PZimmermann/mca/mca-cup-0.5.9.pdf","reason":"Gives classical binary splitting and low-bit Hensel division."}
+  ]
+}
