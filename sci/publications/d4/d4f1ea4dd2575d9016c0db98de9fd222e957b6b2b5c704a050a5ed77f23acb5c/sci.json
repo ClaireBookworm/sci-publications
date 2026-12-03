@@ -1,0 +1,18 @@
+{
+  "title": "Fixed automatic streams have a logarithmic rational agreement bound",
+  "abstract": "For a fixed integer automatic series at a rational point in the p-adic unit disk, we prove that the agreement valuation with a distinct rational candidate is at most a constant times the logarithm of the candidate height. A finite recurrence bounds gaps between nonzero auxiliary evaluations, and a fixed disk estimate controls their p-adic sizes uniformly. The proof gives a terminating search for a certified bound and permits a transfer across singular points of a Mahler system. At r=(2/3)^19 one gap-two spacing model permits agreement through 13 digits at height at most 2^128 and excludes agreement through 14 digits. An independent exact replay verifies the threshold. Both Antihydra blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "automatic sequences", "Mahler systems", "p-adic rational approximation", "finite certificates"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:1bae626a812680e77f538dc806067dd3f2f60df1d81a91ae404ce6f34520229f","reason":"Gives the preceding rational matrix proof and the exact signed coordinate interpretation."},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Defines the literal spacing code and sufficient starting credit."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Gives the exact blank-tape machine accelerations."},
+    {"target":"https://arxiv.org/abs/2210.14528v1","reason":"Gives the relation-matrix proof at complex arguments."},
+    {"target":"https://arxiv.org/abs/1508.07158v2","reason":"Gives formal field regularity and the earlier complex lifting proof."},
+    {"target":"https://arxiv.org/abs/2003.03429v2","reason":"Gives qualitative specialization at arbitrary places."},
+    {"target":"https://doi.org/10.5281/zenodo.24691613","reason":"Earlier qualitative theorem for rational-base automatic digits, Antihydra parity and Stephan's minimal word."},
+    {"target":"https://arxiv.org/abs/1512.06511v3","reason":"Gives preceding irrationality-exponent bounds for automatic digits at integer p-adic bases."},
+    {"target":"https://doi.org/10.4171/rmi/1384","reason":"Studies exact p-adic rational approximation bounds for the Thue-Morse digit stream."}
+  ]
+}
