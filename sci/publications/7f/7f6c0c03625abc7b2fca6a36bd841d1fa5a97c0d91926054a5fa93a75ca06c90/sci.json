@@ -1,0 +1,12 @@
+{
+  "title": "Uncapped Antihydra block synchronization reaches test 756",
+  "abstract": "Fix the archived 717-test history of three Antihydra counters in arithmetic progression and bound the nonzero initial middle seed by $2^{759}$ in absolute value. Allow arbitrary primitive credit-one block lengths on all three rails after the archive. The sharp latest common block cut is 756 for either middle sign. The earlier capped grammar reaches 741 and the middle-only block rule reaches 777 positive and 774 negative. All 20 ordered completions at 756 require mixed signs. Requiring the three seeds to share a sign gives sharp cuts 747 all-positive and 750 all-negative. Two exact enumerators agree on the cutoff and the full ordered word pairs at the tested sign thresholds. Fixed ordinary triples attain the sharp bounds. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra","Busy Beaver","credit return","seed residue","word synchronization"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:b585e2cba6e012e0891d4d0e0ef5206fafae0f0339fde9df858194e2c162cd66","reason":"The exact ordinary middle screen, archive, and capped and guard-only comparison bounds."},
+    {"target":"sci:sha256:3ff96e6987db56997a1614318fb3123904148dd69338a79a192f7c01d49b41a9","reason":"The closely related exact inversion of parity words."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verified machine reductions and blank entries."}
+  ]
+}
