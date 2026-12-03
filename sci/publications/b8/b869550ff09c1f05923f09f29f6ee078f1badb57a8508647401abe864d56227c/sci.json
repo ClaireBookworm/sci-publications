@@ -1,0 +1,18 @@
+{
+  "title": "When a strip graph has a bounded additive height deadline",
+  "abstract": "For the coprime affine strip rule B u' = A u - d with digits strictly between zero and A-B, a finite graph has an integral-prefix deadline of log base B of the initial height plus a uniform constant exactly when its infinite label language is finite. A rational edge test decides the condition. In a graph previously studied for the Antihydra credit rule, a pair of fixed signed quotients constructs ordinary seeds with unbounded additive savings by lifting a power congruence. Independent modular certificates cover 16 switches and signs, and literal execution checks three manageable witnesses. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "rational base", "finite automata", "p-adic units"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:3cf657fad842d84ab5b147152855ed6d3059244951cd8de85f8c0fe7768cee9f", "reason": "Prior graph deadlines and exact two-cycle center."},
+    {"target": "sci:sha256:6301e2903cb8deec1719010295762c39e025d1b70bd9c5a775e8aaf3b78306e6", "reason": "Sampled affine identities that give the pair graph."},
+    {"target": "sci:sha256:11cff0d9b9367217dc88138fe83368c65fe23f7b810ddf56a8608bb2f23ae74e", "reason": "Exact finite boundary and credit conditions."},
+    {"target": "https://doi.org/10.1007/s11856-008-1056-4", "reason": "Primary rational-base residue result."},
+    {"target": "https://arxiv.org/abs/1706.08266v3", "reason": "Residue formulation and rational-base evaluation of infinite words."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Published machine reductions and formal proof sources."}
+  ]
+}
