@@ -1,0 +1,13 @@
+{
+  "title": "Three extra even tests halve Antihydra halt gaps over a checked range of history lengths",
+  "abstract": "Start with credit c in the exact signed rule shared by Antihydra and its companion. Put n=c+1 and index a progression of seed counters with stride 3^h. If n is at least 48, 0<=h<=n, and n+h is at most 2^20, every block of 2^(n-1) consecutive legal seed indices includes a first halt that uses at most three even tests. An exact spending prefix transfers a gap certificate at reduced width to every larger width with the same effective sum n+h. Two complete enumerations certify the band at reduced widths of at most 50, including one genuine gap exception at widths 48 and 49. The same calculation gives periodic lifts of the certified phases. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","residue classes","halting gaps","matched histories"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:6261a814d918511c43895519649dca8527b1be6a1ca933e7fe32c60e0d1c0584","reason":"Gives the one-even worst gap and natural-density contraction."},
+    {"target":"sci:sha256:9b310ca2cb21b664e9174a012b0e8811953161030fddf4aa1537a2685a73a7a4","reason":"Gives phase-uniform gap lower bounds and a finite full gap with a matched history."},
+    {"target":"sci:sha256:4f50c271d82a1a1d7bff7cbc024ef76a4b1373cc3a34b37e0e86528e9cf880d9","reason":"Gives the signed reduction and the matched-history congruence."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Gives the verified raw reductions."}
+  ]
+}
