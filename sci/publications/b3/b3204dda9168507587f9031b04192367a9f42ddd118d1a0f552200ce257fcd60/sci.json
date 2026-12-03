@@ -1,0 +1,12 @@
+{
+  "title": "Blank sources can only select roots in one Antihydra affine transfer",
+  "abstract": "In the signed length-133 to length-19 Antihydra affine transfer, an ordinary source reached from either specified blank tape can select only a root of the integer background recurrence. There are three exceptional source residues modulo 3^95 that could select a background with a predecessor. Their inverse histories have lengths 92, 39 and 35. The two blank prefixes avoid them, and every later reached state has a longer inverse history. The result restricts an existing arithmetic test for ordinary output. Survival of a compatible root and both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "rational digit expansions", "inverse orbits"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae"},
+    {"target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
