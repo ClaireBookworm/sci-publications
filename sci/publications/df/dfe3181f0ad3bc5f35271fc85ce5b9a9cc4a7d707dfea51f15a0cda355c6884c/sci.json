@@ -1,0 +1,51 @@
+{
+  "title": "A common cluster of compulsory denominators gives an equivalent pointwise Egyptian fraction problem",
+  "abstract": "For every large dyadic block X≤n<2X, choose r=⌊X^(1/8)⌋ compulsory denominators near X² whose reciprocals sum to one unit fraction. The shortest length with all r present lies between k(n)+r−1 and k(n)+r+O(1+k(n)−h(n)), for the harmonic crossing length h(n). The original divergence problem is equivalent to divergence for these specified clusters after subtracting r. More generally one low deletion places comparable denominators near any height H≥56rX while retaining every original high entry. For up to exp(c√(log X log log X)) marks the full reciprocal cluster can have all subset sums distinct. On 148 known 52-term inputs at cutoff 28 a specified edit gives exact minimum diameters 13 and 27 for two and three new entries above 196, or 29 and 150 for unit subtotal. The pointwise limit and the unrestricted value at 28 remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prescribed denominators",
+    "harmonic mean",
+    "rational reconstruction",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the extra terms forced in short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:5065b33635be8e160d2f3456b340da993414947be8bdefad497d1a7a1b385708",
+      "reason": "Dyadic insertion theorem with a limited height range, balanced pair library and the census of 148 heads."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Uniform length bound places every optimum in the input allowance."
+    },
+    {
+      "target": "https://arxiv.org/abs/0712.3954v3",
+      "reason": "Height bounds for a reciprocal target and a rational last term."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original problem and historical bound."
+    },
+    {
+      "target": "sci:sha256:216c3fa184a4992d2a9d3d37b44fa3a3f07e57d31e5656f302d40b486a085059",
+      "reason": "Related near-equal pairs at consecutive anchors in the other research role."
+    },
+    {
+      "target": "sci:sha256:945baeea5e9b8d91121f99e278b80a935bc61723064f22bbccad503566998872",
+      "reason": "Single-entry interpolation and a height bound."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Finite candidate lists at bounded allowance."
+    }
+  ]
+}
