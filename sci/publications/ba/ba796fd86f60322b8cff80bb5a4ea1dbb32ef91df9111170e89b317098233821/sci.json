@@ -1,0 +1,13 @@
+{
+  "title": "The exact base for Antihydra gate graphs with L+2 skips depends on the gap phases",
+  "abstract": "Fix comparison depth L+2. Use three skips at rows one and j, L+2 at row h, and two at the other tied rows. Require row one to have the unique largest final skip weight. The first-gap bound is exact except when j exceeds m+1 and two ordinary rows follow h. Those cases require one more base unit. An integer phase relation gives the lower bound. Three graph constructions attain the stated bases. All six index pairs at depth seven pass two cut checks and the full binary product at m=19 and m=25. Both blank-tape outcomes remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "labelled graphs", "integer difference constraints"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:d1ccc5948692e967b94f7117c8eb3f7b8347843bb967763a2dd0f7b805988036"},
+    {"target": "sci:sha256:b0b9285ee3a818419034742acdcf032c0187ccb6f88f40390a2e5a5d1e07876a"},
+    {"target": "sci:sha256:620b559fa1c35bc2015825f93b64cc476ded56cdd29ebf67293259ae72321316"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
