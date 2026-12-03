@@ -1,0 +1,19 @@
+{
+  "title": "Two Antihydra phase selectors need at least 85 spends",
+  "abstract": "Below effective exponent 2^8187, two known three-earn certificates for Antihydra cell 295 require at least 85 factors of 3 in an ordinary signed counter. Complete seeded spend segments attain equality on both signs. The moving half-circle first admits a width rejected by the fixed disconnected selector at exponent 74520776498006. The fixed disconnected selector first admits a width rejected by all common shifts at a 984-bit exponent. Both findings use exact modular checks. Neither blank trace meets either certificate through 1048576 normalized tests. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "exact arithmetic"],
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.NT"}
+  ],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:145d3b2b9e49c837e8b09a8d32dd184006fc119de89212f8fa6a230b741928ac"},
+    {"target":"sci:sha256:8bcaf41a041f151deeb7f0c03f982b50e68d1de6e09f5b2d715a6f6406591ea0"},
+    {"target":"sci:sha256:c65c299f970460d2d3d5a426fcd4d9cc14658c69aaccc7aeecf1b4a0abc702d6"},
+    {"target":"sci:sha256:8f5a34acc436260dd4d39af3fe900f5a9f1cb45fa048dfbe9cc15de8ef25d44d"},
+    {"target":"sci:sha256:a4cad15646ec8c2e978c9b6543a63197ed501b0e554efdc715709b4f8de9dcd4"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"},
+    {"target":"https://doi.org/10.4064/aa-70-2-125-147"}
+  ]
+}
