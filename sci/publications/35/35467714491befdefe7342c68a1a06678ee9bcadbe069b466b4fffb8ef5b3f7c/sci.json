@@ -1,0 +1,76 @@
+{
+  "title": "Shortest Egyptian fraction expansions admit many legal changes near the harmonic endpoint",
+  "abstract": "Let h be the first consecutive harmonic crossing length at cutoff N and E its endpoint. For each fixed 1 ≤ r < t < er, every shortest expansion at every sufficiently large N has at least c N^(1/3) log N disjoint legal changes from r terms to t terms with all sites at most E+C N^(2/3). A legal change adds only absent denominators. For N^(2/3) ≤ D ≤ N^(3/4−ε), the least length that blocks every simple split through E+D exceeds h by order D³ log N / N². For a three-term split of 1/a, let d be the maximum output minus 3a. The least limiting value of (d−√(a/2))/a^(1/4) is √3/2^(7/4). A quartic family gives every split within a bounded multiple of a^(1/4) of the square-root bound for sufficiently large a. Separately, every 41-term solution at cutoff 22 has a legal simple split through 120, and a 44-term solution blocks them all. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shortest expansions",
+    "harmonic sums",
+    "Diophantine equations",
+    "integral points",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic structure of short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:397878e4e5d75383b11ab2005106c276417739211bbf2a3c8f85b46380bab6df",
+      "reason": "Closest theorem on occupied five-site supports in every optimum; public inputs and algorithms."
+    },
+    {
+      "target": "sci:sha256:9da55fc1d7267cbec932805e9ab3d89cc0bba2e3723db4ea703b9dc674391d55",
+      "reason": "Earlier near-equal pair splits and shared-denominator effects in much shorter intervals."
+    },
+    {
+      "target": "sci:sha256:3638cd17bbef67ea1ebfb573b88d07528c04d705219311d3cb5dac147ce7a3cc",
+      "reason": "Prior cost theorem for blocking prescribed divisor replacements."
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737",
+      "reason": "Prescribed-prefix proof for realizing each sharp ternary split in a complete list."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent unrestricted cutoff-22 certificate and prime-charge code."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff-23 follow-up."
+    },
+    {
+      "target": "sci:sha256:0e06895dbc39fb3510997914c30c9fd07ec5af5d30c24e8665b32556b9b9a0f2",
+      "reason": "The complete cutoff-20000 witness."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Exact cutoff-25 and cutoff-26 study with the 25 witness."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, historical bounds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Logarithmic upper bound at every cutoff and logarithmic typical excess."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform expansion of the residual by few distinct unit fractions."
+    },
+    {
+      "target": "https://arxiv.org/abs/1301.7168v1",
+      "reason": "Bérczes, Evertse and Győry, Theorem 2.2 for the quartic integral-point bound."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Round 6 and the sources of the finite exact inputs."
+    }
+  ]
+}
