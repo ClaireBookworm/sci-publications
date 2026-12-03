@@ -1,0 +1,15 @@
+{
+  "title": "Releasing 18 parity bits preserves the 2,499-test Antihydra deadline",
+  "abstract": "Fix the outside sum at Antihydra blank cut 4,224 and use neutral return caps 9 and 6. Require both outside seeds to be positive integers. In the nested classes of a known witness, fixing 2,337 left parity bits gives a sharp 2,499-test deadline. Fixing 2,336 bits permits 2,500 tests. This releases 18 bits from the prior exclusion and identifies the first wider class with a witness. In the branch that stopped at the old visit limit, the least unrestricted rank exceeds the signed class size. Literal parity and affine blocks agree. An uncached rank-residue traversal independently checks the exclusions and replays the witnesses. The blank-tape decision remains open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "integer lifts", "finite certificates"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:7ea9b6a2607b2708742ec27c5b8ffaf23802c2c7f84e6de5e5c2e9dd2df52d75"},
+    {"target": "sci:sha256:9b30c87df8274d531b7d51fd28f33895232aedaed6f5351fa4421d3ee640686c"},
+    {"target": "sci:sha256:45b4ed74fe0a5399e3256b0a11b94b12953be3adf20bd0224cf893df10d2c434"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://bbchallenge.org/antihydra"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
