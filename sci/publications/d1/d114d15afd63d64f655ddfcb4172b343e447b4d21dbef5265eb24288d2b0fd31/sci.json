@@ -1,0 +1,13 @@
+{
+  "title": "The shortest Antihydra returns force a longer gap on one repaired branch",
+  "abstract": "Start three Antihydra return parsers at exact carry −436036628991 with at most three credit gains per block. The first common return takes 15 tests. If every later gap is at most 12, the sharp last common return is at test 90. Two exact algorithms exhaust the same 24 states and 26 edges. Earliest choices reach test 63 and then require a gap of 27. A different path uses gaps at most 15 through test 198. Ordinary integer seeds of both signs reproduce the full 270-test histories. The two-gain cap has no compatible prefix of length four at this carry. Infinite continuation and both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "return maps", "exact computation"],
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:426c77748a3d3da97475f44d472181909559cf3616a1ed0c8be21defa239d483"},
+    {"target": "sci:sha256:a7df94b11dd55c8737632246cf24335a7003ae8d592a49ed445a0a0bf5497142"},
+    {"target": "sci:sha256:4ce38d72675ed7074884065686bedf381f2728c450399de7d8c041557e38e8b1"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
