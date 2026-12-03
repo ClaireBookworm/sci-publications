@@ -1,0 +1,37 @@
+{
+  "title": "A high reciprocal sum determines the cutoff prime power in a sufficiently short Egyptian fraction optimum",
+  "abstract": "Let M=p^a for a sufficiently large prime p. If the unrestricted minimum k(M) is at most h(M)+s, where h is the first consecutive harmonic crossing length and s is 2, 3 or 4, a numerical tail sum above H determines membership of M up to H=c_s M p^(1/(2s−2)). The exponent is respectively 1/2, 1/4 or 1/6. At every integer cutoff N an optimum of length at most h+4 omitting N has scaled reciprocal mass on multiples of N at most 1805/1806+o(1). The proof finds the greatest mass for which five terms omitting 1 are shortest, 86641/84882. It also admits a five-term minimum containing 1. Four terms above one omitting 1 always compress. Two complete logarithmic-excess lists can retain that ambiguity while shortest under a prescribed high sum at polynomial heights. At cutoff 22 one actual candidate tail forces denominator 53 with the last head entry unbounded. Five false tails pass every prime at least 13. For heads capped at 122 they need between one and three additional small primes. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime powers",
+    "minimum cardinality",
+    "harmonic sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:3d1bab0a95ef7da6cf868c06fed3aeef786c051aee8dbbaeb0bf5e5859f07d75"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    }
+  ]
+}
