@@ -1,0 +1,42 @@
+{
+  "title": "The sharp discounted phase cap at every Antihydra credit",
+  "abstract": "At starting credit four or higher, every binary stream whose discounted suffixes are at most 98/57 survives the Antihydra credit rule. At any larger cap, a periodic stream loses from every finite credit. We give the exact sharp caps at smaller credits and the least cap that allows loss from credit four within any prescribed horizon. A reverse credit proof gives the result for an interval of discounts containing 2/3. The result gives a sufficient condition on the exact integer tails of two six-state machine reductions. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "discounted sum",
+    "parity",
+    "credit"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:8635a0fdfefe48af753b19459dab8da6ce9c92b69cecb586e5c486f4b990f4b3",
+      "reason": "The sharp three-credit phase cap and signed machine reductions."
+    },
+    {
+      "target": "sci:sha256:b217943b673006d5febdf5e23333e851df825aed0343b63c1552d49591d2e45d",
+      "reason": "The real discounted image of codes surviving two credit rules."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-70-2-125-147",
+      "reason": "The primary arithmetic phase recurrence."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape equivalences for both machines."
+    }
+  ]
+}
