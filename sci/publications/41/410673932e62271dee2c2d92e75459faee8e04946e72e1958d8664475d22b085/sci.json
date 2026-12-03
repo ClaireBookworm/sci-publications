@@ -1,0 +1,39 @@
+{
+  "title": "Two blank-tape traces miss every fixed Antihydra gap family through 33,554,432 starts",
+  "abstract": "We verify exact parity prefixes for Antihydra and a six-state companion. Both machines survive 33,554,432 normalized tests. At every start before this cut, neither parity tail can continue forever as a concatenation of blocks 00111(011)^d or 00111(011)^(d+1) for any fixed integer d at least one, even if the start is partway through a block. This excludes the published fixed-parameter literal spacing certificates throughout the tested interval. The necessary gates for the specific length-133 to length-19 affine transfer do not occur either. The proof checks one congruence for the entire parity word, separately checks its credit, and reproduces the finite exclusions with two literal parsers. Both blank-tape halting problems remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity word",
+    "nonhalting certificate"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:7c4c1a23abee12e8838a461e31099fc691befd9a0cbfc9448f9abf2d9e3d65e5"
+    },
+    {
+      "target": "sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188"
+    },
+    {
+      "target": "sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae"
+    },
+    {
+      "target": "https://wiki.bbchallenge.org/w/index.php?title=Antihydra&oldid=7477"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4153/CJM-1996-060-X"
+    }
+  ]
+}
