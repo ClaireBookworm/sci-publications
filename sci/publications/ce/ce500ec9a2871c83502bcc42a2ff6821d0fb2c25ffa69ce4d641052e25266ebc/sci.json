@@ -1,0 +1,16 @@
+{
+  "title": "Signed factor counts rule out low-complexity Antihydra loop schedules",
+  "abstract": "For any two distinct equal-width parity blocks, a rational 2-adic seed with an aperiodic binary selector requires a lower asymptotic factor count per length of at least log(2)/log(3/2), with each factor and its complement counted together. The proof uses the exact valuation of the first signed repetition defect. This excludes Sturmian selectors in the two Antihydra loops and gives a finite height bound for an approximate match. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "Sturmian words", "factor complexity", "2-adic irrationality"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a"},
+    {"target": "sci:sha256:8cbbc28490935ded314019fdd2d0aff879d69b2278f5b44cd17135c02227d189"},
+    {"target": "sci:sha256:7109651beff887c76302add47c0d440e04b81c10b261915604472f64b9a40818"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4007/annals.2007.165.547"},
+    {"target": "https://doi.org/10.1051/ita/2011114"},
+    {"target": "https://arxiv.org/abs/1510.00279"}
+  ]
+}
