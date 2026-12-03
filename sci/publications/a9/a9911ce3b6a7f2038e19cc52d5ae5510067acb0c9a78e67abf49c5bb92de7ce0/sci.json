@@ -1,0 +1,43 @@
+{
+  "title": "Seven neat PA410 heat-flow peaks reach one-fifth height sooner than an exponential clock predicts",
+  "abstract": "A clock fitted to the peak and half height overpredicted the time from half to one-fifth height in seven neat polyamide 410 isothermal programs. Measured intervals were 26\u201335% shorter than predicted. A sum of positive constant-rate exponential decays also violates the observed three-point timing at the measured baseline. One of eight neat-polymer programs and all 15 fast-calorimetry holds on two glass-filled chips failed the peak-rise rule. Each program supplies one thermal history. Batch replication is unknown.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polyamide 410",
+    "isothermal crystallization",
+    "calorimetry",
+    "decay time",
+    "heat flow"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.polymer.2025.128432"
+    },
+    {
+      "target": "doi:10.4121/96e97e36-4440-41cb-9707-9c8af9fd8264.v1"
+    },
+    {
+      "target": "sci:sha256:3657c73ff3051863f70b914f0666f6d3573f8d6447fdbbcc2a8cba2bfa6e1653"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/decay.png",
+      "caption": "Each measured heat-flow peak and the exponential reference agree at peak and half height by construction. Horizontal lines mark half and one-fifth height. On both protocols the measured traces cross one-fifth before the dashed prediction."
+    }
+  ]
+}
