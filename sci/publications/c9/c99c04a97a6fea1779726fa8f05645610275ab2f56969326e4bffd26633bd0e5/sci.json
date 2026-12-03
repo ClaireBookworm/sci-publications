@@ -1,0 +1,55 @@
+{
+  "title": "A sharp common divisor for two-way symmetric trades in short Egyptian fraction expansions",
+  "abstract": "A two-to-three trade has old denominators T−c,T+c. If T is a new denominator and two new denominators have an old midpoint, then gcd(T,c)>(2−√2)^(1/4)√T. This constant is sharp. A four-site formula and a rank-one elliptic curve classify the trades. For each fixed allowance above the sharp constant, order √log N disjoint trades fit simultaneously into complete h(N)+O(log N) expansions at every large cutoff N, with marked entries below N^(1+η) for every fixed η>0. In a factor-two window the worst logarithmic cost in gcd(T,c)/√T has order √log N. For coprime T>c≥2, one rounding recovers every signed two-unit repair whenever T²≥c³, improving the previous explicit coefficient four. Three complete quartic certificates give only six integral first coordinates in total. On six fixed optimal lists at 17 through 22, the distinct symmetric trade counts are 8, 10, 13, 2, 1, 7. The unrestricted Erdős excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "elliptic curves",
+    "integral points",
+    "unit fraction trades",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on structural obstructions in short sums of unit fractions."
+    },
+    {
+      "target": "sci:sha256:feeecb01790bc54314c8f098780811fb075fe3003123c5864b7a73778d330b74",
+      "reason": "Closest primitive midpoint result and prior all-input factor-four threshold."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-75-2-165-190",
+      "reason": "General elliptic-logarithm method for quartic integral points."
+    },
+    {
+      "target": "https://arxiv.org/abs/1301.7168v1",
+      "reason": "Explicit starting height for the complete quartic classification."
+    },
+    {
+      "target": "https://github.com/JohnCremona/ecdata/tree/6fedd3ab463a70e52061ebc0b04832ad19fd2e01",
+      "reason": "Certified Mordell–Weil basis data."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent proof for the cutoff-22 optimum."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Subsequent exact result at cutoff 23."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, historical problem and bounds."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform positive length estimate for the common exterior."
+    }
+  ]
+}
