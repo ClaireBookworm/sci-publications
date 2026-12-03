@@ -1,0 +1,75 @@
+{
+  "title": "Three Egyptian fractions can shorten to two up to the sharp spacing exponent (1+√17)/2",
+  "abstract": "For x<y<z define the common spacing exponent as the smaller of log y/log x and log z/log y. Among triples whose sum of reciprocals can be written with at most two unit fractions, the limiting supremum as x grows is (1+√17)/2. More generally the sharp outer exponent is 1+4/θ when the inner exponent tends to θ in (2,4). An integer denominator bound gives the upper limit. Cyclotomic divisors give explicit families approaching it. At every large cutoff, one can retain all but one term of any chosen optimum and place such a pair and triple on the same exterior within O(log log N) terms of the optimum. At first site 22 the unique maximizing triple is (22,2954,161430192) against (23,432). A 44-term list realizes the pair on a common exterior at cutoff 22; every pair-side completion needs at least 43 terms. A second example keeps 40 original optimal sites. This concerns exact replacements and leaves the pointwise Erdős question open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "Diophantine equations",
+    "denominator bounds",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on extra terms in Egyptian fraction expansions at a cutoff."
+    },
+    {
+      "target": "sci:sha256:18f0ac8013cda3ee1fdcbe05c60937c6a44d4ae1cb5b5e234bd8f65d0d5ea8c2",
+      "reason": "Earlier sufficient fourth-power spacing theorem."
+    },
+    {
+      "target": "sci:sha256:9a269de76f6a5adfea5f60d7e6272f8e98b1c60b73cf7a7655f3c5227cbe3c7d",
+      "reason": "Sharp crossing at a single reciprocal."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent unrestricted minimum at cutoff 22."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, historical bounds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Pointwise logarithmic upper bound and typical logarithmic excess."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform short representation theorem used for the fixed exterior."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Bloom and van Doorn proof of the uniform length bound."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite records and original cutoff-17 certificate."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Source of the direct 41-term input at cutoff 22."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.jnt.2011.10.005",
+      "reason": "Thompson on the degrees of products of cyclotomic factors."
+    },
+    {
+      "target": "sci:sha256:ae2436f6b8c081d354134f522bdb152d24f6d94f2a5b50416daf488495e6d3bb",
+      "reason": "Simultaneous sharp spacing for uniqueness and prescribed refinements."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "The unrestricted minimum at cutoff 23 constrains the finite common exterior."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.indag.2023.05.008",
+      "reason": "Weak greedy approximation by Egyptian fractions."
+    }
+  ]
+}
