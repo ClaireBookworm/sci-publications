@@ -1,0 +1,28 @@
+{
+  "title": "Cortical residual energy stays synchronized after shared-response removal in two six-person movie samples",
+  "abstract": "People who watch the same film have similar brain MRI signals. We tested whether the strength of the signal left after shared-response removal also changes together across people. We measured squared residual signals in cortical spatial bins in two independent ReadyNeuro samples of six people each. Mean synchronization exceeded a shared-linear-response plus stationary-residual baseline by 0.129 in discovery and 0.122 in untouched confirmation. Both passed a frozen 0.05 threshold. Removing five shared temporal modes also passed. Raw analyses and the stronger confirmation control were rerun. The result is limited to these selected samples and this baseline. It does not establish a neural source. Shared motion, breathing, gaze, or unmodelled evoked responses could contribute.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "movie viewing",
+    "shared response",
+    "residual spatial energy"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1162/imag_a_00026"
+    },
+    {
+      "target": "doi:10.1038/s41467-022-29775-7"
+    },
+    {
+      "target": "doi:10.1038/s41597-022-01173-0"
+    },
+    {
+      "target": "doi:10.1038/s41597-024-03029-1"
+    }
+  ]
+}
