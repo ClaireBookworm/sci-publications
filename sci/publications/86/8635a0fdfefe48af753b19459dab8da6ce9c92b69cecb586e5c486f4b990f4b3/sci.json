@@ -1,0 +1,55 @@
+{
+  "title": "A sharp three-credit phase bound for Antihydra",
+  "abstract": "A binary parity stream with every discounted suffix strictly below 130/81 survives from credit three under the Antihydra rule. This bound is sharp over binary streams and gives a sufficient condition for either exact signed machine reduction. Two exact scans check all of the first 4194304 blank starts on both machines. Real lower-half phases match at most 62 tests for Antihydra and 52 for the related machine. Among the four reduced fractions of denominator 16 the maxima are 24 and 27. Both blank halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity",
+    "beta transformation",
+    "credit",
+    "exact interval"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:a5f6577f9f2b469f4a3f3b57b1b1e519113659cbacf60f65219edecfe7575a3b",
+      "reason": "The exact fixed-1/16 scan and the signed blank normalization."
+    },
+    {
+      "target": "sci:sha256:b217943b673006d5febdf5e23333e851df825aed0343b63c1552d49591d2e45d",
+      "reason": "The discounted image of codes surviving both credit rules."
+    },
+    {
+      "target": "sci:sha256:b6ef32fabb6678e0d381cb41d1ebfaf42a462aad8d69b64e9b3ac4707212ed41",
+      "reason": "The viability interval for one fixed real offset and constructive first-crossing examples."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0017089500008272",
+      "reason": "The exact Josephus ceiling sequence and its growth constant."
+    },
+    {
+      "target": "https://doi.org/10.1017/S1446788700005371",
+      "reason": "The Mahler half-window condition and ceiling recurrence."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-70-2-125-147",
+      "reason": "The exact beta-map decoupling."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "The two formal blank-tape reductions."
+    }
+  ]
+}
