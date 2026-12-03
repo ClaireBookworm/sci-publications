@@ -1,0 +1,40 @@
+{
+  "title": "Moving the integration window by less than one diffraction bin reverses the apparent band change in one humid-aged perovskite film",
+  "abstract": "In a humid-aged FA\u2013Cs lead iodide film, the corrected diffraction area changed by \u22120.237 with a window centered at 0.840 inverse angstroms and by +0.334 with the same window centered at 0.845. The sign changed at 0.84246, a shift of 0.54 native bins. Increased intensity at the window edges accounted for the apparent loss. Replacing the initial dry scan with a humid baseline preserved the reversal. The proposed two-angle conversion clock failed its signal check.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "humidity",
+    "grazing-incidence diffraction",
+    "background subtraction",
+    "peak integration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.11436086"
+    },
+    {
+      "target": "doi:10.1002/adma.202004630"
+    },
+    {
+      "target": "sci:sha256:799bae85b53506965aa5e1d7f9d11474c7dfc8da01c19036761c17cb67c768e3"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/centers.png",
+      "caption": "Change from scan 4 as the integration window moves. Scan 81 has concordant high-angle labels. Scan 91 uses the angle in its filename. The two endpoints share a film."
+    }
+  ]
+}
