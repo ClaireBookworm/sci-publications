@@ -1,0 +1,47 @@
+{
+  "title": "Five Egyptian fraction pairs with prescribed spacings of reciprocal trace offsets require span of order at least x^(8/9)",
+  "abstract": "Let l distinct pairs of denominators have the same reduced reciprocal sum m/n. For each pair u<v set j=m(u+v)−4n. Suppose 1/j occupies l prescribed positions in an increasing arithmetic progression with free intercept and step. For l≥5 the full span at minimum site x is at least of order x^(1−1/(2l−1)), and x^(1−1/(2l)) at fixed m. If the positions admit an increasing rational square progression, these exponents are sharp at every sufficiently large harmonic cutoff, with the pairs interchangeable on one exterior of a complete expansion of length h+O(1+k−h). At positions 0,1,2,5,7 we give exact lower-limit constants at every prescribed numerator and classify all original cutoffs. The first five-pair crossing is 475776 and all cutoffs from 7512404 qualify. For unit subtotal these thresholds are 1427327 and 27119206. Without a spacing condition, five straddling choices first occur at cutoff 7 and need exactly 15 terms on a common exterior, while k(7)=13. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "squares in arithmetic progressions",
+    "elliptic curves",
+    "least common multiples",
+    "Thue equations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:71479b5628102637c2923d585b27249635f377d912eebacb7eb40fac63b811b6"
+    },
+    {
+      "target": "sci:sha256:d7c0046253c2ccaa63e3a7256b2c29954f44ca52cec088d7413168bb6de3ad40"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://doi.org/10.1112/S1461157013000259"
+    },
+    {
+      "target": "https://doi.org/10.1007/s00591-020-00279-z"
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01388432"
+    },
+    {
+      "target": "https://arxiv.org/abs/1303.2069v1"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    }
+  ]
+}
