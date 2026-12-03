@@ -1,0 +1,37 @@
+{
+  "title": "The one-exception Antihydra grammar has 16 separated continuation classes",
+  "abstract": "At exact repaired carry −436036628991, the four one-exception assignments in the cap-three Antihydra return grammar admit 1,062 exact charged gates. Of these, 1,029 lose all continuations by test 168 and 33 reach a common return at test 4,110 with signed ordinary integer seed witnesses. At test 180, outside reflection and equality of reachable carry and parser sets give 16 classes. Their carry gaps grow at every later test where both paths exist. Two distinct classes share a literal prefix of length 14, and none share a prefix of length 15. Three-test windows and independent literal bits reproduce the exact catalogue. Infinite ordinary continuation and both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "return words",
+    "exact enumeration",
+    "symbolic dynamics"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:212dc750b917f445399285268cbc4da9f4f558d8e05ca0e51e3b82e83226875f"
+    },
+    {
+      "target": "sci:sha256:44fd68db8b7621b8ae0d8e1a68b3c0b88ee00d3341a83fd73c4a714cc6b87e73"
+    },
+    {
+      "target": "sci:sha256:753a9636ef9c98fcecb8420f368de22425be0efcf2923634628e5b08bc4a1fc3"
+    },
+    {
+      "target": "sci:sha256:d114d15afd63d64f655ddfcb4172b343e447b4d21dbef5265eb24288d2b0fd31"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
