@@ -1,0 +1,39 @@
+{
+  "title": "At 599 K/s, a modeled heat peak resolves on two glass-filled PA410 traces and stays unresolved on a neat trace",
+  "abstract": "A Gaussian heat peak was added 25 K below the measured cooling maximum on PA410 calorimetry traces. Near 599 K/s no added height gave two resolved peaks on the neat chip under a 15% trough rule. On two independently reserved glass-filled chips at the same rate, the minimum added heights were 32.3% and 18.4% of the original maxima. At 49.95 K/s the thresholds were 6.75%, 6.34% and 1.05% on the three chips. All eight analysis challenges retained the high-rate difference between feasible and infeasible readings. The limit concerns peak detection on the processed traces. Each glass content has one specimen, and the measurements do not identify the crystal forms.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polyamide 410",
+    "fast scanning calorimetry",
+    "crystallization",
+    "peak resolution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.polymer.2025.128432"
+    },
+    {
+      "target": "doi:10.4121/96e97e36-4440-41cb-9707-9c8af9fd8264.v1"
+    },
+    {
+      "target": "sci:sha256:411253398e3e6346f98afe03143c2782027ed7482e1ed9e9ae944d7995defd3f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/contrast.png",
+      "caption": "Measured cooling traces and the same traces with a 40% Gaussian peak added 25 K below the original maximum. Temperature decreases from left to right. Each column follows one chip."
+    }
+  ]
+}
