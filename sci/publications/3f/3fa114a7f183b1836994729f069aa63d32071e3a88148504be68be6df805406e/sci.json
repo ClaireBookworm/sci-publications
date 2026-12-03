@@ -1,0 +1,50 @@
+{
+  "title": "Exact height deadlines for signed digit graphs and Antihydra parsers",
+  "abstract": "A finite graph with arbitrary signed integer digit labels and coprime expansion A/B has a bounded additive logarithmic integral-prefix deadline exactly when its infinite paths have finitely many discounted centers, after excluding integral centers. In the finite case a rational edge test and a finite valuation list give the exact longest prefix ending at a live vertex. In the infinite case a prime-power lift produces arbitrarily large excesses for signed ordinary seeds in prescribed residue classes with modulus coprime to B. The criterion gives a sharp raw Antihydra transition at cap three and a bounded mixed grammar with unbounded carry savings even under fixed literal pasts. At exact carry -135 two locked DED rails permit just four tests with a free endpoint and zero with a free middle. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "rational base",
+    "finite graph",
+    "p-adic units"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:b869550ff09c1f05923f09f29f6ee078f1badb57a8508647401abe864d56227c",
+      "reason": "Closest strict-digit theorem and prime-power lift."
+    },
+    {
+      "target": "sci:sha256:8635a0fdfefe48af753b19459dab8da6ce9c92b69cecb586e5c486f4b990f4b3",
+      "reason": "Exact bounded-credit strip."
+    },
+    {
+      "target": "sci:sha256:63fb7ea4f7b32c58cf69117790958e387f5f6490cb2afa3f38d27fb93a563506",
+      "reason": "Exact mixed-return grammar."
+    },
+    {
+      "target": "sci:sha256:42e1b992e7db413cb1fcc0336bda2598c950b7969e6ac421ae4a97316d053feb",
+      "reason": "The earlier three literal pasts and exact carry."
+    },
+    {
+      "target": "https://arxiv.org/abs/1706.08266v3",
+      "reason": "Prior rational-base residue and evaluation formulation."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Published machine reductions and proof sources."
+    }
+  ]
+}
