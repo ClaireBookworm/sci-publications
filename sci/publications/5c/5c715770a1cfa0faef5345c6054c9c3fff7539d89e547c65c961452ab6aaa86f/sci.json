@@ -1,0 +1,40 @@
+{
+  "title": "An early crystallization clock predicts 1.68 hours for a 4.06-hour late interval in a conditioned C12 ethylene vitrimer",
+  "abstract": "A 50 \u00b0C virgin crystallization curve predicts 1.68 hours between the 50% and 80% landmarks of a conditioned C12 vitrimer at 65 \u00b0C after its early landmarks are aligned. The measured interval was 4.06 hours. Both programs produce orthorhombic crystals. Across 61 fractional landmarks, sampling intervals alone cannot fit one affine time map. Allowing a 0.76-percentage-point error on both normalized traces makes the time brackets compatible. This finite-record comparison separates a measurable shape discrepancy from its sensitivity to fraction error. Temperature and conditioning differ together.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polymer crystallization",
+    "ethylene vitrimer",
+    "thermal history",
+    "time-domain NMR",
+    "crystallization kinetics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.3389/frsfm.2023.1208777"
+    },
+    {
+      "target": "doi:10.5281/zenodo.8008831"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/clock.png",
+      "caption": "Measured C12 crystalline fractions normalized to the terminal median. Aligning the 20% and 50% crossings places them at zero and one on the time axis."
+    }
+  ]
+}
