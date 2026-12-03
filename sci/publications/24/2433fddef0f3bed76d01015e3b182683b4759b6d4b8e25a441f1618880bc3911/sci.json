@@ -1,0 +1,38 @@
+{
+  "title": "Shortest Egyptian fraction lengths rise by one or two at almost every cutoff",
+  "abstract": "Let k(N) be the fewest distinct denominators at least N whose reciprocals sum to one. The difference k(N+1)−k(N) equals one with natural density 3−e and two with natural density e−2. Thus almost all adjacent cutoffs admit optima with the same entire suffix above 4N. A shortest list has only O(log log N) holes below βN for fixed 1<β<e and only O(log log N) entries in any fixed polynomial range above λN for λ>e. Close coprime divisors give disjoint pairs near 2N to merge and near 3N to insert. A uniform O(log log log log N) bound on the jump controls the exceptional starts. On an infinite prime family, four new terms can replace p in place with minimum (3−o(1))p, while three above 2p are impossible for p>7. Of 13 observed last-three sums at 21, eight occur at optimal length 41 at 22. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "natural density",
+    "divisor ratios",
+    "harmonic sums",
+    "prime denominators"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    },
+    {
+      "target": "sci:sha256:18f0ac8013cda3ee1fdcbe05c60937c6a44d4ae1cb5b5e234bd8f65d0d5ea8c2"
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
