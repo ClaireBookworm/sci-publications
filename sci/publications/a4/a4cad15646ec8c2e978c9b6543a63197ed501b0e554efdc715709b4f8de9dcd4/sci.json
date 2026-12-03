@@ -1,0 +1,16 @@
+{
+  "title": "A fourth earn defeats the known Antihydra phase gaps",
+  "abstract": "The nine-dilation half-circle construction cannot certify a full seeded halt gap at budget four for any real shift. Two exact interval calculations cover all shifts with 130 rational brackets. A separate exact parity calculation finds a first-halt seed with four even tests in each of nine earlier gap cells at widths from 5 to 28. One word at width 16 enters cell 295 for the entire previously published interval of shifts. The obstruction covers a specified certificate family. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "math.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "2-adic phase", "circle sumset", "seeded halting"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:1227c1448afcca5cfd0a05ecaf74e591250a55785d8d785218bcf6be486965d5", "reason": "Gives the budget-three half-circle certificates and the nine tested phase cells."},
+    {"target": "sci:sha256:145d3b2b9e49c837e8b09a8d32dd184006fc119de89212f8fa6a230b741928ac", "reason": "Gives the full interval of shifts with the same start and budget-three gap."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Provides verified arithmetic accelerations for the machine returns."},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Gives the related finite parity-class method."}
+  ]
+}
