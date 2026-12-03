@@ -1,0 +1,35 @@
+{
+  "title": "How many omissions does an Egyptian fraction tail require?",
+  "abstract": "For reciprocal subset sums from any integer interval of width W, the mean and worst minimum cardinalities realizing full components at r fixed primes are r log₂ log W + O(1), uniformly over interval location. A fixed positive slack over the least omission price preserves this law. At dyadic B=2^a and slack 2^(−t), the mean is t/2 + log₂(1+a−t) + O(1) and the maximum is t + log₂(1+a−t) + O(1). At the cutoffs floor(B/e)+2 a specified tail forces r log₂ log B − O(1) omissions in every identity and is realized with the matching count at logarithmic excess. At cutoff 22 the minimum length of an identity containing the exact sum of the final three terms of Bae’s optimum at 21 is 42, one above the unrestricted minimum. Two exact searches certify the real gap around the required 38-term core. Pointwise divergence for unrestricted length remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "reciprocal subset sums",
+    "prime powers",
+    "cardinality",
+    "harmonic sums",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:fff3e145cfc910ecb496aad4d702dbd1ae8e7366e8e9b1299530b0d015be6d61"
+    },
+    {
+      "target": "sci:sha256:35e5fe4f5ed978921b55ebfe98d156a09fecfa324df6a2432e959ec628b357f8"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8"
+    }
+  ]
+}
