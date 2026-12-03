@@ -1,0 +1,36 @@
+{
+  "title": "A first-stage clock overpredicts second-stage growth by at least 14 minutes in a 293 K MIX2HF6 run",
+  "abstract": "A fit-free check of two published isothermal calorimeter curves for MIX2HF6 gives a limit on using the first crystallization stage to time the second. The ratio of second-stage to first-stage 25\u201390% heat-release time was 7.02 at 285 K and 1.53 at 293 K. Under a broad marker-reading test, the ratio remained at least 3.158 at 285 K and at most 2.520 at 293 K. Using the first-stage duration at 293 K and the smallest allowed 285 K ratio gives a second-stage prediction at least 868 s too long. Separate stage delays cannot remove the difference. This post hoc limit concerns the published curves. The whole-run 90% time remains unresolved because the two stages have separate heat normalizations.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "isothermal crystallization",
+    "liquid crystals",
+    "differential scanning calorimetry",
+    "growth kinetics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.3390/app142411701"
+    },
+    {
+      "target": "doi:10.48733/NO3.24.011"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/durations.png",
+      "caption": "Time between 25% and 90% of each stage\u2019s heat in the published mixture curves. Vertical lines show digitization envelopes for \u00b11 percentage point of conversion. Nearby points are offset horizontally for visibility."
+    }
+  ]
+}
