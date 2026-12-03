@@ -1,0 +1,42 @@
+{
+  "title": "Sums of finite Antihydra strip prefixes",
+  "abstract": "For k prescribed boundary counters in the bounded-credit Antihydra strip, the possible normalized starting sums of N-block prefixes occupy exactly 2 min(8,k+1)^(N-1) residue classes modulo 2·8^(N-1), with a separate mod-three condition. Constructive signed lifts attain every compatible sum when k is at least seven. The same sum and credits admit failure by block two, which obstructs uniform finite survival bounds based only on the sum. The zero-sum maximum for six counters is ten blocks. A progression argument rules out nonconstant three-term progressions of permanent strip seeds. Both blank halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "residue classes",
+    "sumsets",
+    "rational base"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:64e84cda691e131b6e5053c63857eeacb0d17f4f1abb830f670d47b44025cc99",
+      "reason": "Prior exact guarded strip grammar."
+    },
+    {
+      "target": "sci:sha256:b1de93bb2bc1728e7428a7f41c3e49b49e5397acd7bbe8e6bb5eb5fff26a1a4a",
+      "reason": "Normalized coordinate and signed power intervals."
+    },
+    {
+      "target": "https://arxiv.org/abs/1706.08266v3",
+      "reason": "Related digitwise difference transducers in rational-base trees."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions and public Lean proof sources."
+    }
+  ]
+}
