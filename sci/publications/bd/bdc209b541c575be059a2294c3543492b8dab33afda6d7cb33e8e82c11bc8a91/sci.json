@@ -1,0 +1,37 @@
+{
+  "title": "A neutron calibration of oxygen position misses 12 percentage points of aluminum redistribution in one spinel specimen",
+  "abstract": "A calibration fitted to one MgAl2O4 heating and cooling cycle predicted tetrahedral aluminum occupancy within 0.039 in a separately measured sintered pellet. In a crystal-boule specimen the measured rise from room temperature to 1273 K was 0.220 and the calibration predicted 0.099. Even after refitting one shared slope, the smallest possible worst error across the three room-anchored paths was 0.09168 on the deposited values. The bound depends on refinement uncertainty. A direct high-temperature occupancy provides a test of which part of the path causes the discrepancy.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "spinel",
+    "cation ordering",
+    "neutron diffraction",
+    "site occupancy",
+    "oxygen position"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.2138/am-1999-0313"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/transfer.png",
+      "caption": "Changes relative to the first room-temperature reading in each specimen. Segments connect the neutron site occupancy and the value predicted using oxygen position. The hottest point was collected before the lower elevated temperatures."
+    }
+  ]
+}
