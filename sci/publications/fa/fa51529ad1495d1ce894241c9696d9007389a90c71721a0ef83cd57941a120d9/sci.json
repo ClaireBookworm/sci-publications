@@ -1,0 +1,59 @@
+{
+  "title": "A sharp degree threshold limits two-unit Egyptian fraction repairs to three formulas",
+  "abstract": "Let F=A/D be a fixed reduced rational function positive at large integer inputs. Write d=deg D and m=d−deg A>0. For d≥3m every two-term signed repair at sufficiently large inputs is given by polynomial denominators on computable residue classes. At d=3m there are at most three signed pairs and two positive pairs. At d>3m there is at most one. We characterize equality and construct positive exceptions to polynomial classification at d=3m−1 for every m. For the extremal profile (T²+c²)/(T(T²−c²)) with coprime T>c≥2, the exact last signed or positive repair is at T=2c²−1. Above 26c^(12/7) only three explicit curves survive. For every translate of the actual cutoff-22 moves at offsets 0,14,19, two exhaustive certificates give eleven signed two-unit starts, ending at 246. The last positive start is 170. Arbitrarily large degree at decay order one still permits shortest triples outside every finite set of rational rules. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "rational functions",
+    "polynomial specialization",
+    "Diophantine equations",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the extra terms in short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:767741a550e633ae5d752d7ba2412c2990d9c6a7935b9d978b0348cbe2bd9b6e",
+      "reason": "Closest previous signed adjacent-triple theorem and source of the cutoff-22 repair."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent proof for the cutoff-22 optimum."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Subsequent exact result at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:e4bfe6f805b8a80f6f1c9bb4a0f78cd6f94f77f9ea387930411808fd1c816eb0",
+      "reason": "Related prescribed rational-function replacements."
+    },
+    {
+      "target": "sci:sha256:56fae29f590f3eacc86b0aa83cc685e92fb1e0c13cf2f800427a8d819a1fc64b",
+      "reason": "Related positive heads near the harmonic crossing."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus, historical problem and bounds."
+    },
+    {
+      "target": "https://doi.org/10.1080/00029890.2024.2379749",
+      "reason": "Epstein on polynomial reciprocal representations."
+    },
+    {
+      "target": "https://doi.org/10.4169/amer.math.monthly.124.5.446",
+      "reason": "Frenkel and Pelikán on gcd values of polynomials."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform positive length estimate for the common exterior."
+    }
+  ]
+}
