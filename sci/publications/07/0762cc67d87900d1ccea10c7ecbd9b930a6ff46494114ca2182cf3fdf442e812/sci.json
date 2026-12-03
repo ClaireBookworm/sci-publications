@@ -1,0 +1,64 @@
+{
+  "title": "Shortest Egyptian fractions at cutoff 21 have third-largest denominator at most 206,391,328",
+  "abstract": "At cutoff 21 the maximum third-largest denominator of a shortest Egyptian fraction identity is 206,391,328, attained once. Exactly 144 optima have third-largest denominator at least 3,162,192. If 43 does not divide the reduced denominator of the last-three sum, a third denominator of at least 2,910,673 forces Bae’s 36-term head and its 16 possible triples. The threshold is sharp. With 47 also absent, 300 suffices. For increasing paths between rational endpoints, let q bound length and d bound excess over each start’s minimum. Put u=min(d,⌊(q−2)/2⌋), B=(u+2)(q−u). A common suffix is forced above an endpoint-denominator threshold whose exponent in the starting-denominator bound is 2ᴮ. Two explicit starts give a lower exponent with ratio tending to one as u grows. The exponent 2^ℓ is sharp for the first denominator after an optional cut bypassed in ℓ steps. The pointwise divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "unit fractions",
+    "continued fractions",
+    "shortest paths",
+    "exact search"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "The finite and family tests address compulsory arithmetic tails in this campaign."
+    },
+    {
+      "target": "sci:sha256:18f0ac8013cda3ee1fdcbe05c60937c6a44d4ae1cb5b5e234bd8f65d0d5ea8c2",
+      "reason": "Closest common-tail theorem and the earlier failed third-rank simple-prime test."
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57",
+      "reason": "First-crossing proof and transport of the observed last-pair sum."
+    },
+    {
+      "target": "sci:sha256:82e0c62312b66e62b3ed65d1038b329ea28847fa200882d85fe88e7d1687f40e",
+      "reason": "Complementary prescribed-triple theorem at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca",
+      "reason": "Competing cofactor heads at prime starts and a true Bae control."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Original candidate-tail and prime-reconstruction method."
+    },
+    {
+      "target": "sci:sha256:56470f6247c38dec8674a89a3bdeba0586c6b1c72a9463b1ea518f9bdd47f249",
+      "reason": "Source of the two unrestricted triple enumeration methods."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Earlier independent exact lower bound at cutoff 22."
+    },
+    {
+      "target": "https://github.com/qorud02/erdos-295-k18/blob/f1edd92177bb2fda9910d802c2e4b018fb595d9b/certificates-extension.json",
+      "reason": "Public 39-term optimum at 21."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Harmonic reduction and logarithmic typical excess."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF02019432",
+      "reason": "Classical bounded-length path packing and hitting results."
+    }
+  ]
+}
