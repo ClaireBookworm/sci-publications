@@ -1,0 +1,48 @@
+{
+  "title": "Full Antihydra halt gaps survive at width 114 and become exponentially rare in phase",
+  "abstract": "In the exact credit rule shared by Antihydra and its companion, start with credit n−1 and index seeds in a counter progression of stride 3^h. With up to three even tests before the first halt, a largest gap of length 2^n is possible at n=114. The witness extends a specified width-52 phase and cell. A complete inverse check of that 476-node subtree shows that every extension ends by width 114. A complete width-54 census has 4,692,825 multiplier phases with full gaps. The fraction of exponent phases with any full gap is at most 8(465/1024)^floor(n/10), by an exact ten-bit block count. The existence of an exceptional phase at all widths and both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "residue classes",
+    "halting gaps",
+    "matched histories",
+    "2-adic phase",
+    "Haar measure"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:6261a814d918511c43895519649dca8527b1be6a1ca933e7fe32c60e0d1c0584",
+      "reason": "Gives the one-even worst gap and natural-density contraction."
+    },
+    {
+      "target": "sci:sha256:9b310ca2cb21b664e9174a012b0e8811953161030fddf4aa1537a2685a73a7a4",
+      "reason": "Gives phase-uniform gap lower bounds and a finite full gap with a matched history."
+    },
+    {
+      "target": "sci:sha256:4f50c271d82a1a1d7bff7cbc024ef76a4b1373cc3a34b37e0e86528e9cf880d9",
+      "reason": "Gives the signed reduction and the matched-history congruence."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Gives the verified raw reductions."
+    },
+    {
+      "target": "sci:sha256:8a895ea79152bcc221141cbaab6aa2f4d465cacc46ad8b55b0836929fa67d2cf",
+      "reason": "Certifies a half-gap bound over a finite range of effective sums with bounded history lengths."
+    }
+  ]
+}
