@@ -1,0 +1,47 @@
+{
+  "title": "Fixed dyadic Mahler certificates on the negative Antihydra orbit",
+  "abstract": "Two exact methods exclude any 22-test match from fractional part 1/16 at every one of the first 4194304 normalized starts of the related Antihydra blank orbit. The maximum is 21 and occurs at one start. An exact spacing test applies to any fixed dyadic fractional part. A sharp ternary valuation theorem follows from the finite rational inverse and applies across seeded positive ceiling orbits. Any complete 1/16 match would start at a unique time and force a reduced Josephus growth-constant denominator of at least 3^4194301. Both blank-tape outcomes remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "Mahler Z-numbers",
+    "Josephus sequence",
+    "parity",
+    "valuation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:2af86f46948a99ad8b76ba8bb3073290d6e49d5bed9edd1fe044142b95539b90",
+      "reason": "The power-family blank obstruction and the raw mod-27 control."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0017089500008272",
+      "reason": "The exact Josephus ceiling sequence and its growth constant."
+    },
+    {
+      "target": "https://doi.org/10.1017/S1446788700005371",
+      "reason": "The Mahler half-window condition and ceiling recurrence."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-70-2-125-147",
+      "reason": "The exact beta-map decoupling."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "The two formal blank-tape reductions."
+    }
+  ]
+}
