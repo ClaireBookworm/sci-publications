@@ -1,0 +1,18 @@
+{
+  "title": "Exact paired counter windows for an Antihydra affine transfer",
+  "abstract": "For the signed length-133 to length-19 Antihydra affine transfer, two finite counter windows, two inverse words and a specified compressed future give one linear congruence with rectangular bounds. Two Euclidean floor sums count all pairs without enumerating either window. When both side ranges span the required residue systems, projection to a normalized background interval loses exactly two reflected sets of Frobenius gaps. This gives a separate exact count for distinct backgrounds. In four formal time windows, the paired test rejects a compressed Rudin–Shapiro prefix three digits earlier than a signed height-only test. Two planted cases distinguish projection from pair feasibility. Both blank-tape halting outcomes remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"math.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "affine transfer", "integer lattice", "floor sum", "Frobenius gaps"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:f52e66af4b21eedea5c57d3243b55717772b0141d6279134d01587f0220305ae","reason":"Defines the affine transfer and its free compressed class."},
+    {"target":"sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4","reason":"Determines the joint inverse residue without magnitude bounds."},
+    {"target":"sci:sha256:b3204dda9168507587f9031b04192367a9f42ddd118d1a0f552200ce257fcd60","reason":"Gives the exact fixed-source time windows."},
+    {"target":"sci:sha256:410673932e62271dee2c2d92e75459faee8e04946e72e1958d8664475d22b085","reason":"Gives the separate blank gate scan."},
+    {"target":"sci:sha256:8794beda83953a33c51f973e2d2ffdcaf94322b1f9dde2af5dc75f6b341f5188","reason":"Gives the literal spacing sufficient condition."},
+    {"target":"sci:sha256:e960a4853ef98a5785813af7ca7b5d4c344039cedfcf23b88991001399d9f54a","reason":"Defines and analyzes the same specified automatic model."},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verifies the exact machine reductions."},
+    {"target":"https://atcoder.jp/contests/practice2/editorial/579","reason":"Contains the Euclidean floor-sum proof."},
+    {"target":"https://matthbeck.github.io/papers/ccd.pdf","reason":"Gives the classical two-generator Frobenius and representation formulas."}
+  ]
+}
