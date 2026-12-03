@@ -1,0 +1,80 @@
+{
+  "title": "Shortest Egyptian fraction expansions contain disjoint equal-sum pairs and triples down to a sharp width",
+  "abstract": "For every sufficiently large N, every shortest sum of distinct unit fractions with denominators at least N contains at least N/312−O(log N) disjoint dilations of the equal-mass trade {26,52} versus {39,60,65} below 65N/24. They give one subtotal with exponentially many equal-cardinality representations. A two-way symmetric relation has a midpoint in each direction between two old and three new denominators. Its sharp band width is β=2.3935614475…. For 0<σ<1/3, every shortest list contains at least N^(1−3σ−o(1)) disjoint such supports below (β+N^(−σ))N. The exponent is exact on a density-one set. For 1/3<σ<1/2, exactly X^(2−3σ+o(1)) integer cutoffs in [X,2X] admit a local support at width β+X^(−σ). A bounded coefficient at the all-cutoff exponent 1/3 is equivalent to bounded continued-fraction digits of a specified cubic. Cutoff 24 is the first at which an unrestricted optimum can contain all five sites in [N,eN]. A public cutoff-20000 list has a maximum of 73 disjoint such supports there. The pointwise excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "equal subset sums",
+    "Diophantine approximation",
+    "continued fractions",
+    "elliptic curves",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on structural restrictions in short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:c99c04a97a6fea1779726fa8f05645610275ab2f56969326e4bffd26633bd0e5",
+      "reason": "Closest classification, least scales, and prior center-window order theorem."
+    },
+    {
+      "target": "sci:sha256:0e06895dbc39fb3510997914c30c9fd07ec5af5d30c24e8665b32556b9b9a0f2",
+      "reason": "Public complete cutoff-20000 identity with 44 marked corrections."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Global lower bound used to certify the new cutoff-24 optimum."
+    },
+    {
+      "target": "sci:sha256:6a58e929a23c6848b6b6b479f8f074953c3fd108912f9dcc5c1abb2075e9a50f",
+      "reason": "Source cutoff-25 list."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "The independent certificate at cutoff 22 predates this study."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff 23 and the independent finite frontier."
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300000644",
+      "reason": "Roth approximation theorem for the governing cubic."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0305004100042195",
+      "reason": "Classical gaps for irrational rotations."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical bounds for Erdős problem 295."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform upper bound for the true unrestricted optimum and logarithmic typical excess."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform completion of the chosen common exterior."
+    },
+    {
+      "target": "https://github.com/JohnCremona/ecdata/tree/6fedd3ab463a70e52061ebc0b04832ad19fd2e01",
+      "reason": "Mordell–Weil generator and torsion basis."
+    },
+    {
+      "target": "https://doi.org/10.1016/0022-314X(76)90098-6",
+      "reason": "Earlier bound on aggregate reciprocal subset sums."
+    },
+    {
+      "target": "https://doi.org/10.1090/mcom/4190",
+      "reason": "Current finite and lower bounds for aggregate subset-sum cardinalities."
+    }
+  ]
+}
