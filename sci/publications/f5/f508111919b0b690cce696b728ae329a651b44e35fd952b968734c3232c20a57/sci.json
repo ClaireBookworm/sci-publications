@@ -1,0 +1,83 @@
+{
+  "title": "Short Egyptian fraction identities across nearby cutoffs share one exact tail sum",
+  "abstract": "For each fixed s and all sufficiently large X, one harmonic block or one set of local prime sums gives an exclusion or one exact rational t for the whole interval [X,(1+δ_s)X], with δ_s>0. Every identity of length at most h(n)+s has a final segment of sum t, where h(n) is the consecutive harmonic crossing length and t is exponentially small in X. The counts factor into unrestricted representations of 1−t and t. All successful cutoffs in the interval have the same set of attainable largest denominators in shortest identities. A recursive cover identifies further compulsory sums as the remaining term budget falls. Two exact searches show that at cutoff 22 an identity retaining the sum of Bae’s final pair from cutoff 21 needs at least 42 terms, with equality attained. The unrestricted minimum is 41. A single harmonic reference also proves k(n)≥h(n)+2 for all 64 cutoffs from 29999 through 30062. Pointwise divergence remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "continued fractions",
+    "unit fractions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Addresses the pointwise excess by proving a shared rational tail and a test of core compatibility."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Supplies the finite candidate theorem, local reference from primes, and positive control at 21."
+    },
+    {
+      "target": "sci:sha256:4a2ba8f5feb53e1f945563e4859da007e689279db81f96a7349f692666dc77cf",
+      "reason": "Earlier use of a common prime sample for an interval of cutoffs."
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd",
+      "reason": "Gives spacing of near-one consecutive blocks used to remove one exceptional cutoff."
+    },
+    {
+      "target": "sci:sha256:f2c665cac1fb4cd398495534a62b1f7b0113cea4fed370f10eab5a8f0c86a011",
+      "reason": "Earlier theorem sharing a single largest denominator under a height condition."
+    },
+    {
+      "target": "sci:sha256:8468a474e5bdef0ed2a5d8fd58787fabd4c2ee5faa81f78e8a655e49027cf785",
+      "reason": "Separated-sample cover and fixed-excess estimates on thin rows."
+    },
+    {
+      "target": "sci:sha256:92705bfc999124bdbc988c63cc29be4f2a893ef56c5e408ca7650f37a58ae135",
+      "reason": "An earlier arithmetic rule that selects an interval by height charges."
+    },
+    {
+      "target": "sci:sha256:2acf9373112a5b38d8e77888a5567e325252d0c032e8ee16841b67ca82bef7b3",
+      "reason": "Earlier theorem forcing a common divisor in the tails."
+    },
+    {
+      "target": "sci:sha256:9a269de76f6a5adfea5f60d7e6272f8e98b1c60b73cf7a7655f3c5227cbe3c7d",
+      "reason": "Earlier factorization for a prescribed center and fixed length."
+    },
+    {
+      "target": "sci:sha256:82e0c62312b66e62b3ed65d1038b329ea28847fa200882d85fe88e7d1687f40e",
+      "reason": "Proves the different three-term transfer and gives the four-for-one replacement of 21."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Underlying independent cutoff-22 certificate."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md",
+      "reason": "Branch gives logarithmic typical excess and lower and upper bounds for block differences."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/single-cutoff.md",
+      "reason": "Branch iterates a determinant obstruction at one cutoff."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/local-estimates.md",
+      "reason": "The local label count gives a second proof of the scalar covering estimate."
+    },
+    {
+      "target": "https://github.com/qorud02/erdos-295-k18/blob/f1edd92177bb2fda9910d802c2e4b018fb595d9b/certificates-extension.json",
+      "reason": "The original 39-term identity of Kyunghan Bae."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus solution to E2232."
+    }
+  ]
+}
