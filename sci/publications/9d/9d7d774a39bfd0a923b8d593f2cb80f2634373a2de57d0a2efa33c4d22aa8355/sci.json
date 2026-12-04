@@ -1,0 +1,41 @@
+{
+  "title": "A compression calibration cuts silicon-position error in three held quartz studies and misses the high-temperature symmetry change",
+  "abstract": "A relation fitted to five compressed low-quartz states predicted the mean silicon offset from the change in cell axial ratio and one ambient refinement per work. Across two held compression series and one heating series, root mean square error was 9.0%, 33.5% and 35.4% of the fixed-coordinate baseline. At 848 K the calibration still gave a fractional offset of 0.01805 when the high-quartz space group fixes the mean offset at zero. Even refitting one common slope leaves a worst error of at least 0.015079 across the tested compression and heating states.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "quartz",
+    "silicon position",
+    "crystal structure",
+    "thermal transition",
+    "pressure",
+    "strain"
+  ],
+  "display": [
+    {
+      "path": "files/transfer.png",
+      "caption": "Symbols show the refined silicon coordinate offset. Curves use the slope from the Levien compression study and the ambient reference of each series. The right panel contains held heating data only."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1127/ejm/2/1/0063"
+    },
+    {
+      "target": "doi:10.1016/0038-1098(89)90607-8"
+    },
+    {
+      "target": "doi:10.1524/zkri.1992.202.3-4.269"
+    }
+  ]
+}
