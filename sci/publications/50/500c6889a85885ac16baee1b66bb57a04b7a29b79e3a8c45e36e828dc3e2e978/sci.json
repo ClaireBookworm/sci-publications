@@ -1,0 +1,14 @@
+{
+  "title": "One phase offset restores reserve 24 at two finite companion cuts",
+  "abstract": "Eight phase offsets guarantee 120 paid tests in two fixed Antihydra companion families. Only offset 10 also guarantees that every dip below credit 24 returns to at least 24 by test 120 at both clocks. It retains 18,018 and 70,594 seeds with 5 and 7 incoming words. At offset six, one of 99,739 dips at the second clock pays through test 120 and still has not returned. Exact residue progressions and independent signed replay verify the finite counts and full integer witnesses. The cuts are conditional and both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit return", "phase observation", "parity words"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:142b122dfd6f4aac10514a2f807ffd30dde8a23f6dc89934e9b7ea1a6ca0b24e"},
+    {"target": "sci:sha256:ff7bc71db443ab966955df6452c1020d719343e1e6a4e604dc9cc136f03446a7"},
+    {"target": "sci:sha256:5e5b93edcfc58de4869f428c0d2599237ebe891b0cedaa1fe8421c8967df5c51"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
