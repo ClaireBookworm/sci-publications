@@ -1,0 +1,27 @@
+{
+  "title": "A common hot hold can hide the effect of thermal schedule order",
+  "abstract": "A one-state phase-fraction model gives a sharp limit for two air treatments with the same time-temperature budget in opposite block orders. For trial activation barriers of 90 and 145 kJ/mol, adding a common one-hour hold at 800 °C lowers the maximum contrast from 20.20 to 3.78 and from 11.83 to 1.55 percentage points, respectively. The bounds apply at any positive rate scale under the model. The schedules use temperatures and ramp rates from a public perovskite archive. An independent integration confirms the bounds and gives a physical test of the one-state model.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "thermal history",
+    "phase fraction",
+    "matched endpoint",
+    "first-order kinetics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:0369b021f9c8434938bc98606fba194b27f998097fc7a521b56ef60f5f43d116"
+    }
+  ]
+}
