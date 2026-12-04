@@ -1,0 +1,41 @@
+{
+ "title": "78 Gaia-CRF3 reference quasars are missing from the Gaia DR4 source catalogue because duplicate resolution kept an unpublished stub with one or two transits",
+ "abstract": "Gaia-CRF3 is the set of 1,614,173 quasars whose positions defined the celestial reference frame of Gaia DR3. Quasars are so distant that they should show no parallax or proper motion, which is why they anchor the frame. We followed every CRF3 quasar into Gaia DR4. 78 of them, G = 16.8 to 20.8, are absent from the DR4 main catalogue gaia_source: no row has their DR3 identifier, the official DR3-to-DR4 crossmatch has no row for them, and no source lies within 3.6 arcsec (median nearest 21 arcsec). DR4 did measure 77 of them well. The table all_source_astrometry, which lists every astrometric solution including unpublished ones, holds each under a new identifier with a five-parameter solution from 49 to 209 transits, RUWE 0.64 to 1.11, parallax within 2.6 standard errors of zero, and a position within 1.1 mas of DR3. Each is flagged as the loser of a duplicate pair. The winner is a one- or two-transit entry that carries the old DR3 identifier and is itself unpublished, so the quasar vanished from the catalogue. All 77 good solutions still appear in the DR4 quasar-candidate table, and 38 in gaia_crf4, under identifiers absent from gaia_source. The brightest case, DR3 3681356897652467200 (RA 189.00975, Dec -3.52498, G 16.83), can be checked with four short archive queries, which we give. The DR4 known-issues page lists other duplicate problems; this one is not among them. In a random sample of 599,946 sources this exact pattern never occurs, so it seems tied to CRF3 sources. A related pattern, where both members of a duplicate pair have good solutions and neither is published, affects 8.5e-5 of the sample (roughly 2e5 sources sky-wide), mostly near the Galactic plane. Separately, 3,333 CRF3 sources dropped from the DR4 frame have proper motions above 5 sigma: at least 0.2 percent of CRF3 were stars.",
+ "keywords": [
+  "Gaia DR4",
+  "Gaia-CRF3",
+  "Gaia-CRF4",
+  "quasars",
+  "celestial reference frame",
+  "astrometry",
+  "duplicate sources",
+  "data quality",
+  "catalogue completeness",
+  "all_source_astrometry",
+  "stellar contamination"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.GA"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  },
+  {
+   "target": "https://github.com/kstoreyf/quaia2.0",
+   "reason": "Notes about 373,000 DR4 qso_candidates without a gaia_source row and treats them as unreliable; our 77 good solutions belong to that set."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-known-issues",
+   "reason": "DR4 known issues page, checked 3 December 2026; lists other duplicate-source issues but not this one."
+  }
+ ]
+}
