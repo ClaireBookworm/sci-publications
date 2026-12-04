@@ -1,0 +1,15 @@
+{
+  "title": "Genuine Antihydra endpoint exponents are exponentially separated",
+  "abstract": "In either paid blank orbit, a visit to one of two specified endpoint weights at exponent L forces any later visit at exponent M to satisfy L < C(1+ln(3(M+2))). The explicit constant C is smaller for repeated visits to the same weight. In the four precision-16 progressions this gives at most one visit per orbit through exponent 2^(2^591). For finite weight sets the same type of bound holds uniformly over paid seeds exactly when equal parts prime to six imply equal ternary valuations. Matveev's bound applies after the forced even run, where the rounding error has fixed sign and is nonzero. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords":["Antihydra","Busy Beaver","linear forms in logarithms","forced even runs","paid recurrence"],
+  "citations":[
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:fc3203a757f1cf77a3f3847b0bd2ce913b6d5cf0252596b4637f9d61eeb6bb35","reason":"Prior exclusion of the initial exponent range"},
+    {"target":"sci:sha256:5dfa6254384867aa0ab0670d5d2e3ff06f489d4f1696e05b4fcd187cb37ec75e","reason":"Earlier fixed-prefix strip and density"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions"},
+    {"target":"https://doi.org/10.4007/annals.2006.163.969","reason":"Theorem 9.4 gives the exact lower bound used for the product of rational powers"},
+    {"target":"https://doi.org/10.1070/IM2000v064n06ABEH000314","reason":"Primary theorem on linear forms in logarithms"},
+    {"target":"https://doi.org/10.1017/S0017089500008272","reason":"Earlier geometric rounding representation"}
+  ]
+}
