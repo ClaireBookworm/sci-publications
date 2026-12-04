@@ -1,0 +1,76 @@
+{
+  "title": "A harmonic reference has at most two possible last denominators in a growing cube-root range",
+  "abstract": "Let L end the first consecutive harmonic block from N reaching one, let s be fixed, and write H=A/D for the reduced sum through L+s. At every sufficiently large cutoff, at most two positive integers y give den(H+1/y) ≤ D^(1/3)(L/[6(s+1)])^(1/48). The list is computable and a candidate needs a compatible smaller core. For general rational H, three candidates through corrected denominator B require B³/D > 3/(√3−1). Two Pell families attain this sharp limiting constant. A determinant and a homogeneous interpolation algorithm recover the whole list through C√D in deterministic polynomial bit time for fixed C, without factoring D. At cutoff 22 the unique correction through 20,946,663,758,289,360 fails the full optimal-length core test. At cutoff 1000 a checkable quartic obstruction excludes unit corrections in a range that admits an ordinary rational approximation. A separate scaled-reference certificate gives k(46643) ≥ 80150. The unrestricted excess limit remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "last denominator",
+    "rational approximation",
+    "Pell equations",
+    "lattice reduction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic of short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Candidate tail sums and the one-tail reconstruction theorem."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent k(22)=41 certificate and ordered tuple search."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Subsequent exact k(23)=43 result."
+    },
+    {
+      "target": "sci:sha256:d029eb69d76e81aa0b1c776354eca83b9fa7d81fcf3dfbdb4171d5c666d655e8",
+      "reason": "Prescribed terminal-pair counts and prime-table obstruction."
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3",
+      "reason": "Prior scaled harmonic denominator estimates."
+    },
+    {
+      "target": "sci:sha256:c3c5e20532de348b6f877cb6cda58ca0963f75c744b6823fb0dc97429eb1ed68",
+      "reason": "Multiple references and removal of a large term."
+    },
+    {
+      "target": "sci:sha256:b26ec1253f0ae7890932bd23164ec99452b00fe45ce25a2b675159273285958a",
+      "reason": "The cutoff 46643 vacancy problem and motivated marked pairs."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus historical result."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Typical logarithmic excess."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/single-cutoff.md",
+      "reason": "Continued-fraction test at a single cutoff."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01457454",
+      "reason": "Integer lattice reduction and polynomial factorization."
+    },
+    {
+      "target": "https://doi.org/10.1007/s001459900030",
+      "reason": "Modular small-root interpolation."
+    },
+    {
+      "target": "https://arxiv.org/abs/1108.2714v2",
+      "reason": "Interpolation with an unknown common divisor."
+    }
+  ]
+}
