@@ -1,0 +1,44 @@
+{
+  "title": "A 45-second temperature delay cannot explain early shortening in three cooling runs of a shape-memory polymer",
+  "abstract": "In three of four reserved PCLSG2 film tests, strain fell even when every possible earlier temperature was higher than every possible later temperature under a 0\u201345 s lag. At warm settings of 35, 37 and 39 \u00b0C, minimum shortening was 0.842, 0.573 and 0.474 strain percentage points after allowing \u00b10.15 \u00b0C and \u00b10.15 strain point per reading. The 32 \u00b0C record supplied no resolved shortening. A separate raw-cell calculation verified each pair. The data limit a model of immediate extension on cooling. They leave specimen temperature and the mechanism open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "polycaprolactone",
+    "shape memory",
+    "crystallization",
+    "temperature lag",
+    "strain",
+    "cooling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:133bf2f6fa257b3ea8ae7e698f144670862467129854554c7bd5dec74f2a0369"
+    },
+    {
+      "target": "doi:10.5281/zenodo.20828567"
+    },
+    {
+      "target": "doi:10.1021/acs.macromol.6c00842"
+    },
+    {
+      "target": "doi:10.1002/marc.202500631"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/lag.png",
+      "caption": "Largest strain decrease between readings with a resolved temperature order. The horizontal line is the combined strain-error allowance of 0.30 percentage points."
+    }
+  ]
+}
