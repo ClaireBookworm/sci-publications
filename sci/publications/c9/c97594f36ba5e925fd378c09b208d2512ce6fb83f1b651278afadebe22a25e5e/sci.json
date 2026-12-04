@@ -1,0 +1,44 @@
+{
+  "title": "At every cutoff, most single-prime exclusions force logarithmic excess above the harmonic crossing",
+  "abstract": "At each sufficiently large cutoff N let h be the first consecutive harmonic crossing length, B its endpoint, k the shortest Egyptian fraction length and k_p the shortest length avoiding all multiples of p. Outside O(B/(log B)²) primes p in (B/2,B], the sum (k−h)+(k_p−h) is at least (log₂ B)/2−O(log log B). Thus k_p−h has logarithmic order for almost every prime at every cutoff, even on a possible sequence of bounded unrestricted excess. Omitting the site p alone costs at most two terms above k for almost every p. Conversely, one can forbid any nonempty subset of the upper-half primes and retain every other site of the harmonic block at a cost of O(log B) above the first allowed harmonic crossing, uniformly in the number of forbidden primes. A two-modulus estimate controls the large auxiliary quotients. At every N=m⁵, almost every prime in the final m³ sites requires at least (3/10−o(1))log₂ B exterior sites when only that prime is removed from the rigid block and all its multiples are forbidden. At 32⁵, at least 1,942,223 upper-half primes require eleven exterior sites. All three 14-term identities avoiding 11,13,17 at cutoff 7 are certified. Unrestricted pointwise divergence remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "unit fractions",
+    "harmonic crossing",
+    "forbidden prime factors",
+    "bilinear exponential sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"
+    },
+    {
+      "target": "sci:sha256:18f0ac8013cda3ee1fdcbe05c60937c6a44d4ae1cb5b5e234bd8f65d0d5ea8c2"
+    },
+    {
+      "target": "sci:sha256:69c0c3074b1b3e4f5256f9801446216db571b61ce789269b5a7361a9ba221d1a"
+    },
+    {
+      "target": "sci:sha256:358587e06587004056b47ffd532afb8285cf5bc73c472593dd7a0bed07bda9cc"
+    },
+    {
+      "target": "sci:sha256:f1e073897664427ca691381fb3b0f91d2620e2f3d5100227f2b9f7353421b6cf"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:461912f03d4ae36fa7baeb913b63a41f2f070b6c8d6b009dc7550bdedfa60008"
+    }
+  ]
+}
