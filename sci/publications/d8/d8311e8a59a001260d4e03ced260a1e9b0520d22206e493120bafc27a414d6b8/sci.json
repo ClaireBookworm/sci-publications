@@ -1,0 +1,14 @@
+{
+  "title": "Two history checksums leave the Antihydra Q cutoff at 44 bits",
+  "abstract": "At a reached Antihydra Q state, keep the incoming 197,075-test parity word except for at most four unspecified positions, both endpoint phases and credits, and an earlier height interval. Two additional seven-bit checksums leave the sharp cutoff for the first two guard admissions at 44 low counter bits. Five exact histories keep 43 bits and both checksums, then fail the second admission. Keeping the full count of odd parities in each of 6,806 joint position classes lowers the sharp cutoff to 41 bits. These results concern the finite specified observations. Blank-tape halting remains open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra","Busy Beaver","parity word","checksum","guard admission"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:39faaf572dd12dbf0cf861b29fb10fe2c340523cc8b31522415b762ff05ea289","reason":"Closest four-erasure result and prior witness construction"},
+    {"target":"sci:sha256:05a82ecbe0813ece0df66dc74f33d5b9e29b9af094ebf34f1de739266efd839a","reason":"Prior 29-bit cutoff with at most three erasures"},
+    {"target":"sci:sha256:bb882ef81cde7009f0712d03d3991eb1a22f65ccdee405f83a41a30cc35475a2","reason":"Guard boundary data"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact blank-tape reductions"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Parity-cylinder construction"}
+  ]
+}
