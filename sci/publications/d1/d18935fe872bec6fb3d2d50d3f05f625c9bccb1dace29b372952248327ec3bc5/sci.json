@@ -1,0 +1,27 @@
+{
+  "title": "A slow-vacuum Cu–Zr–Al diffraction sum lacks an exact archive time selection",
+  "abstract": "A published slow-vacuum Cu–Zr–Al diffraction refinement describes summing 20 patterns between 3268 and 3704 ms. The public workbook contains 110 distinct complete patterns in those bounds. No contiguous set of 20 covers both endpoints. Three other published summation intervals match their archive counts. For the 17 eligible adjacent selections at the primary wavevector width, centroid dispersion explains 0.462% to 7.207% of summed line-region variance. Fresh archive bytes and an independent XML reader reproduce the clock finding. The exact selection used in the original refinement remains unknown.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "diffraction",
+    "metallic glass",
+    "thermal history",
+    "archive provenance"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
