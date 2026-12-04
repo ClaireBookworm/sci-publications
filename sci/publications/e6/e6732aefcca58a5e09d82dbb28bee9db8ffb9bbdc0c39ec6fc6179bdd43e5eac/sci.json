@@ -1,0 +1,76 @@
+{
+  "title": "Shared factors make symmetric changes more frequent in shortest Egyptian fraction expansions",
+  "abstract": "At x=N−1, replace two occupied denominators 2x−d and 2x+d in a shortest Egyptian fraction expansion by three vacant sites x<y<z of equal reciprocal sum. Requiring y≥x^γ and z≥y^γ, the number of cutoffs in [X,2X] where every shortest expansion admits a change is X^(1−γ(γ−2)/2+o(1)) for (√29−1)/2≤γ<(1+√13)/2. At 9/4 the exponent is 23/32 for all widths and 7/10 for widths coprime to x. Two independent counts identify the shared gcd. The 23/32 exponent persists when the donor sum may differ from 4x by X^δ for any fixed 0≤δ<1/48. Almost every eligible cutoff in this larger family forces exact symmetry. At the critical β=(1+√13)/2, odd donors achieve spacing β+(log(4)/√13+o(1))/log x on X^(1−(3−β)/2+o(1)) cutoffs. This optimal coefficient also determines the exponential rate at which the finite above-critical catalogues grow. Above the lower threshold, almost all eligible cutoffs have logarithmic length excess throughout each fixed sublinear-power neighborhood. Exactly 51 symmetric changes at the first site attain 7/3 over all cutoffs. Two complete integer searches recover the same list. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "symmetric denominators",
+    "prime powers",
+    "Diophantine approximation",
+    "exceptional cutoffs"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on what forces short Egyptian fraction sums to use extra terms."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Pointwise problem."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus bound."
+    },
+    {
+      "target": "sci:sha256:af42fead4001e2d13dccd5b1b934eb189dd3b46efb5cdb663fb33aa0965f35d3",
+      "reason": "Closest common-square family. The present upper count includes quadratic and mixed squares."
+    },
+    {
+      "target": "sci:sha256:7e15c7648ebe6e2f5c3e03e894ed706a430da3aff12beb46b65cb656d440e9c5",
+      "reason": "Earlier integral changes and sharp spacing."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform length bound for compatibility on each optimum."
+    },
+    {
+      "target": "https://doi.org/10.1112/plms/s3-64.2.265",
+      "reason": "Polynomial upper bound for the least prime in a reduced progression."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Current finite problem report."
+    },
+    {
+      "target": "sci:sha256:83c5b38e5b88e7653b267c0345cee4ee1f8cfdf130c992fece1f5fac152aaca5",
+      "reason": "Closest sharp limiting exponent and centered remainder-four construction."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent lower certificate for cutoff 22."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/local-estimates.md",
+      "reason": "Cover of starts with small length excess."
+    },
+    {
+      "target": "https://ics.uci.edu/~eppstein/numth/egypt/force.html",
+      "reason": "Classical divisor certificate for a two-term reciprocal sum."
+    },
+    {
+      "target": "https://github.com/qorud02/erdos-295-k18/blob/f1edd92177bb2fda9910d802c2e4b018fb595d9b/certificates-extension.json",
+      "reason": "Bae’s explicit cutoff-21 input."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "Original exact inputs at 21 and 22."
+    }
+  ]
+}
