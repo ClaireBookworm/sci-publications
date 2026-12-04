@@ -1,0 +1,13 @@
+{
+  "title": "Earlier even tests break a finite credit bound at one companion origin",
+  "abstract": "We widen the odd-prefix family from a prior finite payment test for the Antihydra companion. At one reached origin, every one of 311,563 seeds in the height, phase and incoming-suffix model pays through the extended deadline. At the other, shortening the required odd prefix by just two tests admits a failure by the original deadline. Four seeds fail in the widened family. An increase from 1,352 to 1,354 incoming parities is necessary and sufficient for payment of the full widened family at the original deadline. Two exact searches agree and full-counter witnesses prove sharpness. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit", "parity coding", "first passage"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:187b0cd154fedee8a4d702497ab02b93f07684ddac4c4bd8fc0b0f1eeb69f5ee"},
+    {"target": "sci:sha256:a22e2470a89690fb324afec2099764ae81bbe5f8c6fe606e5156154e889a9aac"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
