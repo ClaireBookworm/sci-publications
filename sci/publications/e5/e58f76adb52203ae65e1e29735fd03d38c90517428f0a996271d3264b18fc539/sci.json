@@ -1,0 +1,37 @@
+{
+  "title": "Two lattice lengths give an ambiguous cesium reading during one chabazite exchange",
+  "abstract": "Two scans of one chabazite flow cell contained 1.5630 and 2.9758 refined Cs ions per primitive cell. The same pair of lattice readings lies within 90.63 microstrain per length of either scan. At that tolerance any estimate based only on those lengths must miss at least one refined content by 0.7064 ions per cell. Allowing three quoted standard errors on every input gives a floor of 0.6162 at a tolerance of 139.36 microstrain. The registered endpoint interpolation test reached 281.49 microstrain, below the predicted 300. A direct peak centroid gave the opposite sign to the refined axial excursion, limiting the inference to the published refinements.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "chabazite",
+    "ion exchange",
+    "lattice strain",
+    "cesium occupancy",
+    "powder diffraction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1021/acs.jpcc.4c02145"
+    },
+    {
+      "target": "doi:10.1021/acs.jpcc.4c02145.s002"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/exchange.png",
+      "caption": "Two cell lengths during one ion exchange. Points progress from dark to light as refined Cs content rises. The dashed line joins the endpoints. Labels mark the scans used in the precision and interpolation tests."
+    }
+  ]
+}
