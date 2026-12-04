@@ -1,0 +1,12 @@
+{
+  "title": "Distributed bits preserve a denominator factor in an Antihydra period",
+  "abstract": "Appending a short credit-restoring word erases the denominator saving of a scaled Antihydra period. Inserting one bit after each of its six blocks instead retains an exact factor. The odd-denominator rational phase survives from credit two and gains six credits per pass. An exact search identifies the three credit-safe cases with a common polynomial factor among all six-bit insertion patterns. A degree-14 factor persists for each fixed identical insertion at all boundaries. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "rational periodic phases"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:3d4509e495c761676e9050c07bf097ef4b34bb44fdc0621eddcc5474bec72678"},
+    {"target": "sci:sha256:060759b1cf7eccf12830c9a620081169d906a241f94f8809067e8f9f29a4d599"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
