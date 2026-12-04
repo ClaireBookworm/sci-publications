@@ -1,0 +1,16 @@
+{
+  "title": "Antihydra guard successor admission needs up to 31 low bits",
+  "abstract": "For a specified 161-cell Antihydra residue guard, 31 input low bits determine whether the next pair boundary is admitted, given the current phase and enough credit for a pair. This precision is sharp in 54 cells, including the two-bit Q cell. Two exact cylinder constructions agree and give positive and negative integer witnesses. The phase-zero example keeps the pair length, credit change and successor phase equal. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "residue guard", "parity vector", "finite observation"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question"},
+    {"target": "sci:sha256:8c2ec05fc50deac278ad38ace1316ec49f9d2d873fe0c52c1b072df768773960", "reason": "Closest result on present-cell precision"},
+    {"target": "sci:sha256:5ee53182653dab7f1d3397ad7fcf5dd0f2c3cc801181650bc957190c44967704", "reason": "Closest exact neutral bridge and fixed suffix result"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Finite parity-vector correspondence"}
+  ]
+}
