@@ -1,0 +1,37 @@
+{
+  "title": "Exact return cylinders for one Antihydra observation",
+  "abstract": "For the exact Antihydra counter observation (0,150) modulo 83 and 256, with gaps 7 or 8 in phase A and 7 to 9 in phase B, nine parity words give two-gap returns. The conditional density of n consecutive unguarded returns is (21/131072)^n in either signed domain. Credit three is sharp for arbitrarily long finite witnesses and no integer has an eventually periodic return-word sequence. Across the first 33,554,645 signed tests of each blank tape, the companion has one return and Antihydra has none. Both halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity",
+    "credit",
+    "Turing machines"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:1e893c9e86f197fbabb6e0aae754ad85a3aa7a525a409bb5f474fa710c16015b"
+    },
+    {
+      "target": "sci:sha256:9b3efdecc7c60c7179e5cc94f0333536a0cdeb697f75eeff0069de92ec3bcafb"
+    },
+    {
+      "target": "sci:sha256:bd469a7f1cca2178648ff62a462d5a06f5421b4ba95677eb2054797a093b5a1b"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4153/CJM-1996-060-x"
+    }
+  ]
+}
