@@ -1,0 +1,12 @@
+{
+  "title": "Endpoint valuation tests for degree-two Antihydra periods",
+  "abstract": "Two local valuation tests constrain degree-two cancellation in the six-block Antihydra period family. One carry computes the exact two-adic valuation of the minimum pair with insertion-end corrections. A separate three-adic test reads terminal copies of 100 and at most two more bits. At scale one and insertion parameter 13, two exact scans find no complete degree-two rotation in either 33,554,645-test blank prefix. All 567 planted rotations of known degree-two words pass both tests. Both ordinary blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "p-adic valuation"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:6d286b616d832ccf436ea728f800a03902832241cb0b6b5d8d91953ec17e6834"},
+    {"target": "sci:sha256:967e001316f0e6089d277d36ab7a35f00e5797f0f33a2e095168ea81d086562d"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
