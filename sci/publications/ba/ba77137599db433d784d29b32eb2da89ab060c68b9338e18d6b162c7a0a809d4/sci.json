@@ -1,0 +1,65 @@
+{
+  "title": "A square-root window changes how many prime-labelled splits a short Egyptian fraction expansion admits",
+  "abstract": "Let B end the shortest consecutive harmonic block of length h starting at N. Allow single-term replacements with the larger new denominator between 2B and 2B+H. At almost every cutoff with H equal to the integer part of the square root of B, the greatest and least numbers of independent prime-labelled replacements at a common length h+floor(A log B) are asymptotic to H log 2 and H(log 2)/2, for sufficiently large fixed A. Odd receivers with large factors survive every short head. An inserted half of an even receiver can block its label. We obtain both sharp bounds for all fixed power widths, a sharp cost curve at H proportional to sqrt(Bs) for superlogarithmic s of log-power order, and a strict lower improvement on that curve at true optimum length. For H=floor(B^θ) and θ>1/2, every optimum at every cutoff realizes log product (1−θ+o(1))H log B. For θ>17/30 its count is also asymptotic to −H log θ. Two 45-term optima at 24 have exact counts zero and one. Two 186-term inputs at 92 isolate the obstruction at prime 17. The pointwise growth of the unrestricted excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime factors in short intervals",
+    "Dickman function",
+    "unit fraction splitting"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on excess length above the harmonic lower bound."
+    },
+    {
+      "target": "sci:sha256:a8b6a63403b86e782457530fcbd6daeeed15f475cf42e10f5d3c423b4223e2f9",
+      "reason": "Fixed receiver heights and the strict companion density argument."
+    },
+    {
+      "target": "sci:sha256:06dfce0b2a0760c29325a43bc1479b0f4043f4c64f564ff5376295ed284dfd4b",
+      "reason": "Signed edit prices, short-interval sampling and completion."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Independent finite certificate for the optimum at 24."
+    },
+    {
+      "target": "https://arxiv.org/abs/2409.05761v1",
+      "reason": "All-start smooth-number estimates."
+    },
+    {
+      "target": "https://arxiv.org/abs/1501.04585v4",
+      "reason": "Uniform short averages of bounded multiplicative functions."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01388495",
+      "reason": "Divisor ratios used by the strict companion lemma."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Explicit typical compulsory far sites and length upper bound."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform completion of a proper rational."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "The original pointwise problem."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/critical.png",
+      "caption": "Typical greatest and least switch counts divided by the width at length h+s, for s=floor((log B)^γ), γ>1. The horizontal axis is H/sqrt(Bs). The curves are evaluated from equation (9)."
+    }
+  ]
+}
