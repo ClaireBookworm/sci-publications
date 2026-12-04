@@ -1,0 +1,60 @@
+{
+  "title": "The least total of an Egyptian partition carrying a primorial",
+  "abstract": "Let m(y) be the least ordinary total of a distinct-part partition of reciprocal mass one whose lcm contains every prime through y. Both m(y) and the least threshold for all subsequent totals equal y² log y (log log y)^(1+o(1)). Each differs from the explicit sum of p Z(p) over odd primes through y by O(y² exp(−c log y/log log y)), where Z(p) is the minimum nonempty modular-zero cofactor weight. At a harmonic cutoff crossing p(p+1), the least price of any different prime pattern with the same residue as the cheapest omission has normalized size (log p)²(log log p)^(1+o(1)) for almost all primes. It is attained on a full list of logarithmic excess. At a fixed translated crossing we classify every fixed price rank below, at and above its critical harmonic residue. Exact enumeration through total 260 gives 254 as the first primorial-through-13 total and 222 as the first total carrying 23. Positive prime perturbations also translate the full attainable spectrum. Pointwise divergence in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "integer partitions",
+    "prime divisors",
+    "least common multiple",
+    "primorial",
+    "harmonic sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:bada821b5dd63952430331139f24824958c0a10ede34e497d89804eb8f5b2f56",
+      "reason": "Previous one-prime signed price and weighted count."
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652",
+      "reason": "All-residue cofactor construction."
+    },
+    {
+      "target": "sci:sha256:446183ca7e2f9feecbfebb4fa523249c04f4ceba30c6cc868371cb62184c4473",
+      "reason": "Prime-cofactor numerator condition and fixed-cardinality extremum."
+    },
+    {
+      "target": "sci:sha256:6b9587089fc867dd4d543d7a95310306d05545363617e1d4277a18911b7f793c",
+      "reason": "Sharp adjacent optimum with the same prime-23 cofactor triple."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.01409v2",
+      "reason": "Smooth partition kernels and original finite catalogue."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.02200v2",
+      "reason": "Persistent totals and disjoint-dilation extension."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1",
+      "reason": "Compact-mass completion, Proposition 2."
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650",
+      "reason": "Counting distinct rational subsums."
+    },
+    {
+      "target": "https://ems.press/content/serial-article-files/45522",
+      "reason": "Explicit smooth unit partitions and small exceptions."
+    }
+  ]
+}
