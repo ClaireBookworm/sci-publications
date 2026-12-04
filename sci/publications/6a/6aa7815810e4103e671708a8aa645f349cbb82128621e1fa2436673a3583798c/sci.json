@@ -1,0 +1,43 @@
+{
+  "title": "The centroid and maximum of the (100) band shift in opposite directions in a seeded FAPbI₃ film",
+  "abstract": "In one seeded FAPbI₃ film, increasing the grazing incidence angle shifted the centroid of the (100) band up by 0.00642 inverse angstroms and its smoothed maximum down by 0.01500. The two intensity quartiles moved toward each other. A band near twice the scattering vector had a downward centroid shift. After subtraction of a control film, one common lattice-spacing change missed at least one centroid by 0.00573 inverse angstroms on the first-order scale. Following the two maxima reduced that minimum error to 0.00075. These measurements show how a change in peak shape alters the direction inferred from a film depth scan. Independent films, angular calibration and an independent cesium depth profile are needed for a chemical interpretation.",
+  "keywords": [
+    "perovskite",
+    "GIWAXS",
+    "incidence angle",
+    "diffraction peak",
+    "cesium"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsami.6c11722"
+    },
+    {
+      "target": "doi:10.14459/2026mp1859089"
+    },
+    {
+      "target": "doi:10.1103/PhysRevLett.56.1144"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figure.png",
+      "caption": "The seeded (100) band at two incidence angles, normalized for display, and two position estimates across all 13 angles. The low-q side contracts as the maximum moves toward lower q."
+    }
+  ]
+}
