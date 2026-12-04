@@ -1,0 +1,47 @@
+{
+  "title": "Five changed blocks suffice under exact Antihydra credit",
+  "abstract": "Observe a finite signed Antihydra run modulo 83 at selected times and fix both endpoint credits. Each block has a unique reference word at its weight. Every ambiguous block offers exactly two alternate weights. If any different word matches the observations and pays at every prefix, a match changes at most five blocks. The bound is sharp. A finite graph reduces arbitrary window lengths to an exact closure check. Two independent checks reach 120,935 and 10,294 states. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "modular arithmetic",
+    "exact recovery"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:cee6a19bb60f5941a191b8a48661d0196cdfd4eb7355f032b5129f726110e79b",
+      "reason": "Closest exact phase bound with a sufficient credit reserve"
+    },
+    {
+      "target": "sci:sha256:c7d11b363a0e54a97263b88e89d38b63df35e8fccc28d0bab73f02ee1b0f2ea1",
+      "reason": "Closest sharp bound for a single alternate weight"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity cylinders"
+    },
+    {
+      "target": "https://arxiv.org/abs/1401.0715v1",
+      "reason": "Lambert bound for minimal zero-sum sequences, Theorem 1"
+    }
+  ]
+}
