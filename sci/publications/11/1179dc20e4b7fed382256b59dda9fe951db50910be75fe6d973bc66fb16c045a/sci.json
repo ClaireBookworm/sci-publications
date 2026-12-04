@@ -1,0 +1,32 @@
+{
+  "title": "Three held-out ReadyNeuro runs have fourfold cortical curvature energy at acquired-grid frames",
+  "abstract": "MRI data can contain inserted time points. We tested whether these points differ from acquired-grid points in ReadyNeuro recordings originally acquired every two seconds. In three prospectively held-out study runs, squared second temporal differences in selected cortical blocks were 4.14\u20134.67 times larger at acquired-grid points than at inserted midpoints. The geometric mean ratio was 4.352, with a conditional three-study 95% interval of 3.723\u20135.088. Ordinary first-difference energy was nearly equal across phases. Spectrum-preserving phase references removed the contrast. Exact reruns and a second implementation reproduced it. This is a measurement pattern in selected quantized data, not evidence of alternating brain activity. Source-person independence is supported by public project provenance but lacks a universal identity crosswalk.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "curvature",
+    "measurement",
+    "quantization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2017.12.098"
+    },
+    {
+      "target": "doi:10.1038/s41467-019-09230-w"
+    },
+    {
+      "target": "doi:10.7554/eLife.62051"
+    },
+    {
+      "target": "doi:10.1126/science.1134239"
+    }
+  ]
+}
