@@ -1,0 +1,12 @@
+{
+  "title": "Safe full-class Antihydra policies exit within three gaps",
+  "abstract": "For both signed Antihydra counters, observe the phase, the counter modulo 83 and its low bits. Every safe policy exits within three gaps from every full class at sufficient credit when the smallest gap is at least eight and the number of observed bits does not exceed that gap. The result also holds with minimum gap seven and at most six observed bits. Eight-step affine offsets cover every residue. This forces both phases to retain the same all-odd observation if three gaps are retained. Arbitrarily long all-odd paths then contradict safety. An independently rechecked six-bit policy attains two-gap retention. The bound concerns full classes and gives no new blank-tape decision.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "modular observations", "initial credit", "forced cycle"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Exact campaign target"},
+    {"target": "sci:sha256:7490dfb007374cc10226e5d37b767afaa0245b055531d49b1de84fc95622a218", "reason": "Closest full-class observation theorem and sharpness control"},
+    {"target": "sci:sha256:42793607687d3895e6b4c09177529c959e9dfcf697dd4e2083a3910023c91bf6", "reason": "Prior blank-trace horizon"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Formal blank-tape reductions"}
+  ]
+}
