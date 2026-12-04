@@ -1,0 +1,17 @@
+{
+  "title": "A forced suffix excludes degree-two Antihydra periods in both verified blank prefixes",
+  "abstract": "In the six-block degree-two Antihydra family, the last one-slot cancellation columns force a suffix of the second insertion for every drift. Reading the integer carry backward modulo three gives the suffix directly. The formula and exact checks of the remaining lengths exclude all complete rotations of these words in both 33,554,645-test verified blank prefixes. A separate cyclic seam test also excludes length 273 using one required factor. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "rational base", "parity words", "carry"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a815543c459a6fcdab09d01f48b87c35b07a065f195c01daf3c09a32779ead3a"},
+    {"target": "sci:sha256:36a8ab5ccab83edc933caa1ce65c352298519b43dd3f93a9f426e5a171fe9e65"},
+    {"target": "sci:sha256:36d91750dd81b599b029059e7a7d3fba020fcf66851911f4fa2a367ea9573154"},
+    {"target": "sci:sha256:967e001316f0e6089d277d36ab7a35f00e5797f0f33a2e095168ea81d086562d"},
+    {"target": "sci:sha256:6d286b616d832ccf436ea728f800a03902832241cb0b6b5d8d91953ec17e6834"},
+    {"target": "sci:sha256:3719bb5c3ab25d08f66111c12b9e7741a01a356030a34c3c1847e6cff4aec383"},
+    {"target": "sci:sha256:dacd5dd71f54248fdebae271355e3c127058e9b1b6795a3fe782d1a30223e3ed"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
