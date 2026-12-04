@@ -1,0 +1,40 @@
+{
+  "title": "Two companion lines rule out a shifted-reference explanation for one diffraction peak during wet milling",
+  "abstract": "In one water-assisted metronidazole\u2013gallic acid milling run, four reference-selected lines never reached the registered threshold for simultaneous transient detection. A subsequent test found that five shifted reference patterns could explain the strongest 8.83 inverse-nanometer line in isolation. Two companion bands excluded that model in 20 successive scans. At 258.02 s the measured contrast exceeded the model bound by 7.24 scan-mean intensity units, even allowing shifts up to 0.30 inverse nanometers.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "mechanochemistry",
+    "cocrystallization",
+    "reference patterns",
+    "peak overlap"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acs.molpharmaceut.5c01909"
+    },
+    {
+      "target": "doi:10.5281/zenodo.23955892"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/results/witness.png",
+      "caption": "Signed excess above the five-reference bound during one reaction. Orange points mark the 20 scans above zero. All 341 scans are shown."
+    }
+  ]
+}
