@@ -1,0 +1,40 @@
+{
+  "title": "Low-contrast rigid controls can exceed the row-angle reversal measured in a CsPbBr₃ superlattice image",
+  "abstract": "In a held electron micrograph of oleylamine-capped CsPbBr₃ nanocrystals, the strongest reversal of two row families across three patches requires a 2.16° peak-direction correction under rigid rotation and fixed image distortion. Three disjoint groups require at least 1.4876° each. In 12 additional background permutations, nine low-contrast rigid controls equaled or exceeded the measured maximum. No higher-contrast rigid control exceeded 0.69°. The comparison identifies an angular accuracy requirement and a contrast failure of the readout. The physical source of the measured reversals remains unresolved.",
+  "keywords": [
+    "nanocrystal superlattices",
+    "scanning electron microscopy",
+    "affine distortion",
+    "local orientation",
+    "Fourier analysis"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acsnano.5c20745"
+    },
+    {
+      "target": "doi:10.1021/acsnano.5c20745.s001"
+    },
+    {
+      "target": "doi:10.5281/zenodo.20240852"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/angles.png",
+      "caption": "Each point gives the two row directions in one C18 patch, centered on the respective field medians. The dotted line has slope one. Open points have a competing direction at least 6° away with more than 80% of the selected peak power. The two controls use low-contrast planted signals."
+    }
+  ]
+}
