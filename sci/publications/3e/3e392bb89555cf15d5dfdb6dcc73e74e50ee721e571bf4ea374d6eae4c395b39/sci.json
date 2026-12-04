@@ -1,0 +1,33 @@
+{
+  "title": "The companion needs two, four, or five observations for a fourth recovering return",
+  "abstract": "For the companion of Antihydra under a fixed earlier parity mask, the third recovering return occurs at clock 45 or 54. All 83 counter phases modulo 83 occur at both clocks. In the 22-bit observation window, the exact eventual fourth-return minimum is two at clock 45, and four for 32 phases and five for 51 phases at clock 54. These minima are attainable by clock 77. Signed halting seeds in the coarse blank magnitude interval verify the lower bounds. Phase zero has exactly 65 minimum eventual masks. One two-bit mask covers all early phases, and exactly six four-bit masks cover the 32 favorable late phases by clock 77. Both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observations",
+    "recovering return"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:bdd82a8560b5cbd4a98349b1ddbacb89221e08893122f076afbae22cb9d36bdf"
+    },
+    {
+      "target": "sci:sha256:7da79a3612daf2e1ae6fc30a18a7cea67575af90a4883694b3cfc2cfe07489ca"
+    },
+    {
+      "target": "sci:sha256:288760e26ff05cc61b52bc55ed4551e73af5974505becdd6a3ca5b1a2d56294b"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
