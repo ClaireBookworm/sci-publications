@@ -1,0 +1,67 @@
+{
+  "title": "The height and width of four Egyptian fractions at a prime power",
+  "abstract": "For each fixed floor from 8/3 inclusive to 3 exclusive times a prime power G, four distinct reciprocals summing to 1/G have least possible largest denominator G(p+3)/2 for almost every prime base p, at every exponent. The least width of their three small denominators about 3G is G times (log p)^(1−log 3+o(1)). Its logarithm has Gaussian fluctuations after normalization. The proof gives a Gaussian law for the least divisor spacing of shifted primes, extending the fixed factor-two theorem of Indlekofer and Timofeev. A finite formula covers every fixed floor strictly between 2G and 3G. For a replacement that preserves the other sites of a true optimum, finitely many named vacancies determine the exact height in the upper floor range on the stated prime-power family. Two independent searches certify four different heights at prime 46643 for all exponents. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "divisor spacing",
+    "shifted primes",
+    "minimum height"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on shortest Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "Four-term prime replacements and the critical lower floor."
+    },
+    {
+      "target": "sci:sha256:fb557ed2b1cd9e7134f15de1bedbbef9f65180323823a52dc4b28582525dabbc",
+      "reason": "Prime-density supply and single remote repairs."
+    },
+    {
+      "target": "sci:sha256:cd024bd0f7c360b6f5c26535bab2e14ed291ec3e58a52ccfcb330a5b0ebc1913",
+      "reason": "Earlier four-site minimum with no lower floor."
+    },
+    {
+      "target": "sci:sha256:0b5b3a47ad07e1640c33e1140a859a37da048f11d575d0ae39b8acd610cdd26e",
+      "reason": "Moment obstruction for different remote subtotals."
+    },
+    {
+      "target": "sci:sha256:a35077d7719d8e5e5a192cf259733d2cc58b4f96b36e3af33eed4bab4bed4535",
+      "reason": "Original finite optimum lists and insertion prices."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff-23 certificate."
+    },
+    {
+      "target": "https://doi.org/10.5486/pmd.2002.2553",
+      "reason": "Earlier close divisors at shifted primes."
+    },
+    {
+      "target": "https://tenenb.perso.math.cnrs.fr/PPP/RST.pdf",
+      "reason": "Ordinary integer Gaussian spacing law and estimates."
+    },
+    {
+      "target": "https://doi.org/10.1093/imrn/rnaf079",
+      "reason": "Small prime factors of shifted primes."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/605bbad7753c7999f6d1eb9e3e0432f471767599/erdos/295/compulsory-denominators/compulsory-denominators.typ",
+      "reason": "Fixed-weight disjoint representations."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus result."
+    }
+  ]
+}
