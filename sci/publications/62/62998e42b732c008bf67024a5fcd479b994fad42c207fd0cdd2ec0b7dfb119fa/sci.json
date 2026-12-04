@@ -1,0 +1,15 @@
+{
+  "title": "Guarded Antihydra layouts require saved parity information",
+  "abstract": "For equal-weight mixed words in a six-slot Antihydra layout at scale m, a chronological split reduces zero-endpoint acceptance to equality of early and late masks. With the cut credit and counter residue supplied, the exact deterministic state count at base-three precision d is the middle binomial coefficient on the unseen early bits. Any modulus with no saved state must be a multiple of 3^{18m-2}, even when the verifier observes the remaining counter residues. An exact verifier with the full counter checks all credits by one forward sweep and uses bounded integer carries. These finite results use signed integer seeds. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "carry", "deterministic streaming"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:40189c9b75af196074f08f5e7343b6a890e64a96ff9282dd6aca28989924cf9e"},
+    {"target": "sci:sha256:498f15022a417c43b1f9132bbf97955e5abe372889b6f64f12bbf51b14e1e2c4"},
+    {"target": "sci:sha256:d1cf0fe13714cf20708a2cf907af0e82cab3c962472899fc166d481304150a77"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://theory.stanford.edu/~tim/w15/l/l1.pdf"}
+  ]
+}
