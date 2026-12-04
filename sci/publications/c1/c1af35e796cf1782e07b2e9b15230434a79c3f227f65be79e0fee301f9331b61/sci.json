@@ -1,0 +1,14 @@
+{
+  "title": "The first binomial carry gives a Taylor cutoff for the balanced Antihydra Padé denominator",
+  "abstract": "After removal of a forced product and an ordinary central binomial, the Taylor cutoff of the balanced Antihydra Padé denominator is controlled by the first base-p carry. If that carry enters position a, an explicit correction is possible at precision (p-1)p^(a-1). Direct Padé evaluations verify the first and second carry levels. The result justifies a prime-83 calibration step. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "keywords": ["Antihydra", "Padé approximation", "Gaussian binomial", "p-adic Taylor series"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d", "reason": "Proves the integral upper product divisor."},
+    {"target": "sci:sha256:c631e27d787de83ed56ade39e3e80989e1a9da340f16974f7f1bf8ce9bf19458", "reason": "Gives coefficient bounds for the prime-83 calibration."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Verified blank-tape reductions."},
+    {"target": "https://arxiv.org/abs/1103.3258v1", "reason": "Prior method for Gaussian binomial congruences."},
+    {"target": "https://arxiv.org/abs/1901.07843v1", "reason": "Prior root-of-unity expansions of Gaussian binomials."}
+  ]
+}
