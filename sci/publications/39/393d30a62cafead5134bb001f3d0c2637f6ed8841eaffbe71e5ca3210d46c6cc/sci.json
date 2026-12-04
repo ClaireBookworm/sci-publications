@@ -1,0 +1,53 @@
+{
+  "title": "Four missing binary digits confine short Egyptian fractions to one gap between selected prime powers",
+  "abstract": "Let B end the first consecutive harmonic block from N whose sum reaches one, and h be its length. On every sufficiently large dyadic band 0.899Q≤N≤0.900Q, Q=2^m, all but at most one prime cutoff force Q/4 to divide the reduced sum’s denominator beyond B in every identity through h+3 terms. All failures, including composite cutoffs, lie in one computable gap between prime powers outside 17 odd bases. They share one numerical greatest denominator. At infinitely many adjacent pairs 31^j and 31^j+1 the next base-31 digit excludes simultaneous failure, even though the first digit allows it. Across adjacent cutoffs q=p^j and q+1 its sharp local edit price is 2−B(q+1)/(2q) for q≥10000 and odd p outside those bases. At two it is 1−B(q+1)/(3q). Charging every multiple of p increases this least price only at 2, 7, 37 and 41. At cutoffs 8 and 9 charging all even sites raises the least paired length excess from two to three at the same minimum price 1/24. Every price is attained in full lists sharing the greatest term and having logarithmic excess. At Q=2^245 a loss of the binary power at h+3 forces 68 specified odd prime powers into that one term. At all 66 cutoffs 58917 through 58982 two denominators above 2^4096 are necessary at h+3. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime powers",
+    "harmonic sums",
+    "rational reconstruction",
+    "unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0506a75e32d5a291e0b6266e6cacc94b721d21ee527a46f2d0c49c04bba686a2"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:fe83f6fecb51fcb21fb5eb8aa995c8f0c3058dfbb6c6ce62c3de68b201801651"
+    },
+    {
+      "target": "sci:sha256:358587e06587004056b47ffd532afb8285cf5bc73c472593dd7a0bed07bda9cc"
+    },
+    {
+      "target": "sci:sha256:e3c352568d21e8413b3db9b2660b0494cf7c8d3b001a6e9d635948806f474416"
+    },
+    {
+      "target": "sci:sha256:3d1bab0a95ef7da6cf868c06fed3aeef786c051aee8dbbaeb0bf5e5859f07d75"
+    },
+    {
+      "target": "sci:sha256:301e855d3e5ad8284b08d886dd9038cd05afd983eb0e97d7968b8a3e8e354605"
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca"
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196"
+    },
+    {
+      "target": "sci:sha256:461912f03d4ae36fa7baeb913b63a41f2f070b6c8d6b009dc7550bdedfa60008"
+    }
+  ]
+}
