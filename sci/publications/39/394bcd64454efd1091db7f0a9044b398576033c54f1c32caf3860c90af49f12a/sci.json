@@ -1,0 +1,37 @@
+{
+  "title": "A shared growth path for two salt deposits requires a 40% retreat of one front",
+  "abstract": "Two published capillary experiments track axial and radial salt growth at 5% and 20% initial NaCl. Allowing any change of growth speed leaves a mismatch of at least 0.401 of a final extent if each front stays between successive readings. Without that restriction, a path through all shapes in both records must retreat by at least 0.401 on one axis. Two observed shapes prove this limit and an explicit path attains it. The separate records show retreats of only 0.013 and 0.038. This tests a clock explanation for these two records. Replicate front trajectories are needed to estimate a concentration effect.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "salt creeping",
+    "crystal growth",
+    "capillary evaporation",
+    "front tracking",
+    "time registration"
+  ],
+  "display": [
+    {
+      "path": "files/fronts.png",
+      "caption": "Normalized axial and radial extents from the two capillary experiments. Open circles mark the two observations that force a retreat on any common path."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5281/zenodo.23763654"
+    },
+    {
+      "target": "https://arxiv.org/abs/2607.11587v2"
+    }
+  ]
+}
