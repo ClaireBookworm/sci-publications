@@ -1,0 +1,14 @@
+{
+  "title": "Two later residue refinements extend an Antihydra credit guard to 23 pairs",
+  "abstract": "Keep Q complete and 20 first classes at width 12. Start the 440 sampled later classes at width 17. Exactly two later classes need an eighteenth bit for a finite uniform credit in this depth-23 guard under the fixed pair rule. The two refinements give sharp Q credit 21. All 20 sampled blank-tape trajectories exit on pair 24. At depth eight width 17 bypasses the previous width-16 cut with no first-layer refinement. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "residue classes", "credit potential", "path lifting"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:3361f62d51aa9421d991b1de2528d9673d2d03a881dac620b1999ea23a81dfaf","reason":"Closest exact path lift and width-16 cut"},
+    {"target":"sci:sha256:b8ae5ec94ae1509f74cb9fa47da71c766f88765734bc7760eb918d711d6cda7e","reason":"Width-12 first-exit guard"},
+    {"target":"sci:sha256:980c6b561b86fdd5f7f337d4eb6487e9522e0da5bb1339ed07b87326f97e71b6","reason":"Fixed phase B rule"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal machine reductions"},
+    {"target":"https://doi.org/10.1007/s10703-010-0105-x","reason":"Finite initial-credit method"}
+  ]
+}
