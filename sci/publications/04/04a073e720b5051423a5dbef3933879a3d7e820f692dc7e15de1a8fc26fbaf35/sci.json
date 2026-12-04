@@ -1,0 +1,14 @@
+{
+  "title": "The Antihydra Padé shift test holds at every precision for fixed widths",
+  "abstract": "Fix an ordinary balanced width index of at least two at the Antihydra evaluation point. The normalized denominator has one prime-83 shift zero in each phase. For width digit 45, a single numerator valuation at that zero and the carry count give the exact maximum common exponent. The other width digits have a capped numerator test. The two phases have the same denominator and opposite centered even corrections after translation. Exact arithmetic checks the width-45 obstruction and a small-width correction. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "keywords": ["Antihydra", "Padé approximation", "Hensel lifting", "p-adic interpolation"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:4408a1e44cbe23edd297b099a64a34577fb514474fccfb1e5cf2b83b9e6a2532", "reason": "Nearest prior criterion with a width cutoff"},
+    {"target": "sci:sha256:4aaac11baabe76883f32317d05c9f092bac27f9b5a0cf6f4a3445bf5aa8b2465", "reason": "Normalized field forms"},
+    {"target": "sci:sha256:1066a008cfeb7df59dd4bf653c34f0a91809bf8e697bc113bb24c73cc4997ee1", "reason": "Joint width digit control"},
+    {"target": "sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d", "reason": "Laurent integrality"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Verified machine reductions"}
+  ]
+}
