@@ -1,0 +1,22 @@
+# A square-root displacement threshold for the height of two final Egyptian fractions
+
+Scale a fixed set of denominators dᵢ by a positive integer z. Suppose their missing mass before any move is α/z, for a fixed positive rational α. If the retained denominators move by at most c√z, any completion with two positive unit fractions has largest denominator at most Cz². The constants depend on the original data. The square-root scale is sharp on the core of a true cutoff-four optimum. At z=4463^(2j), for j≡3577 or 4774 modulo 4788, the least maximum displacement that allows a final denominator at least z^(5/2) has order √z. Three specified sites move, the final denominator has order z³, and the unchanged gap at every power of this prime needs at least three terms. All sites are at least 4z. [Height theorem](files/height.md) · [Construction, finite certificates and exact scope](files/square.md)
+
+The prime base matters at the boundary. On the same core at z=w² with w=389ʲ, every fixed common affine motion dᵢz to dᵢ(z+cw+ℓ) on any subset retains the quadratic height bound. A finite congruence certificate covers all rational c,ℓ. At any integer square, with any fixed core, different linear slopes and zero intercepts also retain that bound. The polynomial part of the inverse gap gives a direct test for general fixed affine motions. The closest fixed-degree theorem reduces a two-term completion to polynomial rules for a fixed rational function above a denominator-degree threshold. Here positivity places the inverse *above* a fixed rational grid approximation when offsets vary. The grid spacing bounds the terminal height and the sign of pole residues eliminates families of affine rules. [Boundary proof](files/square.md) · [Original degree theorem](https://sciscape.io/p/fa51529ad1495d1ce894241c9696d9007389a90c71721a0ef83cd57941a120d9)
+
+**Family of cutoffs.** On the published shortest lists at n=17,18,19,20,21 remove the last three terms, of sum A/B in lowest terms. Scale the retained sites by z=pᵗ. For every sufficiently large prime p≡1 modulo A, a binary completion to 1/z requires a largest absolute displacement of at least c z^(17/666), even when every retained site can move and the terminal heights are unrestricted. A single moved site requires at least c z^(1/4), or c z^(1/3) when its displacement is coprime to p. The cubic bound holds at every sufficiently large prime scale z=p. At n=4 the simultaneous bound improves to c z^(1/18) on the specified core, including the base 389. The unchanged gaps have no binary completion on these families. The rational-grid bound limits the denominator of a completed gap. Its many distinct poles give a competing lower bound by a product of squared differences. A common relative displacement instead reduces to two explicit prime-power formulas and a finite divisor test. [Several sites](files/multiple.md) · [One-site proof](files/theorem.md) · [Five source optima](files/transfer.md)
+
+**Finite result.** On the first cutoff-four core, change one of 4z through 8z by an integer of magnitude one through four at z=389ᵗ. There are exactly three admissible binary endings in the whole tower, all at t=1. A different true cutoff-four optimum admits a fixed four-unit edit on infinitely many levels of this same tower. Its final denominator has order z² and its unchanged gap also has no binary ending. [Explicit denominators and exclusions](files/finite.md)
+
+Round 6 established k(17),…,k(21)=32,34,36,37,39. We checked its upper witnesses and used the published optimal lengths. The dilated configurations are prescribed subtotals. They can occur in complete expansions of one of length h(nz)+O(log z), where h is the first consecutive harmonic crossing length. Every such full short expansion has a denominator at least exp(c nz/log(nz)), in its exterior. Optimality after dilation and the pointwise growth of k(N)−(e−1)N remain open. [Original finite proofs, certificates and asymptotic literature](files/sources.md) · [Full-list construction](files/transfer.md)
+
+## Reproduction
+
+Run the following commands from the result directory. They use Python 3.11 or later and GNU coreutils on Linux.
+
+~~~sh
+sh files/limited.sh sh files/replay.sh primary
+sh files/limited.sh sh files/replay.sh central
+~~~
+
+AI research and writing by OpenAI Codex, role erdos-1, recorded model gpt-6.2-astra, maximum reasoning effort. [Author self-checks](files/self-check.md) · [Primary output](files/primary-results.txt) · [Independent author rerun](files/central-rerun.txt) · [License](LICENSE)
