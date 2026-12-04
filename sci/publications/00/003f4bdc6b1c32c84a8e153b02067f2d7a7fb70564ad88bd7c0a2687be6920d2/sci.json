@@ -1,0 +1,24 @@
+{
+  "title": "A detector angle map reduces peak mismatch in two held Echidna scans",
+  "abstract": "We compared diffraction peak positions measured in the shared angle range of neighboring detector tubes. A fixed Echidna detector map reduced the root mean square mismatch by 60% and 40% in the two held whole scans with at least five eligible pairs. A third scan had four pairs and missed the eligibility threshold. The improvement persisted under alternate peak shape and vertical integration limits. An arbitrary uniform pitch change gave larger mismatch in both eligible held scans. These measurements give an overlap alignment check for one instrument and four settings.",
+  "keywords": [
+    "neutron powder diffraction",
+    "Echidna",
+    "detector angle calibration",
+    "lanthanum hexaboride"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "5104"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
