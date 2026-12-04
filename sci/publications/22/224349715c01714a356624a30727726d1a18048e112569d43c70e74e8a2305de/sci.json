@@ -1,0 +1,71 @@
+{
+  "title": "A numerical tail leaves only boundedly many joint prime contributions in one-extra-term Egyptian fractions",
+  "abstract": "At every sufficiently large cutoff N, fix the positive numerical sum of a suffix of an Egyptian fraction expansion of length at most h(N)+1, where h is the first harmonic crossing length. Across all suffix positions, the rational head contributions at every prime in a fixed proportional band form only boundedly many joint vectors. For primes separated from multiples at the endpoint, these vectors are unique outside a polylogarithmic set of possible cutoffs. At every 5 ≤ N ≤ 10^30 the penultimate denominator is strictly below B(N)^2/4, with B the first crossing endpoint and the greatest denominator unrestricted. Two exact checks cover 177 lower crossings above cutoff 31 and all 3045 eligible cores. Above B = 2^22 an explicit upper Farey neighbor selects the only possible greatest term for the nonconsecutive branch. At cutoff 4 one positive suffix realizes five joint vectors. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "prime residues",
+    "rational reconstruction",
+    "continued fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:823d86c4d2cc6bc77e573d8e94f9a1bfb8aeeb229cb96c68dcdceadadd40a632",
+      "reason": "Prior fixed-height recovery and polynomially many choices at logarithmic excess."
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57",
+      "reason": "The established common numerical suffix and consecutive-prefix alternative."
+    },
+    {
+      "target": "sci:sha256:f2c665cac1fb4cd398495534a62b1f7b0113cea4fed370f10eab5a8f0c86a011",
+      "reason": "Prior polynomial penultimate bound through 10^1000 and common last units."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Candidate numerical tails from prime residues."
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474",
+      "reason": "Earlier complementary-divisor congruence with an edit lcm."
+    },
+    {
+      "target": "sci:sha256:e00d56f973e87eb7ed530bb49a16c1d180b470ee9df5f51b9ecddb9c67fda877",
+      "reason": "Integer partitions encoding near-consecutive heads."
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a",
+      "reason": "Harmonic crossings, rational endpoints and the compulsory prefix at h."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent cutoff-22 result and exact upper witnesses."
+    },
+    {
+      "target": "sci:sha256:457e95d28ad5cf5797886a3a23e1e85e779a24d3cb4209127cf99f1977793220",
+      "reason": "Two-term completion test on the pre-crossing block through ten million."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus solution."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.11354v3",
+      "reason": "Approximation of harmonic endpoints using odd coordinates near e."
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Prime-power enumeration of restricted Egyptian fractions."
+    }
+  ]
+}
