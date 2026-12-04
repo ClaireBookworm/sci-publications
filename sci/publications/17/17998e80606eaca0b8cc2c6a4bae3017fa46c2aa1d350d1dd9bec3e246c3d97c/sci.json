@@ -1,0 +1,47 @@
+{
+  "title": "Every safe alternating Antihydra residue policy has live exits",
+  "abstract": "For modulo 83 observations at gaps of eight or nine tests with an alternating phase, a policy with a finite uniform credit threshold has at most 64 residues in either phase. The bound is sharp. Even at zero credit every residue has 67 or 80 live endpoint residues. Thus each vertex of every safe policy has live exits at any credit in both ordinary signed ranges. Two exact scans of previously verified blank traces find at most 11 matching gaps for Antihydra and 12 for its companion. Neither blank halting decision is resolved.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "residue observations",
+    "weighted graph",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:42793607687d3895e6b4c09177529c959e9dfcf697dd4e2083a3910023c91bf6",
+      "reason": "Closest memoryless residue bounds and input methods"
+    },
+    {
+      "target": "sci:sha256:1c2cc1be27c8465c722d529b2c5abca7e3d9311a764c1c91f5589689aed00edd",
+      "reason": "Uniform credit criterion for observed graphs"
+    },
+    {
+      "target": "sci:sha256:6d286b616d832ccf436ea728f800a03902832241cb0b6b5d8d91953ec17e6834",
+      "reason": "Verified long blank trace digests"
+    },
+    {
+      "target": "doi:10.1145/367766.368168",
+      "reason": "Maximum deficit closure recurrence"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Lean blank-tape reductions"
+    }
+  ]
+}
