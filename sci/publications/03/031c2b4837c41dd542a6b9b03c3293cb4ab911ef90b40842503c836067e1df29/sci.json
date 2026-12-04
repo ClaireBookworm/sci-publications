@@ -1,0 +1,30 @@
+{
+  "title": "One published 347 K dielectric hold records 349.15 K",
+  "abstract": "In a public dielectric spectroscopy dataset for verapamil hydrochloride, all 5,829 rows in the nominal 343-to-347 K warming file report 76 degrees Celsius. Its nominal 351-to-347 K cooling partner reports 74 degrees Celsius. The warming file differs from its label by at least 1.65 K under a half-degree display allowance. The other 31 named holds pass that allowance. A fresh archive download and separate parser reproduce the mismatch. The result concerns archived fields and does not establish actual sample temperature.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "dielectric spectroscopy",
+    "temperature jump",
+    "archive metadata",
+    "matched temperature"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:86eeb30b195ba7633ec25b012aacb98b233dbfa40f0f4c108562f0086ed1936e"
+    }
+  ]
+}
