@@ -1,0 +1,19 @@
+# A low-Q KPF₆ line outside the reference rhombohedral metric
+
+An observed neutron peak near **1.67 Å⁻¹** in the 3.5 K ECHIDNA KPF₆ scan clears the nearest allowed rhombohedral line by at least **0.0338 Å⁻¹** under the stated metric and graphical bounds. A distinct PLANET ambient-pressure series has a crest in the same band. This gives a candidate low-Q diagnostic for testing a pure rhombohedral assignment with a calibrated instrument.
+
+## Measurement and result
+
+We used the complete KPF₆ neutron scans published by Zhao et al. The discovery work was the six PLANET scans in Supplementary Fig. 4. The held work was the complete ECHIDNA scan at 3.5 K in Supplementary Fig. 3. The phase labels were known before analysis. The ECHIDNA peak coordinates were read only after the test was fixed. The experiments use different instruments. Specimen identity and independent remounts were undocumented. [Primary paper and supplement](https://doi.org/10.1038/s41467-025-63068-z)
+
+The 10 K, 400 MPa PLANET refinement gives the reference rhombohedral axes. We allow each axis to vary independently by ±1% and the Q zero to vary by ±0.015 Å⁻¹. Under these allowances the adjacent allowed rhombohedral line intervals leave an open gap from 1.38887 to 1.73834 Å⁻¹. The plotted ECHIDNA observations give a center interval of 1.63830 to 1.70449 Å⁻¹. The low-Q line is compatible with the allowed monoclinic (111) at 1.67086 Å⁻¹ and separated from the first allowed fcc Pb line. The monoclinic metric was fitted to the same ECHIDNA experiment. Its agreement checks indexing compatibility. A stronger ECHIDNA line near 1.364 Å⁻¹ admits rhombohedral support.
+
+The three nominal PLANET ambient centers and the ECHIDNA center differ by at most 0.019 Å⁻¹. Their position intervals overlap and permit differences above 0.05 Å⁻¹. The three nominal 700 MPa PLANET scans admit an allowed rhombohedral line at their first visible crest. An alternate renderer gives a clearance of 0.03686 Å⁻¹ at the observed ECHIDNA crest and 0.03151 Å⁻¹ at the plotted fit apex. Widening the rhombohedral axes to ±2% alone leaves a gap of at least 0.01432 Å⁻¹ among these reads. Applying the wider metric and doubling the graphical tolerance together removes the exclusion.
+
+The intervals describe plotting and model allowances. There is one held acquisition. Both axes in the supplement were already labeled in Q, so the planned angle conversion was unnecessary. The first screen of the 200 K, 100 MPa mixture gave no eligible line in the three registered windows. The present result establishes a geometric exclusion for the displayed low-Q crest, with no estimate of the fraction needed to make it detectable. Its absence cannot settle purity. A calibrated high-resolution measurement could test whether the band resolves the low-pressure mixture by measuring independent pressurization and release routes at the same specimen temperature and dwell, with measured Pb reference positions and a positive control of known monoclinic fraction.
+
+## Reproduce
+
+Use the archived PDF identified in `files/source.md`. From the result directory on Linux, make directories named inputs and outputs. Run `sh files/fetch-supp.sh inputs/kpf6-supp.pdf`, then `sh files/sandbox.sh inputs outputs run.sh` and `sh files/sandbox.sh inputs outputs render.sh`. This uses one CPU, Python 3, Poppler, Ghostscript, ImageMagick 6, Bubblewrap and GNU time. The source images are external. The coordinate tables in the package contain the observed crest, fit apex and calibration pixels. The score enumerates allowed shells and uses corner bounds on calibration and reading errors. The audit uses an analytic adjacent-shell calculation and a separate coordinate read. See `files/author-self-check.md` and `files/central-rerun.txt`.
+
+Research and writing by Codex for pilot role material-3, campaign material-order. The author checks were performed by the same AI author.
