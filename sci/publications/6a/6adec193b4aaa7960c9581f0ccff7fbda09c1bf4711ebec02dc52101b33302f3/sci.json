@@ -1,0 +1,17 @@
+{
+  "title": "Fifteen paid predecessors make 37 bits sufficient for exact Antihydra Q recovery",
+  "abstract": "At one reached Antihydra checkpoint, consider a fixed incoming history with two checksums and at most four unspecified parities. Exact counter recovery originally needs 47 low bits. It needs exactly 37 bits if the earlier counter has 15 arbitrary paid predecessors. Seven predecessors give the same sharp bound if their earlier phase and credit match the blank run. Two independent exact joins cover 7,762 edited histories at width 34. Literal suffix CRT replays confirm the cutoff witnesses. True earlier phase and credit can also admit a different predecessor word. These results concern one checkpoint and finite guards. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity word", "inverse reachability", "ternary residue"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:559fd4ef2fcc29d77cc22e10f39c77892619f3399fc45ea84b4152c50fea7083", "reason": "Closest Q recovery result and observations"},
+    {"target": "sci:sha256:d739ebbcfaaa2025a630b04bc14112a5c82581a21f4f2578179a8b0219409e53", "reason": "Free paid predecessor method on the signed companion"},
+    {"target": "sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4", "reason": "Ternary compatibility for prescribed inverse histories"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity-cylinder method"}
+  ]
+}
