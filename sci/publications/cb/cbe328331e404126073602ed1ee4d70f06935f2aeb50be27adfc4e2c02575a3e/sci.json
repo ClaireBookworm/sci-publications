@@ -1,0 +1,14 @@
+{
+  "title": "Fixed credit bounds lookahead for two Antihydra labels",
+  "abstract": "In the signed Antihydra reduction, retain labels (0,150) and (0,225) modulo 83 and 256, and allow gaps of 14 through 26 tests. At starting credit c, a selector uses at most 142+floor((14c+1)/5) low bits to choose a first gap that preserves every feasible depth. For c at least 25, at least 64+14 floor((c-25)/5) bits are necessary in each sign. The proof tracks two current endpoints and charges at least five credit per 14 tests of continued ambiguity. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "lookahead", "credit"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:f6557c337a0d9711c128c4d1b1e9caef3593aa23e8ca56ce14d67a4763a67de9"},
+    {"target": "sci:sha256:860ff2379bd474c4a469c096ba69cd558bc16cd146d823b446d809995255cfb6"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://doi.org/10.1017/CBO9781139195768"}
+  ]
+}
