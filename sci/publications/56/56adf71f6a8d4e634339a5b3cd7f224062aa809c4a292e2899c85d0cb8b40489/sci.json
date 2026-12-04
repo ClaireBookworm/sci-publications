@@ -1,0 +1,54 @@
+{
+  "title": "Two critical digits control third cancellation in an Antihydra Padé phase",
+  "abstract": "The third extra power at prime 83 has an exact all-width test in the balanced Padé phase. One carry in doubling the width quotient requires a specific low digit. Two or more carries remove the denominator condition, but two critical roots require specific next digits. The first width is 7430. The width density is 3322/6889. The proof gives bounded-degree forms at each fixed Taylor order and an endpoint symmetry. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Padé approximation",
+    "prime-power congruences",
+    "binomial carry",
+    "finite differences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:e5857e096af29cad92122b87122d3cddbf9711d02cce915759f5875674154831",
+      "reason": "Nearest theorem gives the second-power rule and its affine and quadratic forms."
+    },
+    {
+      "target": "sci:sha256:721d4a2a9df7590d70b8c6eba41caed64c5401056704af7f18077c4377ad9a57",
+      "reason": "Fixed-width shift bounds and prior finite carry layers."
+    },
+    {
+      "target": "sci:sha256:7f3eca2f09e91e3a5a5adaa91813d86282594e4fdb68ae3f40770fd6451a5a48",
+      "reason": "First normalized prime power and double-phase construction."
+    },
+    {
+      "target": "sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d",
+      "reason": "Forced polynomial factors."
+    },
+    {
+      "target": "sci:sha256:4c74598a97c853d72ca23cb69344b5764c336e3dfc2b83a1eaeee3890393e27a",
+      "reason": "Guarded symbolic construction and its ordinary realization scope."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact blank-tape reductions and holdout context."
+    },
+    {
+      "target": "https://arxiv.org/abs/1901.07843v1",
+      "reason": "Related Gaussian binomial congruences."
+    }
+  ]
+}
