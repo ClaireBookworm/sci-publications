@@ -1,0 +1,15 @@
+{
+  "title": "Eighty-nine to 138 entry bits are necessary in a fixed Antihydra credit guard",
+  "abstract": "For a fixed depth-eight Antihydra guard, 20 reached entries into Q need 89 to 138 low counter bits for a finite uniform credit guarantee through first exit. One less bit permits halting for every finite credit in either signed domain. The corresponding entry widths at the earlier seeds are 103 to 152. All sampled trajectories exit on pair nine. An exact rational transition matrix proves that the formal residue points whose every finite refinement fails have Haar measure zero. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "credit potential", "parity", "path lifting"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:3361f62d51aa9421d991b1de2528d9673d2d03a881dac620b1999ea23a81dfaf","reason":"Closest fixed guard and exact path lift"},
+    {"target":"sci:sha256:20baa5f0a6cc1da331179229364aafc1586f4d92dea28ace8eb34c0728634fc3","reason":"Adjacent guard change"},
+    {"target":"sci:sha256:980c6b561b86fdd5f7f337d4eb6487e9522e0da5bb1339ed07b87326f97e71b6","reason":"Fixed phase B rule"},
+    {"target":"sci:sha256:e5f1947ffa5e8f228f3d3445615d3f07dd24f1419c556bbfb8545d5d616bc7ac","reason":"Exact return densities for a different menu"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal blank-tape reductions"},
+    {"target":"https://doi.org/10.1007/s10703-010-0105-x","reason":"Finite initial-credit method"}
+  ]
+}
