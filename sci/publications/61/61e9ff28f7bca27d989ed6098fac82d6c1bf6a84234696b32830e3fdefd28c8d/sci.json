@@ -1,0 +1,47 @@
+{
+  "title": "Updateable credit labels need 71 and 93 values on two Antihydra cuts",
+  "abstract": "A finite encoding of current credit that updates deterministically after every paid change of plus two or minus one is a residue modulo an integer, up to renaming. In two stopped-width graphs on exact blank-tape prefixes, the minimum numbers of such labels for radius-two credit recovery are 71 and 93. If the decoder sees origin phase, the minima are 25 and 31. If the update also sees the resulting credit residue, the phase-adjusted minima are 24 and 31. A common optimal suffix carries every intermediate conflict to a terminal state. Two separate exact checks agree on every terminal arrival. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit",
+    "finite graph",
+    "modular arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:a7dc087a167ba7f34df2d1acb952bce32ce76af5cb7544413d7f72e4c93b1f38",
+      "reason": "Closest prior result on normalized credit and fixed origin labels"
+    },
+    {
+      "target": "sci:sha256:e234db165364fe49cf551c5e28b175db67a7a2bf5a7abf7ea92a8e37ebc96b01",
+      "reason": "Closest graph result, the two cut definitions and the optimum charges"
+    },
+    {
+      "target": "sci:sha256:c524707cf38c551a1cda72241fb644875e21d65fbc27450196f19f68cc0ed10c",
+      "reason": "The fixed-terminal inverse credit observations that motivate the radius test"
+    },
+    {
+      "target": "sci:sha256:c7d11b363a0e54a97263b88e89d38b63df35e8fccc28d0bab73f02ee1b0f2ea1",
+      "reason": "Licensed exact blank-prefix and raw tape checkers"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Public machine reductions"
+    }
+  ]
+}
