@@ -1,0 +1,38 @@
+{
+  "title": "A square-root bound for adjacent short Egyptian fractions at prime cutoffs",
+  "abstract": "Let h(N) be the first consecutive harmonic crossing length and k(N) the shortest exact Egyptian fraction length. There are O(sqrt(log X/log log X)) primes p up to X with h(p+1)=h(p)+1 at which both cutoffs admit expansions through their own h+1. The previous bound for this set was O(log X/log log X). A four-point integer determinant forces a gap among the reciprocal indices of four cutoffs with the same leaping-convergent multiplier. The argument also bounds moving harmonic deficits over all integer cutoffs. Two independent exact enumerations exclude simultaneous prime success throughout Q₁₀₁ ≤ 2p−1 < Q₂₀₀₁, with Q₀=Q₁=1 and Qᵢ₊₁=(4i+2)Qᵢ+Qᵢ₋₁. The closest normalized deficit to 2/m in that interval occurs uniquely at N=(29Q₁₀₇₃+1)/2 and m=890809. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "continued fractions",
+    "integer determinants",
+    "prime cutoffs"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:dbaf98154a046c9f919002a73e468d4f6ae0f713c3802dbcfdbcc8535fffc984"
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd"
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a"
+    },
+    {
+      "target": "sci:sha256:ba4be56e7b56e81be9e855130d3e7a485953737bc6a4758e54d5a205b8e5a39c"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
