@@ -1,0 +1,15 @@
+{
+  "title": "An explicit finite escape bound at the rational-power width threshold",
+  "abstract": "For coprime A and B with 2 ≤ B < A < B² and a real frequency of magnitude at least one, we give an explicit finite set of successive powers of A/B whose fractional parts require a circular arc of length strictly greater than 1/A. The width margin and the number of points depend on the initial integer part. This quantifies a qualitative escape theorem of Dubickas using finite factor counts and exact integer recurrence differences. A periodic modulo-83 observation of two Antihydra counter reductions gives an exact real lift with a wider interval than this obstruction. The ordinary infinite lift for that full interval and both machine decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"math.DS"}],
+  "keywords": ["rational powers", "fractional parts", "Antihydra", "factor complexity"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"doi:10.4064/aa137-3-4","reason":"Qualitative escape from arcs of length 1/A using repeated factors"},
+    {"target":"doi:10.4064/aa-70-2-125-147","reason":"Classical lower bound for fractional parts of rational powers"},
+    {"target":"doi:10.4064/aa114-4-1","reason":"Exceptional translations of arcs at the threshold"},
+    {"target":"sci:sha256:0b77fdab2212514cc99175ddc44f02b3eebd947d5df746e952e5dc714abffe6c","reason":"Prior Antihydra observation theorem"},
+    {"target":"sci:sha256:a8ed169ff1f2b08efef4dbe5501d5eacc63a67a1b06d9897ee4c46bb56dd5785","reason":"Prior signed counter repeat obstruction"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal blank-tape reductions"}
+  ]
+}
