@@ -1,0 +1,13 @@
+{
+  "title": "Credit floor 16 fails before a million more tests in both Antihydra holdouts",
+  "abstract": "From genuine signed blank-run clocks 14,005,571 and 21,339,721, a 129-test recovery rule needs floor 24 in Antihydra and floor 19 in its companion to advance a million tests. Both exact floors also apply when a dipped inspection stops at its first recovery. At floor 16 the stopped rule moves the companion rejection six tests later. On an infinite relative path, whole and stopped inspections have the same eligible floors because each intervening quiet reset can only lower the stopped balance. A finite difference requires a test beyond the last stopped successor. Two exact programs check the finite bounds and witnesses. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit recovery", "non-halting certificates", "exact computation"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:e65cf1c9d449c6e8c1197dac292fb4dc33fd901fc596c07a32d1a2dd16c8a9c4"},
+    {"target": "sci:sha256:acd3f257eb72e336ba6856153b07507c47b4384149df6bb99a29341217874351"},
+    {"target": "sci:sha256:83c0fd9b905e6665bd1ee54edf6f79c84283e9a2e1cbd1cae229529c6f58a4e3"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
