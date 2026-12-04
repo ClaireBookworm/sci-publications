@@ -1,0 +1,40 @@
+{
+  "title": "Two TaON diffraction lines stay too wide for a uniform size increase from 12 to 22 nm",
+  "abstract": "In a published tantalum oxynitride milling series the reported mean crystallite size rose from 12 nm at two hours to 22 nm at four hours. A paired check of two strong diffraction lines found that both four-hour widths exceed predictions from uniform size-only growth under Gaussian or Lorentzian width addition. At the stronger test line near 32.84 degrees, an approximate four-hour lower width limit of 0.696 degrees exceeds the conservative model ceiling of 0.584 degrees. The check uses archived scans from one milling series. Strain and directional size changes remain possible.",
+  "keywords": [
+    "tantalum oxynitride",
+    "ball milling",
+    "powder diffraction",
+    "crystallite size",
+    "peak width"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acs.inorgchem.6c00957"
+    },
+    {
+      "target": "doi:10.5281/zenodo.23976837"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/widths.png",
+      "caption": "Two strong lines in one TaON milling series. Bars give approximate simultaneous measurement intervals under an affine background. The dashed lines give the largest predicted four-hour width if the intrinsic widths scale by 12/22, with the entire bulk width available as instrumental broadening."
+    }
+  ]
+}
