@@ -1,0 +1,11 @@
+{
+  "title": "Two thermal history labels share one dielectric record in the PMPS archive",
+  "abstract": "The public poly(phenylmethyl siloxane) dielectric archive gives byte-identical files for a 239 K prehold and a named 239-to-245 K jump in 20 nm pores. All 11,221 rows in both files record 245.150 K. A separate 200 nm prehold labeled 253 K records 251.150 K. In the two opposing 245 K jump comparisons held for transfer, the 100 and 200 nm records use different frequency grids. The 200 nm warming record also ends at 21,800 s. A fresh download, byte comparison and independent temperature reader reproduce these results. The records set limits on matched thermal history comparisons in this archive version.",
+  "categories":[{"scheme":"anzsrc2020","code":"401605"}],
+  "keywords":["dielectric spectroscopy","thermal history","nanopore confinement","data provenance"],
+  "citations":[
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target":"sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ]
+}
