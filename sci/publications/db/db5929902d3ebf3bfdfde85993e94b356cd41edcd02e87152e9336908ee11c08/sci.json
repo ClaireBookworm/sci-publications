@@ -1,0 +1,67 @@
+{
+  "title": "Which primes can a short Egyptian fraction split erase?",
+  "abstract": "Let B end the first consecutive block of h reciprocals from N with sum at least one. In a complete expansion, replace one donor by two unused denominators with the larger receiver in (2B,2B+H], H=floor(B^θ). Count the distinct primes erased from the reduced denominator of the moderate edit by independently selectable splits. At one common length h+floor(A log B) for sufficiently large fixed A, the maximum count divided by H tends in density to ρ(1/(1−θ))−ρ(1/θ) for 0<θ<1/2 and to zero for 1/2≤θ<1, with ρ the Dickman function. Arbitrary normalized residues can be prescribed jointly on virtually the whole interior prime band. The sharp log product of freely prescribable primes, divided by H log B, is max(1−2θ,0). The construction averages reciprocal subset-sum collisions over prime moduli and removes interactions between changed sites. At cutoff 77 all 77 residue pairs at 11 and 7 occur on 153-term inputs with both splits physically available. At 24 every residue at 11 occurs one term above the minimum, while two unrestricted checks exclude one of the five possible erasing patterns at the minimum. The pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "modular reciprocal subset sums",
+    "Dickman function",
+    "prime factors in short intervals"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:ba77137599db433d784d29b32eb2da89ab060c68b9338e18d6b162c7a0a809d4",
+      "reason": "Initially integral prime choices in the same shrinking receiver window."
+    },
+    {
+      "target": "sci:sha256:1e1a36d2a5562b5dbfdddfa97c18eb3ea7e314a1c8a8f92726963ea1cfbcd2a8",
+      "reason": "Jointly prescribed small-prime components and a narrow cofactor construction."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Prime-table bounds and complete ordered search and replay."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "The unrestricted optimum at cutoff 24."
+    },
+    {
+      "target": "sci:sha256:e00d56f973e87eb7ed530bb49a16c1d180b470ee9df5f51b9ecddb9c67fda877",
+      "reason": "Localized polynomial for exact moment separation."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/9904181v1",
+      "reason": "Croot’s modular reciprocal subset lemma and fixed-relative-interval corollary."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/9811112v1",
+      "reason": "Martin’s arbitrary modular residue construction using factored denominators."
+    },
+    {
+      "target": "https://arxiv.org/abs/1211.4184v1",
+      "reason": "Fixed-order additive energies of inverses in translated intervals."
+    },
+    {
+      "target": "https://arxiv.org/abs/1501.04585v4",
+      "reason": "Uniform short-interval mean values for bounded multiplicative functions."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform logarithmic-in-the-logarithm completion."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "The unrestricted pointwise question."
+    }
+  ]
+}
