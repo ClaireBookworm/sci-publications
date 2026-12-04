@@ -1,0 +1,35 @@
+{
+  "title": "Coprime factorizations control changes between shortest Egyptian fraction expansions",
+  "abstract": "For at least X/(log X)^(δ+o(1)) cutoffs n in each large dyadic interval [X,2X], shortest distinct Egyptian fraction lists at n and n+1 are connected by replacing 1/n with a positive pair or triple whose common denominator factor is coprime to n. Here δ=Q(3/log 4) and Q(u)=u log u−u+1. The construction gives many disjoint choices at the same cutoff. For a primitive signed change of 1/n with two more sites than n has distinct primes, we determine the exact minimum of the largest changed denominator divided by their gcd at every n≥2. At cutoff 20 every 37-term optimum uses 29. Forbidding 29, 116 and 145 gives the exact minimum 38. At cutoff 21 requiring 116 and 145 gives the exact minimum 40. The original pointwise limit for unrestricted length remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime powers",
+    "localized factorizations",
+    "multiplication table",
+    "unit fraction search"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:c3165797d7083bc7ab7d3baa11c6fae4169a3f9a1efb0f5f74358d4dc987fb1c"
+    },
+    {
+      "target": "sci:sha256:17e00c7c497424bc425da95b7b7a63e94d80b7a4b97946beedabc1b0e9647b05"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:a35077d7719d8e5e5a192cf259733d2cc58b4f96b36e3af33eed4bab4bed4535"
+    }
+  ]
+}
