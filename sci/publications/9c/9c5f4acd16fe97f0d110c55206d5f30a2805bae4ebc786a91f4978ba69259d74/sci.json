@@ -1,0 +1,13 @@
+{
+  "title": "Wider parity windows require deeper inverse checks in two companion cases",
+  "abstract": "At two reached clocks of the Antihydra companion, earlier inverse-depth bounds of 11 and 7 stop ensuring payment when the free terminal parity windows reach 16 and 15 tests. At width 18 the sharp depths rise to 19 and 16. One interior phase sample at offset 4 restores payment at both old depths and leaves multiple words. Exact credit alone needs two samples. Two integer residue computations and an independent forward enumeration agree. The results use the fixed incoming lengths, future probes, and finite credit deadlines. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "inverse ancestry", "parity windows", "credit"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8383725b49ddf388e50cc020940f66c217e82da460f9a9a427edff279c28b1b3"},
+    {"target": "sci:sha256:7a16b4ca3e41c544319c3e492a21050bcc8d5f7039b1bb7caa90d61c67d4e117"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
