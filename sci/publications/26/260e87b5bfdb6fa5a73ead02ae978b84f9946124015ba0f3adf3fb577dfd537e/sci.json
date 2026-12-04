@@ -1,0 +1,13 @@
+{
+  "title": "One cap change repairs the ninth Antihydra companion window",
+  "abstract": "On two exact Antihydra companion cut families with 88,612 cuts, cap 33 accepts eight 129-test windows but gives one paid miss in round nine. Use cap 36 at the no-dip endpoint of round seven and cap 33 elsewhere to accept all nine windows. Of 48 schedules that change one round to a cap in 34–39, precisely the four caps 36–39 at round seven work. The successful fixed caps are 36 and every integer at least 39. The checks use two exact CRT orders and independent signed and reflected replays. The result concerns finite conditional cuts. Blank entry and unbounded continuation are open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit recovery", "parity", "finite invariant"],
+  "categories": [{"scheme":"arxiv","code":"math.NT"}],
+  "citations":[
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:06d5a35e055142b9da64b60ccc63ec8125c6d31359dd71a1e52931dfa8e14bd1"},
+    {"target":"sci:sha256:75a4b2b4a7322a5611542f633771fb9bed800b62899c557eaefa0c3787e8b602"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
