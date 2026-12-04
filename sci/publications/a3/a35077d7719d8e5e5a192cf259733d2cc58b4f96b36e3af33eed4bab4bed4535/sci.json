@@ -1,0 +1,63 @@
+{
+  "title": "How high must a three-term split of a prime unit fraction go?",
+  "abstract": "Let M(p) be the least largest denominator in a split of 1/p into three distinct unit fractions with at least one denominator coprime to p. The lower limit of M(p)/p^(3/2) over primes is one, although for each fixed C the proportion with M(p)≤Cp^(3/2) tends to zero. For fixed B≥2 the number of primes X≤p≤2X with M(p)≤[1+(log X)^(−B)]p^(3/2) has order X/(log X)^(B+1). The first height band is equivalent to a near-square factorization of p+1. At every fixed power tolerance ε>0, a positive lower proportion have height at most p^(3/2+ε). On seven specified shortest expansions at prime cutoffs 17, 19, 23 and 29, four new terms are necessary and sufficient when only the prime is removed. One identical change on all four specified cutoff-23 optima needs five terms. The unrestricted pointwise excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shifted primes",
+    "divisor intervals",
+    "denominator height",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on extra terms in Egyptian fraction expansions."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0401223v5",
+      "reason": "Ford’s divisor distribution and shifted-prime upper and lower bounds."
+    },
+    {
+      "target": "https://arxiv.org/abs/0905.0163v3",
+      "reason": "Koukoulopoulos’s lower bound for shifted primes in short intervals."
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300004708",
+      "reason": "The interval Brun–Titchmarsh inequality."
+    },
+    {
+      "target": "https://arxiv.org/abs/1107.1010",
+      "reason": "Classification by prime divisibility in a related three-term unit fraction problem."
+    },
+    {
+      "target": "sci:sha256:ec16eb2207c8ce6ea90b86708a7b72adf437a764f23bf7e7000b4a9323ad40f5",
+      "reason": "Local pair changes tested on a shortest exterior at 23."
+    },
+    {
+      "target": "sci:sha256:446183ca7e2f9feecbfebb4fa523249c04f4ceba30c6cc868371cb62184c4473",
+      "reason": "Congruence profile for the terms divisible by a prime."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact minimum at 23 and transferred input."
+    },
+    {
+      "target": "sci:sha256:0fabc7ce41a5d102b99ef38ab1c96ed82d48828038006e749f0a66d3e66aed8a",
+      "reason": "Exact minimum and exhibited optimum at 29."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "White and Bae input identities and corrected exact minima."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical bounds for Erdős problem 295."
+    }
+  ]
+}
