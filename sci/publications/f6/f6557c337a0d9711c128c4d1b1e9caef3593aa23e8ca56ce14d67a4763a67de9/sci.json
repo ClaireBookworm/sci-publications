@@ -1,0 +1,15 @@
+{
+  "title": "A gap of 26 removes every fixed bit bound for two Antihydra labels",
+  "abstract": "Use the exact signed Antihydra map, retaining residue zero modulo 83 and low residues 150 and 225. Allow all total gaps from 14 through 26. For every nonnegative n, in each sign, two counters of credit 25+5n agree on 63+14n low bits and require opposite first choices to reach the same horizon n+4. Thus no fixed bit width preserves all feasible horizons. Through gap 25, a bounded selector works. Each signed blank prefix of 33,554,645 live tests has maximum complete path depth one. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "lookahead", "credit"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:860ff2379bd474c4a469c096ba69cd558bc16cd146d823b446d809995255cfb6"},
+    {"target": "sci:sha256:d114d15afd63d64f655ddfcb4172b343e447b4d21dbef5265eb24288d2b0fd31"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://doi.org/10.1017/CBO9781139195768"},
+    {"target": "https://doi.org/10.2168/LMCS-8(3:24)2012"}
+  ]
+}
