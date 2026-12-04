@@ -1,0 +1,51 @@
+{
+  "title": "Nine parity observations are necessary at 20 reached Antihydra entries",
+  "abstract": "Any common finite mask of chronological parities that guarantees through-exit safety at 20 specified entries to an Antihydra guard needs at least nine observations beyond the two supplied by the guard entry. This lower bound permits observations arbitrarily far in the future. Exact signed replay finds six indispensable entry-position cases and 27 two-position conflicts. Among 81,920 prefixes with arbitrary change in the first pair's mandatory tests, 35 halt after the first pair, of which ten require a constraint beyond first-pair safety at that entry. Nine observations suffice against the tested change families. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observation",
+    "credit guard",
+    "finite state"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:f7346e23b9150d550ee3f4067ad5c60c1bdc29f6f8aca2a80292ea35276ee68d",
+      "reason": "Prior observation optimization at fixed terminal positions with the same guard and credits"
+    },
+    {
+      "target": "sci:sha256:8c2ec05fc50deac278ad38ace1316ec49f9d2d873fe0c52c1b072df768773960",
+      "reason": "Sharp contiguous entry widths and exact losing basin"
+    },
+    {
+      "target": "sci:sha256:3361f62d51aa9421d991b1de2528d9673d2d03a881dac620b1999ea23a81dfaf",
+      "reason": "Exact path lift for the guard"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Primary parity-vector result"
+    },
+    {
+      "target": "https://homepages.cwi.nl/~rdewolf/publ/qc/dectree.pdf",
+      "reason": "Boolean local sensitivity and sensitive-block definition"
+    }
+  ]
+}
