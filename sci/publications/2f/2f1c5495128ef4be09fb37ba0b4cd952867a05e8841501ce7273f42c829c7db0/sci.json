@@ -1,0 +1,28 @@
+{
+  "title": "A scaled clock places the midpoint too early in a 60 kPa CO₂ diffraction trace",
+  "abstract": "Aligning the 20% and 80% response times in a public UAM-1S diffraction experiment at 195 K and 60 kPa puts the published fit at least 0.164 s early at 50%, with four vertical and one horizontal pixel of uncertainty. A wider pixel guard allows overlap. The 40 and 50 kPa plots allow overlap in the normalized midpoint. For the separate n-butane and CO₂ printed fits, unknown clock origins and rates can agree at all three landmarks only if timing errors reach at least 2.331% of each span per landmark. The experiments differ in gas and temperature.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cond-mat.mtrl-sci"
+    }
+  ],
+  "keywords": [
+    "UAM-1S",
+    "diffraction",
+    "pressure step",
+    "Avrami kinetics",
+    "time alignment"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
