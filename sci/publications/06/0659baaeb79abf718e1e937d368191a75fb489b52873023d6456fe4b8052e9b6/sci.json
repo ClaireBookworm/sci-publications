@@ -1,0 +1,41 @@
+{
+  "title": "A short Egyptian fraction pair at a prime forces a longer pair at a square multiple",
+  "abstract": "For every prime p≥10¹⁵ at which the consecutive harmonic length h increases by one, suppose p and p+1 both admit exact expansions through their own h+1. Then at one of r=1,59,67,71,107,179, at least one of rp² and rp²+1 needs at least two terms above h. If the recovered penultimate index is at least 56, the square pair itself must fail, for either harmonic step at p². Thus at most O(log log log X) base primes through X on this branch can have all four cutoffs short. When both harmonic steps are one, the four-cutoff exclusion holds at every prime p≥10¹⁵. This family of primes has relative density (3−e)². For prime powers n=pʲ with p>1100, a short pair also requires E times the overshoot above the sharp reverse price to grow at least as (log n/log log n)^(1/4−ε), for every fixed 0<ε<1/4. A mixed-parity approximation proves this on the two-step boundary. Two independent finite traversals exclude the base prime pair throughout 10¹⁵≤p≤10²⁴⁰. Denominator heights are unrestricted. The pointwise Erdős question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "prime powers",
+    "prime squares",
+    "continued fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:6d2bc7b22f09c77841d23f492642378338e08254ffe1183105c4a6c1678964fa"
+    },
+    {
+      "target": "sci:sha256:dbaf98154a046c9f919002a73e468d4f6ae0f713c3802dbcfdbcc8535fffc984"
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd"
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a"
+    },
+    {
+      "target": "sci:sha256:ba4be56e7b56e81be9e855130d3e7a485953737bc6a4758e54d5a205b8e5a39c"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
