@@ -1,0 +1,31 @@
+{
+  "title": "A fixed starting height makes Antihydra phase ambiguity unbounded",
+  "abstract": "Observe finite signed Antihydra runs modulo 83 at selected times. Fix both endpoint credits and one dyadic band for the starting magnitude. For each integer m at least two and either sign, a constructed schedule has exactly two compatible paid seeds. Their words differ in exactly m blocks. Each ambiguous block offers two alternate weights and the reference is alone at its weight. The closest prior theorem gives five with unrestricted seed height. Sampling every test of a common suffix yields the unbounded result. Separate 48-test and 72-test examples require six and nine changes without an appended suffix. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "modular arithmetic", "state recovery"],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:01bb968a3b971ade551d89b1f075ca90d29e74738806a0f4add7a3a1fb661a7d",
+      "reason": "Sharp exact-credit bound with unrestricted seed height"
+    },
+    {
+      "target": "sci:sha256:043831bf0064de19e40f7f702db0ad56c8b1a918cfac1fd1aced5eb80534dbf9",
+      "reason": "Closest earlier use of a fixed suffix to constrain seed heights"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity cylinders"
+    }
+  ]
+}
