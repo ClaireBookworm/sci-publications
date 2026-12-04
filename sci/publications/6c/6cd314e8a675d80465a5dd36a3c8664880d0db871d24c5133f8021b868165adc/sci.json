@@ -1,0 +1,12 @@
+{
+  "title": "Short-first renewal needs 3,386 tests of lookahead on two Antihydra tails",
+  "abstract": "On two reached blank-tape tails, a paid short-first rule chooses between widths 118 and 129 at credit floor 3. It tries the shorter width when its successor has a paid path to a local target. The sharp lookahead horizons are 1,657 for Antihydra and 3,386 for its companion after the companion pays for its forced 81-test entry recovery. Starting from every reachable state with a path to the final target raises the sharp horizons to 2,845 and 3,639. A proof reduces each threshold to the longest earlier losing option along the fully informed path or across all reachable live states. A literal local replay checks both boundaries and four witnesses. The two blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit recovery", "finite reachability", "lookahead"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:56b5911e038a9ac6e2d38569d3ae7f897b8efb7feb2b943c1a179372902ca213"},
+    {"target": "sci:sha256:ade8f86e3a9891f605de66b47174860b01063580f7e340670576dedf02c44371"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
