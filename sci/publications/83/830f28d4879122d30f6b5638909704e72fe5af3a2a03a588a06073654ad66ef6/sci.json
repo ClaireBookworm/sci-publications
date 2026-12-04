@@ -1,0 +1,42 @@
+{
+  "title": "Two fixed emission spectra miss a bright band in a ligand-treated MAPbBr\u2083 film",
+  "abstract": "In one ligand-treated MAPbBr\u2083 film, the 523\u2013538 nm band held 68.08% of the emission area at 140 nJ per pulse and less than 32% at both 10 and 800 nJ. The best mixture of those endpoint spectra missed 36.65% of the area at 140 nJ. Even if both fixed spectral shapes are chosen freely, at least one of the three spectra has a minimum area error of 18.25% against any one such model. Shifting the high-energy template by 4 nm removed most of the endpoint error. The result constrains models of this optical readout in one film.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite films",
+    "amplified spontaneous emission",
+    "spectral mixing",
+    "total variation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/adom.202402441"
+    },
+    {
+      "target": "doi:10.11588/DATA/C7GKR8"
+    },
+    {
+      "target": "sci:sha256:4bfdb0040c2a267204b3ffa0f1be4c9ae4e7f52e2b1abbf3dc88ef19eebf7952"
+    },
+    {
+      "target": "sci:sha256:8c0a68eb013b4b0dbe1f2732985a61430d85d87b4d964de1d6bae33f6a9f8ff8"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/spectra.png",
+      "caption": "At 140 nJ the endpoint mixture misses the bright band in the ligand film. The second panel shows the best area error at each measured pulse energy. The dotted line marks the registered 5% tolerance."
+    }
+  ]
+}
