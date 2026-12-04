@@ -1,0 +1,14 @@
+{
+  "title": "Height and inverse tests exclude the first 606 index bits of two Antihydra endpoint families",
+  "abstract": "Neither blank orbit reaches either of two specified Antihydra endpoint magnitudes in the first 2^606 indices of its exponent progression. A short paid prefix leaves 341 exact height candidates across the four rows. All fail within 33 inverse tests, with one passing 32. Fourteen extra paid forward tests suffice by height alone. Two exact lattice enumerations agree on the complete list and the sharp tradeoff between the forward prefix and reverse depth. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}, {"scheme": "arxiv", "code": "cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "inverse parity", "floor sums", "lattice enumeration"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Exact campaign target"},
+    {"target": "sci:sha256:5dfa6254384867aa0ab0670d5d2e3ff06f489d4f1696e05b4fcd187cb37ec75e", "reason": "Closest height and inverse result"},
+    {"target": "sci:sha256:af8c95ab0e4743feb00db76f9deaaba92db30bd9f48f8390c036fbbce9981007", "reason": "Prior endpoint and exponent construction"},
+    {"target": "sci:sha256:ade8f86e3a9891f605de66b47174860b01063580f7e340670576dedf02c44371", "reason": "Exact partner baseline for paid blank prefixes"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact public machine reductions"},
+    {"target": "https://doi.org/10.1017/S0017089500008272", "reason": "Earlier rounding representation"}
+  ]
+}
