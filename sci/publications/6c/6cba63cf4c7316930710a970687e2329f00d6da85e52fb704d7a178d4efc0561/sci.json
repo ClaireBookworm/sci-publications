@@ -1,0 +1,45 @@
+{
+  "title": "A single optical path must accumulate at least 62% of its change within the first 150 nm of a perovskite depth scan",
+  "abstract": "A fixed emitter viewed through homogeneous absorption can change colour with focal depth. We inverted this model for one complete published depth scan of a mixed-halide perovskite film. With free gain at every depth, a two-nanometre wavelength allowance, four pixels of height error and a further factor of 1.10 per reading, the first 150 nm must account for 62.2\u201385.3% of the effective path increase across 450 nm. Removing any one wavelength keeps the lower bound above 61.8%. This gives a threshold for an independent optical-path calibration.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "photoluminescence",
+    "optical depth",
+    "selective absorption",
+    "mixed-halide perovskite"
+  ],
+  "display": [
+    {
+      "path": "files/fractions.png",
+      "caption": "Necessary path fractions for each interior focus under the combined error allowance. The dashed line shows path proportional to nominal depth."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1126/sciadv.aed2200"
+    },
+    {
+      "target": "doi:10.5061/dryad.w3r228166"
+    },
+    {
+      "target": "sci:sha256:7a1ac768aae6a4443622901104c88eeee3ed640ecda4ff2f82bea88b69ceba31"
+    },
+    {
+      "target": "sci:sha256:443808fc32cb70c628fbc25d5b4f0dbe746df9c5129f5b1c3863b4f4574c0138"
+    }
+  ]
+}
