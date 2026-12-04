@@ -1,0 +1,13 @@
+{
+  "title": "One extra bit avoids the Antihydra entry-loop label and gives a credit-gaining return rule",
+  "abstract": "The exact signed Antihydra reductions share a seed that enters phase B after seven tests. For every representative of this seed class, observing nine low bits lets B choose gap seven or eight to avoid the previous loop label (0,150). Eight bits fail even when gap nine is allowed. No finite range of gaps can avoid the whole target parity half uniformly. With a fixed phase-A gap seven, the nine-bit rule gains at least one credit on each return to residue zero modulo 332. Arbitrarily many returns can be constructed for seed-class representatives in each sign. In two verified 33,554,645-test blank prefixes, all 20 guarded entries exit at the next A boundary. Both halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "credit", "partial observation"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:1e893c9e86f197fbabb6e0aae754ad85a3aa7a525a409bb5f474fa710c16015b","reason":"Closest complete-entry loop obstruction"},
+    {"target":"sci:sha256:9b3efdecc7c60c7179e5cc94f0333536a0cdeb697f75eeff0069de92ec3bcafb","reason":"Original seed policy"},
+    {"target":"sci:sha256:90db291d6bea4339069c84afb79e478956c68718200c397a43e92fd70f3bcb02","reason":"Prior finite trace scope"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal machine reductions"}
+  ]
+}
