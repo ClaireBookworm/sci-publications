@@ -1,0 +1,16 @@
+{
+  "title": "Antihydra guard observations permit a halt before the next Q entry",
+  "abstract": "Exactly 18 one-for-one swaps of a 27-position parity mask preserve paid exit from a fixed 161-cell guard at its 20 prescribed probe credits. At the actual reached credits, each entry admits a seeded halt before the next Q entry. The witnesses agree with every certified mask, the actual paid nine-pair trace, the exit credit, and the exit residue modulo 1328. The two blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity observation", "guard exit", "credit"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:e2ebda038a9ec479365b8b894e2bc0b7585f03eec0da947e5760bdaca2ec303a", "reason": "Closest result for the same guard and baseline mask"},
+    {"target": "sci:sha256:85135c7308f05d1162352cfd7d348d64c2dcaac32e2ed951c824ffa099be42b1", "reason": "Exact unobserved terminal rule"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Formal blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Primary parity-vector correspondence"}
+  ]
+}
