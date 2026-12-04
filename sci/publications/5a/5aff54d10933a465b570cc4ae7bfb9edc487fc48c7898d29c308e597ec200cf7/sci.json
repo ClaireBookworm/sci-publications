@@ -1,0 +1,37 @@
+{
+  "title": "Sharp integrality boundary for the even balanced Pad\u00e9 coefficient",
+  "abstract": "At Taylor order $i=(p-1)/2$ the even denominator coefficient of the balanced Pad\u00e9 row, normalized by the central binomial, is a polynomial of degree at most $3i$ over the $p$-adic integers in width and shift at every fixed root phase. The only two possible simple poles have cancelling residues. The next order fails already at prime 11, in the same width and two shifts with the same phase and residue. Exact checks use defining products and ratio rows at prime 83 and literal Taylor division at prime 11. This gives no new blank-tape survival or halting decision.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Pad\u00e9 approximation",
+    "p-adic Taylor coefficients",
+    "finite differences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:c631e27d787de83ed56ade39e3e80989e1a9da340f16974f7f1bf8ce9bf19458",
+      "reason": "Prior Taylor bound for both rows."
+    },
+    {
+      "target": "sci:sha256:635fe04049c8e5dac565fcc50848d708b45a80025536821456f3f96e4190c4d0",
+      "reason": "Odd fixed-width transfer at the boundary."
+    },
+    {
+      "target": "sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d",
+      "reason": "Forced-factor integral Laurent quotient."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Verified machine reductions."
+    }
+  ]
+}
