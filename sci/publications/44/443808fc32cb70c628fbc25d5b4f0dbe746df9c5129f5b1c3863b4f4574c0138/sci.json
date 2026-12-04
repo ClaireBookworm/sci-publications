@@ -1,0 +1,39 @@
+{
+  "title": "Two fixed emission spectra cannot explain all four focal depths in a blade-coated perovskite control film",
+  "abstract": "Four optical-depth spectra in a blade-coated mixed-halide perovskite control film cannot all arise from two fixed emission shapes with changing brightness. From three wavelength bands, any such model must misplace at least 7.87% of normalized emission in one spectrum over 580\u2013790 nm. The lower bound remains above 5.45% under the tested plot-reading errors. The bound applies to the reported optical signal and leaves local composition and depth-dependent optical filtering unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "blade coating",
+    "mixed-halide perovskite",
+    "photoluminescence",
+    "spectral mixtures"
+  ],
+  "display": [
+    {
+      "path": "files/bands.png",
+      "caption": "Each point represents a complete spectrum at one nominal focal depth. A mixture of two fixed shapes must lie on a straight line. Dashed lines join the measured endpoints within each film."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1126/sciadv.aed2200"
+    },
+    {
+      "target": "doi:10.5061/dryad.w3r228166"
+    }
+  ]
+}
