@@ -1,0 +1,76 @@
+{
+  "title": "When two short Egyptian fraction expansions must use the elementary split at a prime",
+  "abstract": "At every prime from 10^15 through 10^100 where the consecutive harmonic crossing length rises by two, if both adjacent cutoffs admit an expansion at most one above their own crossing length, their change on prime multiples must replace p by 2p, 3p and 6p. Two integer traversals cover 39,246 odd approximants. At large prime powers any competing change requires a remote penultimate site in one of fifteen rows. At a sufficiently large prime the competing later list is unique when it exists, and such primes number O(log Z/log log Z) through Z. When insertion of 2N is forbidden, a twelve-row formula gives the exact reverse cost at relative density one of primes, simultaneously for every exponent. A second-prime certificate and an explicit replacement give the exact exceptional price at 6200000013489606653237. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "prime powers",
+    "divisor ratios",
+    "continued fractions",
+    "exact certificates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on forced excess in short unit-fraction sums."
+    },
+    {
+      "target": "sci:sha256:0659baaeb79abf718e1e937d368191a75fb489b52873023d6456fe4b8052e9b6",
+      "reason": "Previous compulsory projection in a narrow two-step phase."
+    },
+    {
+      "target": "sci:sha256:dbaf98154a046c9f919002a73e468d4f6ae0f713c3802dbcfdbcc8535fffc984",
+      "reason": "Prime-power rank-one bound, first reverse price and one-step leaper count."
+    },
+    {
+      "target": "sci:sha256:224349715c01714a356624a30727726d1a18048e112569d43c70e74e8a2305de",
+      "reason": "Earlier all-head quadratic penultimate certificate."
+    },
+    {
+      "target": "sci:sha256:a8b6a63403b86e782457530fcbd6daeeed15f475cf42e10f5d3c423b4223e2f9",
+      "reason": "Fixed-translate extension in the almost-all divisor-ratio proof."
+    },
+    {
+      "target": "sci:sha256:595bae94348eeafea62dfa4178773c7f05fda316bc3246491bf942b383eec355",
+      "reason": "Mass correction after protected bounded edits."
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a",
+      "reason": "Primitive odd-odd spectrum for e."
+    },
+    {
+      "target": "sci:sha256:cf52e87b9b4b855d37217f82115e0453e250b40a410bb96ba8d29d09ee2e2d59",
+      "reason": "Fixed-argument Hermite estimates."
+    },
+    {
+      "target": "sci:sha256:ba4be56e7b56e81be9e855130d3e7a485953737bc6a4758e54d5a205b8e5a39c",
+      "reason": "Earlier count for a large penultimate site."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent cutoff-22 certificate."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01388495",
+      "reason": "Maier and Tenenbaum divisor theorem and original prime-selection proof."
+    },
+    {
+      "target": "https://doi.org/10.1017/S0305004110000411",
+      "reason": "Quantitative divisor-ratio theorem."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical E2232 solution."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Logarithmic typical excess and pointwise upper estimate."
+    }
+  ]
+}
