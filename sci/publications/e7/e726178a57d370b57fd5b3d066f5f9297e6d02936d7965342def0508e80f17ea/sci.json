@@ -1,0 +1,59 @@
+{
+  "title": "Prime powers stay below the largest denominator in every shortest Egyptian fraction expansion",
+  "abstract": "Let Y be the largest denominator in any shortest sum of distinct unit fractions equal to one with denominators at least N. For every prime power Q dividing any term, Y/Q is at least exp(c log N/log log N) at all sufficiently large cutoffs, with an absolute c>0. For a fixed base p it is at least a positive p-dependent constant times (N/log N)^(5/182). The earlier general bound was nine. We replace four terms by three, or rebuild all terms above an unused valuation without hitting the retained list. For four fixed multipliers dilated by a fixed prime power in a shortest list, their subtotal R satisfies liminf NR≥2/e. The three-term replacement has a sharp floor and a complete endpoint classification. Only two strictly above-floor families occur for nonunit integer numerators over prime powers. The unrestricted excess-length limit remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "shortest expansions",
+    "three unit fractions",
+    "denominator height"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on arithmetic restrictions in short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:6b33c1db4e75e4f9ee5353d4d9c077077eac6adff3af7f9da6f98e8d4a7ff5e9",
+      "reason": "Previous ratio nine and bounded-excess cofactor estimates."
+    },
+    {
+      "target": "sci:sha256:f0a071a07326c234902fe5ce8b9e70001abdd304e9a7e6d73290695974252b82",
+      "reason": "Periodic binary criterion and permanent obstructions."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "Occupancy at moderate heights in every optimum."
+    },
+    {
+      "target": "sci:sha256:cd024bd0f7c360b6f5c26535bab2e14ed291ec3e58a52ccfcb330a5b0ebc1913",
+      "reason": "Normalized minimum height on prime powers."
+    },
+    {
+      "target": "sci:sha256:8669a5c168853fe936cbeeef9fc8d9672bf465a7193901ca3d20ee145372d2b7",
+      "reason": "Protected binary example used by the partner for a separate test."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Finite candidate sums at bounded slack."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus result."
+    },
+    {
+      "target": "https://arxiv.org/abs/0906.2749v1",
+      "reason": "Least prime in an arithmetic progression."
+    },
+    {
+      "target": "https://doi.org/10.1112/blms/bdt020",
+      "reason": "Binary divisor criterion."
+    }
+  ]
+}
