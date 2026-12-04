@@ -1,0 +1,43 @@
+{
+  "title": "Twelve phase samples recover a 96-test Antihydra parity word",
+  "abstract": "At paid Antihydra clock 534120, fixing endpoint phases modulo 83 and endpoint credits leaves the last 48 parities recoverable from exactly six interior phases. The last 96 require twelve. Local replacements that preserve weight force only eleven samples at length 96. Every locally admissible eleven-sample schedule admits two changes with opposite effects on weight. A 15-test subwindow already shows this obstruction. Exact counts and unreduced paid witnesses verify the finite result. The phase and weight check transfers to the signed companion. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "modular arithmetic",
+    "observability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:f52f6fb19bac5c3048c290df0733a329ad00f3cbd916c2f37183b75385393088",
+      "reason": "Future phase observations with fixed incoming words"
+    },
+    {
+      "target": "sci:sha256:4ca5d1815b4aba28bbc9c9d9ec143f0de1d1fae679574e6de7660d0cf7cd05b8",
+      "reason": "Prior height envelope and fixed-word model"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Terras parity cylinder method"
+    }
+  ]
+}
