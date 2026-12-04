@@ -1,0 +1,67 @@
+{
+  "title": "Short Egyptian fraction expansions at almost every prime-power base",
+  "abstract": "For each fixed positive integer C, the adjacent minimum-length jump at C times a prime power is at most three for almost every prime base, uniformly for exponents up to exp((log p)^xi) with fixed xi below log 3 minus one. Earlier work gave the prime bound on an infinite sequence. A signed change on specified prime multiples costs at most its rounded harmonic price plus one by a correction at scale p^(a+1). For all sufficiently large cofactors divisible by 752, and also for a density-one set of cofactors, exp(Theta(sqrt(C))) different rational subtotals occur in adjacent lists within two of both actual minima, with the entire exterior fixed within each pair. The prime exceptions may depend on C. At 752 the three exact cofactor multiplicities each occur in at least 2^66 different such subtotals. The original pointwise excess problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "shifted primes",
+    "adjacent minima",
+    "reciprocal subset sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on shortest distinct unit fractions."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "Earlier infinite family of prime jumps and moderate-height bounds."
+    },
+    {
+      "target": "sci:sha256:7862dbf714350a3456a86720b67d474ce250a3e09cd91cece0ba84a1c4cc6889",
+      "reason": "Complete signed cofactor search and rank theorem."
+    },
+    {
+      "target": "sci:sha256:cb121b54ac497199962ec86b0d9a4a8e30a880df29df264fbb31d5c026d2188d",
+      "reason": "Common rounding at rich or typical integer cutoffs."
+    },
+    {
+      "target": "sci:sha256:8c98729bd3e87ca7f4e3d3740a1d805600e36e7c106276cafcf43c8fa654290f",
+      "reason": "Prime-power projection and the least local radius."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "Counts of omissions under larger slack."
+    },
+    {
+      "target": "sci:sha256:823d86c4d2cc6bc77e573d8e94f9a1bfb8aeeb229cb96c68dcdceadadd40a632",
+      "reason": "Earlier construction of many prime contributions."
+    },
+    {
+      "target": "sci:sha256:a35077d7719d8e5e5a192cf259733d2cc58b4f96b36e3af33eed4bab4bed4535",
+      "reason": "Finite input lists and unconstrained four-term replacements."
+    },
+    {
+      "target": "https://doi.org/10.1093/imrn/rnaf079",
+      "reason": "Ford on the small-prime parts of shifted primes."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/605bbad7753c7999f6d1eb9e3e0432f471767599/erdos/295/compulsory-denominators/compulsory-denominators.typ",
+      "reason": "Branch fixed-weight representation supply at integer cutoffs."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Typical excess and uniform logarithmic upper bound."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical result of Erdős and Straus."
+    }
+  ]
+}
