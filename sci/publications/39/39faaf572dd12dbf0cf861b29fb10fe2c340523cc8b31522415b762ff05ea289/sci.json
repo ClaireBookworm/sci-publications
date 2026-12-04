@@ -1,0 +1,47 @@
+{
+  "title": "Four missing parities raise the Antihydra Q check from 29 to 44 bits",
+  "abstract": "At a reached Antihydra Q checkpoint, keep the 197,075-test incoming parity word except for at most four missing positions, both endpoint phases and credits, and the earlier necessary height interval. We prove that exactly 44 low counter bits determine the first two guard admissions. Four disjoint four-change histories retain 43 bits, pass the first boundary, and fail the second. Three preserve phase without any neutral pairing. The prior threshold with at most three missing positions is 29 bits. The blank-tape halting question remains open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity word",
+    "partial observation",
+    "guard admission"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:05a82ecbe0813ece0df66dc74f33d5b9e29b9af094ebf34f1de739266efd839a",
+      "reason": "Exact three-erasure threshold and arithmetic baseline"
+    },
+    {
+      "target": "sci:sha256:a0793c8e9433049fa3569e75525329b345c95db6d6e7bec03af08e8669ac489e",
+      "reason": "Local guard precision theorem"
+    },
+    {
+      "target": "sci:sha256:bb882ef81cde7009f0712d03d3991eb1a22f65ccdee405f83a41a30cc35475a2",
+      "reason": "Exact guard data"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact blank-tape reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity cylinders"
+    }
+  ]
+}
