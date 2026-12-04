@@ -1,0 +1,59 @@
+{
+  "title": "A single congruence determines the largest reciprocal sums on multiples of most primes",
+  "abstract": "Let r distinct positive denominators be precisely the multiples of a prime p in an Egyptian fraction expansion. Divide the denominators by p and call the resulting reciprocal sum S. The local requirement is divisibility of its reduced numerator by p. For every large prime and all r up to (1−ε)log p, every locally admissible S above the harmonic sum H_(r−1) uses the consecutive multipliers 1 through r−1 and one final multiplier in an explicit residue class. For density one among primes the simultaneous range extends to c(log p)² for every c<3/(2π²). At each r the logarithm of the number of possible nonconsecutive competitors is asymptotic to π√(2r/3). The finite exceptional-prime test has no height cap. In a separate complete-list application, a shortest expansion at cutoff 23 containing 223 or 367 has exactly two or three multiples of that prime. Two computations exclude four on all 2,222,569 bounded heads with three unrestricted scaled tail sites. The original pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic numbers",
+    "prime residues",
+    "integer partitions",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on extra terms in Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:ec16eb2207c8ce6ea90b86708a7b72adf437a764f23bf7e7000b4a9323ad40f5",
+      "reason": "Four competing pairs on a shortest cutoff-23 exterior."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Previous prime-residue reconstruction theorem."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "Nearest harmonic omission count, based on the Rogers–Ramanujan partitions."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Finite height-capped modular mass method."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "The exact minimum at 23."
+    },
+    {
+      "target": "sci:sha256:07f0c70758da577b72bf14752da53a1b0679c167e27551f4dc84804b3067f535",
+      "reason": "Source of the complementary divisor join."
+    },
+    {
+      "target": "https://doi.org/10.1112/plms/s2-17.1.75",
+      "reason": "Asymptotic count of ordinary partitions."
+    },
+    {
+      "target": "https://doi.org/10.1080/10586458.1994.10504298",
+      "reason": "Boyd on harmonic partial sums at a prime."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite values and primary sources."
+    }
+  ]
+}
