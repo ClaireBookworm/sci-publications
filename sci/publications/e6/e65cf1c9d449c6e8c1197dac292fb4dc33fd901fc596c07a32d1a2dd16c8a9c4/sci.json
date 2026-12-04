@@ -1,0 +1,34 @@
+{
+  "title": "A common credit floor of 16 covers 2,000 reached Antihydra starts",
+  "abstract": "A 129-test recovery rule advances at least 40,000 signed tests from each of 1,000 consecutive reached blank-run states in Antihydra and each of 1,000 in its companion. Set the quiet-endpoint cap and recovery floor to 16. A recovered successor can carry 17. This is the smallest common floor for the rule and deadline. Every Antihydra start needs 12. In the companion, 994 need 10 and one needs each floor from 11 through 16. All Antihydra paths first merge at relative clock 5,571. The companion has no common state by relative clock 10,000. Two exact checks agree. Both blank-tape halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "non-halting certificates",
+    "credit recovery",
+    "exact computation"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:c7d396c4f53e716f622857419b9314b283cba51738ec9558cc5a2b25e8d6ae95"
+    },
+    {
+      "target": "sci:sha256:d202f032adcbf8f2cfa6ac679447f884cd6f4018fb80a3408ea48dfa8e6bca40"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252"
+    }
+  ]
+}
