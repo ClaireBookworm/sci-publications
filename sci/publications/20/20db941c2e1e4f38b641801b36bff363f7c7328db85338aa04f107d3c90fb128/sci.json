@@ -1,0 +1,38 @@
+{
+  "title": "The last cofactor that permits a third two-term Egyptian fraction representation",
+  "abstract": "Let m≥2 and j,k>m with p=jk+m(k−j) prime. The two canonical two-unit representations of (j+m)/(mpj) are the only ones whenever j>m⁶−m⁴+2m³−m+1. At this exact endpoint there are three at every allowable prime, and each multiplier attains it at infinitely many primes. Two methods classify every exceptional j for m=2 through 6. At fixed m,j all forms occur in complete lists with a common high suffix. At suitable cutoffs the shortest suffix has order p with at most h lower sites and logarithmic length is available with h+1. The unrestricted pointwise problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "divisor congruences",
+    "prime cofactors",
+    "harmonic sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:d021ba4ce7bb852963973be8f4ea17baa048757b09c2f5653acfd7619a570cd8",
+      "reason": "Oriented exchange, balanced factors, and complete result at m=1."
+    },
+    {
+      "target": "https://arxiv.org/abs/1108.0096v1",
+      "reason": "Classical two-unit divisor correspondence, section 3."
+    },
+    {
+      "target": "sci:sha256:71479b5628102637c2923d585b27249635f377d912eebacb7eb40fac63b811b6",
+      "reason": "Previous nearby-pair uniqueness theorem under a window constraint."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform short expansion of the positive final remainder."
+    }
+  ]
+}
