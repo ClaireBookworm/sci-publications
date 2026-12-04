@@ -1,0 +1,13 @@
+{
+  "title": "Seven-bit Antihydra policies with gaps seven through thirteen exit within three gaps",
+  "abstract": "For Antihydra and its signed companion, observe the phase, residue modulo 83 and seven low counter bits. Every safe alternating policy on full observation classes with gaps seven through thirteen has a live exit within three gaps at sufficient credit. A finite row game and an independent signed floor replay verify the six exceptional first rows. The earlier two-gap witness shows sharpness. Every safe such policy with arbitrary finite gaps of length at least seven can be replaced by a policy with gaps at most sixteen, preserving initial boundary retention. Sixteen is least for the stated action comparison. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity word", "modular observation", "initial credit"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:7c4f72f533d5eaf375dc414d83471ac798b9fdb1bb57a69103e21edc7940bacc","reason":"Sharp three-gap predecessor for gaps seven through nine"},
+    {"target":"sci:sha256:4a9188fbcdc9aeaa1da157d51ae1f34fa9d20e2455224a5aa9ca90455d4d7cb2","reason":"Four-gap itinerary bound and residue coverage"},
+    {"target":"sci:sha256:7490dfb007374cc10226e5d37b767afaa0245b055531d49b1de84fc95622a218","reason":"Two-gap witness for sharpness"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal blank-tape reductions"}
+  ]
+}
