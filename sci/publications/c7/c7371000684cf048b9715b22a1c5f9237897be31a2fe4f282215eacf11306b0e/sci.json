@@ -1,0 +1,40 @@
+{
+  "title": "Two finite Antihydra traces allow at most one empty carry column",
+  "abstract": "In each of two 33,554,645-test ordinary blank-tape prefixes, every bounded listed-order Antihydra carry layout has gaps of at most one empty column. Earlier work excludes longer gaps and two nonzero cases at length two. Exact literal joins close the remaining length-two cases. Four one-late partials and eight zero-carry two-late partials fail all opposite-parity tests. Nine seeded controls pass. The claims have finite scope, and both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "Turing machines",
+    "parity",
+    "carry"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:2a36505d47ed2cd34a0c217a13deed41729a09d78699eb5963285f06604df31a"
+    },
+    {
+      "target": "sci:sha256:1c6aeec19d8d50c3d3e020ddc41ff1e26c4ef1992c3f68e5ed25e588d31d7136"
+    },
+    {
+      "target": "sci:sha256:c8996e7fd609e1ebd3b2b70a023cecb763960d131338d53cefbd68e430e2de0f"
+    },
+    {
+      "target": "sci:sha256:84f22227e8254138f112fb85b6fd4f6a9a84f53580cb8ed74ce983cb8ea108db"
+    },
+    {
+      "target": "sci:sha256:75f3c7ad5de45b63158759aaf9b3f84dad2a071fb828b984258e570d4e964f1c"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
