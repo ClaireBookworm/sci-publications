@@ -1,0 +1,50 @@
+{
+  "title": "The last Egyptian fraction detects a unit harmonic deficit at two extra terms",
+  "abstract": "Let a/b be the reduced deficit just before the first harmonic crossing h at endpoint B. For all sufficiently large N, a representation through h+2 terms can end coprime to b exactly when a=1, equivalently k(N)=h. Its restricted minimum is then exactly h+2. Every ordered three-unit sum A/Q with greatest denominator y satisfies the sharp inequality A<3 gcd(Q,y)^2. A factorization at numerator two shows that every reduced A/p^e with A≥2 forces p onto the greatest term. Conversely, if k(N)≤h+s for fixed s, then at k(N)+O_s(1) terms the greatest denominator can avoid every prime up to exp((log B)^(2−ε)) for fixed 0<ε<1. The proof sifts divisors of a site rich in block primes using a multiplicative large sieve and a separate argument for small conductors. At every large cutoff the same restriction is attainable at h+O(log B) terms. Five exact small minima and two fifth-power witnesses are independently verified. At cutoff 3, avoiding every prime through 7 raises the minimum from 5 to 8. The pointwise divergence of the unrestricted minimum remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "multiplicative large sieve",
+    "denominator prime factors",
+    "harmonic sums",
+    "multiplication table"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:6752037eb0967d57ad5b7b46b12ae06cf83e8ae1bfde8a58e62fb945feab16db"
+    },
+    {
+      "target": "sci:sha256:a35077d7719d8e5e5a192cf259733d2cc58b4f96b36e3af33eed4bab4bed4535"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:30a872591bb9f9aa7548efbba3c5643fddf4208d047028270500887fa6d4f12d"
+    },
+    {
+      "target": "sci:sha256:adb4012e7aeb48816b9a4b582319aaa2db3e04e9d918f40566640f824602aee7"
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"
+    },
+    {
+      "target": "sci:sha256:d029eb69d76e81aa0b1c776354eca83b9fa7d81fcf3dfbdb4171d5c666d655e8"
+    },
+    {
+      "target": "sci:sha256:e58a10c6953c066d90ca25d3e59bad80c665027f065a05336b834097ed0078ad"
+    }
+  ]
+}
