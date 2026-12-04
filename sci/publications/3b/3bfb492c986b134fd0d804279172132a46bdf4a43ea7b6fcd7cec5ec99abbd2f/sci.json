@@ -1,0 +1,72 @@
+{
+  "title": "A one-term increase can force prescribed changes in a shortest Egyptian fraction expansion with a fixed tail sum",
+  "abstract": "Fix the sum T of a final segment and allow its individual denominators to vary. For any prescribed t old offsets and t+2 new offsets on opposite sides of a harmonic crossing, infinitely many integer cutoffs have the following property. The shortest length increases by one and the unique later head makes precisely the prescribed interior changes, in common integer units, together with one further insertion and the removal of the cutoff and one large site. One additional term keeps every earlier denominator except the cutoff. Both minima are h+O(log n), where h is the consecutive harmonic crossing length. At 377296 the unique later head is certified by 1117 signed prime projections. Retaining all interior sites costs one extra term, and also retaining the large site costs two. Under the separate fixed-set condition, a certified 660-bit prime forces sixteen exact interior removals. The unrestricted pointwise limit remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "harmonic numbers",
+    "prime divisors",
+    "restricted denominators",
+    "Diophantine equations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on forced excess length in distinct unit fractions."
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca",
+      "reason": "Closest scalar-suffix theorem and transfer of fixed cofactor minima."
+    },
+    {
+      "target": "sci:sha256:dbaf98154a046c9f919002a73e468d4f6ae0f713c3802dbcfdbcc8535fffc984",
+      "reason": "The literal harmonic prefix and its additional site in adjacent prime-start lists."
+    },
+    {
+      "target": "sci:sha256:ba4be56e7b56e81be9e855130d3e7a485953737bc6a4758e54d5a205b8e5a39c",
+      "reason": "Lifting large-prime cofactor contributions."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "Typical adjacent changes and the small prime-family construction."
+    },
+    {
+      "target": "sci:sha256:519ea8e3cd9fa176fc070b8206bc044b2624ad670280fb109ebb94a7dafd5a6a",
+      "reason": "Residue classes of changed sites in unrestricted adjacent optima."
+    },
+    {
+      "target": "sci:sha256:6556f5175dd096aa5adf219dfdbf8a29bb94fcaf902d4ffcdf47094640d4d16b",
+      "reason": "Exact edit lower bounds for candidate lists above one."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Candidate suffix sums under fixed excess."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent unrestricted exclusion at cutoff 22."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős–Straus historical solution."
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300009025",
+      "reason": "Equidistribution on the primes."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform bound on the number of terms for a rational."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Density estimate for the logarithmic allowance."
+    }
+  ]
+}
