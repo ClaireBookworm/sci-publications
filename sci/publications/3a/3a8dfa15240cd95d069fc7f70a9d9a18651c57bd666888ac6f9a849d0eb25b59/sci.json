@@ -1,0 +1,16 @@
+{
+  "title": "Four Antihydra connectors can pay for one more guard exit",
+  "abstract": "Four fixed connectors on the signed Antihydra blank traces have sharp sufficient prefix widths of 14, 17, 18 and 17 at their actual Q returns. Within these windows, exactly 9, 11, 11 and 11 extra parity observations suffice to pay for another exit from the same residue guard. A common relative mask needs 13 positions within the widest prefix. Signed replay verifies 478 debit-cycle clauses and shows that the displayed observations suffice at all 18 return-time classes of the four incoming masks. Each passing continuation leaves the guard after one pair. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity vector", "return certificate", "credit guard"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question"},
+    {"target": "sci:sha256:5884c823ed110fa63adea50f8383668b7929da69128ffd653edece38aac3a457", "reason": "Four exact incoming sparse connectors"},
+    {"target": "sci:sha256:85135c7308f05d1162352cfd7d348d64c2dcaac32e2ed951c824ffa099be42b1", "reason": "Guard and exact terminal debit cycle"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Primary finite parity-vector correspondence"}
+  ]
+}
