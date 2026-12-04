@@ -1,0 +1,67 @@
+{
+  "title": "A square divisor supports exp(c√log N) consecutive sharp changes on a shortest Egyptian fraction expansion",
+  "abstract": "For every sufficiently large scale X an explicit family of cutoffs N in [X,2X] is coprime to all distances through m=⌊exp(c√log X)⌋. Every shortest Egyptian fraction expansion at N admits independent two-to-three changes at all m consecutive sites below N. They use two occupied denominators near 2N and attain the sharp limiting spacing (1+√13)/2. A deterministic selection of rough factors supplies many individual divisors in each prescribed unit class. For the centered identity with remainder t³ and half-widths satisfying u²|N, the bound log m=O(√log N) proves that this order is sharp. Integrality forces t|N²−u². For any ε>0 the construction can give at least X^(1−(5−√13)/4−ε) cutoffs, most with logarithmic excess throughout each fixed sublinear power neighborhood. The first coprime cutoff with six disjoint strict-square changes under this rule is 57,967. The leading run constant, its unrestricted extension and pointwise divergence in Erdős problem 295 remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "rough integers",
+    "divisor residues",
+    "unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on what forces short Egyptian fraction sums to use extra terms."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise problem."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Classical Erdős–Straus solution to E2232."
+    },
+    {
+      "target": "sci:sha256:7e15c7648ebe6e2f5c3e03e894ed706a430da3aff12beb46b65cb656d440e9c5",
+      "reason": "Closest consecutive-change theorem. Its integral dilation uses bases divisible by every distance."
+    },
+    {
+      "target": "sci:sha256:83c5b38e5b88e7653b267c0345cee4ee1f8cfdf130c992fece1f5fac152aaca5",
+      "reason": "Sharp spacing bound for two removed denominators of linear size."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Section 4 already uses products of one prime from each pair to obtain small residues. It also supplies the short-expansion theorem used by Branch."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform bound for the number of missing donors and occupied large sites."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/local-estimates.md",
+      "reason": "Theorem 3 and its interval cover for small logarithmic excess."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF02806383",
+      "reason": "Classical random products in finite groups."
+    },
+    {
+      "target": "https://doi.org/10.1016/S0304-0208(08)73487-X",
+      "reason": "Short product bases for every element of a finite group."
+    },
+    {
+      "target": "https://doi.org/10.1090/coll/057",
+      "reason": "Combinatorial sieve methods."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Updated small cutoffs and original verification sources."
+    }
+  ]
+}
