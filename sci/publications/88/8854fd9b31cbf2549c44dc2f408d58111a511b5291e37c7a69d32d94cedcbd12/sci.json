@@ -1,0 +1,53 @@
+{
+  "title": "The harmonic deficit just before the first crossing of one has numerator prime to seven",
+  "abstract": "For an integer cutoff N≥2, let a/b be the reduced positive deficit just before its first consecutive harmonic sum reaches one. Seven never divides a, five divides it only at N=875, and the only nonunit numerator below 17 is 11 at N=4. The sharp losses from the highest prime powers at 3,5,7,11,13 are 13,5,2,3,5. Each occurs infinitely often on fifth powers 32^j. An exact two-endpoint congruence tree and a separate full-grid sweep verify the bounds and all numerator exceptions. Write h for the crossing length. If the reduced sum of the last r terms is prime to b in its denominator, length at most h+r+1 forces a=1 at every sufficiently large cutoff for r≤3. Whole windows around fifth powers permit a growing r. At all 20,972 cutoffs from 1,048,576 to 1,069,547, for 1≤r≤10 at this length, the reduced sum shares a divisor greater than 2^252460 with b. Denominator heights are unrestricted. The original pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "p-adic valuations",
+    "prime factors",
+    "rational approximation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:5ed01eeb1d1d0ebf08f2de0468087da31c36662a4a93f0731d816ef43d752400"
+    },
+    {
+      "target": "sci:sha256:6752037eb0967d57ad5b7b46b12ae06cf83e8ae1bfde8a58e62fb945feab16db"
+    },
+    {
+      "target": "sci:sha256:a35077d7719d8e5e5a192cf259733d2cc58b4f96b36e3af33eed4bab4bed4535"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:30a872591bb9f9aa7548efbba3c5643fddf4208d047028270500887fa6d4f12d"
+    },
+    {
+      "target": "sci:sha256:adb4012e7aeb48816b9a4b582319aaa2db3e04e9d918f40566640f824602aee7"
+    },
+    {
+      "target": "sci:sha256:192aef425b29ab64bcb76410aa58e90b5e1de1b979d7959f5d9fc5295efca018"
+    },
+    {
+      "target": "sci:sha256:d029eb69d76e81aa0b1c776354eca83b9fa7d81fcf3dfbdb4171d5c666d655e8"
+    },
+    {
+      "target": "sci:sha256:e58a10c6953c066d90ca25d3e59bad80c665027f065a05336b834097ed0078ad"
+    }
+  ]
+}
