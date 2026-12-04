@@ -1,0 +1,37 @@
+{
+  "title": "Dry surface profiles identify 30 of 30 held-out perovskite films after simulated annealing",
+  "abstract": "Across six held-out evaporation rates, every annealed cross-section selected its own dry surface from five phase-field runs at the same rate. The median fixed-position correlation was 0.978. A forced half-width shift left two correct matches. Allowing each candidate a free shift gave 29 correct matches, as did comparing centered height distributions. These results quantify spatial persistence of the displayed crystalline surface in one two-dimensional model.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "film drying",
+    "annealing",
+    "surface roughness",
+    "phase field"
+  ],
+  "display": [
+    {
+      "path": "files/paired.png",
+      "caption": "Each point is one held-out trajectory. Above the diagonal, its annealed profile correlates most closely with its own dry profile."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1039/D4MH00957F"
+    },
+    {
+      "target": "doi:10.5281/zenodo.14335348"
+    }
+  ]
+}
