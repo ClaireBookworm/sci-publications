@@ -1,0 +1,13 @@
+{
+  "title": "A parity bit still leaves live exits from every safe alternating Antihydra policy",
+  "abstract": "Observe the counter modulo 83 and its parity in alternating phases, with a fixed gap of eight or nine tests at each vertex. In both exact signed Antihydra reductions, every safe policy has a live exit within two observations from each vertex at any credit at which its next test is live. The sharp one-gap thresholds have two exceptions to the minimum live credit. Direct iteration checks the thresholds on complete signed classes and gives witnesses at both exceptions. The result excludes closure for policies that admit whole observation classes. Both blank-tape questions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "residue observations", "weighted graphs", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:17998e80606eaca0b8cc2c6a4bae3017fa46c2aa1d350d1dd9bec3e246c3d97c", "reason": "Closest residue-only phase obstruction"},
+    {"target": "sci:sha256:1c2cc1be27c8465c722d529b2c5abca7e3d9311a764c1c91f5589689aed00edd", "reason": "Exact graph credit criterion"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Formal blank-tape reductions"},
+    {"target": "https://arxiv.org/abs/1001.5183", "reason": "Energy games and uniform initial credit"}
+  ]
+}
