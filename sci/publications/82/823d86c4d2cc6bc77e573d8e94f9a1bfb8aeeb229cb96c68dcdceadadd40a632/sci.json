@@ -1,0 +1,75 @@
+{
+  "title": "A shared Egyptian fraction tail first hides polynomially many prime contributions at polylogarithmic cofactor height",
+  "abstract": "At every sufficiently large prime cutoff p, the first height H at which one positive exterior admits p^a distinct rational contributions from multiples of p satisfies H/p=(log p)(log log p)^(1+o(1)), for fixed a>0. All expansions have the same length at most h(p)+C_a log p and the same actual high terms. Here h is the first harmonic crossing length and C_a is sufficiently large. For two contributions the same scale holds at almost all primes. At fixed excess s, a positive numerical exterior instead recovers the rational contribution through height c_s p^(1+1/(2s)), with simultaneous recovery for proportional prime bands at arbitrary cutoffs. At cutoff 11 the first ambiguous height is exactly 6732 at length 21, 55 at length 22 and 33 at every length from 23. At cutoff 13 it is 52 at the unrestricted optimum. These results leave the unrestricted pointwise excess open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "prime residues",
+    "restricted denominators",
+    "subset sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:93c1327f60b7811f34c20c50c6c38621eea18686b61301afcf3a630fb62c6ef4",
+      "reason": "Exact cofactor exchanges tested on three numerical exteriors."
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca",
+      "reason": "Common-tail rational recovery by bounding the lcm or occupied product."
+    },
+    {
+      "target": "sci:sha256:fca206fc43f5044abc5875de343a73f61af16a3526d7357e651a9a55c2f05841",
+      "reason": "Prescribed primes at bounded height and joint full completions."
+    },
+    {
+      "target": "sci:sha256:855c909c7533b2f1c0a83b14b935456e2b9628e0c1776a6a2236619f8fa5c9da",
+      "reason": "Three choices at each label on a tail-constrained optimum at quadratic height."
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652",
+      "reason": "Two-level consecutive-numerator cofactor construction."
+    },
+    {
+      "target": "sci:sha256:c07c8b509b0f95f48d1d32e398ea2cb9aad26a9184b4af0a674f64b2ab39d7e5",
+      "reason": "Source of the cutoff-14 numerical exterior used at cutoff 15."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Exact source of the two unrestricted search engines."
+    },
+    {
+      "target": "sci:sha256:6b9587089fc867dd4d543d7a95310306d05545363617e1d4277a18911b7f793c",
+      "reason": "Optimal suffix splicing and fixed-mass compatible heads."
+    },
+    {
+      "target": "sci:sha256:3d1bab0a95ef7da6cf868c06fed3aeef786c051aee8dbbaeb0bf5e5859f07d75",
+      "reason": "First allowed height to change the initial prime at unrestricted length."
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650",
+      "reason": "Bleicher and Erdős, bound on distinct rational subsums."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-18-1-77-81",
+      "reason": "Gallagher, elementary prime divisor counting of differences."
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Martin and Shi, restricted-denominator enumeration."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Uniform short expansions used for completion."
+    }
+  ]
+}
