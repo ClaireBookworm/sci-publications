@@ -1,0 +1,13 @@
+{
+  "title": "Two free continuations share no phase on the fixed Antihydra companion cut",
+  "abstract": "On two fixed graphs of the signed blank-tape words, every successful free continuation visits 11 shared phases for Antihydra and zero for its companion. The companion has two successful paths with no shared phase across 109,466 clocks. An optional extra debt-3 edge makes each Antihydra phase separately avoidable, but every path still visits at least two of the old phases. Exact graph constructions, deletion checks, and literal paths verify the finite claims. The signed blank starts survive through 18,005,700 and 25,339,850 tests. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "graph dominators", "reachability", "credit"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:424455b3d92fa2e2cbf93f2c8b8aa5de7c94be64140525d63b75982c718f6474"},
+    {"target": "sci:sha256:fe2b8f97b5605fda24fa5e56dad451bd1332d299b9de5f4cfa326965432404c6"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.1145/357062.357071"}
+  ]
+}
