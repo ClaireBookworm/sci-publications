@@ -1,0 +1,43 @@
+{
+  "title": "One added parity position cannot replace two in a 27-position Antihydra guard certificate",
+  "abstract": "A known mask of 27 actual parity positions pays all paths through exit from one fixed arithmetic guard at 20 reached entries and prescribed credits. Deleting two positions and adding any single new position makes the mask fail for all 351 deletion pairs. A finite certificate gives exact guarded halts in both signed integer domains and excludes even replacements at arbitrarily late positions. The global through-exit minimum and both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observation",
+    "credit guard",
+    "finite state"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:85135c7308f05d1162352cfd7d348d64c2dcaac32e2ed951c824ffa099be42b1",
+      "reason": "Closest result for the 27-position guard certificate and exact blind tail"
+    },
+    {
+      "target": "sci:sha256:8c2ec05fc50deac278ad38ace1316ec49f9d2d873fe0c52c1b072df768773960",
+      "reason": "Sharp contiguous entry widths and exact losing basin"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Primary parity-vector result"
+    }
+  ]
+}
