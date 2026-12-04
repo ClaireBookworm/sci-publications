@@ -1,0 +1,31 @@
+{
+  "title": "Optimal Antihydra paths can merge with different normalized credits",
+  "abstract": "In two finite Antihydra cut graphs on exact blank-tape prefixes, optimal funded paths with the same launch phase modulo three and the same terminal graph state can differ by 69 and 90 in credit after normalization at their respective entries. These maxima follow from the range of launch-bank values. A common suffix preserves the gap. At a fixed phase, the exact numbers of permanent launch labels needed for a terminal credit radius of two are 10, 8, 9 and 15, 14, 15, respectively. A terminal packing proves each lower bound. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "credit", "finite graph", "interval cover"],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:e234db165364fe49cf551c5e28b175db67a7a2bf5a7abf7ea92a8e37ebc96b01",
+      "reason": "Closest graph result, the two cut definitions and the optimum charges"
+    },
+    {
+      "target": "sci:sha256:c524707cf38c551a1cda72241fb644875e21d65fbc27450196f19f68cc0ed10c",
+      "reason": "The fixed-terminal inverse credit observations that motivate the radius test"
+    },
+    {
+      "target": "sci:sha256:c7d11b363a0e54a97263b88e89d38b63df35e8fccc28d0bab73f02ee1b0f2ea1",
+      "reason": "Licensed exact blank-prefix and raw tape checkers"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Public machine reductions"
+    }
+  ]
+}
