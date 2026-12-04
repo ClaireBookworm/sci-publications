@@ -1,0 +1,40 @@
+{
+  "title": "A fixed blend of two pure layer spacings misses the equimolar mixture by at least 0.52 \u00c5 at three temperatures",
+  "abstract": "X-ray layer spacings in equimolar MIX2HF6 remain near 30 \u00c5 while its two pure components change on different cooling intervals. At 301, 315 and 329 K, any fixed average of the pure spacings or their reciprocals, with a free spacing offset, misses at least one mixture reading by 0.52 \u00c5 even with nearby temperature values allowed. Independent \u00b10.20 \u00c5 allowances on each input and target leave at least 0.12 \u00c5 of error. The three temperatures were selected after inspection of one published series per composition.",
+  "display": [
+    {
+      "path": "files/spacing.png",
+      "caption": "Changes in the measured layer spacing over two intervals in the same cooling series, expressed as the warmer endpoint minus the cooler endpoint. The pure materials have their largest changes on different intervals."
+    }
+  ],
+  "keywords": [
+    "smectic layers",
+    "liquid crystals",
+    "X-ray diffraction",
+    "mixture rule",
+    "thermal history"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.3390/app142411701"
+    },
+    {
+      "target": "doi:10.48733/NO3.24.011"
+    }
+  ]
+}
