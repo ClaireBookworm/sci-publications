@@ -1,0 +1,43 @@
+{
+  "title": "A lower bound on potassium redistribution during cesium exchange in chabazite",
+  "abstract": "During one K-to-Cs exchange in chabazite, total refined potassium fell at every sampled interval. Increases at individual sites still require 1.1892 potassium arrivals per primitive cell, or at least 0.9634 when all occupancies vary within three quoted standard errors. The bound remains 0.7646 when the two cage-center sites are merged. Both internal transfer and external re-entry can account for the increases. With zero re-entry, 31.8\u201396.5% of the K1 ions at 241 s can end at K3 at 1366 s. Requiring minimum traffic between all observed scans narrows this range to 34.8\u201345.6%. The calculation separates the amount of redistribution from inference about the route of any given ion.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "ion exchange",
+    "chabazite",
+    "site occupancy",
+    "powder diffraction",
+    "potassium transport"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:e58f76adb52203ae65e1e29735fd03d38c90517428f0a996271d3264b18fc539"
+    },
+    {
+      "target": "doi:10.1021/acs.jpcc.4c02145"
+    },
+    {
+      "target": "doi:10.1021/acs.jpcc.4c02145.s002"
+    },
+    {
+      "target": "doi:10.1021/ic102546w"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/redistribution.png",
+      "caption": "Total potassium falls across the full capillary exchange. The two cage-center sites together gain 0.8828 K per primitive cell between the circled scans, at 241 and 1205 seconds."
+    }
+  ]
+}
