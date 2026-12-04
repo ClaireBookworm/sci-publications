@@ -1,0 +1,67 @@
+{
+  "title": "When prime-power subtotals identify a shortest Egyptian fraction list",
+  "abstract": "At cutoff 18, exactly the single prime powers 4, 8 and 27 identify Nguyen Trong Nhan’s 34-term optimum by the reciprocal subtotal on their multiples. A second optimum agrees simultaneously at every other prime power. One subtotal on multiples of four identifies Branch’s transferred 41-term optimum at 22 and requires 44 terms at 23, one above the unrestricted minimum. Two independent exact searches allow unbounded denominators. In general, an equal-length change invisible to all joint divisibility subtotals on at most r primes needs at least r+2 varying prime exponents, and any prescribed r+2 primes suffice. At every sufficiently large cutoff N, two lists of length k(N)+11 agree at every prime power and retain all entries above 2000N from any chosen optimum. The unrestricted pointwise limit remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "restricted denominators",
+    "reciprocal sums",
+    "discrete tomography"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign target for forced excess length."
+    },
+    {
+      "target": "sci:sha256:ba4be56e7b56e81be9e855130d3e7a485953737bc6a4758e54d5a205b8e5a39c",
+      "reason": "Rational large-prime contributions shared by one-extra lists."
+    },
+    {
+      "target": "sci:sha256:a8b6a63403b86e782457530fcbd6daeeed15f475cf42e10f5d3c423b4223e2f9",
+      "reason": "Independent substitutions on every shortest list."
+    },
+    {
+      "target": "sci:sha256:7383b8d1e3ca440c03cd0ed4a2ff63503578caa92eb9973dd78834b850fadb2b",
+      "reason": "Previous transfer fixing a high numerical subtotal and the 44-term construction."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Earlier independent unrestricted computation at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Unrestricted minimum at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:823d86c4d2cc6bc77e573d8e94f9a1bfb8aeeb229cb96c68dcdceadadd40a632",
+      "reason": "Length factorization with disjoint prime supports."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Candidate tail sums at fixed excess."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Logarithmic uniform upper bound for the placement."
+    },
+    {
+      "target": "https://doi.org/10.1515/crll.2001.037",
+      "reason": "Arithmetic comparison with ordinary discrete tomography."
+    },
+    {
+      "target": "https://doi.org/10.2140/involve.2025.18.1",
+      "reason": "Restricted-denominator subset algorithm."
+    },
+    {
+      "target": "https://erdosproblemaday.com/submission/amryba",
+      "reason": "Original compact 34-term optimum."
+    }
+  ]
+}
