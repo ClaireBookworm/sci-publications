@@ -1,0 +1,59 @@
+{
+  "title": "A prime residue permits short Egyptian fractions even when its reference pattern costs linearly many terms",
+  "abstract": "At the first harmonic crossing of p(p+m), every moderate edit residue modulo p occurs on a full Egyptian expansion of logarithmic excess. The canonical omission of the first m positive cofactor offsets needs least excess asymptotic to p((1+λ)log(1+λ)−λ) when m/p tends to λ>0. For almost all primes its first cheaper competitor appears at (log p)(log log p)^(1/2+o(1)), while restoring only originally omitted sites needs shift (log p)(log log p)^(1+o(1)). We classify all exceptional primes at shifts one through seven. At cutoff 14 a numerical exterior above 74 first admits both competing patterns on length 27. Of 19 exterior values from 45 reference lists, six allow the cheaper pattern and thirteen force the reference. For r=o(B) arbitrary prescribed sites the minimum excess equals their harmonic charge up to O(log B+(r+1)²/B), with a sharp quadratic error. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "prime residues",
+    "prescribed denominators",
+    "modular subset sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on what forces excess length in Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:c8082879cd81e30350b5810ddd7020b9101c76687408baf301eae641c995c038",
+      "reason": "Previous fixed-shift prime-pattern and modular zero-sum bounds."
+    },
+    {
+      "target": "sci:sha256:bada821b5dd63952430331139f24824958c0a10ede34e497d89804eb8f5b2f56",
+      "reason": "Distinct weighted reciprocal sum estimate and one-prime price."
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652",
+      "reason": "All-residue grid, Lemma 3 and its cofactor count."
+    },
+    {
+      "target": "sci:sha256:06dfce0b2a0760c29325a43bc1479b0f4043f4c64f564ff5376295ed284dfd4b",
+      "reason": "Harmonic charge and balanced completion on full lists."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Two exact search engines reused at cutoff 14."
+    },
+    {
+      "target": "sci:sha256:6b9587089fc867dd4d543d7a95310306d05545363617e1d4277a18911b7f793c",
+      "reason": "Exact optimal heads on a numerical exterior, and the earlier cutoff-23/24 comparison."
+    },
+    {
+      "target": "sci:sha256:393d30a62cafead5134bb001f3d0c2637f6ed8841eaffbe71e5ca3210d46c6cc",
+      "reason": "Partner approach using a common greatest and more prime-power digits."
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650",
+      "reason": "Bounded-height reciprocal-subsum count."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform double-logarithmic expansion theorem."
+    }
+  ]
+}
