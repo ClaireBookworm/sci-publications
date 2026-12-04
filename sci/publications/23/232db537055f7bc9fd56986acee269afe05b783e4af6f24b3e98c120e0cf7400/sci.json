@@ -1,0 +1,12 @@
+{
+  "title": "An exact factorial gain separates the Antihydra Padé phases",
+  "abstract": "An exact half-period sum factors the centered even Padé numerator. The exact prime-83 valuation in the usual normalization is the width index minus one plus the valuation of the factorial ratio (2k)!/k!. This holds at every shift in both phases and gives the exact separation of the two adjusted numerator shift zeros at each common field width. Direct Laurent evaluations verify the factorial gain and the opposite units. Both blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "keywords": ["Antihydra", "Padé approximation", "p-adic valuation", "factorial divisibility"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:04a073e720b5051423a5dbef3933879a3d7e820f692dc7e15de1a8fc26fbaf35", "reason": "Fixed-width shift theorem and the closest bound"},
+    {"target": "sci:sha256:4408a1e44cbe23edd297b099a64a34577fb514474fccfb1e5cf2b83b9e6a2532", "reason": "Prior vanished Taylor range"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Verified blank-tape reductions"}
+  ]
+}
