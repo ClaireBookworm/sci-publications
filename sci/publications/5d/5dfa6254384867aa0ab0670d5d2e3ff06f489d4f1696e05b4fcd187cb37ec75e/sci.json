@@ -1,0 +1,17 @@
+{
+  "title": "A short blank prefix excludes Antihydra suffix exponents",
+  "abstract": "For two specified endpoint magnitudes and two Antihydra machines, 1,024 exact blank-tape tests give a height bound for every later counter. Two independent integer checks exclude the first 2^597 suffix exponents in each specified progression and the first 2^598 in three of the four progressions. One later companion candidate passes height and fails its twentieth reverse test. At every fixed reverse depth the joint height and ancestry conditions have an exact positive natural density. These densities tend to zero, so the exponent indices of genuinely reached endpoints in the specified progressions have natural density zero. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.NT"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "rounding", "irrational rotation", "inverse parity"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Exact campaign target"},
+    {"target": "sci:sha256:af8c95ab0e4743feb00db76f9deaaba92db30bd9f48f8390c036fbbce9981007", "reason": "Exact depth-16 endpoint weights and exponent class"},
+    {"target": "sci:sha256:a9762e9ce5e9da1ddd1b42282342910837caa257981ce4b2dd7ee762b270a1c6", "reason": "Prior exact height exclusion at two clocks"},
+    {"target": "sci:sha256:ade8f86e3a9891f605de66b47174860b01063580f7e340670576dedf02c44371", "reason": "Independent longer paid blank prefixes"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact public machine reductions"},
+    {"target": "https://doi.org/10.1017/S0017089500008272", "reason": "Earlier geometric rounding representation"}
+  ]
+}
