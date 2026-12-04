@@ -1,0 +1,37 @@
+{
+  "title": "Companion recovery succeeds at deadlines 118 and 129 and fails at 120",
+  "abstract": "For two exact finite cut families of the Antihydra companion, the eight-window recovery rule holds exactly at deadlines 118 and 129 among positive fixed deadlines up to 129. Every reached window must pay and every dip must recover. At deadline 120 one exact seed pays but misses recovery in window five. It dips at 119 and recovers at 129. Requiring nine incoming inverse steps at the second clock also makes the 120-test rule work and keeps 31,376 seeds across all seven suffixes. Both blank-tape halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit recovery",
+    "parity words",
+    "finite invariant"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:500c6889a85885ac16baee1b66bb57a04b7a29b79e3a8c45e36e828dc3e2e978"
+    },
+    {
+      "target": "sci:sha256:14a03c5dcff8b118a2fd63420dcde2a0dfe8e280cb30c195fbd6607f4db1ce87"
+    },
+    {
+      "target": "sci:sha256:142b122dfd6f4aac10514a2f807ffd30dde8a23f6dc89934e9b7ea1a6ca0b24e"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252"
+    }
+  ]
+}
