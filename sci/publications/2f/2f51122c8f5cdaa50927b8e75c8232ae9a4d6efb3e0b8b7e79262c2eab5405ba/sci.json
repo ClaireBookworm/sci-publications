@@ -1,0 +1,14 @@
+{
+  "title": "Interleaved odds require deeper Antihydra ancestry",
+  "abstract": "At one paid cut in each of two six-state Busy Beaver holdouts, retain a 129-test paid probe, distributed counter residues, a two-sided blank height bound and the last p ordered incoming parities. The sharp p to exclude halts with at most zero, one and two even tests after the probe are 11, 16, 19 for Antihydra and 122, 127, 131 for its companion. The all-odd cutoffs still admit 2618 and 9367 halting candidates with up to two evens. A progression intersection gives a sufficient condition for finite survival under known parity and modular observations for either rounding sign. Direct enumeration, independent sorted pair sums, and literal witness replay agree. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra","Busy Beaver","parity words","halting conditions","integer congruences"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:187b0cd154fedee8a4d702497ab02b93f07684ddac4c4bd8fc0b0f1eeb69f5ee","reason":"Sharp immediate-odd and fixed-prefix 64-test exclusions"},
+    {"target":"sci:sha256:9c5f4acd16fe97f0d110c55206d5f30a2805bae4ebc786a91f4978ba69259d74","reason":"Prior inverse and phase tests"},
+    {"target":"sci:sha256:2689774991404988401eb833cedf8403da2d9853ecc7a02eb90d063be930e909","reason":"Halting arithmetic progressions at fixed credit"},
+    {"target":"sci:sha256:041cd58a5a24d0545d71fc1cd0571984598e19741bf39a1bff0157b47c8944e7","reason":"Raw tape replay and solved controls reused from the code release"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Public machine reductions and Lean sources"}
+  ]
+}
