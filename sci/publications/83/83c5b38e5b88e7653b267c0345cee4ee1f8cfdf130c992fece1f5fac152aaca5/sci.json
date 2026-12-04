@@ -1,0 +1,54 @@
+{
+  "title": "Two sharp Egyptian fraction changes fit at consecutive first sites on a common shortest expansion",
+  "abstract": "On an explicit cubic family of cutoffs N, every shortest Egyptian fraction expansion admits two disjoint pair-to-triple changes with first sites N−1 and N−2. The common logarithmic spacing tends to (1+√13)/2, the sharp value when both removed sites are O(N). The family contains X^((√13−3)/2+o(1)) cutoffs in each large dyadic interval. Any K prescribed lists of length at most k(N)+K admit the same K choices per first site on a family of this size if log(2K)=o(log X/log log X). Any fixed pattern of m first sites admits simultaneous strictly superquadratic changes with common limiting spacing 2+2/(6m−5) on a further family. A rational polynomial whose three consecutive shifts all have nonconstant square factors must have degree at least five, and a quintic attains it. The constructions preserve all other terms of each original list. The pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "denominator spacing",
+    "Erdős problem 295",
+    "polynomial square divisors"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of short unit-fraction expansions."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Updated finite values and original verification sources."
+    },
+    {
+      "target": "sci:sha256:ec43027e6685dddc956340a101d3ae0e79a3f4ed93f0c17a9c622d930936bb2c",
+      "reason": "Closest unrestricted spacing theorem and local census."
+    },
+    {
+      "target": "sci:sha256:ec16eb2207c8ce6ea90b86708a7b72adf437a764f23bf7e7000b4a9323ad40f5",
+      "reason": "Earlier signed change, finite spacing table and pinned rank certificate."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Separate certificate for k(22)=41."
+    },
+    {
+      "target": "sci:sha256:f1a851ae650fe060e7b86361494d3776633ac972c61656df290dd8fbb0191d41",
+      "reason": "Earlier polynomial insertion on an actual exterior."
+    },
+    {
+      "target": "https://arxiv.org/abs/1212.3150v2",
+      "reason": "Reuss on counts of shifted square-divisible integers."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform upper bound used in the harmonic comparison."
+    }
+  ]
+}
