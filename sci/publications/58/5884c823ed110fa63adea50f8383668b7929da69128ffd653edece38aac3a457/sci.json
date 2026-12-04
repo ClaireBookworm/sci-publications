@@ -1,0 +1,16 @@
+{
+  "title": "Four Antihydra connectors have sharp parity observation counts",
+  "abstract": "Fix the paid nine-pair guard trace, exit credit, exit residue modulo 1328, and 45 prior parity positions. At the three shortest Antihydra connectors and the shortest companion connector, exactly 1, 84, 92, and 257 additional parity observations force some paid Q visit by the actual next Q deadline. These are exact minima over all chronological positions. One mask used at all four exits needs 266 relative positions. Forcing the visit at its exact actual time needs every unknown parity through its second even test at all 20 observed exits. Conditioning on a consistent odd exit congruence preserves the finite parity choices. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity vector", "return certificate", "certificate complexity"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:ab0e410709dd161bba2c2849e4c80cd8f82372abff31971e13f9ab541fe7b7df", "reason": "Closest result for the same guard, observations and paid exit data"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Formal blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Primary finite parity-vector correspondence"},
+    {"target": "https://homepages.cwi.nl/~rdewolf/publ/qc/dectree.pdf", "reason": "Decision-tree certificate language"}
+  ]
+}
