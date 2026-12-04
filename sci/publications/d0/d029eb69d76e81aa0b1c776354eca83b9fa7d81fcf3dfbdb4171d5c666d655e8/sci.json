@@ -1,0 +1,65 @@
+{
+  "title": "Two prescribed final Egyptian fractions usually force a third large denominator",
+  "abstract": "At each large cutoff N let B end the first harmonic block reaching one, of length h. Prescribe the two nonzero reciprocal principal parts of the final pair at every prime in (B/2,B], with row sum −1. For 2≤s=o(B/(log B)²) and 0<ε<1/2, at most an exp(−εB+o(B)) fraction of the tables occur at length at most h+s with third-largest site at most exp((3/4−ε)B/(s−1)). The first cofactor fixes both columns. Rational spacing counts the remaining terminal sums and a divisor bound counts their realizations. Outside at most one cutoff in each large doubling interval, all lists of length at most h+2 with penultimate site at least the band product share one computable final-pair sum when any exist. Every locally consistent table on fixed t actual final sites occurs at logarithmic allowance while the full band remains in the small core and all unmarked exterior sites avoid it. Two unrestricted finite certificates give k(100000)≥171832=h+4 and k(100026)≥171877=h+5. At cutoff 8, requiring one of the 25245 locally consistent dense tables raises the exact minimum from 15 to 17. The pointwise divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "rational reconstruction",
+    "modular hyperbolas",
+    "prime residues",
+    "denominator height"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:30a872591bb9f9aa7548efbba3c5643fddf4208d047028270500887fa6d4f12d"
+    },
+    {
+      "target": "sci:sha256:5065b33635be8e160d2f3456b340da993414947be8bdefad497d1a7a1b385708"
+    },
+    {
+      "target": "sci:sha256:43b63c697ed2e7ade3cae5ef543322992f431ec6f4b03abc9a30b6bb233d4e0b"
+    },
+    {
+      "target": "sci:sha256:c97594f36ba5e925fd378c09b208d2512ce6fb83f1b651278afadebe22a25e5e"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:18f0ac8013cda3ee1fdcbe05c60937c6a44d4ae1cb5b5e234bd8f65d0d5ea8c2"
+    },
+    {
+      "target": "sci:sha256:adb4012e7aeb48816b9a4b582319aaa2db3e04e9d918f40566640f824602aee7"
+    },
+    {
+      "target": "sci:sha256:4a2ba8f5feb53e1f945563e4859da007e689279db81f96a7349f692666dc77cf"
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3"
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474"
+    },
+    {
+      "target": "sci:sha256:69c0c3074b1b3e4f5256f9801446216db571b61ce789269b5a7361a9ba221d1a"
+    },
+    {
+      "target": "sci:sha256:a3a55899e6fcc4e150458b1ca4b23d00421a91086b132e3677efa9a684a95331"
+    },
+    {
+      "target": "sci:sha256:519ea8e3cd9fa176fc070b8206bc044b2624ad670280fb109ebb94a7dafd5a6a"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    }
+  ]
+}
