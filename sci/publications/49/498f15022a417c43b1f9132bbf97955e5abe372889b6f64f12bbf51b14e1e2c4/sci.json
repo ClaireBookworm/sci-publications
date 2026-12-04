@@ -1,0 +1,13 @@
+{
+  "title": "Backward events in Antihydra layouts require increasing counter precision",
+  "abstract": "On a fixed zero-endpoint Antihydra layout at each scale m, a cursor moves back by 20+42m normalized tests. The incoming credit is ten and the centered integer carry is minus thirteen for all swap choices. The new credit is nine plus three times the number of swaps. Within this family the old counter modulo M determines the new credit exactly when M is a multiple of 3^{17+42m}. The full signed counter permits an exact event update with bounded auxiliary storage. Two exact scans find no complete unrotated family member in either existing 33,554,645-test blank prefix. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "carry", "counter precision"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:40189c9b75af196074f08f5e7343b6a890e64a96ff9282dd6aca28989924cf9e"},
+    {"target": "sci:sha256:d1cf0fe13714cf20708a2cf907af0e82cab3c962472899fc166d481304150a77"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"}
+  ]
+}
