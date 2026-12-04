@@ -1,0 +1,47 @@
+{
+  "title": "Two common parity gaps can omit exactly 69 positions at reached Antihydra entries",
+  "abstract": "At 20 reached entries to a fixed Antihydra guard, two common gaps can omit exactly 69 chronological parity positions at the original sharp endpoints and credits. Fifty-six signed halting witnesses cover all 9,384 masks with total length 70. The largest single gap at each entry has length 57 to 105, leaving 27 to 47 observed positions. With both gaps fixed, omitting exactly two further positions raises the shared total to 71. The longest common single gap is [31,88). All sampled paths exit on pair nine. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observation",
+    "credit guard",
+    "finite state"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:54e6c25b7968d12dee83bd91fe0ce1e0fcdd005cdb5d674ac8296b82553ae920",
+      "reason": "Same guard and reached entries with gaps capped at 15"
+    },
+    {
+      "target": "sci:sha256:8c2ec05fc50deac278ad38ace1316ec49f9d2d873fe0c52c1b072df768773960",
+      "reason": "Sharp contiguous entry widths and exact losing basin"
+    },
+    {
+      "target": "sci:sha256:3361f62d51aa9421d991b1de2528d9673d2d03a881dac620b1999ea23a81dfaf",
+      "reason": "Exact path lift for the guard"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Primary parity-vector result"
+    }
+  ]
+}
