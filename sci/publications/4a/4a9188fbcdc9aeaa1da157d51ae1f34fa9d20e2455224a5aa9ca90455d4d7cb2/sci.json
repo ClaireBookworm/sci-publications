@@ -1,0 +1,35 @@
+{
+  "title": "Safe Antihydra observation policies have an exit bound at every bit precision",
+  "abstract": "For the two signed Antihydra counters, observe the phase, the counter modulo 83 and its low k bits. An alternating safe full-class policy with minimum gap m has a live exit within $1+\\lceil (k+8)/m\\rceil$ gaps from each retained class at sufficient credit. A fixed parity word reaches residue one and then forces the two low labels that form an all-odd cycle. The proof applies even when an observation uses more bits than a gap consumes. The hitting time for those two labels is sharp under a constant gap without the safety condition. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "modular observation",
+    "initial credit",
+    "parity word"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:154647bb1026f78303ee1a40a59782395a79e31906219ec4f3ccb9b9cc4c0b21",
+      "reason": "Prior three-gap theorem and modulo-83 count"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape reductions"
+    }
+  ]
+}

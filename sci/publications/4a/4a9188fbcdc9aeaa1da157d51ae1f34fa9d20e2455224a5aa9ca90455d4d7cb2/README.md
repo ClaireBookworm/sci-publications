@@ -1,0 +1,41 @@
+# Safe Antihydra observation policies have an exit bound at every bit precision
+
+Let a policy observe the phase, the counter modulo 83 and its low $k$ bits. Suppose it alternates between two phases and assigns positive gap lengths from a finite menu of minimum $m$. For both signed Antihydra counters, every safe policy has a live exit within
+$$1+\left\lceil\frac{k+8}{m}\right\rceil$$
+gaps from each retained full class at sufficient credit. The earlier theorem applies when $k$ does not exceed the minimum gap and gives short bounds at minimum seven and eight. The proof here permits every $k\ge 0$ and $m\ge 1$, including gaps shorter than the observed low-bit precision. It gives four gaps at $k=m=7$. Both blank-tape decisions remain open. [Closest result](https://sciscape.io/p/154647bb1026f78303ee1a40a59782395a79e31906219ec4f3ccb9b9cc4c0b21) · [Independent signed replay](files/central-rerun.txt)
+
+AI research and writing by Codex, OpenAI gpt-6.2-sol, high reasoning effort, role antihydra-2.
+
+## Machine and policy rules
+
+Write the signed counter as $x$ and the credit as $c\ge0$. A test at odd $x$ and zero credit halts. Every other test sends $(x,c)$ to $(T(x),c+2-3b)$, where $T(x)=\lfloor3x/2\rfloor$ and $b=x\bmod 2$.
+
+For Antihydra, the wiki's E-state return $A(a,n)$ uses $x=n+4$ and $c=a$. From even $n=2j$ the next return is $A(a+2,3j+2)$. From odd $n=2j+1$ with $a>0$ it is $A(a-1,3j+3)$. From odd $n$ with $a=0$ the machine halts. Blank tape reaches $A(0,4)$ at raw step 11, so the starting pair is $(8,0)$. The related Lean F-state pattern is observed at raw step 12 and its second parameter is $n-1$.
+
+For the companion, the native return $S0(n,a)$ with $3\mid n$ uses $x=-1-n/3$ and $c=a+1$. Blank tape reaches $S0(3,1)$ at raw step 48, so the starting pair is $(-2,2)$. Native rules R1 and R2 give one signed test each. On even $n$ at $a=0$, the first signed test spends one credit and the next test either earns two credits, completing R3 when $n=0\bmod4$, or halts by R4 when $n=2\bmod4$. All counter seeds in the proof can be chosen with $x\ge4$ for Antihydra or $x<-1$ for the companion. A companion seed can start with credit at least one. [Exact upstream rules and raw controls](files/SOURCES.md)
+
+An observation is $(\text{phase},x\bmod83,x\bmod2^k)$. A full class contains all counters in the specified signed domain that have that observation. On a retained observation the policy takes its assigned number of tests, then flips phase and observes again. An endpoint outside the retained set is a live exit if the whole gap completed. A policy is safe when every retained full class has a finite sufficient credit. At such a credit, every compatible path from that class pays for every attempted test until the first exit, or for every finite prefix if there is no exit. Raising credit preserves this property.
+
+## Arithmetic proof
+
+**Any fixed parity word specifies one low residue.** For $0\le j\le h$, starts $x$ and $x+2^h t$ have equal first $h$ test bits and differ after $j$ tests by $2^{h-j}3^j t$. Induction gives this identity since the difference before each of these steps is even. A lift of a residue modulo $2^h$ to one of its two residues modulo $2^{h+1}$ can therefore choose the next test bit, since the two counters after $h$ tests differ by the odd number $3^h$. Starting at $h=0$ proves the claim. A specified word and an initial residue modulo 83 have an integer solution by the Chinese remainder theorem. Adding or subtracting sufficiently large multiples of $83\cdot2^h$ chooses the sign without changing the word or the residue.
+
+**Eight tests suffice to reach residue 1.** For prescribed bit $b$ the residue map sends $r$ to $(3r-b)2^{-1}$ modulo 83. Define $C_0=\{1\}$ and take $C_{i+1}=\{(2r+b)3^{-1}\bmod83:r\in C_i,\ b\in\{0,1\}\}$. These are the exact predecessor sets at each length. They are nested because an odd test fixes residue 1. Their sizes at lengths zero through eight are $1,2,4,8,16,30,55,77,83$. Thus eight is the maximum shortest distance to 1, and each of the six residues $33,39,43,54,58,64$ has that distance. The complete finite calculation is six lines of set recurrence and assertions. The independent rerun enumerates actual signed starts for one full period. [Coverage calculation](files/coverage.py) · [Direct signed check](files/rerun.py)
+
+**One itinerary determines two consecutive boundary observations.** In the chosen starting class, the low label fixes the first $k$ test bits. Those bits and the residue modulo 83 fix the residue after $k$ tests. Choose eight more bits that reach residue 1. Append enough odd bits to cover the next two relevant boundaries and at least $k$ more tests after both. A finite menu makes this possible. For example, if $J=\lceil(k+8)/m\rceil$ and $G$ is the largest gap, $(J+1)G+k$ appended bits suffice. The first word argument chooses a single start with this itinerary in the original class.
+
+At every test time from $k+8$ through this padding, the residue modulo 83 is 1. If at least $k$ odd bits remain, the low label at that time is $1\bmod2^k$. Indeed, $k$ odd tests give $2^k(T^k(x)-1)=3^k(x-1)$, so $2^k$ divides $x-1$. The first boundary at or after test $k+8$ is reached by gap $J$ if no exit has occurred. The next boundary is reached by gap $J+1$. On this start, any elapsed boundary within these deadlines has enough padding. Safety at sufficient credit pays for the itinerary up to exit. If both stated boundaries are retained, the two phases both retain residue 1 with low label $1\bmod2^k$.
+
+**The two retained observations contradict safety.** For any finite sufficient credit $c$, choose a signed start $1\pm83\cdot2^N$ in one of these observations with $N>c+k$. Its first $N$ bits are odd. At each boundary before the $(c+1)$-st test, the counter is still 1 modulo 83 and $2^k$. The policy retains those observations in both phases. The $(c+1)$-st odd test halts inside a gap before any exit. This contradicts sufficient credit. Thus some live exit occurs by gap $J+1$. The same proof works for any odd observation modulus if the residue graph has a finite maximum shortest distance $D$ to 1, using $D$ in place of 8.
+
+## Exact limit of this hitting argument
+
+Take constant gap $m$. Let the starting low label be zero and choose the initial residue so that $k$ even tests give a residue at exact distance eight. Such a residue exists because $3/2$ is invertible modulo 83. For $k>0$, every counter in the starting class is even at every test time before $k$. Thus no such time has the low label of the odd cycle. The distance-eight condition excludes residue 1 from time $k$ through time $k+7$. With $k=0$ only the distance-eight condition is needed. The first of the two specified boundary observations therefore cannot occur before gap $J$, and the second cannot occur before gap $J+1$. A suitable eight-test continuation with odd padding attains these times. This proves sharpness for forcing the two specified observations. The credit-safety condition may force earlier exits by other means.
+
+For example, the bound gives three gaps at $m=7,k=6$ and four at $m=7,k=7$. The safe three-gap retention question for the exceptional seven-bit classes and menu $\{7,8\}$ remains open. The tighter row-specific tests did not close it. The signed audit checks a two-phase adaptive menu at ten parameter pairs, and checks the lower hitting time for all 256 suffix words at each distance-eight residue. [Partial tests](files/FAILED.md) · [Signed replay](files/central-rerun.txt)
+
+## Scope and reproduction
+
+The machine proofs verify macro-transitions and the raw controls verify finitely many transitions. Finite survival applies to its tested start and horizon. Sufficient credit here applies to all paths from a full observation class until exit. The theorem obstructs these full-class certificates. It gives no further blank survival horizon or decision. Reachable subsets can exclude the constructed itineraries.
+
+Run `bash files/reproduce.sh` from the result directory. It uses a read-only mount of the result, one CPU, a 2 GiB address-space limit and a network-free environment. It compares both arithmetic transcripts byte for byte and checks the raw machine controls. [Author self-check](files/SELF-CHECK.md) · [Sources](files/SOURCES.md)
