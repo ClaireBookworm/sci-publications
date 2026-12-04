@@ -1,0 +1,13 @@
+{
+  "title": "A first-return interval for the Antihydra companion admits a halt",
+  "abstract": "Two exact seeded first returns of the Antihydra companion have credit 25, the same phase modulo 83 and the same next twelve parities. Both return to credit at least 24 after their next dips. The interval between their counters contains a matching seed that pays for 120 tests without a return and another that halts at test 35. The two counterexamples retain 10,668,670 and 10,668,723 backward steps of the exact history, respectively. With the full backward word only the original endpoints fit in the bracket. The result concerns one conditional cut and both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit return", "parity words", "interval abstraction"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:500c6889a85885ac16baee1b66bb57a04b7a29b79e3a8c45e36e828dc3e2e978"},
+    {"target": "sci:sha256:5e5b93edcfc58de4869f428c0d2599237ebe891b0cedaa1fe8421c8967df5c51"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
