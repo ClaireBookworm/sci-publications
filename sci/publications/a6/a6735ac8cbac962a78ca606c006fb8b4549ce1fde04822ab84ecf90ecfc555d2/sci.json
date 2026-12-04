@@ -1,0 +1,14 @@
+{
+  "title": "Sparse Antihydra renewals outgrow their available credit",
+  "abstract": "In either paid blank orbit, mark starts of maximal even runs whose odd parts are bounded by a fixed polynomial in the run length L. A bridge after the forced even run to another such start requires at least exp(c sqrt(L)) tests for large L, with c positive and depending only on D, whereas the available credit is at most linear in L. No infinite chain can cap all its bridge lengths by a fixed polynomial of that credit. A bridge written as single tests and exact powers of parity words needs at least order sqrt(L) pieces for large L, even with arbitrarily varying periods. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra","Busy Beaver","paid recurrence","even runs","periodic words","linear forms in logarithms"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:041cd58a5a24d0545d71fc1cd0571984598e19741bf39a1bff0157b47c8944e7","reason":"Closest prior result on finite-weight reached endpoints"},
+    {"target":"sci:sha256:01f5cb9339ce37bfb0a3052876debd1ccda95142b155e57bf24995e9ea4cb6a6","reason":"Exact periodic valuation and fixed-denominator partition bound"},
+    {"target":"sci:sha256:6cd314e8a675d80465a5dd36a3c8664880d0db871d24c5133f8021b868165adc","reason":"Finite reached credit renewal"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Public exact reductions"},
+    {"target":"https://doi.org/10.4007/annals.2006.163.969","reason":"Explicit logarithm bound in Theorem 9.4"}
+  ]
+}
