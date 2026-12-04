@@ -1,0 +1,28 @@
+{
+  "title": "Thirty-two dispersed cortical rows outperformed 256 local rows as global-signal proxies in two held-out ReadyNeuro runs",
+  "abstract": "A local average can miss a signal shared across the cortex. We tested a small, widely spread sample against a larger local sample in existing fMRI data. The target was the average of a separate random half of stored cortical locations. In each of two prospectively held-out studies, the mean of 32 randomly spread locations had higher squared correlation with that target than the mean of 256 nearby locations. The median paired gains were 0.202 and 0.149. The result survived linear detrending and use of acquisition-grid samples. It concerns selected stored BOLD signals, not a pure neural signal. Each study supplied one person and one run. We do not estimate how often this result occurs across people or the archive.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "global signal",
+    "spatial sampling",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.09.038"
+    },
+    {
+      "target": "doi:10.1038/s41598-019-50750-8"
+    },
+    {
+      "target": "https://cds.ismrm.org/protected/10MProceedings/PDFfiles/3425_6521.pdf"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
