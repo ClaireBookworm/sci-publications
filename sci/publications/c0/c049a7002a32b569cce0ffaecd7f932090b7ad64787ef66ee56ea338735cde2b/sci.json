@@ -1,0 +1,48 @@
+{
+ "title": "A photocentre test on Gaia DR4 black-hole candidates: one orbit is impossible, three companions give off light, and no unseen companion of 3.1 to 6.5 solar masses appears at periods above 200 days",
+ "abstract": "Gaia DR4 (2 December 2026) fits some binaries with both an astrometric orbit, which measures how far the light centre of the system moves on the sky, and a radial-velocity orbit of the visible star. Together they give a simple test. If the companion is dark, the light centre is the star, so the astrometric semi-major axis $a_0$ equals the star's orbit $a_1$ computed from the velocities. If the companion shines, $a_0 < a_1$. A ratio above 1 is impossible. For the eight confirmed black holes with such solutions the ratio is 0.95 to 1.09, as it should be. Gaia-BHOI-123, the only velocity-backed candidate between 3 and 5 solar masses, gives 3.25 (68 percent range 2.93 to 3.63): its astrometric orbit predicts a velocity amplitude of 83 km/s, while Gaia measured 25.5 km/s. Gaia-BHOI-075, -041 and -094 give 0.65, 0.86 and 0.91, so their companions supply about 23, 8 and 6 percent of the light. The DR4 team already rates these four uncertain; the new part is a measured reason. We also counted unseen companions in the full DR4 astrometric orbit table, which does not carry the black-hole search's mass cuts. At periods of 200 days and more none lies between 3.1 and 6.5 solar masses, where a flat continuation of the black holes above predicts about 8.5. Below 200 days the gap-fillers sit in narrow period windows typical of spurious orbits. Prediction: ground velocities of BHOI-123 over one 125-day cycle will show an amplitude near 25 km/s; the astrometric orbit needs 83. Done with AI research agents on 3 December 2026 from the public DR4 release.",
+ "keywords": [
+  "Gaia DR4",
+  "black holes",
+  "neutron stars",
+  "lower mass gap",
+  "astrometric binaries",
+  "spectroscopic binaries",
+  "photocentre",
+  "dark companions",
+  "spurious orbits",
+  "Gaia BH21"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.04279",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "DPAC black-hole paper and source of bh_two_body_orbit; it rates BHOI-123, -075, -041 and -094 uncertain, and its mass cuts are the reason we count from the full orbit table. We give a quantitative reason for the uncertain ratings."
+  },
+  {
+   "target": "https://github.com/vasilybelokurov/dr4_dark_companions",
+   "reason": "Independently flagged period spikes below 200 days in DR4 dark-companion orbits as likely aliases (3 December 2026)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.00089",
+   "reason": "DR3 neutron-star candidates at 1.25 to 2.0 solar masses and an empty range above; our count extends this to DR4."
+  }
+ ]
+}
