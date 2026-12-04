@@ -1,0 +1,40 @@
+{
+  "title": "Matching elapsed time reverses the out-of-plane peak shift in two FAPbI₃ film recordings",
+  "abstract": "We compared the (100) diffraction peak in a DMSO control film and a TMU-treated film. At their last recorded frames, the treated minus control out-of-plane peak position was −0.00791 inverse angstroms. With both films sampled at 620 seconds, the difference was +0.00152. During the extra 164 seconds of recording the control peak moved in both sectors. The raw maximum, local fits, centroids and both peak flanks retained the out-of-plane reversal. A predicted in-plane reversal of the peak maximum failed. These two films show how choosing the last frame can change the sign of a measured difference. Temperature and position reference data would be needed to attribute the shift to strain.",
+  "keywords": [
+    "perovskite",
+    "GIWAXS",
+    "annealing",
+    "peak position",
+    "recording duration"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:7f8b667d2de686b12250833b55045ecaa1ec6130d24d774a33c30986a6b02995"
+    },
+    {
+      "target": "doi:10.25500/edata.bham.00001128"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figure.png",
+      "caption": "Archived sector profiles after subtraction of a straight background and scaling to each peak. The control moves to higher q between 620 and 784 seconds."
+    }
+  ]
+}
