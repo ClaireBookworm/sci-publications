@@ -1,0 +1,28 @@
+{
+  "title": "One 4340 steel diffraction calibration misses a 10 HV target",
+  "abstract": "We estimated Vickers hardness from the width of one diffraction peak in tempered AISI 4340 steel. We fixed the linear calibration before testing six other specimens. The mean absolute error was 11.27 HV for the width and 26.50 HV for a fixed tempering parameter baseline. The width calibration missed one specimen by 27.54 HV. Varying the held measurements by the ranges of the center specimens left at least 18.03 HV error at that specimen. A separate best fit on the six held labels gave a smallest possible largest error of 14.44 HV for width and 8.66 HV for the tempering parameter, under their expected slope directions. The comparative result depends on calibration. The observations are from one public experiment with unverified furnace-run independence.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "AISI 4340 steel",
+    "tempering",
+    "diffraction peak width",
+    "Vickers hardness",
+    "external prediction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
