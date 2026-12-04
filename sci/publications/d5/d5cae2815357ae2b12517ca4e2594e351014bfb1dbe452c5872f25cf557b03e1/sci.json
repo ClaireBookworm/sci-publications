@@ -1,0 +1,17 @@
+{
+  "title": "Earlier phase and credit reduce Antihydra Q recovery to 30 bits",
+  "abstract": "At reached Antihydra Q test 533,990, a fixed 197,075-test incoming history with two checksums and at most four parity edits needs 40 low counter bits when it has 16 or 17 free paid predecessors. Matching the earlier phase and credit gives sharp 30-bit cutoffs at both depths. A separate sample six tests before the incoming window fixes all six intervening parities. At seven tests a height-fitting paid history gives an opposite last bit with the same total credit. One interior phase never forces either complete predecessor word, and two suffice at observed pairs. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "phase observations", "inverse reachability"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:f85b89b245fc526af58b55bc1d7f403706ff421ca586391fb07693c3a2056b86", "reason": "Adjacent Q and sharp free predecessor cutoffs"},
+    {"target": "sci:sha256:6adec193b4aaa7960c9581f0ccff7fbda09c1bf4711ebec02dc52101b33302f3", "reason": "Earlier Q recovery with matched phase and credit"},
+    {"target": "sci:sha256:47f6fc5c5c373a3146da6506d8c4f7409aa68f3a60339b34f3000b9a722f37aa", "reason": "Uniform gap bound for companion phase observations"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Verified blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Primary parity-cylinder method"}
+  ]
+}
