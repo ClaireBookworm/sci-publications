@@ -1,0 +1,47 @@
+{
+  "title": "Sparse Antihydra parity periods can exceed every power of denominator bit length",
+  "abstract": "Corrected equation notation. For the normalized rational Antihydra map, interleave equal-length binary words with independently periodic choices. All consecutive ones have gaps three or four. The least period is proportional to the product of the component periods, while the logarithm of the reduced denominator is bounded by their sum times the row width. A constructive sequence has least period exceeding every fixed power of the denominator bit length. For any sparse rational period with positive credit loss S, the period is less than S times log base three of 9d plus 4, with d the reduced denominator. This gives a logarithmic bound at fixed entering credit. Two exact checkers agree on 2,538 short cycles and ten constructed examples. Both ordinary blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "rational cycles",
+    "parity periods",
+    "credit",
+    "reduced denominators"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:594e9c4abd2022e8887cc3433ee2ef711b827318dddf5fc7ae55c06171520e1f"
+    },
+    {
+      "target": "sci:sha256:90064e9551c522314dd6e81a3897daccd04e22bec2f64d19d00e92f5b66bd74f"
+    },
+    {
+      "target": "sci:sha256:a2973cca603626bd74a01482759d8ddb0f29b5a4e2347d3ab91f5e4c2a2f075e"
+    },
+    {
+      "target": "sci:sha256:ea864eee703f6400e61cc93c76ceb61ce044e9f5c039c3e83a55a15edfb35bb9"
+    },
+    {
+      "target": "https://zenodo.org/records/24283244"
+    },
+    {
+      "target": "https://arxiv.org/abs/1208.2089v3"
+    },
+    {
+      "target": "https://doi.org/10.2478/udt-2020-0011"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
