@@ -1,0 +1,56 @@
+{
+  "title": "Adjacent shortest Egyptian fractions need 20 or 9 changes inside a fixed interval around the harmonic crossing",
+  "abstract": "At almost every cutoff N, shortest unit-fraction expansions at N and N+1 can agree everywhere except at N and within 0.1N of eN. In this interval the minimum number of changed sites is 20 when the minimum length rises by one and 9 when it rises by two. A parity formula gives the exact count for every fixed relative width up to 0.1. For any fixed finite set of integral rational multiples of N, one rounding of explicit harmonic costs gives the true minimum length for every inclusion pattern. All these minima can use the same unmarked sites outside an arbitrarily narrow fixed proportional interval. This also holds on explicit multiples of two high prime powers. A certified four-site exchange at 969322 extends to full lists within one term of both unrestricted minima at almost every multiple. Pointwise divergence of the excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "compulsory denominators",
+    "harmonic crossing",
+    "exact minimum",
+    "prime powers",
+    "signed unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on short unit-fraction sums."
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911",
+      "reason": "Prior natural densities, common suffix above four times the cutoff, and moderate-height compression."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/605bbad7753c7999f6d1eb9e3e0432f471767599/erdos/295/compulsory-denominators/compulsory-denominators.typ",
+      "reason": "Disjoint fixed-weight rows on a density-one set."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/cae7d90a6cef6cac4d2cfeaffd84b0f25b869a59/erdos/295/successive-cutoffs/paper.md",
+      "reason": "Frequency of the two steps and interior defects at bounded excess over the optimum."
+    },
+    {
+      "target": "sci:sha256:cd024bd0f7c360b6f5c26535bab2e14ed291ec3e58a52ccfcb330a5b0ebc1913",
+      "reason": "Single-prime height limit and all-power exclusions at the five base primes."
+    },
+    {
+      "target": "sci:sha256:247b563228e34f5afe1dd12bb642790cbe60b52e1433ab5797454c97450f627f",
+      "reason": "Earlier marked-site transfer and O(log log N) placement."
+    },
+    {
+      "target": "sci:sha256:595bae94348eeafea62dfa4178773c7f05fda316bc3246491bf942b383eec355",
+      "reason": "Coprime-family optimal exchanges and earlier arithmetic constructions."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01692494",
+      "reason": "Topological circle theorem used at two-prime harmonic phases."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical minimum-length problem."
+    }
+  ]
+}
