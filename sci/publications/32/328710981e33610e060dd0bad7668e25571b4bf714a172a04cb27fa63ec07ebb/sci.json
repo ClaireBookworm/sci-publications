@@ -1,0 +1,16 @@
+{
+  "title": "Exact ranks for periodic Antihydra observations",
+  "abstract": "We give an exact signed interval rank for a periodic two-numerator rational-base recurrence. One sorted list shared across 32 Antihydra phases determines both signed minima for 32 periods using a split subset-sum search. The raw inverse-cylinder check certifies all 128 witnesses and empty closer intervals at two endpoint precisions. Independently, two scans of previously verified blank traces show no three consecutive periods with fixed modulo-83 readings at gaps 4 and 5. This excludes attachment of a perpetual certificate of that form through normalized test 4,198,373 in both traces. Both blank decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "rational base", "modular subset sums", "integer lifts", "Busy Beaver"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"doi:10.4064/aa-70-2-125-147","reason":"Classical cylinder bijection and rational-power counting"},
+    {"target":"doi:10.1145/321812.321823","reason":"Classical split subset-sum algorithm"},
+    {"target":"sci:sha256:043831bf0064de19e40f7f702db0ad56c8b1a918cfac1fd1aced5eb80534dbf9","reason":"Exact ordinary seed heights in a different fixed-suffix grammar"},
+    {"target":"sci:sha256:c75815ceaa1e2c286f210f28c0b0bf7403015a7f42793a22bb5ad65acd541525","reason":"Prior rational-power lift and finite arc threshold"},
+    {"target":"sci:sha256:0b77fdab2212514cc99175ddc44f02b3eebd947d5df746e952e5dc714abffe6c","reason":"Signed guard and fixed observation schedules"},
+    {"target":"sci:sha256:5e5b93edcfc58de4869f428c0d2599237ebe891b0cedaa1fe8421c8967df5c51","reason":"Verified blank trace generators"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal blank-tape reductions"}
+  ]
+}
