@@ -1,0 +1,40 @@
+{
+  "title": "A prime congruence decides which large denominators can be changed in a given short Egyptian fraction expansion",
+  "abstract": "Given a shortest expansion at N=Cp^a for fixed C and a≥2 and large prime p, prescribe up to O(log p) vacant or occupied remote sites Nu, where p does not divide u and p−1≤u≤p^B for fixed B. Equality modulo p of the two sums of inverse cofactors is necessary and sufficient for changing those sites with every other change restricted to lower p-adic order. All other deletions belong to one collection of O(log p) donors near the harmonic endpoint. The cost beyond the net number of prescribed insertions is O(log log p). The proof is uniform over a for any given list of length h+s with s≤K log p. The required radius has sharp order on constructed lists with logarithmic slack. At a single length k(N)+O(log log p), marked sets distinguish at least exp((1−o(1)) log p log log p) lists. At 46643, 81 million compatible one-swap choices have minimum reduced numerator 127. One further term of exact order a−2 always fails, and an explicit two-term restoration works. At cutoff 18 the same two marked insertions cost different amounts on two genuine optima. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "Kloosterman sums",
+    "subset sums",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:2d34bec705afc3582390512623a442c942594b9d61cfe565ea5add196cca77c6"
+    },
+    {
+      "target": "sci:sha256:4c0f82a6f700af1e69ad158fdbd10c1a258cb5bc973dfa7d0016289027713d02"
+    },
+    {
+      "target": "sci:sha256:358587e06587004056b47ffd532afb8285cf5bc73c472593dd7a0bed07bda9cc"
+    },
+    {
+      "target": "sci:sha256:9fb3565809423b144bba7a76800590e6d5ebfe8add1a3f820578e32d2eefcda2"
+    },
+    {
+      "target": "sci:sha256:461912f03d4ae36fa7baeb913b63a41f2f070b6c8d6b009dc7550bdedfa60008"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
