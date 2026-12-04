@@ -1,0 +1,16 @@
+{
+  "title": "Three disjoint guard edits extend one Antihydra parity prefix to 312,391 tests",
+  "abstract": "At one reached Antihydra entry, the longest prefix that an integer seed in the coarse blank-counter height interval can match is 312,367 with one smallest neutral guard edit, 312,379 with two disjoint edits, and 312,391 with three. The prior block search reached 312,366. Each new maximum is attained by a unique set of edit positions among all disjoint choices at the 3,487 smallest-edit slots. The edits preserve the two observed windows, both phases, both credits and guard membership through the checked paid prefixes. Two exact count methods agree for two edits. For three, a high-bit interval search accounts for every possible carry and then verifies candidates at full precision. Literal signed replay checks each attained seed. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "guard", "parity vector", "modular interval"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question"},
+    {"target": "sci:sha256:51499f749a5fee141d90de74cbbac128608f44bc20956e0ac5bd970a28f54276", "reason": "Closest prior finite height and neutral edit result"},
+    {"target": "sci:sha256:4e4e578408a7e8fb14948f6e79f93ed9cbdad384dec5ce8cf605b2f7ce66c4de", "reason": "Original mixed guard path"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Finite parity correspondence"}
+  ]
+}
