@@ -1,0 +1,31 @@
+{
+  "title": "CheMin event selection changes detector count distributions",
+  "abstract": "We compared three clock-paired diffraction processing products in eight complete CheMin acquisitions from three separately drilled Mars powders. A single count multiplier per map left 4.43\u20135.77% of split-product counts requiring redistribution across 60-pixel detector tiles to match the single-pixel spatial proportions. Held Edinburgh sequences crossed the 5% threshold, while Glasgow sequences did not. All six held sequences crossed the secondary 3% threshold. The all-event image differed from the sum of single and split images by 57.5\u201362.2% in pixelwise absolute residual, despite a total difference below 1.6%. The results quantify processing-mode disagreement in detector space.",
+  "keywords": [
+    "CheMin",
+    "X-ray diffraction",
+    "detector maps",
+    "event selection",
+    "Mars"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "5104"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:33df5d2422bd78630bdc174a768478852f8e00447cbb9d6fd5c845c0b193c4d4"
+    }
+  ]
+}
