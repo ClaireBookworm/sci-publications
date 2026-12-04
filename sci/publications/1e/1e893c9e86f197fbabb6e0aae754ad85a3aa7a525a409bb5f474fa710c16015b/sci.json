@@ -1,0 +1,13 @@
+{
+  "title": "Every complete first-B policy for signed Antihydra needs gap nine at B half 65 and at another non-entry half",
+  "abstract": "Consider a policy that observes eight low bits and the residue modulo 83 in each of two alternating phases. Allow gaps seven and eight in A and gap nine on selected B halves. Require the whole first-B-half image to stay in phase A. For every phase-A support, we prove that safe policies need gap nine at B half 65 and at another half outside the entry B half. A two-gap return proves the first claim. Direct signed floor checks verify 118 action exclusions and 20 support forces for the second. Neither machine's blank-tape halting is decided.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "initial credit", "parity word", "stationary policies"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:00154bf5baee34b4992b6f15453e1e65ff5684f817cf89bc112c4f5f62b0bce1","reason":"Closest placement result with a fixed A support"},
+    {"target":"sci:sha256:9b3efdecc7c60c7179e5cc94f0333536a0cdeb697f75eeff0069de92ec3bcafb","reason":"Complete-image baseline and known safe control"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal machine reductions"},
+    {"target":"https://arxiv.org/abs/1001.5183","reason":"Initial credit in energy games"}
+  ]
+}
