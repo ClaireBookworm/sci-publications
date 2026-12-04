@@ -1,0 +1,43 @@
+{
+  "title": "Run endpoints suffice for one-sided inverse credit checks",
+  "abstract": "For any family of inverse parity histories with common terminal credit, one-sided comparisons can be moved to oriented parity-run endpoints without weakening the exclusion. The full inverse domain needs exactly one comparison per run. We give sharp counts for any uniform credit modulus and paid histories in which one-sided comparisons need twice as many samples as equality. In two finite Antihydra holdout tests, the sharp one-sided counts are five and four. Parity alone requires six checks in each at those horizons. The first single comparison needs inverse horizons 15 and 18. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "inverse credit",
+    "run endpoints",
+    "modular observations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:f40cd4d5784afffab363abac357d53eb934b5ed2f4fb9e1f03652a86fca5fd11",
+      "reason": "Closest exact-sample result, matched finite families and licensed checkers"
+    },
+    {
+      "target": "sci:sha256:2f51122c8f5cdaa50927b8e75c8232ae9a4d6efb3e0b8b7e79262c2eab5405ba",
+      "reason": "Exact candidate families, ordered minima, and reused census code"
+    },
+    {
+      "target": "sci:sha256:d5cae2815357ae2b12517ca4e2594e351014bfb1dbe452c5872f25cf557b03e1",
+      "reason": "Earlier phase and credit in a fixed-edit recovery model"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Public formal machine reductions"
+    }
+  ]
+}
