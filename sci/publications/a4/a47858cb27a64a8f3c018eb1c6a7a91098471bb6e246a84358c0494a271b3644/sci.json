@@ -1,0 +1,14 @@
+{
+  "title": "Two Antihydra recalls need 16 and 19 extra parity bits at caps 34 and 38",
+  "abstract": "Two credit-preserving returns to a fixed menu need exactly 16 extra parity observations by test 34 at one verified Antihydra entry, and 19 by test 38 at a companion entry. The eight entry bits are fixed. With the same eligible observation positions, the companion needs exactly 18 by test 39. If there is no cap, the minima in the stated windows are 16 and 18. Signed parity completions give exact upper checks. Bad words and permanent halt extensions give finite lower certificates. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity observations", "credit recovery", "hitting set"],
+  "categories": [{"scheme":"arxiv","code":"math.NT"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:9ea2e73177371a0c20d3cdd07d1b15721b8a296772c2168f60b287348ae54448"},
+    {"target":"sci:sha256:d205622aaa0bbc0d48523a4091a593da9f1d30c2c82e5f0bd1e417d853081cb7"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252"},
+    {"target":"https://doi.org/10.1016/0004-3702(87)90062-2"}
+  ]
+}
