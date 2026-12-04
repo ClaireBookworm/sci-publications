@@ -1,0 +1,34 @@
+{
+  "title": "Two Egyptian fractions can require every prime factor of a prescribed remainder",
+  "abstract": "For any r≥2, D≥1 and C≥1, we construct a three-term unit-fraction remainder A/B whose squarefree numerator has r prime factors. Every proper modulus passes the binary divisor test. For primes p in one progression A/(Bp^t) needs three terms at every t. On a second progression it first needs two at t=D, with exactly C pairs. This holds in full expansions at prime-power cutoffs of length h(N)+O(log N), with the other terms prescribed. For one fixed swap at p=46643, 124 of 128 indices eventually admit two lower terms, and the first cutoff exponent is 6361821. Each of five published optimum terminal triples at cutoffs 17–21 has a unique first binary completion on every successful coprime prime tower. A cutoff-four optimum has two first pairs at 197. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "divisor congruences",
+    "multiplicative order",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:ea25e0230baa85abdc3aea73c685a34015deee0de6d3ed57ed3f5951cd77f557"
+    },
+    {
+      "target": "sci:sha256:8d15042391d673c624a7fb17c7cbb9040267bdccff7c14749c434e4387c1b6cb"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:dcbb9a41371d604abb1478ace4e2b88f43b32692d944998c6d0ad804a89243bc"
+    }
+  ]
+}
