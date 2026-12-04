@@ -1,0 +1,33 @@
+{
+  "title": "A cosine correction limits excess error to 0.000703\u00b0 across all pairings of 20 silicon scans",
+  "abstract": "Across all ways to divide 20 NIST SRM 640f silicon scans into ten pairs, a cosine correction fitted at two low angles had at most 0.001640 degrees mean error on three high-angle peaks. Its largest excess over the best of four fixed corrections for the same pairing was 0.000703 degrees. The expected 25% improvement over constant and pure transparency corrections failed for some pairings. The result bounds errors in measured profile alignment. Recovery of small imposed shifts depended on how the shift was applied.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "silicon powder diffraction",
+    "specimen displacement",
+    "peak registration",
+    "missing specimen identifiers"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:69978a557af2043b0c8b05f90ddcd59142ea69dbba98adc032660ec95278a077"
+    },
+    {
+      "target": "doi:10.18434/M32251"
+    },
+    {
+      "target": "doi:10.1017/S0885715620000366"
+    }
+  ]
+}
