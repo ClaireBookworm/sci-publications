@@ -1,0 +1,13 @@
+{
+  "title": "Zero-endpoint Antihydra layouts need unbounded exact fractional carry state",
+  "abstract": "Centering a six-slot compressed carry on the latest ordinary counter leaves a bounded real quantity when the compressed terminal carry is zero. Its fractional part distinguishes all ordinary parity words across the active lag. For one fixed zero-endpoint layout at each scale m, 2^{6m} distinct fractions occur at lag 30+60m, with signed integer witnesses live at credit two. On this family the exact fraction is recoverable from the latest counter modulo M exactly when 3^{18m-1} divides M. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "rational base", "parity words", "carry"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:d1cf0fe13714cf20708a2cf907af0e82cab3c962472899fc166d481304150a77"},
+    {"target": "sci:sha256:a815543c459a6fcdab09d01f48b87c35b07a065f195c01daf3c09a32779ead3a"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"}
+  ]
+}
