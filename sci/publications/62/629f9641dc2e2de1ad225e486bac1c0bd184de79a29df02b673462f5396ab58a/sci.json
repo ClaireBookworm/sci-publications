@@ -1,0 +1,13 @@
+{
+  "title": "Paid balance summaries give two sharp lookahead tradeoffs on reached Antihydra tails",
+  "abstract": "On two reached blank-tape tails, paid windows of widths 118 and 129 at credit floor 3 give a sharp common uniform lookahead of 2,369 signed tests for shared priorities that see four quiet-window balances. The previous bound from edge debt and retained surplus was 3,639. The exact undominated horizon pairs for Antihydra and the companion are (1605, 3417) and (2369, 1699). One pair of reached forks with the same key and opposite required widths proves both tradeoff lower bounds. Fits trained on either tail do not beat the better constant order on the other tail, despite greater than 99 percent coverage of quiet forks by shared keys. The results concern the two stated finite graphs. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "lookahead", "finite reachability", "credit recovery"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:f1cc001f1e04542b4b9030d6710803c374ebd5dc9cab43551ff578079677f4e0"},
+    {"target": "sci:sha256:6cd314e8a675d80465a5dd36a3c8664880d0db871d24c5133f8021b868165adc"},
+    {"target": "sci:sha256:56b5911e038a9ac6e2d38569d3ae7f897b8efb7feb2b943c1a179372902ca213"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
