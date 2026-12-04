@@ -1,0 +1,27 @@
+{
+  "title": "Matched 400 °C settings differ by at least 8.6 °C on a second logged channel in two V₂OPO₄ neutron runs",
+  "abstract": "At the same 400 °C controller setting, two V₂OPO₄ neutron runs have different readings on a second temperature channel. After 30 minutes of active collection the channels supply 15,669 and 1,893 supported seconds. With a 2 °C allowance in each run, the second channel is at least 8.62 °C warmer in the later run. A single additive change in the difference between channels cannot cover the 400 °C and 600 °C pairs under the main timing rule. The result measures archived channel readings. Sensor locations and true specimen temperatures remain unknown.",
+  "keywords": [
+    "neutron diffraction",
+    "thermal history",
+    "temperature logs",
+    "phase endpoints"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
