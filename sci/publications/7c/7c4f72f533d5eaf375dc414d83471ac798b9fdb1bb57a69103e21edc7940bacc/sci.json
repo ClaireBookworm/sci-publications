@@ -1,0 +1,43 @@
+{
+  "title": "Seven-bit Antihydra policies with gaps seven through nine exit within three gaps",
+  "abstract": "For the two signed Antihydra counters, observe phase, residue modulo 83 and seven low bits. Every safe full-class policy with gaps in {7,8,9} has a live exit within three gaps from each retained class at sufficient credit. A positive-deficit cycle through residue zero closes the six exceptional rows left by the earlier proof. The preceding two-gap witness makes this bound sharp for the full menu. With gap ten added, the best guaranteed total deficit of the specified two-gap cycles through residue zero is zero. The three-gap bound with gap ten and both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "modular observation",
+    "initial credit",
+    "parity word"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:154647bb1026f78303ee1a40a59782395a79e31906219ec4f3ccb9b9cc4c0b21",
+      "reason": "Three-gap predecessor and exceptional residues"
+    },
+    {
+      "target": "sci:sha256:4a9188fbcdc9aeaa1da157d51ae1f34fa9d20e2455224a5aa9ca90455d4d7cb2",
+      "reason": "General itinerary bound"
+    },
+    {
+      "target": "sci:sha256:7490dfb007374cc10226e5d37b767afaa0245b055531d49b1de84fc95622a218",
+      "reason": "Two-gap witness for sharpness"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape reductions"
+    }
+  ]
+}
