@@ -1,0 +1,14 @@
+{
+  "title": "Prime-83 observations distinguish four Antihydra tests",
+  "abstract": "Counter residues modulo 83 at both endpoints determine any block of at most four common Antihydra parity tests. Five tests admit a collision with equal entry and exit credits. No eventually periodic residue stream at a fixed gap of at most four can come from an ordinary signed counter. A single residue observation at a reached companion cut leaves two possible guarded successors in the stated signed window through exponent 1,726,056. The first excluding exponent is 1,726,057. Exact independent replays verify the finite data. Both blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity word", "Chinese remainder theorem", "modular observations"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Verified blank-tape reductions"},
+    {"target": "sci:sha256:4f50c271d82a1a1d7bff7cbc024ef76a4b1373cc3a34b37e0e86528e9cf880d9", "reason": "Closest two-sided signed counter-window method"},
+    {"target": "sci:sha256:36d91750dd81b599b029059e7a7d3fba020fcf66851911f4fa2a367ea9573154", "reason": "Reported companion rotation and finite survival horizon"},
+    {"target": "sci:sha256:232db537055f7bc9fd56986acee269afe05b783e4af6f24b3e98c120e0cf7400", "reason": "Prior local prime-83 Padé proof"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x", "reason": "Classical parity-vector conjugacy"}
+  ]
+}
