@@ -1,0 +1,51 @@
+{
+  "title": "Many cutoffs forbid short changes near the harmonic crossing in Egyptian fractions",
+  "abstract": "At least a constant times X/(log X)^(7/9) cutoffs in each large dyadic interval forbid removing the cutoff term while changing at most 20 other denominators within 0.1N of eN. With unrestricted support there are at least a constant times X log log log X/log X failures. We also count exceptions for a growing budget. On large prime-power multiples of a fixed cofactor, a finite signed equation and a zero-mass correction give the exact minimum support at each length difference. A correction with unequal sign counts shortens one of the two complete lists. The first feasible cutoff is 752, and 1316 is the first with ordinary signed count two. At 16 times 53 all three prime-residue candidates fail. At 16 times 53 squared all three lift. The pointwise length-excess problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "exceptional cutoffs",
+    "signed reciprocal sums",
+    "exact certificates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on short Egyptian fraction sums."
+    },
+    {
+      "target": "sci:sha256:8c98729bd3e87ca7f4e3d3740a1d805600e36e7c106276cafcf43c8fa654290f",
+      "reason": "Earlier unranked cofactor projection and least radius."
+    },
+    {
+      "target": "sci:sha256:519ea8e3cd9fa176fc070b8206bc044b2624ad670280fb109ebb94a7dafd5a6a",
+      "reason": "Earlier density-one theorem at growing support."
+    },
+    {
+      "target": "sci:sha256:cb121b54ac497199962ec86b0d9a4a8e30a880df29df264fbb31d5c026d2188d",
+      "reason": "Sharp fixed-width counts at typical optima."
+    },
+    {
+      "target": "https://arxiv.org/abs/2107.05076v1",
+      "reason": "Prime-power restrictions for finite Egyptian fraction sums."
+    },
+    {
+      "target": "https://doi.org/10.1515/crll.1874.78.46",
+      "reason": "Prime reciprocal sum used in counting."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical unit-fraction length problem."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Typical logarithmic length excess and exceptional-set bound."
+    }
+  ]
+}
