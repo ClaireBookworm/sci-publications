@@ -1,0 +1,14 @@
+{
+  "title": "A finite fifth-return observation leaves over 7.89 million incoming tests ambiguous",
+  "abstract": "For two companion Antihydra probes with 94 fixed outgoing parity bits, the exact maxima for a genuine incoming word and necessary blank height are 7,890,852 and 7,890,854 tests. At the next greater lengths, 686 and 77 seeds have the prescribed prefixes, and none gives the respective fifth-return observation by clock 146. Fixing 154 outgoing bits gives maxima of 7,890,821 and 7,890,822. Separate congruence calculations and literal signed floors verify the cutoffs. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "recovering returns"],
+  "categories": [{"scheme":"arxiv","code":"math.NT"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:8dcddd9e33ac538aa285d44152b043a0e5fa102155f9fb429ac1e0c092954e74"},
+    {"target":"sci:sha256:fdcc46ec75f8df93a0133b4339c08d0ec305fdcc155385f34eba2ffb94ac8bab"},
+    {"target":"sci:sha256:fa4350f79c19c4023408c435b5a3215bdbdbb7cd72a91c82ac9d75bab38b20b3"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
