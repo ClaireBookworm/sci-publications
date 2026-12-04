@@ -1,0 +1,73 @@
+{
+  "title": "Shifted harmonic sums exclude 3193 Egyptian fractions at cutoff 1857",
+  "abstract": "At cutoff 1857 every expansion of one in distinct unit fractions has at least 3194 terms, with no denominator ceiling. Two independent certificates adapt a continued-fraction comparison to the actual smaller sites. At 1250 the smaller sites determine at most one possible exterior pair at length 2150. For every large cutoff, complete lists of a common length h+O(log B) can independently prescribe order sqrt(B) private-prime omissions and the corresponding primes of the moderate edit denominator. Saving a fixed positive fraction of their prime cost on every such list requires exponentially many rational references in sqrt(B). For almost all cutoffs we give the sharp number of sites at fixed moderate cost and the exact reference rate with the actual prime weights. Here h is the length of the first consecutive crossing ending at B. The pointwise excess question stays open.",
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "continued fractions",
+    "finite certificate",
+    "prime cancellation",
+    "covering codes",
+    "weighted Hamming distance"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on length above the harmonic lower bound."
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3",
+      "reason": "Preceding mean upper bound and the single scaled reference."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Updated finite report and published proof sources."
+    },
+    {
+      "target": "sci:sha256:e00d56f973e87eb7ed530bb49a16c1d180b470ee9df5f51b9ecddb9c67fda877",
+      "reason": "Prior minima for the h-site core and lower bounds."
+    },
+    {
+      "target": "sci:sha256:365e1f1f698db041eafd14652822ef8c414d016fec5b12eba05e6da284489baf",
+      "reason": "Prime cancellation prices in the actual smaller sum."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/single-cutoff.md",
+      "reason": "One-cutoff rational approximation and iteration."
+    },
+    {
+      "target": "sci:sha256:e58a10c6953c066d90ca25d3e59bad80c665027f065a05336b834097ed0078ad",
+      "reason": "Closest finite result and exact two-tail reduction."
+    },
+    {
+      "target": "sci:sha256:06dfce0b2a0760c29325a43bc1479b0f4043f4c64f564ff5376295ed284dfd4b",
+      "reason": "Sharp height for a single edit and local prime densities."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "Construction with prescribed omissions."
+    },
+    {
+      "target": "https://arxiv.org/abs/1501.04585v4",
+      "reason": "Theorem 1 on bounded multiplicative functions in short intervals."
+    },
+    {
+      "target": "https://doi.org/10.1016/S0304-3975(01)00174-8",
+      "reason": "Classical binary covering argument."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform theorem completing a chosen small head."
+    }
+  ]
+}
