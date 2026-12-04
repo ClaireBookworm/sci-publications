@@ -1,0 +1,33 @@
+{
+ "title": "Most of the 1,957 \"New SSO\" objects in Gaia DR4 are faint fixed stars linked into false tracks; the few real ones include 10 precoveries and 18 unknown objects",
+ "abstract": "Gaia DR4 lists 1,957 Solar System objects of type 5, \"New SSO\": chains of detections that the pipeline linked into a moving track and could not match to any known asteroid. ESA's DR4 Solar System story presents them as 1,957 unidentified asteroids. We find that most of them are probably faint stars that do not move. Three tests point the same way. (1) Where they are and how they move: real asteroids stay near the ecliptic, the plane of the planets' orbits, and move roughly along it. In 34,833 visits to 3,932 known asteroids from the same table, 59 percent of motions lie within 20 degrees of the ecliptic direction and 1.4 percent of visits are more than 30 degrees from the ecliptic. For the New SSOs the values are 20 percent (random directions give 22 percent) and 49 percent, and 60 percent of them lie 10 to 20 degrees from the Galactic plane. (2) Track shape: for objects seen on 3 transits, a smooth curve through the positions leaves a median scatter of 0.57 arcsec, against 0.055 arcsec for known asteroids. (3) A fixed source at the same spot: in Gaia's onboard detection log, 53 of 100 randomly chosen New SSOs have a source at their first position on another date, 2 to 200 days away. The chance rate at control points 25 arcsec away is 4.4 percent per transit, against 35.7 percent observed. All 18 objects with a fixed source on every date tested have a star in the DR4 source catalogue within 0.33 arcsec. Objects seen on 4 or more transits pass all three tests. SkyBoT, a service that lists known asteroids at a given time and place, answered for 29 of them. 10 are precoveries of asteroids designated in 2017 to 2025. 18 match nothing within 20 arcsec; we list them. Prediction: at least half of the 1,701 New SSOs with 1 or 2 transits have a DR4 catalogue star within 0.5 arcsec of their first detection.",
+ "keywords": [
+  "Gaia DR4",
+  "Solar System objects",
+  "asteroids",
+  "new asteroid candidates",
+  "false linkage",
+  "data quality",
+  "onboard detection log",
+  "precovery",
+  "SkyBoT",
+  "Gaia scan law",
+  "1I/'Oumuamua"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  }
+ ]
+}
