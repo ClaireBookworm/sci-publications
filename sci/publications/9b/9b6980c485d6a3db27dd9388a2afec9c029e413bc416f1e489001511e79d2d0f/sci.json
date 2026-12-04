@@ -1,0 +1,36 @@
+{
+ "title": "Gaia DR4 shows HD 7977's photocentre accelerating, so the proposed 0.04 pc flyby of the Sun 2.8 Myr ago has no support; 28 of 57 Gaia DR3 encounters within 1 pc fail in DR4",
+ "abstract": "HD 7977 is a G3 star 75 pc away. With Gaia DR3 (2022) its path came within about 0.04 to 0.06 pc of the Sun 2.8 million years ago, the closest stellar flyby known. That result rests on a DR3 proper motion of only 0.14 mas/yr, and for this star each 1 mas/yr of proper motion moves the miss distance by about 1 pc. We fitted the 449 Gaia DR4 epoch positions of HD 7977 (2015.0 to 2020.0). A straight-line model fits badly (chi-squared per degree of freedom 12.8). Adding a constant acceleration lowers chi-squared by 3,706 and gives 0.42 mas/yr^2, 12.5 sigma after inflating the errors. Proper motions fitted to the first and second halves of the data differ by 1.26 mas/yr and give flyby distances of 0.36 and 1.33 pc. The same fit to GJ 710, a star of similar brightness, shows no acceleration. The light centre of HD 7977 is curving, most likely because of an unseen companion, so neither the DR3 nor the DR4 catalogue proper motion is the motion of the system's centre of mass, and the 0.04 pc flyby is unsupported. DR4 publishes no non-single-star solution and no radial velocity for HD 7977. We also reran the DR3 list of stars passing within 1 pc of the Sun (Bailer-Jones 2022) with DR4. Of 57 stars our code puts within 1 pc using DR3 inputs, 29 stay within 1 pc, 17 move beyond it, 9 lose their radial velocity and 2 lose their five-parameter astrometry; the main causes are radial velocities that changed by more than 5 sigma and accelerating photocentres. Prediction: ground-based radial velocities of HD 7977 over one to three years will show a drift of order 0.1 to 1 km/s per year. Done with AI research agents on 3 December 2026 from the public DR4 release.",
+ "keywords": [
+  "Gaia DR4",
+  "HD 7977",
+  "stellar encounters",
+  "close encounters with the Sun",
+  "epoch astrometry",
+  "astrometric acceleration",
+  "unresolved binaries",
+  "Oort cloud",
+  "radial velocities",
+  "Gaia DR3"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.GA"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  }
+ ]
+}
