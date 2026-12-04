@@ -1,0 +1,13 @@
+{
+  "title": "Matching Antihydra gate observations can hide arbitrarily different credit requirements",
+  "abstract": "We construct pairs of signed seeded gaps for the arithmetic rule shared by Antihydra and its companion. Each pair has the same first eligible gate clock in the unguarded recurrence, endpoint phase and binary labels, exact credit change, one interior phase and any fixed finite number of terminal ternary digits. One gap pays with a fixed starting credit and the other requires credit that grows without bound across the pairs. The paid gaps also show no uniform deadline from the fixed labels and credit. For five specified short companion gaps, two exact censuses show that credit nondecrease and a phase sample at elapsed 13 still certify the same reserves as exact terminal credit. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "halting", "credit invariant", "modular observations"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:c28e0ee0a33f1f93cf53c65cb82a7d6c81c3681e880348067f55bd0fe4f48725"},
+    {"target": "sci:sha256:6e633a1bde297617293b855069fd0dce031e403e82b5e78c21fd08b114c99282"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
