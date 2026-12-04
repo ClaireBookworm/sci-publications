@@ -1,0 +1,16 @@
+{
+  "title": "Spaced endpoints extend the Antihydra observation obstruction",
+  "abstract": "A fixed dyadic band, one exact interior credit sample and phase samples modulo 83 can leave exactly two paid Antihydra seeds with arbitrarily many different parity blocks. The prior construction omitted gaps divisible by 81. Leaving one intermediate endpoint index gives examples at ternary valuation four. The outer pair for the companion at even gaps requires initial phase zero. Wider bands give both maps and all initial phases at valuations five through eight, and selected cases at valuation nine. For a common all-even suffix, the two outer indices separated by j steps of 83 require 83(j+3) greater than (3/2) raised to one plus the ternary valuation of the gap. The results concern free seeds. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "ternary residues", "carry graph"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:69deeb4e741b8d621cead63347054b1e5058a222142c5ec594334797a3f55163", "reason": "Closest theorem and the consecutive-index carry boundary"},
+    {"target": "sci:sha256:1ad6c8dbe75c51981072bfdd50755ede381193ad15d1fc008caebea0fe9e457c", "reason": "Uniform eight-test construction"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity cylinders"}
+  ]
+}
