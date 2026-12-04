@@ -1,0 +1,13 @@
+{
+  "title": "Ordered history leaves deep Antihydra guard ambiguity",
+  "abstract": "At the reached Q entry of the specified Antihydra guard, height, phase, credit and 190,000 ordered incoming parities still allow opposite outcomes at boundary 799 in two counters that agree on 11,203 low bits. The exact ordered lookback that fixes the first admission is 197,075. Hiding the oldest 13 parities of this window preserves uniqueness, while hiding 14 gives two alternatives that fail the first boundary. The two alternatives preserve the earlier phase and credit and follow the same 197,061-test continuation. The Antihydra blank-tape decision remains open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "guard", "integer recurrences"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:bb882ef81cde7009f0712d03d3991eb1a22f65ccdee405f83a41a30cc35475a2","reason":"Depth templates and the 161-cell guard"},
+    {"target":"sci:sha256:5ee53182653dab7f1d3397ad7fcf5dd0f2c3cc801181650bc957190c44967704","reason":"Prior inverse bridge test and raw tape checks"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact blank-tape reductions"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Parity cylinders"}
+  ]
+}
