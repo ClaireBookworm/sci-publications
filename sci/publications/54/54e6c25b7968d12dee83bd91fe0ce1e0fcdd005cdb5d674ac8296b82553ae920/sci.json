@@ -1,0 +1,14 @@
+{
+  "title": "One skipped interval saves exactly 15 observations at 20 reached Antihydra entries",
+  "abstract": "For all 20 reached entries to a fixed Antihydra credit guard, the minimum number of observed bits decreases from 89–138 to 74–123 when one internal interval of at most 15 bits can be skipped. This holds in either chronological parity or low counter coordinates. A fixed omission works at every tested entry. Choosing between two fixed omissions also preserves the sharp contiguous credit at every entry. The last observed position cannot move earlier. Exact affine and signed checks give through-exit credit bounds, and all sampled trajectories leave on pair nine. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity observation", "credit guard", "residue cylinders"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:8c2ec05fc50deac278ad38ace1316ec49f9d2d873fe0c52c1b072df768773960","reason":"Same guard, exact contiguous observation and losing basin"},
+    {"target":"sci:sha256:3361f62d51aa9421d991b1de2528d9673d2d03a881dac620b1999ea23a81dfaf","reason":"Exact path lifting for the fixed guard"},
+    {"target":"sci:sha256:980c6b561b86fdd5f7f337d4eb6487e9522e0da5bb1339ed07b87326f97e71b6","reason":"Fixed B rule"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal blank-tape reductions"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Primary parity-vector residue result"}
+  ]
+}
