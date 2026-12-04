@@ -1,0 +1,16 @@
+{
+  "title": "Eight-test phase samples allow unbounded Antihydra ambiguity",
+  "abstract": "Fix either signed Antihydra map, an initial magnitude phase modulo 83 and a native starting credit. For any required number of changes, we construct a finite schedule with a single dyadic starting band and phase samples every eight tests. Exactly two seeds pay every test and match all observations and the ending credit. Their words differ in at least the required number of blocks. Each changed block gives the reference weight and two alternate weights, with a unique reference at its weight. The earlier fixed-height theorem used a suffix sampled every test. Here a repeated two-block gadget and uniquely observed zero blocks give a uniform gap. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "modular arithmetic", "parity words", "finite observation"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:4341e34e66d0b389751b4142d4898b21a2a88fff197cb2663fed543d520010dc", "reason": "Previous arbitrary-support construction with a densely sampled suffix"},
+    {"target": "sci:sha256:01bb968a3b971ade551d89b1f075ca90d29e74738806a0f4add7a3a1fb661a7d", "reason": "Sharp unrestricted-height bound under exact credit"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity cylinders"}
+  ]
+}
