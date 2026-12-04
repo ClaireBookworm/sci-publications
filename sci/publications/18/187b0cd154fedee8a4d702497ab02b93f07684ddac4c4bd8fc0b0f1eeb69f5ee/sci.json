@@ -1,0 +1,13 @@
+{
+  "title": "An incoming parity bound excludes late credit failure at two companion clocks",
+  "abstract": "At two paid clocks of the Antihydra companion, 3,233 and 1,351 genuine incoming parity bits exclude every consecutive odd run that could exhaust credit immediately after a specified probe. Both depths are minimal under the stated counter height and phase constraints. Interleaved failures still occur. If a paid odd prefix leaves 16 credit, then 3,237 and 1,352 incoming bits are the sharp depths for payment of every continuation through the next 64 tests. These are finite sufficient conditions. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit", "parity coding", "height bounds"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:a22e2470a89690fb324afec2099764ae81bbe5f8c6fe606e5156154e889a9aac"},
+    {"target": "sci:sha256:a9762e9ce5e9da1ddd1b42282342910837caa257981ce4b2dd7ee762b270a1c6"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
