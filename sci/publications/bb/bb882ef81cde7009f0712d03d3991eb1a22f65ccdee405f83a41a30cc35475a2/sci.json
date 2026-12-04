@@ -1,0 +1,11 @@
+{
+  "title": "Fixed low-bit precision cannot decide Antihydra guard survival at every depth",
+  "abstract": "For the specified Antihydra guard, deciding admission at the next two pair boundaries from the phase-zero Q cell requires exactly 46 low bits. For every horizon h of at least two pairs, at least 14h+18 bits are needed and 15h+16 suffice, given credit at least 15h. The lower bound prepends any number of all-even Q pairs to an exact residue witness. It applies to both signs of the integer counter. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "guard", "finite observation"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question"},
+    {"target":"sci:sha256:a0793c8e9433049fa3569e75525329b345c95db6d6e7bec03af08e8669ac489e","reason":"Sharp one-boundary precision in the same guard"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact blank-tape reductions"}
+  ]
+}
