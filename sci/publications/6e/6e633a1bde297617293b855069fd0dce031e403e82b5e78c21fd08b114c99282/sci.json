@@ -1,0 +1,13 @@
+{
+  "title": "Binary and ternary phase digits give a sharp bound for parity recovery",
+  "abstract": "For the signed Antihydra counter, each binary digit observed at the left of a gap and each ternary digit observed at its right adds one test to the sharp parity recovery bound. The remaining bound depends on collisions of affine word offsets modulo the coprime part of the phase modulus. At modulus 83 the remaining bound is four tests with or without credit observations. We prove an exact criterion for variable sampling schedules and construct paid signed witnesses above the bound. At two seeded companion probes, sampling every five tests adds one genuine suffix test at two depths for one probe, with the same edited seed in both cases. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "modular observations"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:47f6fc5c5c373a3146da6506d8c4f7409aa68f3a60339b34f3000b9a722f37aa"},
+    {"target": "sci:sha256:d739ebbcfaaa2025a630b04bc14112a5c82581a21f4f2578179a8b0219409e53"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
