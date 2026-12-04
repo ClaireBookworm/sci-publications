@@ -1,0 +1,15 @@
+{
+  "title": "Three empty carry columns are absent in two finite Antihydra traces",
+  "abstract": "In the first 33,554,645 live normalized tests of each of two blank-tape orbits, every bounded listed-order six-slot carry layout has gaps of at most two empty columns. Two exact joins resolve the nonzero branch of the earlier gap theorem in these traces. Each trace has one partial even triple with the required nonzero carry, but no permitted first block attaches. Separately, any integral three-slot path ending at carry zero has gaps of at most one empty column, with a sharp scale-one control. The blank halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "Turing machines", "parity", "carry"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:84f22227e8254138f112fb85b6fd4f6a9a84f53580cb8ed74ce983cb8ea108db"},
+    {"target": "sci:sha256:5acd8f73520a29c39ae3bcc5b721835fb36e150ed7e26fdd1f6fdf08220c92ba"},
+    {"target": "sci:sha256:1c6aeec19d8d50c3d3e020ddc41ff1e26c4ef1992c3f68e5ed25e588d31d7136"},
+    {"target": "sci:sha256:75f3c7ad5de45b63158759aaf9b3f84dad2a071fb828b984258e570d4e964f1c"},
+    {"target": "sci:sha256:42793607687d3895e6b4c09177529c959e9dfcf697dd4e2083a3910023c91bf6"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
