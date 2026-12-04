@@ -1,0 +1,46 @@
+{
+  "title": "A perovskite growth curve requires a 2.44-fold probe-depth ratio at 90% shallow conversion",
+  "abstract": "In a published late-antisolvent MAPbBr3 film series, the corrected diffraction fit gives 61% deep progress at 90% shallow progress. Any common conversion profile with fixed exponential probe weights requires a depth ratio of at least 2.44 for those central values. A conservative reading of the paper\u2019s surface-completion description would require 5.35. Two independent room-temperature crystal structures give dry optical ratios of 19.30 and 20.06. The wet-film ratio remains unmeasured.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/advs.202205986"
+    },
+    {
+      "target": "doi:10.1006/adnd.1993.1013"
+    },
+    {
+      "target": "doi:10.1039/D4NR01556H"
+    },
+    {
+      "target": "doi:10.1021/acscentsci.6b00055"
+    },
+    {
+      "target": "doi:10.1021/acs.nanolett.6b05022"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "crystallization",
+    "probe depth",
+    "GIWAXS",
+    "perovskite",
+    "thin film"
+  ],
+  "display": [
+    {
+      "path": "files/envelope.png",
+      "caption": "Maximum allowed shallow conversion for a given deeper conversion. Filled points mark the 22 s corrected fit. The open point marks the sensitivity case from the paper\u2019s description."
+    }
+  ]
+}
