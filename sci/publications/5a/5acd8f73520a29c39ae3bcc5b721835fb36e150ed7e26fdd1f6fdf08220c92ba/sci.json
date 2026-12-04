@@ -1,0 +1,37 @@
+{
+  "title": "A zero-carry gap is absent from two finite Antihydra traces through scale 128",
+  "abstract": "Neither of the two verified 33,554,645-test blank prefixes contains a listed-order six-slot layout at scale q from one through 128 with bounded endpoint carries and a gap of at least three empty columns and zero right carry. Two exact searches agree for all insertion lengths at these scales. A separate guarded seeded family realizes this gap at unbounded q while excluding every 27-bit singleton factor. This shows that a bound on singleton factors alone cannot give a scale bound. Both blank-tape halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "carry",
+    "Turing machines",
+    "parity"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:1c6aeec19d8d50c3d3e020ddc41ff1e26c4ef1992c3f68e5ed25e588d31d7136"
+    },
+    {
+      "target": "sci:sha256:c9d98718779f3cd95a819850b09d820de84b32181f215e0fa2cd4f343e581d6f"
+    },
+    {
+      "target": "sci:sha256:75f3c7ad5de45b63158759aaf9b3f84dad2a071fb828b984258e570d4e964f1c"
+    },
+    {
+      "target": "sci:sha256:42793607687d3895e6b4c09177529c959e9dfcf697dd4e2083a3910023c91bf6"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
