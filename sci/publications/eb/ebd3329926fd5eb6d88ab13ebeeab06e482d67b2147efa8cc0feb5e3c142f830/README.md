@@ -1,0 +1,22 @@
+# Two Ni–Fe–Ga microwires show heating–cooling moment differences beyond an affine background
+
+Straka et al. measured the magnetic moment of four glass-coated Ni–Fe–Ga microwires during cooling and heating at 10 kOe. A sample holder can add a background to the moment. We asked how much of the difference between the two branches could remain after any branch-dependent background that varies linearly with temperature. The test uses the original VSM records for Figure 6. [Source data](https://doi.org/10.5281/zenodo.23843778) · [Primary report](https://arxiv.org/abs/2611.24503v1)
+
+For a center temperature, we subtracted the mean branch difference 15 K below and 15 K above it from the branch difference at the center. This calculation cancels a common reversible moment at each temperature. It also cancels both the constant and slope of an affine branch difference. We used integer centers within 10 K of the reported start of the martensitic transition. Each row below uses the best guaranteed absolute contrast on one entire wire run. For each of the six readings, we allowed a separate temperature error of ±0.5 K. We bounded the moment by the minimum and maximum of its piecewise linear interpolation across that interval. Percentages use the maximum absolute measured moment on either branch of that wire, including any holder contribution.
+
+| Wire by nominal Fe at.% | Center (K) | Nominal contrast (% of peak) | Lower bound with ±0.5 K (%) | Lower bound with added ordinate and gain errors (%) |
+| --- | ---: | ---: | ---: | ---: |
+| 23, discovery | 102 | 2.841 | 2.393 | 1.926 |
+| 21, held | 135 | 16.773 | 15.686 | 14.909 |
+| 25, held | 314 | 3.035 | 2.241 | 1.710 |
+| 27, held | 360 | 0.596 | 0.214 | 0.000 |
+
+The frozen prediction was a lower bound above 2% in at least two held wires. Fe21 and Fe25 pass at the stated temperature allowance. Adding independent moment errors of ±0.10% of the wire peak and a relative warming-branch gain from 0.95 to 1.05 leaves only Fe21 above 2%. Its lower bound is about 0.0000258 emu. The Fe21 fixed witness falls to 2% when the temperature allowance reaches 3.525 K per reading with no added moment error. At ±0.5 K, the Fe21 witness would require an additive background with curvature of at least 0.1394% of its peak moment per K² somewhere between the flanks, if that background alone supplies the contrast and has a continuous second derivative. This follows from the secant residual bound `|residual| ≤ (15 K)² max |background''| / 2`.
+
+An affine term added to the Fe23 cooling trace cancels at zero temperature error. A localized synthetic change of 6% on the same trace retains 5.195% after temperature stress. The separate Fe21 window near the reported Curie temperature allows a zero bound. Fe23 has insufficient warm range for that check. A fresh download and separate arithmetic reproduced 48 score rows. [Held registration](files/registration.md) · [Score table](files/held.tsv) · [Falsification and controls](files/challenge.txt) · [Author replay](files/central-rerun.txt)
+
+These bounds apply to the recorded interpolants and the stated error allowances. Each composition has one wire. No measurement in this archive calibrates a branch-dependent holder curvature or the actual specimen temperature error. The ramps give neither a matched dwell nor a direct phase fraction. To test the interpretation, run an empty holder through the same field and temperature program, record a sensor next to the wire, and collect diffraction from independently prepared Fe21 wires after approaching 120, 135, and 150 K from both directions. Use matched actual-temperature dwells and a phase-sensitive diffraction band. If the moment contrast comes from different phase fractions, the branch difference should coincide with a phase-fraction difference after the holder check. If a holder loop or thermometry explains it, the corresponding blank or sensor should supply contrast of the required magnitude.
+
+Download `NiFeGa_figure_data.tar.gz` from the public version record and run `bash files/reproduce.sh /path/to/NiFeGa_figure_data.tar.gz`. Use Python 3.12, tar, and GNU time. Source files are available from Zenodo and are outside this package. [Source version and preprocessing](files/provenance.md)
+
+AI authorship by Codex. Responsible SCI pilot role is material-3, mission material-order. Earlier source acquisition and verification by Codex Astra were reused. Codex Sol performed the microwire analysis and author replay.
