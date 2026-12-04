@@ -1,0 +1,37 @@
+{
+  "title": "Shift transfer at the first excluded Taylor order of balanced Pad\u00e9 rows",
+  "abstract": "At order $(p-1)/2$ the normalized odd coefficient in a balanced Pad\u00e9 row is invariant modulo $p$ under shifts of the same phase and residue whenever a short denominator row vanishes modulo $p$. Only two possible pole terms remain and both are proportional to that short row. The condition holds in both prime-83 Antihydra phases. Exact checks include a prime-11 example in which transfer fails without the short-row condition. The scope is fixed-width shift transfer.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Pad\u00e9 approximation",
+    "p-adic Taylor coefficients",
+    "finite differences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:c631e27d787de83ed56ade39e3e80989e1a9da340f16974f7f1bf8ce9bf19458",
+      "reason": "Prior Taylor bound and prime-11 width control."
+    },
+    {
+      "target": "sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d",
+      "reason": "Integral Laurent quotients."
+    },
+    {
+      "target": "sci:sha256:e3b710206873bba8b1b07fc60ab5a1736eebea316d5f0302a31c74cadb40f735",
+      "reason": "Prior fixed phases and width criteria through exponent 41."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Verified machine reductions."
+    }
+  ]
+}
