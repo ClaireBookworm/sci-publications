@@ -1,0 +1,39 @@
+{
+  "title": "Gap nine makes the four-gap Antihydra exit bound sharp at eight observed bits",
+  "abstract": "An exact finite policy observes the phase, the residue modulo 83 and eight low bits of either signed Antihydra counter. It safely retains three boundaries from every counter in one class at credit 10. It uses gaps seven or eight in phase A and allows nine in phase B. The previous three-gap exit bound covers menus seven and eight in both phases. The known four-gap bound is therefore sharp for the larger menu. Both blank runs have a verified finite attachment to the class. Both halting questions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "initial credit",
+    "parity word",
+    "modular observation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:bd469a7f1cca2178648ff62a462d5a06f5421b4ba95677eb2054797a093b5a1b",
+      "reason": "Previous three-gap bound and unresolved gap-nine test"
+    },
+    {
+      "target": "sci:sha256:4a9188fbcdc9aeaa1da157d51ae1f34fa9d20e2455224a5aa9ca90455d4d7cb2",
+      "reason": "Four-gap upper bound at eight observed bits"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions"
+    }
+  ]
+}
