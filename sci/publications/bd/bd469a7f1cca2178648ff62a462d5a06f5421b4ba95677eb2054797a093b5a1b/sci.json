@@ -1,0 +1,43 @@
+{
+  "title": "Eight observed bits force three-gap exits for Antihydra with gaps seven or eight",
+  "abstract": "Observe the phase, residue modulo 83 and eight low bits of either signed Antihydra counter. Every safe policy with gaps seven or eight has a live exit within three gaps from some counter in each retained class at sufficient credit. An exact half-row game and an independent signed replay close every case. With arbitrary finite gaps at least seven, an action comparison gives a sharp cutoff of 17 for that comparison. Replacements preserve every already sufficient credit and any finite boundary retention guarantee. Both blank-tape questions stay open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity word",
+    "modular observation",
+    "initial credit"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:e391d32655ac2cbccc916ba940d9a22c521220ed6609ce5f861b1eb1bdb5feea",
+      "reason": "Seven-bit result for all finite gaps"
+    },
+    {
+      "target": "sci:sha256:8cf72324ea7953687233672ea5e6a49d31b77a78f82cdba9f2497d48f296c794",
+      "reason": "Earlier suffix comparison through nine free tests"
+    },
+    {
+      "target": "sci:sha256:4a9188fbcdc9aeaa1da157d51ae1f34fa9d20e2455224a5aa9ca90455d4d7cb2",
+      "reason": "General four-gap itinerary for eight observed bits"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Published exact blank reductions"
+    }
+  ]
+}
