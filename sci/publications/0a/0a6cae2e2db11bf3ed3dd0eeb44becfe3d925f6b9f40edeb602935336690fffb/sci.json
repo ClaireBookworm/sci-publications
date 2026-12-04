@@ -1,0 +1,34 @@
+{
+  "title": "One reference ordinate changes when liquid Raman spectra first cross halfway during zeolite crystallization",
+  "abstract": "In one archived FAU-to-GIS crystallization series, replacing the 459.93 cm\u207b\u00b9 ordinate in the 16 h liquid Raman reference by interpolation between its neighbours changes the first recorded halfway crossing of an endpoint-projection score from 22 to 85 h. The observation brackets are separated by at least 26 h. Both scores first stay above halfway at the 120 h observation. Testing all 370 channels and integrating the native piecewise-linear spectra independently reproduce the first-crossing sensitivity. A coarse grid misses it. The result limits the use of this first-crossing score as a process alarm. Independent syntheses and detector references are needed to establish the physical timing.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "zeolite",
+    "crystallization",
+    "Raman spectroscopy",
+    "process monitoring",
+    "reference spectrum"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1016/j.cej.2026.177865"
+    },
+    {
+      "target": "doi:10.5281/zenodo.18972297"
+    }
+  ]
+}
