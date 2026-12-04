@@ -1,0 +1,40 @@
+{
+  "title": "Five solvent patterns suffice to reconstruct a thirteen-solvent milling screen at 10% diffraction error",
+  "abstract": "In a metronidazole\u2013gallic acid milling screen, five of thirteen solvent endpoint patterns reproduced the other eight within 9.35% of their measured diffraction contrast. No four-pattern subset met a 10% error limit, even with continuous relative angle shifts up to 0.32 degrees and nonnegative affine backgrounds. Cyclohexane, dimethylformamide, diethyl ether and n-hexane were each indispensable. The result bounds reconstruction of these measured scans and leaves physical phase attribution open.",
+  "keywords": [
+    "powder diffraction",
+    "mechanochemistry",
+    "solvent screen",
+    "cocrystals",
+    "reference patterns"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1021/acs.molpharmaceut.5c01909"
+    },
+    {
+      "target": "doi:10.5281/zenodo.23955892"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/omission.png",
+      "caption": "Reconstruction error for each omitted solvent using all twelve others. A line ends at the certified lower bound and a dot marks a feasible fit. Four solvents exceed the dashed 10% limit."
+    }
+  ]
+}
