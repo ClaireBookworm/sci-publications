@@ -1,0 +1,13 @@
+{
+  "title": "Four future phase samples recover the Antihydra counter at delayed Q",
+  "abstract": "At reached Antihydra clock 534120, fix two incoming parity words, the blank-start height interval, exact Q phase and credit, and 30 low counter bits. Four future phase samples are necessary and sufficient with 16 fixed predecessors through clock 52 and with 17 through clock 51. Three paid alternatives with disjoint discrepancy sets prove the lower bound at each depth. Exact credit at the sample clocks increases the number of valid placements while leaving the minimum at four. Adjacent phase samples at most four tests apart determine the intervening word for either signed floor reduction. A length-five collision preserves both phase and credit. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "modular observation", "inverse reachability"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:4ca5d1815b4aba28bbc9c9d9ec143f0de1d1fae679574e6de7660d0cf7cd05b8","reason":"Exact height lattice and full monitoring horizons"},
+    {"target":"sci:sha256:d5cae2815357ae2b12517ca4e2594e351014bfb1dbe452c5872f25cf557b03e1","reason":"Adjacent matched-origin phase test"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verified machine reductions"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Parity word encoding"}
+  ]
+}
