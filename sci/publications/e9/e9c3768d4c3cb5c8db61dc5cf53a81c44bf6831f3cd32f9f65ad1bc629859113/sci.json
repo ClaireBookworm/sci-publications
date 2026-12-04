@@ -1,0 +1,31 @@
+{
+  "title": "One width multiplier has an 8.80% error floor across four aluminum NMR spectra of a TMA-containing zeolite growth solution",
+  "abstract": "Can the core width of a liquid aluminum NMR resonance predict its outer width during heating? We calibrated this relation on a zeolite A growth solution at 20 \u00b0C. In a held-back solution containing tetramethylammonium, the worst relative error was 10.03% across four temperatures. Even fitting all four spectra leaves at least 8.80% worst error using a single multiplier with the registered integration rule. The corresponding floor in the organic-free series was 1.22%. Nine window and background choices kept the floors above 8% and below 1.3%, respectively. These finite-record bounds quantify the cost of assuming uniform narrowing. The data lack independent replicates for a chemical mechanism test.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "zeolite A",
+    "aluminum NMR",
+    "line shape",
+    "growth solution",
+    "prediction error"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1073/pnas.2011806117"
+    },
+    {
+      "target": "doi:10.17605/osf.io/yq6wz"
+    }
+  ]
+}
