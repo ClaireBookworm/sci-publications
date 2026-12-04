@@ -1,0 +1,24 @@
+{
+  "title": "Two archived NiTi thermopower runs sweep near 0.30 K/min",
+  "abstract": "We use the native instrument clock and sample thermometer to check the sweep rate in two NiTi thermopower acquisitions. Across warming and cooling, measured 120–360 K passage times are 784–810 minutes. Bounds from full timestamp brackets and endpoint perturbations give 0.285–0.316 K/min. The instrument system thermometer and independent calculation agree. The rate agrees with the archive README value of 0.3 K/min. The paper methods value of 0.5 K/min would imply 480 minutes. The result applies to the two native files. Their link to every published curve remains unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "nickel titanium",
+    "thermopower",
+    "thermal sweep",
+    "martensitic transformation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    }
+  ]
+}
