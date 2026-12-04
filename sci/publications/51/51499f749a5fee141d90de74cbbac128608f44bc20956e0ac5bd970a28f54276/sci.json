@@ -1,0 +1,43 @@
+{
+  "title": "A neutral guard edit joins two height-bounded Antihydra windows",
+  "abstract": "On a specified formal losing path of the Antihydra guard, one height-bounded seed realizes 312,359 initial prescribed parity tests and the next test is impossible. Replacing one 480-test bridge block preserves the two end parity windows, phases, exact credits and paid guard membership. Of 580 possible block locations, 67 cross the original cutoff and one uniquely attains 312,366 matching parities. Eight is the sharp minimum number of consecutive guard pairs in a replacement with the same pair count, delay, net credit and endpoint states. Exact bridge integrality forces the entire bridge parity word, while preserving only the endpoint phase and credit allows this edit. The result concerns finite paid prefixes. Neither blank-tape outcome is decided.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "guard",
+    "parity vector",
+    "height interval"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign question"
+    },
+    {
+      "target": "sci:sha256:4e4e578408a7e8fb14948f6e79f93ed9cbdad384dec5ce8cf605b2f7ce66c4de",
+      "reason": "Original mixed guard paths and independent window feasibility"
+    },
+    {
+      "target": "sci:sha256:3a8dfa15240cd95d069fc7f70a9d9a18651c57bd666888ac6f9a849d0eb25b59",
+      "reason": "Exact incoming connector and reached credits"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact blank-tape reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Finite parity-word correspondence"
+    }
+  ]
+}
