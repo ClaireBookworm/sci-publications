@@ -1,0 +1,14 @@
+{
+  "title": "Exact path lifting at sixteen low bits for an Antihydra credit guard",
+  "abstract": "The earlier Antihydra guard retains Q, the complete class zero modulo 332, and 20 reached first exits at width 12. Keeping those classes fixed, width 15 is necessary and sufficient to cover all 20 second exits under the same fixed rule. Sharp uniform initial Q credit is 15. A backward residue lift is exact when each source width is bounded by its word length plus target width, which allows width 16 with Q whole. At width 17 a concrete positive projected cycle disappears after recording one more bit at Q, and the true guard has sharp Q credit eight. The all-16 guard retains all 20 checked trajectories for eleven pairs. All exit on pair twelve. Both blank-tape halting problems remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra","Busy Beaver","credit potential","parity word","path lifting"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:b8ae5ec94ae1509f74cb9fa47da71c766f88765734bc7760eb918d711d6cda7e","reason":"Closest first-exit guard and prior width-14 lift"},
+    {"target":"sci:sha256:980c6b561b86fdd5f7f337d4eb6487e9522e0da5bb1339ed07b87326f97e71b6","reason":"Fixed nine-bit B rule"},
+    {"target":"sci:sha256:2689774991404988401eb833cedf8403da2d9853ecc7a02eb90d063be930e909","reason":"General Presburger obstruction"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal machine reductions"},
+    {"target":"https://doi.org/10.1007/s10703-010-0105-x","reason":"Finite initial-credit method"}
+  ]
+}
