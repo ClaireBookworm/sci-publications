@@ -1,0 +1,11 @@
+{
+  "title": "Four scans of one NiTi map start at least 15 minutes apart",
+  "abstract": "In the public X-ray record of an epitaxial NiTi film, 24 maps each combine four sample tilts. First-to-fourth scan starts are 920–939 s apart. At a continuous 1 K/min with 2 s error per start, all four starts need a common temperature band with a half-width of at least 7.63 K. The minimum is 6.00 K at 0.9 K/min with 60 s error per start. A pause or a slower ramp can fit the timing. Sample temperature and scan end fields are unfilled in all 96 headers. This is a timing bound for one deposited cycle, and actual sample temperatures and endpoint dwell remain unresolved.",
+  "categories": [{"scheme":"anzsrc2020","code":"401605"}],
+  "keywords": ["nickel–titanium", "reciprocal space mapping", "thermal history", "X-ray diffraction"],
+  "citations": [
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target":"sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ]
+}
