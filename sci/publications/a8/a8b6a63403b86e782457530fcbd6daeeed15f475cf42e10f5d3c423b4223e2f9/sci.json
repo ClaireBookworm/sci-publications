@@ -1,0 +1,55 @@
+{
+  "title": "Every shortest Egyptian fraction expansion allows independent prime changes at bounded height",
+  "abstract": "At every sufficiently large cutoff, any shortest Egyptian fraction expansion has (1/2+o(1))B/log B independently switchable prime-labelled terms. Here B ends the first harmonic crossing, and splitting any t of those terms into two gives an exact expansion at length k(N)+t. All new denominators can be at most 4B, and 4 is the sharp ceiling multiplier for the full coefficient. With a ceiling CB the coefficient is (C+2)/12 for 3≤C≤4, and a finite cofactor formula applies for 2<C<3. Near 2 the coefficient is asymptotic to (C−2)log(1/(C−2)) in the iterated limit. On the t-subsets the sharp count of rational references for a prescribed marked-prime saving has the classical Turán covering density. Two complete finite calculations find exactly eight independent switches on one 45-term optimum at cutoff 24 and verify all 256 resulting sums. The original pointwise divergence question stays open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "divisor ratios",
+    "prime factors",
+    "Turán systems"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on length above the harmonic lower bound."
+    },
+    {
+      "target": "sci:sha256:c3c5e20532de348b6f877cb6cda58ca0963f75c744b6823fb0dc97429eb1ed68",
+      "reason": "Dense reference cost and earlier common-length realization."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact minimum at cutoff 24."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "Earlier counts of permitted omissions."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.pdf",
+      "reason": "Uniform logarithmic upper bound for the optimum."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01388495",
+      "reason": "The prime-selection proof of the divisor-ratio estimate."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01388385",
+      "reason": "Constant-weight covering codes."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Finite proof reports and certificates."
+    }
+  ]
+}
