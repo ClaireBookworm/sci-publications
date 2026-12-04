@@ -1,0 +1,46 @@
+{
+  "title": "A calibration from quenched spinel increases cell-edge error across an in situ heating and cooling cycle",
+  "abstract": "In quenched synthetic magnesium aluminate spinel, a slope of 2.108 angstroms per unit oxygen coordinate predicts cell-edge changes in a second series from the same research group. In a separate in situ crystal, the cell edge is smaller on cooling at all nine matched temperatures, while the oxygen coordinate increases at six. The quenched slope increases root mean squared edge error by 17.0% compared with copying the heating value. Every positive slope through the origin increases squared error on these pairs. The sign survives twice the printed rounding widths. Sample thermometry and independent occupancy measurements would separate measurement offsets from changes in the structural response.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "spinel",
+    "cation ordering",
+    "thermal hysteresis",
+    "single-crystal diffraction",
+    "oxygen coordinate"
+  ],
+  "display": [
+    {
+      "path": "files/cycle.png",
+      "caption": "Cooling minus heating edge at nine matched temperatures in the SYN crystal. Circles give the measured difference and triangles use the frozen slope from quenched spinel."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.3390/molecules26040872"
+    },
+    {
+      "target": "doi:10.2138/am-2002-0705"
+    },
+    {
+      "target": "doi:10.2138/am-2000-8-907"
+    },
+    {
+      "target": "doi:10.1007/s00269-002-0262-6"
+    }
+  ]
+}
