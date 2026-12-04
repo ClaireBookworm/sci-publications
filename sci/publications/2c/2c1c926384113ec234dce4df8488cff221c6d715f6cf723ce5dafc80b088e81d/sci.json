@@ -1,0 +1,13 @@
+{
+  "title": "Safe Antihydra policies have two-gap exits at four bits and can retain both gaps at twelve bits",
+  "abstract": "For both exact signed Antihydra reductions, observe the counter modulo 83 and modulo a power of two in alternating phases. A safe policy fixes a gap of eight or nine tests at each retained observation. At three or four observed low bits every safe policy has a live exit within two gaps from each full observation class at the credit required by the known bits. Exact certificates cover all 3984 cases and a direct signed replay checks them. A twelve-bit safe policy retains a whole class through two gaps at sufficient credit zero. In another safe policy the earliest gap with a live exit grows with the precision. Both blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "residue observations", "weighted graphs", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:b9fb52bebae2039c92b207f2ac584fb466a083e1c6832ebef5204da1de700563", "reason": "Closest two-bit observation result"},
+    {"target": "sci:sha256:1c2cc1be27c8465c722d529b2c5abca7e3d9311a764c1c91f5589689aed00edd", "reason": "Exact graph credit criterion"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Formal blank-tape reductions"},
+    {"target": "https://arxiv.org/abs/1001.5183", "reason": "Energy games and uniform initial credit"}
+  ]
+}
