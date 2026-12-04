@@ -1,0 +1,16 @@
+{
+  "title": "Near-doubling bounds strict-band widths in Antihydra observations",
+  "abstract": "For two outer indices in a strict dyadic band with a common all-even suffix, a small doubling deficit limits the initial inverse parity word. The resulting necessary width grows exponentially in the ternary precision with base greater than 1.96. A finite algorithm finds the exact least span for the outer-tail test at each precision. Three literal pairs of balanced words give exactly two paid seeds with arbitrarily many different parity blocks for both Antihydra maps at ternary gap valuations 9 through 11. At valuation 12 this holds for the companion and for Antihydra at odd gaps. At precision 13, exact carries exclude both negative pairs whose interior tails all fail. At precisions 14 through 17, no strict band can reject all interior tails while retaining both outer tails. These exclusions cover all spans. The seeds are free inputs. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "ternary residues", "dyadic bands"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:74dd3bab836a1447add91913f236fc39eb97ff172ef81c69c0a140df373abe55", "reason": "Closest proof of spaced endpoint lifts and separate endpoint bound"},
+    {"target": "sci:sha256:69deeb4e741b8d621cead63347054b1e5058a222142c5ec594334797a3f55163", "reason": "Consecutive endpoint carry obstruction"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity cylinders"}
+  ]
+}
