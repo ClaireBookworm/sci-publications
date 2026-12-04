@@ -1,0 +1,37 @@
+{
+  "title": "Two early mass crossings leave a two-day evaporation forecast error in a 20% salt round",
+  "abstract": "In two chamber rounds, each with three brine-fed sand columns, we tested whether a time shift and a constant speed could explain the measured evaporation curves. We set each clock at 10 and 40 g of cumulative bottle mass loss. For 20% NaCl the best common curve missed the 160 g crossing by at least 2.110 days in one or more columns. For 15% NaCl the bound was 0.567 day. Both allow sampling uncertainty and 0.10 g of mass error. Calibration at 20 and 80 g lowered the bounds to 1.650 and 0.162 days. The result sets a forecast limit for these measured columns.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "evaporation",
+    "salt crystallization",
+    "porous media",
+    "forecast error",
+    "time scaling"
+  ],
+  "display": [
+    {
+      "path": "files/clock.png",
+      "caption": "Measured mass losses on time axes set by the 10 and 40 g crossings. The dashed horizontal line at 160 g marks the forecast target."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1029/2024GL111080"
+    },
+    {
+      "target": "doi:10.5281/zenodo.12545536"
+    }
+  ]
+}
