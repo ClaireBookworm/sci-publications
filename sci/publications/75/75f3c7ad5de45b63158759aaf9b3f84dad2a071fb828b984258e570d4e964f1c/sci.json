@@ -1,0 +1,14 @@
+{
+  "title": "Short Antihydra layouts miss bounded carries on both blank traces",
+  "abstract": "At h=q=1 with six insertions of length at most 31, the two verified 33,554,645-test blank prefixes contain 5,504 and 8,320 literal layouts. No layout keeps both endpoints of either compressed triple in the integer interval from minus 57 to 57. The sharp simultaneous endpoint bounds are 2,420,552,994,102 and 261,979,706. A seeded 63-test layout returns the nonzero carry pair (0,8) with net credit gain. The exact first parity mismatch of its repeated word has finite index for every fixed ordinary integer. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "compressed carry", "integer lifts"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:62998e42b732c008bf67024a5fcd479b994fad42c207fd0cdd2ec0b7dfb119fa"},
+    {"target": "sci:sha256:d1cf0fe13714cf20708a2cf907af0e82cab3c962472899fc166d481304150a77"},
+    {"target": "sci:sha256:ce500ec9a2871c83502bcc42a2ff6821d0fb2c25ffa69ce4d641052e25266ebc"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"}
+  ]
+}
