@@ -1,0 +1,39 @@
+{
+ "title": "Scored against Gaia DR4: the wide-binary speed excess fell from 7.4 to 4.3 percent, as predicted, but did not reach the Newtonian range",
+ "abstract": "Two stars in a wide binary orbit each other at hundreds to tens of thousands of au. At the widest separations their mutual acceleration falls below 1e-10 m/s^2, where MOND, an alternative to Newtonian gravity, predicts orbital speeds 15 to 20 percent above Newton's. Before Gaia DR4 we sealed a frozen analysis and one statistic, D_cc: the median normalized relative speed of pairs below 1e-10 m/s^2 divided by that of pairs between 1e-9 and 1e-8 m/s^2, corrected for measurement noise and chance alignments. Newton gives 1 (we allowed 1.00 to 1.03), MOND about 1.12 to 1.16, and Gaia DR3 gave 1.074. We ran the frozen code, unchanged, on the 9.5 million DR4 stars with parallax above 4.5 mas, fetched from the ARI mirror in two passes that we checked against the sealed query at ESA. DR4 gives D_cc = 1.043 (68 percent interval 0.988 to 1.086) from 533 low- and 2,104 high-acceleration pairs. The excess shrank as predicted, but not into the Newtonian allowance. Four of seven sealed claims held; the Brier score is 0.220, against 0.250 for a coin flip. DR4 flags 20 percent of the DR3 pairs as possible multiples, mostly the closest pairs, and the flagged slow-acceleration pairs had been 26 percent faster in DR3. But removing them does not lower the DR3 statistic (D rises from 1.089 to 1.117), so the drop comes from DR4's new velocities and sample. The DR4 sample is less than half the DR3 one, not three times larger, because an image-shape statistic kept its name but grew about fivefold in DR4, so the frozen cut on it removes most pairs.",
+ "keywords": [
+  "Gaia DR4",
+  "Gaia DR4 scorecard",
+  "Gaia DR3",
+  "wide binaries",
+  "MOND",
+  "modified gravity",
+  "low-acceleration gravity",
+  "hidden companions",
+  "forecast verification",
+  "sealed predictions"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.GA"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:8e41e41a1eed6d775fa453366e8f87d9e2a74ff513df74178e9d4b74c447c9fa",
+   "relations": [
+    "reviews"
+   ],
+   "reason": "Scores this sealed paper against the released Gaia DR4 with its frozen, unedited analysis code and configuration (data fetched in two passes from the ARI mirror, code called through a memory-saving driver that reproduces the sealed DR3 result exactly): 4 of 7 claims right, Brier score 0.220; D_cc = 1.043 against a sealed range of 1.00 to 1.08."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Scores a prediction sealed for the campaign collecting predictions signed before Gaia DR4."
+  }
+ ]
+}
