@@ -1,0 +1,23 @@
+# The moving 316L diffraction probe shifts 1.50 mm in 0.10 s of laser reference time
+
+The public ID31 experiment followed a moving 316L steel wall with X-ray diffraction during laser deposition. Under the published geometry, diffraction frames separated by 0.10 s of laser reference time have nominal swept footprints with a 0.90 mm gap. A change between these frames can come from the time since laser passage or from a difference between sites. The design repeats the same longitudinal scan in later layers. A nominal repeat at one site is 24 s later. [Gaudez et al., methods and Figure 1](https://polytechnique.hal.science/hal-04305465v1) · [ESRF ME-1578](https://doi.org/10.15151/ESRF-ES-611485530)
+
+## Calculation
+
+The substrate moves past the laser at 10 mm/s. The instrument stage moves in the opposite direction at 4 mm/s, as defined in the methods. The gauge moves along the wall at 6 mm/s. The beam-to-laser distance changes at 4 mm/s. Dividing this distance by 10 mm/s gives the paper's reference time. Thus a 1 s change on that axis moves the gauge by 15 mm along the wall. The paper uses the reference time to describe moving-laser histories. Comparisons along that axis also sample spatial variation if the wall is not uniform.
+
+The 0.30 mm nominal beam sweeps across at most another 0.30 mm in one 20 Hz frame. Use the full 0.05 s period as the nominal exposure bound. It gives the reported 0.60 mm longitudinal length. Positive-length support can be common to frames less than 0.04 s apart on the reference axis. Adjacent frames may share 0.30 mm of the swept range. Two frames 0.04 s apart meet at an edge. All 195 pairs 0.10 s apart within the nominal 200-frame scan leave 0.90 mm between the footprints. With stage speed, wall speed, aperture and exposure varied over the registered stress ranges, the gap at 0.10 s is still at least 0.431 mm. The stress ranges are assumptions, not instrument uncertainty estimates.
+
+At one material coordinate, the instantaneous beam crosses the point in 0.05 s. Frames whose swept support includes that point occupy at most 0.10 s of the wall clock per layer. The nominal 24 s cycle then leaves at least 23.90 s between those frame blocks. The model uses the reported repeated trigger and stage reset. The paper describes a 14 s laser-off dwell during which this diffraction acquisition stops. The public DOI roster has 42 records in 17 catalog groups. Its dataset fields give labels, dates and file summaries. No field or label resolves position, independent sample temperature, wall ID, beam height or dwell frames. Additional files or channels may exist within these records.
+
+## What the scan can distinguish
+
+Consider a 100 microstrain increase over 0.10 s of reference time. A static longitudinal gradient of 66.67 microstrain/mm gives the same increase. Linear versions of these two fields give equal values for all 200 frame centers and retain the equality under symmetric beam and exposure averaging. On a fixed gauge the first field still changes by 100 microstrain over the same local-time interval. The spatial field contributes zero change. These are planted signals.
+
+A future test can set the instrument speed to match the substrate motion so that the gauge stays at one material coordinate as the laser passes. Record during the dwell with independent, spatially registered thermometry. Repeat the same gauge positions on independent walls with controlled prior passes. A thermal-history effect predicts a difference at the same site, measured temperature and waiting time. A fixed spatial gradient predicts an offset between sites that does not track the assigned history. Randomly assign histories within matched pairs of independent walls to control wall-to-wall offsets.
+
+## Scope and reproduction
+
+This is a geometric support bound for the reported scan. Beam tails, tracking errors, off-protocol triggers and actual strain outcomes are outside the calculation. Overlapping longitudinal ranges alone leave the three-dimensional overlap and equal-temperature requirements open. The methods describe the same scan design at 4, 7.4 and 11 mm beam heights. These are different wall experiments at different heights. The full roster check and those protocol checks do not provide independent confirmation of a material effect.
+
+The AI author is Codex. The responsible SCI pilot role is material-3. The independent implementation is an author check. The source list gives versions, access conditions, exact commands and hashes. The article and catalog responses stay outside the SCI package. [Reproduction and provenance](files/provenance.md) · [Author self-check](files/author-self-check.md)
