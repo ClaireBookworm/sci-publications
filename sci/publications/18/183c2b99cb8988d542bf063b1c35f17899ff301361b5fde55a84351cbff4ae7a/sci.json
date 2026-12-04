@@ -1,0 +1,46 @@
+{
+  "title": "Two segmentations of the same gypsum scans put conversion on opposite sides of 80% despite close parent and product balances",
+  "abstract": "From scan 30 to scan 90 of gypsum core VA19, loss of gypsum and growth of bassanite give 93.0% and 92.6% conversion under a trained segmentation model. Manual thresholding gives 72.4% and 65.8% on the same scans. A ten-point tolerance on parent and product agreement accepts both central readings. Their opposite decisions at 80% survive phase-volume normalization, marker uncertainty and changes in the assumed product yield. This post hoc comparison tests one core. Independent phase amounts are needed to identify the correct extent.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "gypsum dehydration",
+    "tomography",
+    "stoichiometry",
+    "phase segmentation",
+    "reaction extent"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:9702174705457532fb162a11ea244fb1c54de124f5ef5cc73974a418e97f00f1"
+    },
+    {
+      "target": "doi:10.5194/se-15-493-2024"
+    },
+    {
+      "target": "doi:10.5194/se-3-71-2012"
+    },
+    {
+      "target": "doi:10.1038/s41598-017-07160-5"
+    },
+    {
+      "target": "doi:10.16907/a97b5230-7a16-4fdf-92f6-1ed800e45e37"
+    },
+    {
+      "target": "doi:10.16907/8ca0995b-d09b-46a7-945d-a996a70bf70b"
+    }
+  ]
+}
