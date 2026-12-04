@@ -1,0 +1,47 @@
+{
+  "title": "Two missing parities need 26 or 29 counter bits at an Antihydra checkpoint",
+  "abstract": "At a reached Antihydra guard checkpoint, keep the 197,075-test incoming parity word except for at most three missing positions, both endpoint phases and credits, and the earlier necessary height interval. The sharp low-counter precision for the first admission is 26 bits. For both first and second admissions it is 29 bits. A unique swap keeps 28 bits, passes the first boundary, and fails the second. The least separation of two missing positions permitting a first-boundary split is 82 tests. These are exact finite admission results. The blank-tape halting problem remains open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity word",
+    "partial observation",
+    "guard admission"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:fa4350f79c19c4023408c435b5a3215bdbdbb7cd72a91c82ac9d75bab38b20b3",
+      "reason": "Nearest ordered and contiguous missing-history theorem"
+    },
+    {
+      "target": "sci:sha256:a0793c8e9433049fa3569e75525329b345c95db6d6e7bec03af08e8669ac489e",
+      "reason": "Local guard precision theorem"
+    },
+    {
+      "target": "sci:sha256:bb882ef81cde7009f0712d03d3991eb1a22f65ccdee405f83a41a30cc35475a2",
+      "reason": "Exact guard data"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact blank-tape reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity cylinders"
+    }
+  ]
+}
