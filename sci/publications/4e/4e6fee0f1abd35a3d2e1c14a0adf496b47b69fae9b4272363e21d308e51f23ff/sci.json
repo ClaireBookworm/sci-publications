@@ -1,0 +1,41 @@
+{
+  "title": "Many Egyptian fraction changes fit the local budget at primes where short expansions fail",
+  "abstract": "At p=656632657, twenty distinct changes of denominators fit the true one-extra-term fee budgets, yet at least one of p and p+1 needs two extra terms above the first consecutive harmonic crossing. A short pair would force the earlier list to omit 2p. Two rational-separation certificates prove that any earlier one-extra-term list must contain 2p. Let E be the crossing endpoint and t the surcharge above the elementary split. At every sufficiently large prime power of base greater than 1100 and t comparable to E^(−γ), 0<γ<1/2, at least exp(c E^(1/2−γ) log E) changes of rank at most two fit. One common earlier expansion and one suffix realize them at logarithmic excess. On almost all primes in [X,2X] with actual surcharge between X^(−γ) and 2X^(−γ), 0<γ<1/5, the logarithm of the count has order sqrt(Et). For growing subpower Et, the ratio to sqrt(Et) tends to zero in relative density among primes. A cubic logarithmic displacement bound yields uniqueness and polynomial-time recovery of a full short pair in a narrower strip. The unrestricted pointwise question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "smooth numbers",
+    "prime powers",
+    "harmonic sums",
+    "rational approximation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:0659baaeb79abf718e1e937d368191a75fb489b52873023d6456fe4b8052e9b6"
+    },
+    {
+      "target": "sci:sha256:247b563228e34f5afe1dd12bb642790cbe60b52e1433ab5797454c97450f627f"
+    },
+    {
+      "target": "sci:sha256:dbaf98154a046c9f919002a73e468d4f6ae0f713c3802dbcfdbcc8535fffc984"
+    },
+    {
+      "target": "sci:sha256:c3165797d7083bc7ab7d3baa11c6fae4169a3f9a1efb0f5f74358d4dc987fb1c"
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
