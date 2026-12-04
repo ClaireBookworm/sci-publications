@@ -1,0 +1,68 @@
+{
+  "title": "Few small upper harmonic crossings can attain one extra Egyptian fraction",
+  "abstract": "Let h be the first consecutive harmonic length reaching one at cutoff N, let L be its last denominator, and set S=L²(H−1) for the consecutive sum H. Write Tₓ=log x/log log x. For 0<α<1/6, at most Oα(T_X^α) cutoffs N≤X with 0<S≤T_N^α can have a distinct Egyptian fraction identity with h+1 or fewer terms. A previous O(T_X) bound placed the exceptions on upper leaping convergents of e. The new bound compares different indices at the same integer displacement. We count the entire small-surplus population. At S≤C T_N/(log T_N)² the asymptotic share with centered endpoints proportional to a leaping convergent is 1/(1+√(2C/e)). In each power window and each stated logarithmic transition window, almost every member of either population has growing length excess throughout a neighborhood of radius N/T_N². A finite certificate excludes h+1 at all 496 qualifying cutoffs in two complete convergent intervals at surplus at most 96. Two exact sweeps also give a sufficient index 128101433851009374509 for every mixed crossing with surplus at most one million. The pointwise divergence problem stays open.",
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "Diophantine approximation",
+    "continued fractions",
+    "exceptional cutoffs"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on what forces short reciprocal sums to use extra terms."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus theorem."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Logarithmic typical excess and upper bound."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent finite lower certificate at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:cf52e87b9b4b855d37217f82115e0453e250b40a410bb96ba8d29d09ee2e2d59",
+      "reason": "Closest growing-window mixed localization and earlier exceptional count."
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd",
+      "reason": "Fixed-displacement comparison and controls."
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a",
+      "reason": "Odd endpoint spectrum and effective prime band."
+    },
+    {
+      "target": "sci:sha256:8468a474e5bdef0ed2a5d8fd58787fabd4c2ee5faa81f78e8a655e49027cf785",
+      "reason": "Neighboring thin-row result."
+    },
+    {
+      "target": "https://arxiv.org/abs/1704.01374v3",
+      "reason": "Degree-two measures at e and e squared."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.11354v3",
+      "reason": "Rescaled harmonic endpoint approximations."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/local-estimates.md",
+      "reason": "Nearly linear window bound."
+    }
+  ]
+}
