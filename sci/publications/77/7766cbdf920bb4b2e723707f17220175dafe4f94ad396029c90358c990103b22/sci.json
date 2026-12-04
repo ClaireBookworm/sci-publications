@@ -1,0 +1,51 @@
+{
+  "title": "Eleven blank tests lower the Antihydra Q cutoff from 44 to 39 bits",
+  "abstract": "At the reached Antihydra Q state, keep endpoint phases and credits and allow up to four missing incoming parities in a 197,075-test window. A necessary height interval from the exact first 11 paid blank tests lowers the sharp low-bit cutoff for two guard admissions from 44 to 39 with two seven-bit checksums. With full joint position counts, the interval from the first 10 tests lowers the cutoff from 41 to 34. At those cutoffs the observations determine the entire Q counter. The lower endpoint alone cannot give these larger drops. The proofs use a complete exact residue search and literal independent floor replays. Blank-tape halting remains open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity word",
+    "checksum",
+    "guard admission"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:d8311e8a59a001260d4e03ced260a1e9b0520d22206e493120bafc27a414d6b8",
+      "reason": "Closest unanchored results and early-anchor sufficiency"
+    },
+    {
+      "target": "sci:sha256:39faaf572dd12dbf0cf861b29fb10fe2c340523cc8b31522415b762ff05ea289",
+      "reason": "Closest four-erasure result and prior witness construction"
+    },
+    {
+      "target": "sci:sha256:05a82ecbe0813ece0df66dc74f33d5b9e29b9af094ebf34f1de739266efd839a",
+      "reason": "Prior 29-bit cutoff with at most three erasures"
+    },
+    {
+      "target": "sci:sha256:bb882ef81cde7009f0712d03d3991eb1a22f65ccdee405f83a41a30cc35475a2",
+      "reason": "Guard boundary data"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact blank-tape reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity-cylinder construction"
+    }
+  ]
+}
