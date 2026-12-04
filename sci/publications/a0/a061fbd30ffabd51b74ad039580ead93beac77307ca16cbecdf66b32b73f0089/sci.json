@@ -1,0 +1,34 @@
+{
+  "title": "The recorded 670 °C hold in BainNiAlCu steel expands",
+  "abstract": "In two public BainNiAlCu steel dilatometer programs, the recorded 670 °C hold expands by 141 and 120 microstrain between 120–300 and 900–1200 seconds after band entry. A reversible, nondecreasing response to the logged specimen temperature with slope at most 30 microstrain per kelvin and explicit thermometer and length offsets leaves guarded expansion floors of 110 and 89 microstrain. A 30-second time-origin perturbation leaves floors of 97 and 78 microstrain. The original contraction prediction failed in discovery. The published Figure 4b curve aligns with the preceding 850 °C interval on the archived clock. A separate exact arithmetic implementation and fresh-input replay reproduce the central result. The analysis constrains a model based on the recorded thermometer and leaves gauge gradients, LVDT drift and phase changes unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "dilatometry",
+    "bainite",
+    "thermal expansion",
+    "isothermal annealing",
+    "time alignment"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/clock-plot.png",
+      "caption": "The workbook places the Figure 4b clock span before the 670 °C hold. The two archived records expand over the shaded early and late windows of the measured 670 °C segment."
+    }
+  ]
+}
