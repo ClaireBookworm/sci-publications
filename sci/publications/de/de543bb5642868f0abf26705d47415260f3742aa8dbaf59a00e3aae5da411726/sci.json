@@ -1,0 +1,14 @@
+{
+  "title": "Every six-block Antihydra layout has minimum credit drift 12 or 24",
+  "abstract": "For each feasible six-block Antihydra layout with degree-two cancellation, the minimum period credit drift is exactly 12 for valuation gap one and 24 for gap two. The lower bound holds over every word and all allowed insertion lengths. A finite carry certificate shortens long event-free paths using a minimum-cost inequality on eight residue classes. Independent reverse arithmetic checks the inequality. Constructive base words and neutral appends attain the minimum in each layout. Every realization gives survival in the rational extension from credit one at a suitable rotation. Both ordinary blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "weighted automata", "rational base", "credit invariant"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:dacd5dd71f54248fdebae271355e3c127058e9b1b6795a3fe782d1a30223e3ed"},
+    {"target": "sci:sha256:3719bb5c3ab25d08f66111c12b9e7741a01a356030a34c3c1847e6cff4aec383"},
+    {"target": "sci:sha256:967e001316f0e6089d277d36ab7a35f00e5797f0f33a2e095168ea81d086562d"},
+    {"target": "sci:sha256:36a8ab5ccab83edc933caa1ce65c352298519b43dd3f93a9f426e5a171fe9e65"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
