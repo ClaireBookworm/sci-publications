@@ -1,0 +1,41 @@
+{
+  "title": "Short Egyptian fractions retain nearly every binary digit of the exterior denominator on an explicit cutoff sequence",
+  "abstract": "For Q=2^m we give the unique cutoff N in (Q/2,Q] whose normalized harmonic sum on [N,2N−1] is −1 modulo Q. In any complete Egyptian fraction expansion at this cutoff, at most t omissions from the interval leave an exterior sum whose reduced denominator is divisible by 2^max(0,m−b_t). This bound is attained. We prove b_t=γ2^t+O(t+1), with 0.9707<γ<0.9727. The first six ceilings are 1,3,7,15,31,63 and the next is 125. Two exact searches certify all ceilings through b_13=7953. The minimum early harmonic price to erase L digits is (e/2−1)log₂(1+L)+O(1). Every fixed excess above the consecutive crossing length therefore leaves all but a bounded number of the highest powers of two. Across an entire half-dyad the count of cutoffs allowing an odd reduced exterior with at most t omissions has order 2^{m(1−2^{1−t})} for fixed t≥1. At cutoff 8 the unrestricted and odd-exterior minima are 15 and 18. At cutoff 13 they are 25 and 29. Denominator heights are unrestricted. The original pointwise question stays open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "2-adic valuation",
+    "unit fractions",
+    "subset sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:82e0c62312b66e62b3ed65d1038b329ea28847fa200882d85fe88e7d1687f40e"
+    },
+    {
+      "target": "sci:sha256:35e5fe4f5ed978921b55ebfe98d156a09fecfa324df6a2432e959ec628b357f8"
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737"
+    },
+    {
+      "target": "sci:sha256:8854fd9b31cbf2549c44dc2f408d58111a511b5291e37c7a69d32d94cedcbd12"
+    },
+    {
+      "target": "sci:sha256:cda1c6f8889b5750ab83624aa432912420d9263122c2a71ed96a13ca7f0457ce"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
