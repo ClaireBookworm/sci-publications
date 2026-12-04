@@ -1,0 +1,13 @@
+{
+  "title": "Exact earlier heights and future observations for Antihydra state recovery",
+  "abstract": "At reached Antihydra Q test 534120, height intervals from exact blank counters at paid clocks 38 and 34 are the earliest such bounds that make 30 low bits sufficient with 16 or 17 fixed predecessors and a fixed 197075-test incoming word. In the blank-start height window, one distinct paid history matches both phase and credit at the first two future horizons where complete schedules suffice in the two models. An exact lattice intersection bounds the joint budget of anchor age, binary and ternary residues, and future observations. It obstructs every fixed budget of this form at sufficiently late paid windows. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra","Busy Beaver","parity words","floor recurrence","inverse reachability"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:f85b89b245fc526af58b55bc1d7f403706ff421ca586391fb07693c3a2056b86","reason":"Delayed Q and the fixed-word displacement period"},
+    {"target":"sci:sha256:d5cae2815357ae2b12517ca4e2594e351014bfb1dbe452c5872f25cf557b03e1","reason":"Adjacent Q with matched earlier phase and credit"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verified machine reduction"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Parity word residue method"}
+  ]
+}
