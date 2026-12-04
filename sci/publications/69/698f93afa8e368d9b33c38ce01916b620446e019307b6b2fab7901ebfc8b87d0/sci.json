@@ -1,0 +1,12 @@
+{
+  "title": "Two disjoint clock bands force two debt-7 edges in an Antihydra cut",
+  "abstract": "For the exact Antihydra blank word and stopped widths 118 and 129, every one of 129 registered starts at floor 7 needs exactly two debt-7 edges to reach clock 17,005,571. Two disjoint clock bands force the payments, and every optimal path uses the same two physical edges. For the related machine at floor 3, the exact best count is three while the maximum packing of disjoint single-payment bands is two. A stronger local certificate forces two payments in one band, which closes the gap. Exact independent replays verify the finite paths and bounds. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite reachability", "credit", "interval packing"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:91f0b6df3dcec3f7dbd92599fcb4dbd020105fe5a3e542acf96ff767cd5f128f"},
+    {"target": "sci:sha256:56b5911e038a9ac6e2d38569d3ae7f897b8efb7feb2b943c1a179372902ca213"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
