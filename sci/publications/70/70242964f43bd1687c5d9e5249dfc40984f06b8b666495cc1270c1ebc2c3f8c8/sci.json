@@ -1,0 +1,27 @@
+{
+  "title": "Equal precursor dose can hide an intermediate during a common hold",
+  "abstract": "Three early and late phase readings can test a shared first-order model. An irreversible two-step conversion gives the same affine prediction if all histories consume the same fraction of precursor before the common hold. In a model based on an open perovskite protocol, the equal-dose design missed the intermediate even with a 37.86-point product range. Shortening the third history's hot dwell exposed a departure that tolerates 7.25 percentage points of error per reading in the cold hold. A separate integration and geometry solve verify the result.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "phase fraction",
+    "thermal history",
+    "common hold",
+    "first-order kinetics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:9e9682ac5eb2159e636b8cbeec7f56b3aac05f707191e981c727ff1ebb499f83"
+    }
+  ]
+}
