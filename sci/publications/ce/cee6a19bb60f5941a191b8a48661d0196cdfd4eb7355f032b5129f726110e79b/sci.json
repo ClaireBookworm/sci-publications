@@ -1,0 +1,43 @@
+{
+  "title": "Five changed blocks suffice for Antihydra phase ambiguity with two alternate weights",
+  "abstract": "Fix phases modulo 83 at block boundaries and both endpoint credits of a finite signed Antihydra window. Suppose each block has a unique true word at its weight and every ambiguous block offers exactly two alternate weights. Any ambiguity has a witness with at most five changed blocks when the starting credit covers the window. A 40-test window needs all five. The bound also holds when the reference has at least 27 credit throughout. An exact low-credit example has a least paid witness of size five and an unguarded endpoint witness of size two. If blocks with one and two alternate weights can mix, the sharp ample-credit bound remains eleven. The alternative seeds are free. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity words",
+    "modular arithmetic",
+    "exact recovery"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:c7d11b363a0e54a97263b88e89d38b63df35e8fccc28d0bab73f02ee1b0f2ea1",
+      "reason": "Closest sharp bound for a single alternate weight"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity cylinders"
+    },
+    {
+      "target": "https://arxiv.org/abs/1401.0715v1",
+      "reason": "Lambert bound for minimal zero-sum sequences, Theorem 1"
+    }
+  ]
+}
