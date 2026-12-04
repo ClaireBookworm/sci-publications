@@ -1,0 +1,80 @@
+{
+  "title": "A cube-root moment bound recovers every denominator at small upper harmonic crossings",
+  "abstract": "Let L end the first consecutive harmonic block of length h and sum H≥1 at cutoff N. For an absolute c>0, if 0<L²(H−1)≤c(log L)³/(log log L)⁴ and N is sufficiently large, at most one length-h+1 identity exists. Its entire denominator set is recovered from H by integer rounding and a polynomial-time algorithm on the signed moments. A pattern of total displacement J is determined by O((J log(2J))^(1/3)) moments. Positivity detects its distant sites and a Chebyshev polynomial recovers the other coefficients. The same bound for Young diagrams of size n proves that single cycles through length O((n log(2n))^(1/3)) distinguish all partitions. This meets the exponent-below-one-half condition in the quantum detection literature. At five actual cutoffs 1250, 1857, 2180, 2251 and 2322, two exact certificates improve the prior lower bound to h+3. They find the least positive h-core deficit and exclude the final reciprocal after bounding the penultimate denominator. Two independent censuses also identify the closest pair of local losses at displacements through 42. Pointwise divergence at all cutoffs remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "Diophantine approximation",
+    "Young diagrams",
+    "moment reconstruction"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on what forces short reciprocal sums to use extra terms."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus theorem."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Logarithmic typical excess and upper bound."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent finite lower certificate at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Exact candidate-tail theorem."
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474",
+      "reason": "Local lcm, penultimate ceiling and prior finite bounds."
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57",
+      "reason": "Existing interval common-suffix theorem."
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd",
+      "reason": "First integer displacement."
+    },
+    {
+      "target": "https://arxiv.org/abs/1911.11649v2",
+      "reason": "Content equivalence and finite collision controls."
+    },
+    {
+      "target": "https://arxiv.org/abs/2303.12154v1",
+      "reason": "Fourth-root conjecture and sub-square-root complexity target."
+    },
+    {
+      "target": "https://arxiv.org/abs/2305.06768v2",
+      "reason": "Proposed conditional upper bound from dominance."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.aim.2003.09.010",
+      "reason": "Triangular class character formula."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa159-4-7",
+      "reason": "Prior endpoint polynomial filters."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/single-cutoff.md",
+      "reason": "One-sided rational obstruction."
+    }
+  ]
+}
