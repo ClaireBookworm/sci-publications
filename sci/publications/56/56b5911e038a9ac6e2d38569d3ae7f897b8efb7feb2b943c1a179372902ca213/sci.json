@@ -1,0 +1,12 @@
+{
+  "title": "Two window widths give a common tail floor of 3 in two Antihydra holdouts",
+  "abstract": "From two reached blank-tape states, a stopped rule that chooses width 118 or 129 can advance a million signed tests. The sharp floors are 3 for Antihydra and 16 for its companion. The companion spends floor 16 in its forced first recovery of length 81. After that window the same width pair needs sharp floor 3. Allowing every width from 118 to 129 lowers the companion tail floor to 1. Forward optimization and backward threshold checks agree. Both fixed priority orders fail at floor 16 within the tested horizons. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit recovery", "finite reachability", "exact computation"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:ade8f86e3a9891f605de66b47174860b01063580f7e340670576dedf02c44371"},
+    {"target": "sci:sha256:acd3f257eb72e336ba6856153b07507c47b4384149df6bb99a29341217874351"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
