@@ -1,0 +1,47 @@
+{
+  "title": "Two exterior denominators exclude one more Egyptian fraction length at three cutoffs",
+  "abstract": "At cutoffs 2180, 2251 and 2322 the minimum number of distinct unit fractions summing to one is at least 3749, 3871 and 3993, respectively. Each lower bound improves the preceding one by one term and allows arbitrarily large denominators. Recomputed minimum deficits reduce a putative shorter identity to two large last terms. Multiplying continued-fraction inequalities across 48 references bounds the product of the same two denominators. Prime cancellation in the actual smaller sum supplies a larger divisor that this product would have to contain. A separate implementation with 96 multipliers, upper convergents and a prime-residue dynamic program checks all three exclusions. A known positive example passes the tests. These are finite lower bounds and the original pointwise question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "continued fractions",
+    "finite certificate",
+    "prime cancellation"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on length above the harmonic lower bound."
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3",
+      "reason": "Preceding mean upper bound and the single scaled reference."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Updated finite report and published proof sources."
+    },
+    {
+      "target": "sci:sha256:e00d56f973e87eb7ed530bb49a16c1d180b470ee9df5f51b9ecddb9c67fda877",
+      "reason": "Prior minima for the h-site core and lower bounds."
+    },
+    {
+      "target": "sci:sha256:365e1f1f698db041eafd14652822ef8c414d016fec5b12eba05e6da284489baf",
+      "reason": "Prime cancellation prices in the actual smaller sum."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/0fa3675bbfed2e9a782a3db31e9aafd4e8479165/erdos/295/single-cutoff.md",
+      "reason": "One-cutoff rational approximation and iteration."
+    }
+  ]
+}
