@@ -1,0 +1,17 @@
+{
+  "title": "A fourfold short-tail exception at Antihydra precision 14",
+  "abstract": "For both normalized Antihydra signs, strict threefold bands admit no isolated phase-83 outer pair under the short reverse parity test at ternary precisions 14–128. Strict fourfold bands admit one pair per sign at precision 14 and none at 15–128. The positive pair is 6245 and 24920. The negative pair is its translate by one. Two exact prefix-cover implementations and literal small-terminal checks verify the finite range. An explicit phase lift proves that at factor five the number of realizable early parity words is at least two to the power floor((h−14)/2) for every precision h at least 14. This is a limit on listing the words individually. The results concern the short test imposed by a common all-even suffix. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "reverse parity", "phase 83", "deficit graphs"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Exact campaign target"},
+    {"target": "sci:sha256:f0c598a73970586142d851cab58f03dc32a2a87b5f017faf12c5a578b481a41d", "reason": "Closest dyadic terminal phase cover"},
+    {"target": "sci:sha256:16c921d726750d9656bc1f5161010630b4961ecdc1ea527a502bd8b34ab751bb", "reason": "Prior near-doubling bounds and cyclic controls"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity-cylinder method"},
+    {"target": "https://doi.org/10.1007/s11856-008-1056-4", "reason": "Rational base numeration"}
+  ]
+}
