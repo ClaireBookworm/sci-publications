@@ -1,0 +1,12 @@
+{
+  "title": "Edge debt and surplus require 3,639 tests of lookahead on two Antihydra tails",
+  "abstract": "On two reached blank-tape tails at credit floor 3, we compare paid window widths 118 and 129. The least common lookahead horizon over all reachable states that can reach their targets is 3,639 for any fixed priority table that sees only the two debts and retained surpluses. Two states with the same observations and opposite required widths certify sharpness. Long-first improves both entry thresholds and raises both uniform thresholds. A table fitted to both finite graphs and keyed by future parity bits first attains horizon 1 at 33 bits, after a sharp bound of 121 at 32 bits. A table fitted on either tail does not improve either constant default order on the other tail. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "lookahead", "finite reachability", "credit recovery"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:6cd314e8a675d80465a5dd36a3c8664880d0db871d24c5133f8021b868165adc"},
+    {"target": "sci:sha256:56b5911e038a9ac6e2d38569d3ae7f897b8efb7feb2b943c1a179372902ca213"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
