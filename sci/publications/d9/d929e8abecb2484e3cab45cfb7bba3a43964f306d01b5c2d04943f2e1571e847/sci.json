@@ -1,0 +1,13 @@
+{
+  "title": "Five observed bits still force two-gap Antihydra exits, and eleven permit retention",
+  "abstract": "Observe the signed Antihydra counter modulo 83 and modulo a power of two, with alternating phases and fixed gaps of eight or nine tests. At five observed low bits every safe policy has a live exit by two gaps from each full class, at the credit covering the known bits. The census covers 5312 centers. For seven centers a phase-residue quotient and a min-max credit bound exclude all gap assignments. At eleven bits a safe policy retains both gaps from a full class at sufficient credit zero. Eleven is minimal in the specified single-residue phase family. Both statements transfer to the two exact signed reductions. Both blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}, {"scheme": "arxiv", "code": "cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "minimum initial credit", "residue observations", "exact arithmetic"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:2c1c926384113ec234dce4df8488cff221c6d715f6cf723ce5dafc80b088e81d", "reason": "Closest result through four bits and earlier twelve-bit construction"},
+    {"target": "sci:sha256:1c2cc1be27c8465c722d529b2c5abca7e3d9311a764c1c91f5589689aed00edd", "reason": "Exact graph credit criterion"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Formal blank-tape reductions"},
+    {"target": "https://arxiv.org/abs/1001.5183", "reason": "Energy-game method"}
+  ]
+}
