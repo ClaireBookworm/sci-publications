@@ -1,0 +1,28 @@
+{
+  "title": "The TRIP700 stress record leaves the 30% austenite-loss delay unresolved",
+  "abstract": "We calculate stress intervals for the first observed loss of 10% and 30% of initial austenite in two public synchrotron tensile series. With a 2 MPa stress allowance and a 0.15 austenite volume point allowance, the tested 1 per second coupons need at least 21.0 MPa more stress at 10% loss in DH800 and 7.6 MPa more in TRIP700 than any tested 0.1 per second coupon of the same steel. At 30% in TRIP700, linear interpolation gives a minimum delay of 5.72 MPa. The bounds from adjacent archived points give a minimum of minus 4.35 MPa even with zero added error. That interval permits either order for the limiting pair. This gap sets a resolution target for a repeat experiment. An independent exact arithmetic calculation and fresh input replay reproduce the bounds.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "austenite",
+    "TRIP steel",
+    "strain rate",
+    "synchrotron diffraction",
+    "stress resolution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
