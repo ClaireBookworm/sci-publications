@@ -1,0 +1,67 @@
+{
+  "title": "Most shortest Egyptian fraction lists block the lowest four-term replacements near 8G/3",
+  "abstract": "For G=p^a, replace 1/G in a shortest Egyptian fraction expansion of one by four distinct terms above (8/3−(log p)^(−b))G. For almost every prime p≡2 mod 3 and 0<b<γ=log 3−1, there are (log p)^(γ−b+o(1)) free replacements of minimum height G(p+4)/3. At most a proportion (log p)^(−b+o(1)) of the shortest expansions containing G admit any of them. The rest require height at least G(p+3)/2. The proportion bound holds for a≤exp((log p)^ξ), and at any exponent where k(G)−h(G)+1≤(log p)^ξ, for fixed 0<ξ<γ and first harmonic crossing length h. At p=23058366847068427871, 86,244 exact equal-sum pairs show that k(G)≤h(G)+2 forces vacancy of any named pair in fewer than one in 1,111 optima. One vacancy would give at least 81,119 optima with the same exterior. At p=43648601 a forbidden site changes the exact replacement height at the square. The pointwise excess limit remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shortest expansions",
+    "prime powers",
+    "divisor ratios",
+    "harmonic excess"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on shortest Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:6a56cc7ed430b83665e852b26389183eea9323e3df991dcaad848d2bb9d1fb12",
+      "reason": "Fixed-floor height classification and weighted shifted-prime ratio count."
+    },
+    {
+      "target": "sci:sha256:40ab580e2884012721bd318dbfa574922ee6d2c935b2b011eb81319c64074463",
+      "reason": "Earlier incidence bounds across adjacent cutoffs."
+    },
+    {
+      "target": "sci:sha256:fb557ed2b1cd9e7134f15de1bedbbef9f65180323823a52dc4b28582525dabbc",
+      "reason": "Shifted-prime transfer, optimal occupancy and reverse construction."
+    },
+    {
+      "target": "sci:sha256:edcd5b7698fc63bc12bcd2e2c93e97284688f9c6fa014e74ba9b39345ff2f24a",
+      "reason": "Simultaneous compatibility of split libraries in a complete expansion."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Fixed-slack candidate tail sums and the remaining core question."
+    },
+    {
+      "target": "https://tenenb.perso.math.cnrs.fr/PPP/RST.pdf",
+      "reason": "Raouj, Stef and Tenenbaum, uniform integer ratio counts."
+    },
+    {
+      "target": "https://arxiv.org/abs/2408.03803v4",
+      "reason": "Ford, shifted-prime small-factor model."
+    },
+    {
+      "target": "https://doi.org/10.5486/PMD.2002.2553",
+      "reason": "Indlekofer and Timofeev on divisors of shifted primes."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/605bbad7753c7999f6d1eb9e3e0432f471767599/erdos/295/compulsory-denominators/compulsory-denominators.typ",
+      "reason": "Branch fixed rational weight construction."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Erdős and Straus historical result."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Branch's typical logarithmic excess. The pointwise question allows exceptional cutoffs."
+    }
+  ]
+}
