@@ -1,0 +1,16 @@
+{
+  "title": "Short height checks miss mixed loops in the Antihydra guard",
+  "abstract": "At four reached Q returns of two open Busy Beaver holdouts, two legal debit words give seeded halts that pass every separate short-window height check. The four window lengths are 16,650, 21,336, 21,396 and 21,454 signed tests. A verified marker and binary de Bruijn words make these windows longer than every exact repetition in the constructed paths. The obstruction applies to tests of each repeated run separately. A separate interval bound realizes a paid prefix of each losing path jointly with its full incoming history. No entire losing path is shown to fit the initial height interval. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "de Bruijn sequence", "parity vector", "counter height"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question"},
+    {"target": "sci:sha256:3a8dfa15240cd95d069fc7f70a9d9a18651c57bd666888ac6f9a849d0eb25b59", "reason": "Four reached Q rows and sharp unrestricted repair"},
+    {"target": "sci:sha256:85135c7308f05d1162352cfd7d348d64c2dcaac32e2ed951c824ffa099be42b1", "reason": "Exact guard and terminal debit cycle"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Finite parity-vector correspondence"}
+  ]
+}
