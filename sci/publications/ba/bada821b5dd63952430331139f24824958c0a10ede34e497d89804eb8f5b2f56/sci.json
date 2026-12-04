@@ -1,0 +1,67 @@
+{
+  "title": "One prime changes the cost of an Egyptian partition",
+  "abstract": "For a positive rational α, let n(α) be the least integer from which every total has a distinct-part partition with reciprocal sum α. For every prime p≥13, n(1+1/p)=p+78. For almost all primes, n(1−1/p)=p(log p)²(log log p)^{1+o(1)}. The same scale gives the worst threshold on any fixed positive compact interval of positive length for every sufficiently large prime denominator. The proof prices the minimum ordinary sum of the modular cofactors and counts their distinct rational sums. At two neighboring harmonic cutoffs the price of one prescribed edit residue changes from this polylogarithmic cofactor scale to a single omission. At cutoff 20 and prime 7 the unique cheapest pattern occurs first at length 38, one above the unrestricted minimum. Two exact searches exclude length 37 with that pattern. The original pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian partitions",
+    "prescribed reciprocal sum",
+    "integer partitions",
+    "harmonic subsums",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Consecutive harmonic cutoffs, exterior compatibility and the excess length question."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.02200v2",
+      "reason": "Van Doorn’s thresholds, cofactor partition bound, and persistent spectrum lower bound."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.01409v2",
+      "reason": "Van Doorn’s prime avoidance thresholds and original finite catalogue."
+    },
+    {
+      "target": "https://doi.org/10.1017/S1446788700039045",
+      "reason": "Graham’s cofinite partition construction and last gap at 77."
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650",
+      "reason": "Bleicher and Erdős on the number of bounded-height reciprocal subsums."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1",
+      "reason": "Croot’s fixed-interval construction for a smooth denominator."
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652",
+      "reason": "The cofactor grid, rational assembly, and bounded-height numerator obstruction."
+    },
+    {
+      "target": "sci:sha256:db5929902d3ebf3bfdfde85993e94b356cd41edcd02e87152e9336908ee11c08",
+      "reason": "Simultaneous prescribed residues of a moderate harmonic edit."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Two complete ordered exclusion algorithms and exact pruning rules."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Prior bounded list of candidate numerical exterior sums."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise problem."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Current public finite report through cutoff 22."
+    }
+  ]
+}
