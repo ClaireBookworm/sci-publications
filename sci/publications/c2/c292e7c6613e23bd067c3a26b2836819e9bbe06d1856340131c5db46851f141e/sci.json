@@ -1,0 +1,25 @@
+{
+  "title": "A late baseline limits canola correction of the DSC heat median to 11 seconds in eight fat traces",
+  "abstract": "A measured canola-oil correction in public fat crystallization data can redistribute heat within an isothermal calorimetry trace. We used the measured total variation in normalized heat area to bound the largest median-time error, even if changes cancel at the observed median. After late baseline removal, all 216 registered settings from eight complete records gave a limit below 11 seconds. Six complete records were held out. Every stress setting without baseline removal lost the 30-second guarantee. This limit applies to processed heat medians in the tested 10 °C hold, with no inference about phase amounts.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "510406"
+    }
+  ],
+  "keywords": [
+    "differential scanning calorimetry",
+    "background subtraction",
+    "fat crystallization",
+    "isothermal hold",
+    "total variation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
