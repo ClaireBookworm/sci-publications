@@ -1,0 +1,16 @@
+{
+  "title": "Exact credit bounds for two-residue Antihydra policies",
+  "abstract": "A modulo-83 observation policy chooses gaps of eight or nine tests from the current residue and keeps each sampled residue in a specified pair. We lift every finite observation walk to ordinary integers of both signs and give the sharp uniform credit threshold from the weighted graph. Exactly 1,128 mixed-gap policies have a finite threshold. Both previously verified blank traces match at most five gaps. A suffix check rules out perpetual attachment of these mixed-gap credit certificates through test 4,198,383. A three-residue example has safe pairs and a losing cycle. Both blank decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra","Busy Beaver","energy games","residue observations","exact arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"doi:10.1007/s10703-010-0105-x","reason":"Minimum initial credit in weighted games"},
+    {"target":"https://arxiv.org/abs/1001.5183","reason":"General energy objectives on directed graphs"},
+    {"target":"sci:sha256:328710981e33610e060dd0bad7668e25571b4bf714a172a04cb27fa63ec07ebb","reason":"Closest periodic observation study"},
+    {"target":"sci:sha256:1bc59215493247acc472a44e3766ffe43ee862cb4c601d552dd8b354c147a421","reason":"Different Antihydra credit graph on a fixed grammar"},
+    {"target":"sci:sha256:0b77fdab2212514cc99175ddc44f02b3eebd947d5df746e952e5dc714abffe6c","reason":"Signed credit rule and fixed observation schedules"},
+    {"target":"sci:sha256:5e5b93edcfc58de4869f428c0d2599237ebe891b0cedaa1fe8421c8967df5c51","reason":"Previously verified blank trace generators"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal blank-tape reductions"}
+  ]
+}
