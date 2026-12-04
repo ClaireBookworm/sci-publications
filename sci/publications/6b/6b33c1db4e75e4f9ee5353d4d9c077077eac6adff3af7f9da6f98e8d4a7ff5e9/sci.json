@@ -1,0 +1,76 @@
+{
+  "title": "Prime powers in shortest Egyptian fraction sums and the exact minimum at 2·3^a",
+  "abstract": "If Y is the largest denominator in any shortest unit-fraction expansion at a sufficiently large cutoff N, every prime power Q dividing any denominator satisfies 9Q ≤ Y. Independent finite certificates establish the same restriction at N=22, 23 and 24. With h the first consecutive crossing length and L its endpoint, any expansion with h+s terms at fixed s satisfies log(2Y/Q) ≥ (1−o(1))L/2^s. Every prime p in a shortest expansion satisfies log(Y/p) ≫ N/(log N)^2. At the minimum possible ratio Y/Q=2, the maximum is 2·3^a. The minimum number of multiples of three in such a complete unit sum equals 2+ceil(log₂ a) at every exponent. For dyadic a≥8 there are exactly 9a/8 minimizing sets of those multiples. All have explicit completions. A single exceptional five-site prefix explains the extra a/8 patterns. The pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "denominator height",
+    "ternary valuation",
+    "practical numbers",
+    "exact certificates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Research campaign on extra terms in short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent cutoff-22 minimum and modular mass certificate."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff-23 minimum."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact cutoff-24 minimum."
+    },
+    {
+      "target": "sci:sha256:f0a071a07326c234902fe5ce8b9e70001abdd304e9a7e6d73290695974252b82",
+      "reason": "Periodic two-term criterion at a prime-power scale."
+    },
+    {
+      "target": "sci:sha256:dcbb9a41371d604abb1478ace4e2b88f43b32692d944998c6d0ad804a89243bc",
+      "reason": "Single terminal units and harmonic denominator estimates."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Bounded lists of candidate tail sums."
+    },
+    {
+      "target": "sci:sha256:bc7ea742da3e04207f175eedb225ee52388bdafad61ae4e54165c8dd273627d8",
+      "reason": "Excess length under a prime-power cap at the cutoff scale."
+    },
+    {
+      "target": "sci:sha256:d029eb69d76e81aa0b1c776354eca83b9fa7d81fcf3dfbdb4171d5c666d655e8",
+      "reason": "Prior joint residue constraints for two prescribed final sites."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical solution by Erdős and Straus."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/9811112v1",
+      "reason": "Martin’s general prime-size obstruction."
+    },
+    {
+      "target": "https://arxiv.org/abs/1111.2574v1",
+      "reason": "Huang and Vaughan’s divisor criterion for two terms."
+    },
+    {
+      "target": "https://doi.org/10.2307/2372651",
+      "reason": "Stewart’s practical-number criterion."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Branch’s harmonic loss, length and height bounds."
+    }
+  ]
+}
