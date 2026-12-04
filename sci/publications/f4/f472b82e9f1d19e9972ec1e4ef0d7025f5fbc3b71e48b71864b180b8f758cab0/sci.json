@@ -1,0 +1,31 @@
+{
+  "title": "A lead iodide growth trace needs one skipped index on a constant-rate peak clock while a gallium arsenide trace fits consecutive indices",
+  "abstract": "Ten resolved reflectivity peaks in one lead iodide deposition miss a consecutive constant-rate clock by 0.422 cycle. A single skip in the first interval reduces the largest error to 0.032. Nine peaks in an independent gallium arsenide deposition fit consecutive indices within 0.048 cycle. Timing shifts of two image pixels or two seconds preserve the decisions. In lead iodide, one genuinely slower interval would require an average growth rate at most 57.2% of the rate in the next interval, conditional on one completed layer per observed interval. A synchronized coverage measurement could distinguish these histories.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4018"
+    }
+  ],
+  "keywords": [
+    "lead iodide",
+    "gallium arsenide",
+    "epitaxy",
+    "fast atom diffraction",
+    "growth oscillations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.48550/arXiv.2506.08791"
+    },
+    {
+      "target": "doi:10.1016/j.apsusc.2016.02.157"
+    }
+  ]
+}
