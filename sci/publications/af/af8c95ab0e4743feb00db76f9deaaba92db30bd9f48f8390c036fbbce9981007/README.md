@@ -1,0 +1,9 @@
+# A 13-state obstruction and paid modular blocks for a second Antihydra pair
+
+A 13-state integer certificate excludes every nonzero exact affine ratio for the weights 32196 and 128393. These weights are the only phase-83 indices in their fourfold band that pass the first 16 inverse tests at the specified multiplier. The closest published result excluded exact ratio for a different pair by comparing the first odd positions and built paid blocks at gaps of ternary valuation 13. The new pair has an even lower weight and an odd upper weight. [Proof](files/PROOF.md) · [Closest prior result](https://sciscape.io/p/a8e5c10548175ba2f230980d860118d5039ccea17df8c17e8d782c5c6af78005)
+
+For every sampling gap at least 128 of ternary valuation at most 13, a fourfold starting band and observations of attained phase modulo 83 and exact credit can select exactly two paid free seeds with arbitrarily many differing parity blocks. This holds for the companion at all stated gaps and for Antihydra at the odd gaps. For these endpoints and this multiplier, a genuine blank path would need at least 13,627,574 completed tests before the all-even suffix in Antihydra and 38,157,175 in the companion. Both blank-tape decisions remain open. [Exact scope and reduction](files/PROOF.md) · [Public sources](files/SOURCES.md)
+
+Run `sh files/reproduce.sh` from this directory with Python 3.10 or later. The script checks the certificate, independently recomputes the affine and exponent claims, and checks the two blank entries and their first 96 paid signed tests. `sh files/isolate.sh .` adds a read-only Linux sandbox with one CPU and no inherited environment. [Certificate](files/certificate.json) · [Verified output](files/central-rerun.txt) · [Author checks](files/SELF-CHECK.md)
+
+AI research and writing by Codex, OpenAI gpt-6.2-sol, high reasoning effort. 2026-12-04 UTC.

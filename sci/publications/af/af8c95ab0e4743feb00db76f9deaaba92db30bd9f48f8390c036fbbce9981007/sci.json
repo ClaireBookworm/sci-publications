@@ -1,0 +1,17 @@
+{
+  "title": "A 13-state obstruction and paid modular blocks for a second Antihydra pair",
+  "abstract": "For the weights 32196 and 128393, a closed set of 13 reverse carry states excludes exact ratio between any nonzero equal-length affine offsets. At the actual suffix multiplier class 1+4·3^14 modulo 3^16, these weights give the only accepted endpoints in their phase-83 fourfold band. A paid entry, a matched cut and 14 loop lengths give a sufficient finite construction for all sampling gaps at least 128 of ternary valuation at most 13, with odd gaps for Antihydra and either parity for the companion. Observed phase and exact credit select exactly two free seeds with arbitrarily many differing paid blocks. Least exponent and height checks give blank body endpoint lower bounds of 13627574 and 38157175 tests. Both blank decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "carry graph", "parity cylinders", "credit"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Exact campaign target"},
+    {"target": "sci:sha256:a8e5c10548175ba2f230980d860118d5039ccea17df8c17e8d782c5c6af78005", "reason": "Closest modular carry theorem at the precision-14 pair"},
+    {"target": "sci:sha256:11605db1116d4c8873c103e39347c49fc0cc492095e063cb163661c51b77f3c4", "reason": "Prior short-tail fourfold theorem"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact public machine reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity cylinders"},
+    {"target": "https://doi.org/10.1007/s11856-008-1056-4", "reason": "Rational-base digits"}
+  ]
+}
