@@ -1,0 +1,43 @@
+{
+  "title": "Sharp subtotal numerators below four ternary exponent thresholds",
+  "abstract": "Fix the largest denominator at 2·3^a in a complete sum of distinct unit fractions equal to one. Among sums using the minimum possible number of multiples of three, let P(a) be the largest reduced numerator of their subtotal. For every fixed positive d and all sufficiently large j, P(2^j−d) ≤ 2·3^d−1. Equality holds for d=1,2,3,4, giving 5,17,53,161. Finite modular return words put a reserved prime in the last cofactor and preserve the whole numerator. The remaining unit fractions can be constructed below the maximum in time polynomial in the bit length of the maximum, without factoring the large cofactors. At a=3 the only larger local candidate 7/68 has no compatible core and P(3)=5. A 48-term witness realizes numerator 17 at a=62. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "practical numbers",
+    "ternary valuation",
+    "exact constructions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on arithmetic restrictions in short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:6b33c1db4e75e4f9ee5353d4d9c077077eac6adff3af7f9da6f98e8d4a7ff5e9",
+      "reason": "Exact ternary minimum, parity bound and two doubling choices."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Arithmetic candidate tails and core compatibility."
+    },
+    {
+      "target": "https://doi.org/10.2307/2372651",
+      "reason": "Stewart’s practical divisor criterion."
+    },
+    {
+      "target": "https://arxiv.org/abs/1405.2585v3",
+      "reason": "Practical numbers and their ordered prime factors."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus problem."
+    }
+  ]
+}
