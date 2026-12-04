@@ -1,0 +1,42 @@
+{
+  "title": "The fourth common width digit changes prime-83 cancellation in an Antihydra Padé phase",
+  "abstract": "The unique common width residue is minus 38 modulo the third power of 83. Its fourth digit is 21, which lets three carries suffice at cancellation exponent eight. A carry completion formula gives the exact least width at each exponent from 3 through 21. The first eighth-power width is 2063001314, with two explicit shift classes. Two exact row calculations agree on the joint residues through fourteen digits. The result concerns local Padé cancellation.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Padé approximation",
+    "prime-power congruences",
+    "Hensel lifting",
+    "binomial carries"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:ab644e099a6cac6db19ce94aa84a387eb4f610ec6aa4ca50bacde77f79444858",
+      "reason": "Closest theorem, joint residue test and exact third through fifth precision."
+    },
+    {
+      "target": "sci:sha256:56adf71f6a8d4e634339a5b3cd7f224062aa809c4a292e2899c85d0cb8b40489",
+      "reason": "Width and shift degree bounds and small-width exclusions."
+    },
+    {
+      "target": "https://www.cecm.sfu.ca/organics/papers/granville/paper/binomial/html/binomial.html",
+      "reason": "Central-binomial carry valuations."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Verified blank-tape reductions."
+    }
+  ]
+}
