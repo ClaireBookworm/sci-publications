@@ -1,0 +1,13 @@
+{
+  "title": "Early credit order leaves a sharp priority conflict on two Antihydra machines",
+  "abstract": "For two reached blank-tape tails of Antihydra and its companion, adding the first 118-test balance minimum and its first clock leaves the sharp common training lookahead at 2,369 signed tests, even though it improves both solo optima. Fixed tables fitted on both training tails fail to beat short-first on either later tail. Every table that keeps the common training optimum needs a common later horizon of at least 3,401 tests, and this bound is attained. The unrestricted later optimum for the refined key is 2,083. Exact conflicting forks and two independent graph calculations certify these finite bounds. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite reachability", "credit", "lookahead"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:629f9641dc2e2de1ad225e486bac1c0bd184de79a29df02b673462f5396ab58a"},
+    {"target": "sci:sha256:f1cc001f1e04542b4b9030d6710803c374ebd5dc9cab43551ff578079677f4e0"},
+    {"target": "sci:sha256:56b5911e038a9ac6e2d38569d3ae7f897b8efb7feb2b943c1a179372902ca213"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
