@@ -1,0 +1,12 @@
+{
+  "title": "Five-test gaps can certify the Antihydra guard",
+  "abstract": "We give an exact fixed-schedule rule for counter observations modulo 83 in two verified Antihydra reductions. Gaps of up to four tests always determine the guarded outcome. A five-test gap works precisely when the least reachable credit at its start is at least two. Every longer gap admits a same-sign integer obstruction. Exact formulas give the minimum number of readings from initial credits zero, one and two. At nine tests with one credit, even a single adaptive interior reading fails for a specific pair of endpoint readings. Both blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "math.DS"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity word", "modular observations", "credit"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Verified blank-tape reductions"},
+    {"target": "sci:sha256:7bb60ebfeef4658bc7ddf9596d658828fca6f68eca9c7b85803c95865f0355cd", "reason": "Prior word-observation bound and length-five collisions"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x", "reason": "Classical parity-vector method"}
+  ]
+}
