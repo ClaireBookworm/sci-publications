@@ -1,0 +1,76 @@
+{
+  "title": "Two adjacent Egyptian fraction optima first share a tail at height 115",
+  "abstract": "The least ceiling H≥23 at which an optimum at cutoff 23 and an optimum at 24 have equal numerical reciprocal sums above H is 115. The certified common exterior has exactly one optimal moderate head at 23 and two at 24. Its 23 possible three-term realizations give exactly 1,058 ordered optimal pairs on this numerical value, including 46 sharing the actual high denominators. A different optimum first admits any such transfer at 138. For a product N of r fixed distinct primes sampled from [Q,2Q], let B be the first harmonic crossing endpoint. Every common numerical exterior at N and N+1 forces moderate edits covering the prime factors in the reference difference. The exact minimum divisibility-cover cost, normalized by B/Q, converges to a sum of r products of independent uniform variables on [1,2] and [0,1/2]. Its mean tends to 3r/8. A separate result at simultaneous endpoint crossings gives a two-case formula for the minimum cost of prescribed residues on full lists of logarithmic excess. At 38 and 39 one 89-term list realizes both transported minima at primes 5 and 7. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime factors",
+    "reciprocal sums",
+    "equidistribution",
+    "harmonic numbers",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of a short expansion."
+    },
+    {
+      "target": "sci:sha256:3d1bab0a95ef7da6cf868c06fed3aeef786c051aee8dbbaeb0bf5e5859f07d75",
+      "reason": "Height table for arbitrary prime-power changes."
+    },
+    {
+      "target": "sci:sha256:7383b8d1e3ca440c03cd0ed4a2ff63503578caa92eb9973dd78834b850fadb2b",
+      "reason": "Prior compatible heads for a numerical tail at cutoffs 22 and 23."
+    },
+    {
+      "target": "sci:sha256:cda1c6f8889b5750ab83624aa432912420d9263122c2a71ed96a13ca7f0457ce",
+      "reason": "One shared choice for binary and ternary components."
+    },
+    {
+      "target": "sci:sha256:301e855d3e5ad8284b08d886dd9038cd05afd983eb0e97d7968b8a3e8e354605",
+      "reason": "Adding individual prime-power costs and estimating overlap."
+    },
+    {
+      "target": "sci:sha256:bada821b5dd63952430331139f24824958c0a10ede34e497d89804eb8f5b2f56",
+      "reason": "One-prime signed cost on neighboring harmonic cutoffs."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff 23."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact cutoff 24."
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652",
+      "reason": "Uniform grid for a prescribed prime component."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/0601660",
+      "reason": "Proof of Euler’s expansion for e."
+    },
+    {
+      "target": "https://doi.org/10.4007/annals.2007.166.897",
+      "reason": "Box Cauchy–Schwarz inequalities."
+    },
+    {
+      "target": "https://doi.org/10.1007/978-3-642-15086-9_14",
+      "reason": "Vinogradov’s estimates on primes."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "sci:sha256:4585d06eacdeaa1c2d5e086f6c77c162b79603b2eae8a289d8816b0c64f30e84",
+      "reason": "Both complete fixed-target three-unit algorithms and their proofs."
+    }
+  ]
+}
