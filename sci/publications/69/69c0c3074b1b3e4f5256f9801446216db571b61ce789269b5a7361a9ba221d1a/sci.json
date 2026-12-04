@@ -1,0 +1,39 @@
+{
+  "title": "How many primes can a short Egyptian fraction omit near its harmonic crossing?",
+  "abstract": "At every cutoff N=m⁵ let h be the first consecutive harmonic crossing length from N and B its endpoint. For fixed c>0, among unit-sum identities of length at most h+c m/(10e log m), the greatest fraction of primes in (B−m³,B] absent as individual denominators tends to min(1,√c). The same limit holds when every multiple of each omitted prime is banned. A matching identity keeps every undeleted integer in [N,B]. The nearest and farthest halves of the window primes have the same count and asymptotic length costs in ratio 1 to 3. The proof gives a uniform bound for every prescribed subset of primes above B/2 and a subpower bound for sums of distinct divisors of the primorial and the interval lcm. At polynomial allowance s=N^α, the smallest possible largest prime, or prime power, is B−(1+o(1))√(2Bs log B) in natural density, and at all cutoffs for α>2/15, with 0<α<1. At the known shortest lengths for N=17,18,19 the least largest primes are 29,31,29 and the least largest prime powers are 32,32,32. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "practical numbers",
+    "primorial",
+    "sums of divisors",
+    "primes in short intervals",
+    "unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:bc7ea742da3e04207f175eedb225ee52388bdafad61ae4e54165c8dd273627d8"
+    },
+    {
+      "target": "sci:sha256:cbe021a65b00067bf4a90ad7002bb3d9b840eff075f87f3b0f87d6a8ce9dae6d"
+    },
+    {
+      "target": "sci:sha256:358587e06587004056b47ffd532afb8285cf5bc73c472593dd7a0bed07bda9cc"
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
