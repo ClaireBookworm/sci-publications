@@ -1,0 +1,43 @@
+{
+  "title": "Clock phase reduces credit labels to 24 and 31 on two Antihydra cuts",
+  "abstract": "A credit register that can use the current signed clock modulo three needs 24 and 31 labels for radius-two recovery on two finite Antihydra cut graphs. Without clock input the earlier minima are 71 and 93. A general proof classifies every finite current-credit encoding with a periodic clock and universal paid updates into cycles indexed by conserved credit classes. When the clock is only supplied to the encoder, a cyclic root equation gives Antihydra minima 25 and 24 at periods three and nine. The companion needs 31 at both periods. Two independent exact checks agree on all optimal terminal arrivals. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit",
+    "periodic clock",
+    "finite register"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:61e9ff28f7bca27d989ed6098fac82d6c1bf6a84234696b32830e3fdefd28c8d",
+      "reason": "Closest prior register classification and licensed graph code"
+    },
+    {
+      "target": "sci:sha256:a7dc087a167ba7f34df2d1acb952bce32ce76af5cb7544413d7f72e4c93b1f38",
+      "reason": "Normalized banks and static origin labels"
+    },
+    {
+      "target": "sci:sha256:e234db165364fe49cf551c5e28b175db67a7a2bf5a7abf7ea92a8e37ebc96b01",
+      "reason": "Original stopped-width cut graphs"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Machine reductions and pinned public proofs"
+    }
+  ]
+}
