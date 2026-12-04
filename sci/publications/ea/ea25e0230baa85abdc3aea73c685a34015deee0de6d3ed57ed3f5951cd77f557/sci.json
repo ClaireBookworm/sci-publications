@@ -1,0 +1,37 @@
+{
+  "title": "One prescribed swap in an Egyptian fraction expansion forces a growing gap between the cofactors of two new denominators",
+  "abstract": "At infinitely many N=p² a prescribed upward swap near the harmonic endpoint can be completed by two new terms 1/(Nr),1/(Nt) of exact denominator order two and at most one p-free term only if t−r is at least a constant times p^(5/416). An explicit wider pair realizes the same swap in complete lists of length h(N)+O(log N). For any A,T an explicit progression excludes every gap up to T and every exponent 2≤a≤A with one further term of any order below a−1. On one sequence both A and T have order log p/log log p. At p=46643 a specific swap admits a pair of ratio less than two and excludes every symmetric pair jp−1,jp+1, at all indices and exponents. A published exponent bound and a 411-digit modular divisor certify the exclusion. Across 81 million swaps the symmetric pair is impossible with one lower term at N=p²,p³,p⁴ for this prime. These are obstructions to specified edits. The pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "exponential Diophantine equations",
+    "quadratic residues",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:8d15042391d673c624a7fb17c7cbb9040267bdccff7c14749c434e4387c1b6cb"
+    },
+    {
+      "target": "sci:sha256:2d34bec705afc3582390512623a442c942594b9d61cfe565ea5add196cca77c6"
+    },
+    {
+      "target": "sci:sha256:4c0f82a6f700af1e69ad158fdbd10c1a258cb5bc973dfa7d0016289027713d02"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:fff3e145cfc910ecb496aad4d702dbd1ae8e7366e8e9b1299530b0d015be6d61"
+    }
+  ]
+}
