@@ -1,0 +1,25 @@
+{
+  "title": "Low-angle calibration misses high-angle peaks in Wombat standard scans",
+  "abstract": "We tested whether a wavelength and zero offset fitted below 65° predict high-angle peaks in neutron diffraction from a reference powder. In five complete held Wombat acquisitions, two or more high-angle line errors exceeded 0.05°, with maximum errors of 0.155° to 0.269°. A sixth acquisition lacked enough usable low-angle lines. When each line center had 0.05° of extra latitude after allowing four different profile fits, the angular data admitted a full-range two-parameter calibration in all scans with enough eligible lines. The experiments show the size of low-angle extrapolation errors and a limit on attributing them to detector distortion.",
+  "keywords": [
+    "neutron powder diffraction",
+    "angular calibration",
+    "Wombat",
+    "lanthanum hexaboride",
+    "line position"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "5104"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
