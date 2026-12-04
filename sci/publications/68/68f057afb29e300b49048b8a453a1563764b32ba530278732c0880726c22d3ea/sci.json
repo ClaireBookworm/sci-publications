@@ -1,0 +1,37 @@
+{
+  "title": "MOF-801 has a broader diffraction peak at 40 \u00b0C than at 20 \u00b0C at half of its terminal peak area",
+  "abstract": "At half of its terminal area, the main MOF-801 diffraction peak was 19.7% broader in a 40 \u00b0C synthesis than in a 20 \u00b0C synthesis. Either hot scan bracketing half area was broader than every cool profile between 35% and 90% of terminal area. The minimum gap was 12.2% with the primary background window and at least 6.2% across three windows. Matching adjacent hot exposures to the cool scan duration preserved the difference. One reaction series at each temperature limits the inference to the measured profiles.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "MOF-801",
+    "crystallization",
+    "powder diffraction",
+    "integral breadth",
+    "zirconium fumarate"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1088/2515-7639/ad9b4f"
+    },
+    {
+      "target": "doi:10.17630/15689b05-cd78-4f08-882d-bce6f7561380"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/breadth.png",
+      "caption": "Dot positions show native profiles in the displayed range. Large circles show interpolated breadths at half area. Shading spans the range of 20 \u00b0C breadths from 35% to 90% area. Each series follows a single synthesis."
+    }
+  ]
+}
