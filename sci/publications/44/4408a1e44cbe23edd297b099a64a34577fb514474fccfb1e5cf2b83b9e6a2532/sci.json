@@ -1,0 +1,15 @@
+{
+  "title": "The prime-83 Antihydra Padé width density holds at every fixed exponent",
+  "abstract": "The exact density of widths that admit a shift for simultaneous Padé divisibility by 83 to the power e holds for every fixed e at least 3. A finite Newton expansion bounds denominators in the coefficient polynomials. Evaluation at the rational point supplies more powers of 83 than those denominators consume. At order 42 an exact same-residue shift changes an individual odd coefficient, so integral coefficient polynomials fail at this order. Two independent row calculations reproduce the obstruction and agree on point tests at exponent 100. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.NT"}],
+  "keywords": ["Antihydra", "Padé approximation", "p-adic divisibility", "natural density", "finite differences"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign target"},
+    {"target":"sci:sha256:ab644e099a6cac6db19ce94aa84a387eb4f610ec6aa4ca50bacde77f79444858","reason":"Closest finite-ring density result"},
+    {"target":"sci:sha256:d4dfff071a23fdbbde770701191eb5b6ee6bb7084871776b90dd12398eeafa9d","reason":"Closest Taylor precision bound"},
+    {"target":"sci:sha256:c631e27d787de83ed56ade39e3e80989e1a9da340f16974f7f1bf8ce9bf19458","reason":"Rational Taylor coefficient degrees"},
+    {"target":"sci:sha256:c1af35e796cf1782e07b2e9b15230434a79c3f227f65be79e0fee301f9331b61","reason":"Gaussian carry factorization"},
+    {"target":"sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d","reason":"Integral Laurent quotients"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verified machine reductions"}
+  ]
+}
