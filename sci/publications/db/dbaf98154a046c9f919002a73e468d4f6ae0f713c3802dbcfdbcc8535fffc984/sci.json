@@ -1,0 +1,65 @@
+{
+  "title": "Adjacent short Egyptian fractions determine the earlier list at a prime when the harmonic length rises by one",
+  "abstract": "Let h(n) be the first consecutive harmonic crossing length. At a prime p≥10^15 with h(p+1)=h(p)+1, if both cutoffs admit a list through their own h+1, the entire earlier list is unique. At most 135 initial sets require testing. Its penultimate denominator is at least p(p−3)/2 and both lists share their numerical greatest. At most O(log Z/log log Z) such prime starts occur through Z. The mechanism is a sharp reverse cost of at least 1−2b/(p−3) for a change of net rank at most one at p^a, p>107, for slopes 2.71≤b≤2.72. This cost is attained for a set of primes of relative density one. Three certified primes pass the size test but fail the displacement test, the smallest being 3553600487128009148147. The two-term version instead has cost b/2−1 at every prime except 5, 7, 11, 13 and 17. The results do not resolve the unrestricted pointwise excess question.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "prime powers",
+    "harmonic crossing",
+    "reciprocal identities",
+    "adjacent cutoffs"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:17dbec519f99f4392f68f3f378803f3e7d33c6fa5aaef04ebb17e6d4e1ebd515"
+    },
+    {
+      "target": "sci:sha256:eaed3ef04864c0c6b8e50f9f983c44f26678fc9fa65b22cad587a251b90d50ca"
+    },
+    {
+      "target": "sci:sha256:595bae94348eeafea62dfa4178773c7f05fda316bc3246491bf942b383eec355"
+    },
+    {
+      "target": "sci:sha256:f508111919b0b690cce696b728ae329a651b44e35fd952b968734c3232c20a57"
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3"
+    },
+    {
+      "target": "sci:sha256:a35077d7719d8e5e5a192cf259733d2cc58b4f96b36e3af33eed4bab4bed4535"
+    },
+    {
+      "target": "sci:sha256:767741a550e633ae5d752d7ba2412c2990d9c6a7935b9d978b0348cbe2bd9b6e"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:ba4be56e7b56e81be9e855130d3e7a485953737bc6a4758e54d5a205b8e5a39c"
+    },
+    {
+      "target": "sci:sha256:3d1bab0a95ef7da6cf868c06fed3aeef786c051aee8dbbaeb0bf5e5859f07d75"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:cf52e87b9b4b855d37217f82115e0453e250b40a410bb96ba8d29d09ee2e2d59"
+    },
+    {
+      "target": "sci:sha256:58ef1669ce49a16d35bd2972a056a7f5f607a172d01fd6fc2ff3cdde77ca3b0a"
+    },
+    {
+      "target": "sci:sha256:6e7978f5f6ea27b2d630336b933e00e5c7ae179ce0b73edb24c64213d7522cbd"
+    }
+  ]
+}
