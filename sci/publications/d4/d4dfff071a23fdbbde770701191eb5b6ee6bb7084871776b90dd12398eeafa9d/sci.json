@@ -1,0 +1,46 @@
+{
+  "title": "Two short sums decide integrality at the odd Pad\u00e9 Taylor boundary",
+  "abstract": "At Taylor order $i=(p-1)/2$ for a fixed balanced Pad\u00e9 root phase, the normalized odd coefficient is a polynomial over the $p$-adic integers in width and shift exactly when the product of two short sums vanishes modulo $p$. A zero short moment gives two pairs of cancelling pole residues. An explicit shift defect proves necessity at width $p$. In the prime-83 Antihydra phase the moment vanishes, and the cancellation density formula extends to exponent 42. Exact finite checks agree by defining products and Gaussian ratios. The two blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Pad\u00e9 approximation",
+    "p-adic Taylor coefficients",
+    "finite differences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:635fe04049c8e5dac565fcc50848d708b45a80025536821456f3f96e4190c4d0",
+      "reason": "Closest odd shift theorem"
+    },
+    {
+      "target": "sci:sha256:5aff54d10933a465b570cc4ae7bfb9edc487fc48c7898d29c308e597ec200cf7",
+      "reason": "Even boundary theorem"
+    },
+    {
+      "target": "sci:sha256:c631e27d787de83ed56ade39e3e80989e1a9da340f16974f7f1bf8ce9bf19458",
+      "reason": "Earlier coefficient and density range"
+    },
+    {
+      "target": "sci:sha256:ab644e099a6cac6db19ce94aa84a387eb4f610ec6aa4ca50bacde77f79444858",
+      "reason": "Square normal form and density"
+    },
+    {
+      "target": "sci:sha256:c1af35e796cf1782e07b2e9b15230434a79c3f227f65be79e0fee301f9331b61",
+      "reason": "Gaussian carry cutoff"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Verified machine reductions"
+    }
+  ]
+}
