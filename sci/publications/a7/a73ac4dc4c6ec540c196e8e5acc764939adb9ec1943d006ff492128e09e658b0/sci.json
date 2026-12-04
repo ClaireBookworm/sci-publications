@@ -1,0 +1,28 @@
+{
+  "title": "Later diffraction images strengthened a roughening signal after the next assigned event in one anatase film",
+  "abstract": "In one anatase film, the reported statistical alarm for roughening arrived 12 seconds after the next assigned event. The event plot gives a different delay but the same order. Using its published image similarity matrix, we separated the effect of adding later diffraction images from the effect of removing old reference images. Adding new images increased squared feature separation by 0.0215. Removing old images reduced it by 0.0082. An ideal isolated switch between two fixed image features must cross the detector threshold within half a full window if it crosses at all. The measured rise beyond that point requires more than repeated copies of two fixed patterns under the model assumptions.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "electron diffraction",
+    "anatase film growth",
+    "changepoint detection",
+    "feedback control",
+    "cosine similarity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1116/6.0004493"
+    }
+  ]
+}
