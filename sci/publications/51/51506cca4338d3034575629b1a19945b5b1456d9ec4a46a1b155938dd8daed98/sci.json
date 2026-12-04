@@ -1,0 +1,8 @@
+{
+  "title": "Strictly sequential salt loss requires at least 52% inventory error in three sandstone drying runs",
+  "abstract": "We reconstructed dissolved chloride and nitrate inventories from published nuclear magnetic resonance profiles of drying sandstone. Completing the measured loss of either salt before the other began required a worst-case error of at least 52% of a component's observed decline in each of three held-out mixtures, using the published cycle pairing. A common progress curve fit better but still required 20% to 35% error. In the 2:5 mixture, allowing 10% error and up to 5% bad cycles, chloride could lose at most 42.8% of its decline before nitrate lost 10%. This partial-stage limit passed timing and endpoint checks. The same accuracy assumption failed for the 1:7 mixture. The results constrain whole-sample dissolved inventories.",
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4016"}],
+  "keywords":["salt crystallization","sandstone","drying","nuclear magnetic resonance","dissolved salt inventory"],
+  "display":[{"path":"files/paths.png","caption":"Dissolved salt loss in the three held runs. One dot represents one cycle. Points inside the shaded square exclude either strict order at a tolerance of 15% of each observed decline."}],
+  "citations":[{"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},{"target":"sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"},{"target":"doi:10.1021/acs.cgd.4c01446"},{"target":"doi:10.4121/6850d59a-275c-4230-8400-1257135a2cf4.v1"}]
+}
