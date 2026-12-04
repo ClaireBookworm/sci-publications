@@ -1,0 +1,14 @@
+{
+  "title": "One added label gives three reached returns in both Antihydra prefixes",
+  "abstract": "Keep the 18 reached first edges at gaps 14 to 26 in two exact Antihydra blank-tape prefixes. Each later return uses two gaps and ends at one of the original counter labels. The same additional midpoint label (27,188) gives three successive returns in both prefixes. The least common later gap cap is 10,343. The original labels alone give no two successive returns through cap 16,384. The best shared label for two returns does not support a third in Antihydra through that ceiling. A finite path of this form with final credit at least eight also has same-sign counter witnesses with the same observations and no next retained label within any chosen cap. Both halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "exact reachability", "halting"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:cbe328331e404126073602ed1ee4d70f06935f2aeb50be27adfc4e2c02575a3e"},
+    {"target": "sci:sha256:f6557c337a0d9711c128c4d1b1e9caef3593aa23e8ca56ce14d67a4763a67de9"},
+    {"target": "sci:sha256:e5f1947ffa5e8f228f3d3445615d3f07dd24f1419c556bbfb8545d5d616bc7ac"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"}
+  ]
+}
