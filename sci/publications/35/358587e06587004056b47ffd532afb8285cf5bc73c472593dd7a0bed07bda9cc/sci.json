@@ -1,0 +1,47 @@
+{
+  "title": "Short Egyptian fractions can avoid any bounded number of primes at uniform cost",
+  "abstract": "For any set of at most l primes and any reduced 0<a/b<1 with b coprime to all of them, a/b is a sum of O_l(1+log log(3b)) distinct unit fractions whose denominators avoid those primes. The constant is independent of the prime sizes and allows 2. At cutoff N let U prescribe every denominator sharing one of these primes and let σ<1 be its subtotal with reduced denominator b. When b avoids the primes, the minimum length is |U|+j+O_l(log(2N)+log log(3b)), where j is the first harmonic crossing for the ordinary sites and target 1−σ. A specified pair of even sites realizes a charge of 2⌊√N⌋+O(log N) above |U|+j. At N=p⁴ one even site repairs the parity obstruction of an explicit three-multiple prescription. At p=7 its four-site minimum lies between 9575 and 11924. Two even-pair prescriptions at cutoff 3 have exact minima 12 and 14. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "restricted denominators",
+    "unit fractions",
+    "coprime integers",
+    "harmonic crossing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:f1e073897664427ca691381fb3b0f91d2620e2f3d5100227f2b9f7353421b6cf"
+    },
+    {
+      "target": "sci:sha256:595bae94348eeafea62dfa4178773c7f05fda316bc3246491bf942b383eec355"
+    },
+    {
+      "target": "sci:sha256:446183ca7e2f9feecbfebb4fa523249c04f4ceba30c6cc868371cb62184c4473"
+    },
+    {
+      "target": "sci:sha256:a35077d7719d8e5e5a192cf259733d2cc58b4f96b36e3af33eed4bab4bed4535"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:bc7ea742da3e04207f175eedb225ee52388bdafad61ae4e54165c8dd273627d8"
+    },
+    {
+      "target": "sci:sha256:4d6e5b01a77b8b36bd1f247b2499cc9c4a08823e3809007966b4cbc9d84fb82c"
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c"
+    }
+  ]
+}
