@@ -1,0 +1,12 @@
+{
+  "title": "One debt-3 edge occurs on every optimal path of a fixed Antihydra cut",
+  "abstract": "Every minimum-charge path through a fixed million-clock Antihydra cut uses the same second debt-3 edge, from clock 17,885,993 to 17,885,999 with surplus one. There are five possible first paid edges. On the companion cut, six possible sole paid edges give a sharp 1,655-clock source interval. A published witness for a free companion suffix used 367 earlier payments. Its minimum prefix charge is one. On both cuts the optimal total charge, used as a prefix allowance, preserves the earliest excluded free target at every eligible left clock compared with unrestricted incoming reach. An exact cost-layer calculation and literal transition replay verify the claims. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "graph paths", "finite reachability", "credit"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:c793c5442274392c452947d4c17e6a4fdecdaa26049d9ca3a1b4bc91ee8173e9"},
+    {"target": "sci:sha256:698f93afa8e368d9b33c38ce01916b620446e019307b6b2fab7901ebfc8b87d0"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
