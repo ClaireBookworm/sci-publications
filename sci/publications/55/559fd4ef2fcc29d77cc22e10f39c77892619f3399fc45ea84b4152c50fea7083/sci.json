@@ -1,0 +1,17 @@
+{
+  "title": "Three Antihydra Q admissions fix the full counter at the early checksum cutoffs",
+  "abstract": "At one reached Antihydra checkpoint, keep both endpoint phases and credits and two seven-bit checksums of a 197,075-test incoming history with at most four unspecified parities. An exact census gives sharp low-bit cutoffs for recovery of the entire Q counter. Recovery needs 47 bits at exact blank anchors 0 through 8, 46 at anchor 9, and 42 at anchor 10. These are also the sharp cutoffs for three guard admissions. Nine edited histories duplicate the first two reached boundary labels, then exit at the third boundary. Independent suffix CRT constructions and literal paid replays check these nine histories and five further sharp witnesses. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity word", "checksum", "guard admission"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:7766cbdf920bb4b2e723707f17220175dafe4f94ad396029c90358c990103b22", "reason": "Closest early anchor and two-admission theorem"},
+    {"target": "sci:sha256:d8311e8a59a001260d4e03ced260a1e9b0520d22206e493120bafc27a414d6b8", "reason": "Checksum definitions and neutral-swap join"},
+    {"target": "sci:sha256:bb882ef81cde7009f0712d03d3991eb1a22f65ccdee405f83a41a30cc35475a2", "reason": "Guard boundary data"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity-cylinder method"}
+  ]
+}
