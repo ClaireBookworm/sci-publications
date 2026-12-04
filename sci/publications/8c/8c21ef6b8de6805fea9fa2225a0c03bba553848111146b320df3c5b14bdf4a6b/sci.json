@@ -1,0 +1,37 @@
+{
+  "title": "A 2 keV pixel threshold locates the extended diffraction streak in two held xenon particle shots",
+  "abstract": "In two published single-particle xenon diffraction shots reserved for testing, a search using only whether each pixel exceeded 2 keV selected the same center as the full-energy search and gave angles within 3 degrees. The search required contrast along a 128-pixel segment and used a fixed detector mask. At 1 keV one shot selected a line 176 detector pixels across the full-energy reference and 81 degrees from its direction. A four-pixel search-grid shift preserved the 2 keV agreement but changed the position along one streak. These three selected example shots, including one used to choose the threshold, do not establish a particle detection rate.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1073/pnas.2111747118"
+    },
+    {
+      "target": "doi:10.5281/zenodo.5581210"
+    }
+  ],
+  "keywords": [
+    "single-particle diffraction",
+    "xenon",
+    "detector threshold",
+    "stacking disorder",
+    "X-ray free-electron laser"
+  ],
+  "display": [
+    {
+      "path": "files/thresholds.png",
+      "caption": "Same detector crop from held shot B. Left, signed energy. Middle, pixels above 1 keV counted in four-by-four blocks. Right, counts above 2 keV. Orange ticks mark the endpoints of the highest-scoring segment in the whole detector search. Each panel has its own brightness scale. Source image from Niozu et al., CC BY 4.0."
+    }
+  ]
+}
