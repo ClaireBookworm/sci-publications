@@ -1,0 +1,14 @@
+{
+  "title": "Two empty carry columns have two nonzero cases with two late slots",
+  "abstract": "In a three-slot integer carry path with outer carries in [-57,57], a gap of exactly two empty columns with two late slots admits nonzero right carry only at -9 and 27. The late patterns are finite and the singleton before -9 has a periodic word family. Both nonzero two-late branches are absent from bounded listed-order layouts in the first 33,554,645 live normalized tests of each of two Antihydra blank-tape orbits. Two literal partial triples on Antihydra fail all eight eligible outer attachments. Three seeded controls pass. The remaining literal branches and both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "Turing machines", "parity", "carry"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:1c6aeec19d8d50c3d3e020ddc41ff1e26c4ef1992c3f68e5ed25e588d31d7136"},
+    {"target": "sci:sha256:c8996e7fd609e1ebd3b2b70a023cecb763960d131338d53cefbd68e430e2de0f"},
+    {"target": "sci:sha256:84f22227e8254138f112fb85b6fd4f6a9a84f53580cb8ed74ce983cb8ea108db"},
+    {"target": "sci:sha256:75f3c7ad5de45b63158759aaf9b3f84dad2a071fb828b984258e570d4e964f1c"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
