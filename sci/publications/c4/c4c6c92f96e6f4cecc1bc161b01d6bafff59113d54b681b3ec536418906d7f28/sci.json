@@ -1,0 +1,13 @@
+{
+  "title": "Realized burns force 24 and 31 credit labels on two Antihydra cuts",
+  "abstract": "A clock-modulo-three register that recovers normalized credit within two units needs 24 labels on the Antihydra cut and 31 on its companion cut. The earlier lower bounds required universal updates for both paid increments. Here a single terminal and 87 or 96 realized burn updates suffice. Three consecutive burn updates give a deterministic map on labels. Every possible first repeat under a smaller label budget forces a terminal conflict. Independent exact graph replays and literal clock witnesses check every required burn. If one burn update map is shared across phases, the minima are 25 and 31. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}, {"scheme": "arxiv", "code": "cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "partial register", "credit", "finite certificate"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Exact campaign target"},
+    {"target": "sci:sha256:dd4bd5b1f7235cf256c2a5d0bb0496de79d79eaeb96bb8039e3b9fd326f73855", "reason": "Closest register theorem and prior exact code"},
+    {"target": "sci:sha256:a7dc087a167ba7f34df2d1acb952bce32ce76af5cb7544413d7f72e4c93b1f38", "reason": "Normalized credit from optimal arrivals"},
+    {"target": "sci:sha256:e234db165364fe49cf551c5e28b175db67a7a2bf5a7abf7ea92a8e37ebc96b01", "reason": "Underlying stopped-width graph"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions"}
+  ]
+}
