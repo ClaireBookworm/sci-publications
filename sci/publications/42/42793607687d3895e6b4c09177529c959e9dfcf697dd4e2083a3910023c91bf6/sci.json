@@ -1,0 +1,47 @@
+{
+  "title": "Eight residues are the maximum for a specified Antihydra credit certificate",
+  "abstract": "For modulo 83 and gaps of eight or nine tests, exactly three observation policies on eight residues have finite uniform credit thresholds. No larger supports have them. Independent exact scans find at most eight consecutive matching gaps in each of two previously verified 33,554,645-test blank traces. Perpetual attachment of this certificate family is excluded up to cut 33,554,624 for Antihydra and 33,554,619 for its companion. A four-residue policy passes all triangle tests and loses two credits per cycle. Both blank halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.DS"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "residue observations",
+    "weighted graph",
+    "exact arithmetic"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign target"
+    },
+    {
+      "target": "sci:sha256:1c2cc1be27c8465c722d529b2c5abca7e3d9311a764c1c91f5589689aed00edd",
+      "reason": "Closest uniform credit theorem and pair census"
+    },
+    {
+      "target": "sci:sha256:6d286b616d832ccf436ea728f800a03902832241cb0b6b5d8d91953ec17e6834",
+      "reason": "Verified long blank trace digests"
+    },
+    {
+      "target": "doi:10.1145/367766.368168",
+      "reason": "Shortest path closure"
+    },
+    {
+      "target": "doi:10.1145/362342.362367",
+      "reason": "Clique enumeration"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Formal blank-tape reductions"
+    }
+  ]
+}
