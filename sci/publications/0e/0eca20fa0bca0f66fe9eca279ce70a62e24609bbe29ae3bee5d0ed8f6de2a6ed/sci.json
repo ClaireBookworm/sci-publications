@@ -1,0 +1,49 @@
+{
+ "title": "Outer giant companions of transiting planets are nearly edge-on in Gaia DR4: 9 of 12 lie within 11.5 degrees of edge-on, against 4 of 33 around radial-velocity planet hosts",
+ "abstract": "When a planet transits its star we see its orbit edge-on. If the system is flat, a giant companion farther out should be close to edge-on too. Gaia DR4 (2 December 2026) gives full astrometric orbits, with inclinations, for thousands of long-period substellar companions. We matched them to the NASA Exoplanet Archive. Twelve stars with a transiting planet have a DR4 companion below 80 Jupiter masses on an orbit longer than 100 days. Nine of the twelve orbits lie within 11.5 degrees of edge-on. Through the same steps, only 4 of 33 companions of planet hosts known from radial velocities alone do, and 23 percent of 78,000 comparable DR4 orbits do, close to the 20 percent of random orientations (Fisher exact test, transit against RV hosts: $p = 1.3\\times10^{-4}$). A model with random node angles and Gaia's errors gives a typical mutual inclination of 7 degrees (68 percent range 3 to 11), narrower than the 16 degrees found from Hipparcos-Gaia accelerations for 19 systems. Three companions are new as far as we can find: around TOI-1260 (2.8 Jupiter masses, 1,595 days, outside three sub-Neptunes), TIC 390586021 (9.9 Jupiter masses, 828 days) and TOI-1533 (9.1 Jupiter masses, about 2,290 days). The known giant Kepler-94 c is tilted by at least 19 ± 6 degrees from its transiting sibling. A short section flags a 2.9 Jupiter-mass candidate around a halo white dwarf 16 pc away, with a warning sign in its scan-angle diagnostics. Prediction: radial velocities of TIC 390586021 will show a semi-amplitude of about 300 m/s at 828 days. Done with AI research agents on 3 December 2026 from the public DR4 release.",
+ "keywords": [
+  "Gaia DR4",
+  "exoplanets",
+  "astrometry",
+  "mutual inclination",
+  "transiting planets",
+  "outer giant planets",
+  "system architecture",
+  "brown dwarfs",
+  "white dwarf planets",
+  "TOI-1260",
+  "TIC 390586021",
+  "Kepler-94"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  },
+  {
+   "target": "https://arxiv.org/abs/2609.01377",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Mutual-inclination width of 15.8 deg from Hipparcos-Gaia accelerations and RVs for 19 systems; DR4 orbits give about 7 deg, about a 2-sigma tension."
+  },
+  {
+   "target": "https://arxiv.org/abs/2609.37160",
+   "reason": "List of 29 outer-giant candidates in known transit and RV systems; does not include TOI-1260, TIC 390586021 or TOI-1533."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.21436",
+   "reason": "Does not list TOI-1260, TIC 390586021 or TOI-1533."
+  },
+  {
+   "target": "https://github.com/munimtechnologies/gaia-dr4-planet-yield",
+   "reason": "Posted the DR4 test of the ups And d inclination on 2 December 2026, 17:43 UTC; that result is theirs and is not claimed here."
+  }
+ ]
+}
