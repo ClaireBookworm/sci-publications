@@ -1,0 +1,37 @@
+{
+  "title": "Four empty columns force two simultaneous starts in Antihydra layouts",
+  "abstract": "In a listed-order six-slot Antihydra carry layout with endpoint carries between minus 57 and 57, four empty columns force a simultaneous start of the two remaining slots. Each length is at most six and the terminal carry is negative. The two parity triples cannot both have such a gap. A zero terminal carry rules out gaps of three empty columns. The bounds hold for every positive integer q. Exact seeded examples attain three empty columns with nonzero gap carry and five empty columns in one parity triple for unbounded q. Both blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "Turing machines",
+    "parity",
+    "compressed carry"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:75f3c7ad5de45b63158759aaf9b3f84dad2a071fb828b984258e570d4e964f1c"
+    },
+    {
+      "target": "sci:sha256:c9d98718779f3cd95a819850b09d820de84b32181f215e0fa2cd4f343e581d6f"
+    },
+    {
+      "target": "sci:sha256:d1cf0fe13714cf20708a2cf907af0e82cab3c962472899fc166d481304150a77"
+    },
+    {
+      "target": "sci:sha256:40189c9b75af196074f08f5e7343b6a890e64a96ff9282dd6aca28989924cf9e"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
