@@ -1,0 +1,37 @@
+{
+  "title": "An amorphous carbonate reference fits a droplet Raman band better than a mixture of two crystal references",
+  "abstract": "For one archived calcium carbonate droplet, a mixture of measured calcite and vaterite Raman bands left 38% more RMS error than an amorphous reference. The two Y-junction crystal controls favored the crystal references. Adding Gaussian blur to the crystals alone reversed the droplet ranking at a standard deviation of 5 inverse centimeters on the tested grid. Giving both families the same choice of width restored the amorphous preference, with 44% more RMS error for the best crystal mixture. The result tests reference shapes in one carbonate band.",
+  "keywords": [
+    "calcium carbonate",
+    "Raman spectroscopy",
+    "amorphous calcium carbonate",
+    "microfluidics",
+    "reference spectra"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/blur.png",
+      "caption": "Droplet fit error as each reference family receives extra Gaussian broadening. The horizontal line gives the error for the unblurred amorphous reference."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5518/234"
+    },
+    {
+      "target": "doi:10.1002/smll.201702154"
+    }
+  ]
+}
