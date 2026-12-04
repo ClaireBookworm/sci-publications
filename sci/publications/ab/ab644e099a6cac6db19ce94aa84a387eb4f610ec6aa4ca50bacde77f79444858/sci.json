@@ -1,0 +1,16 @@
+{
+  "title": "A square criterion for prime-83 cancellation in an Antihydra Padé phase",
+  "abstract": "The two singular width classes in the balanced prime-83 Padé phase reduce to squares of multiples of 83. The critical value permutes each width residue slice, which gives exact densities at cancellation exponents 3 through 21. The one-carry candidate at exponent four forces a second carry. The first fourth- and fifth-lifting widths are 565522 and 1123614. Two exact arithmetic implementations agree on the calibration through fifth precision. Ordinary attachment and both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.NT"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Padé approximation", "prime-power congruences", "Hensel lifting", "p-adic Morse lemma"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:56adf71f6a8d4e634339a5b3cd7f224062aa809c4a292e2899c85d0cb8b40489", "reason": "Taylor coefficient theorem and exact third-power predecessor."},
+    {"target": "sci:sha256:e6e26b5e9b1b30f801f04076b483b5fcd5e17be3c3f751efb3cd61d0c793b89d", "reason": "Integral Laurent quotients and forced product."},
+    {"target": "https://arxiv.org/abs/math/0408139v2", "reason": "The p-adic Morse lemma in Section 3."},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape machine reductions."}
+  ]
+}
