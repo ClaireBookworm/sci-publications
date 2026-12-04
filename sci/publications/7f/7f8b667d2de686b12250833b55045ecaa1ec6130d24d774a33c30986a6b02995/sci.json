@@ -1,0 +1,37 @@
+{
+  "title": "Matching the recording duration cuts the apparent precursor error below two percentage points in two FAPbI₃ anneals",
+  "abstract": "Two FAPbI₃ films gave a large apparent difference in precursor loss when a product diffraction peak set their clocks. We fitted an affine time map with product data from a DMSO control and a held TMU anneal. At three early points the precursor errors were 18.69, 23.65 and 26.18 percentage points. The control was recorded for 164 seconds longer and showed a late product rise. With only the control product endpoint changed to the last common recording time, errors fell to 0.77, 1.88 and 1.60 points. Detector headers establish the common duration of 620 seconds. The result limits the use of final recorded intensity to set a conversion clock. One film per treatment and the missing late TMU segment leave the physical cause of the late rise open.",
+  "keywords": [
+    "perovskite",
+    "GIWAXS",
+    "precursor",
+    "annealing",
+    "crystallization kinetics"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.25500/edata.bham.00001128"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figure.png",
+      "caption": "DMSO product intensity rises again after the TMU recording ends at frame 54. Early precursor loss follows similar trajectories on the original frame axis."
+    }
+  ]
+}
