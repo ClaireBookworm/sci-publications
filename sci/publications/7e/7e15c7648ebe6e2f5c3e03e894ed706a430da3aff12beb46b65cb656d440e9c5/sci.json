@@ -1,0 +1,63 @@
+{
+  "title": "Logarithmic excess near sparse cutoffs with many simultaneous Egyptian fraction changes",
+  "abstract": "For σ=(5−√13)/4 and 0<c<1−σ, an explicit family contains X^(1−c−σ+o(1)) cutoffs N in each large [X,2X]. For any fixed α<1 with α>0, outside a power-saving fraction of this family every integer within N^α of N has Egyptian fraction excess k(n)−(e−1)n above b log n for some b>0. A two-factor interval count transfers Branch’s exceptional-set cover to these sparse inputs. At every member, any shortest expansion admits all subcollections of sharp pair-to-triple changes at the first ⌊c log X⌋ consecutive sites below N. Their common limiting spacing is (1+√13)/2 with both removed denominators near 2N. Dilating at each site reuses one large square divisor. The largest run coefficient for this formula is 1−σ, attained on a sequence of inputs. At finite cutoff 48 an 89-term witness realizes the first three strictly square-separated integral dilations. The unrestricted pointwise excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "square divisors",
+    "short intervals",
+    "denominator spacing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on excess length in short Egyptian fractions."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Classical Erdős–Straus bounds."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/local-estimates.md",
+      "reason": "Theorem 3 supplies the interval cover for the neighborhood estimate."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform length bound used to price a missing donor or an occupied high site."
+    },
+    {
+      "target": "sci:sha256:83c5b38e5b88e7653b267c0345cee4ee1f8cfdf130c992fece1f5fac152aaca5",
+      "reason": "Closest simultaneous spacing construction and critical polynomial restriction."
+    },
+    {
+      "target": "sci:sha256:18289d719497fd63c7a99e20b1edb421971d51e55eed89dacdd8d177fee7e474",
+      "reason": "Prior exceptional-square count and recovery of compatible cores."
+    },
+    {
+      "target": "sci:sha256:c83b94988aad27a4aa91696249df58606684a2cae94efb9f22f4c9c564bb7094",
+      "reason": "Finite sharp changes on complete shortest lists."
+    },
+    {
+      "target": "sci:sha256:35467714491befdefe7342c68a1a06678ee9bcadbe069b466b4fffb8ef5b3f7c",
+      "reason": "Second cutoff-24 optimum used to test vacancies."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected finite report and original certificate sources."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact minimum and first positive input at cutoff 24."
+    }
+  ]
+}
