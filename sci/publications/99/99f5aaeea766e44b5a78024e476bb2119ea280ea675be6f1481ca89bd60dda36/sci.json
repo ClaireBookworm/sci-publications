@@ -1,0 +1,30 @@
+{
+  "title": "Two single-axis diffraction sweeps need 90 degrees at axial and face-diagonal mount centers",
+  "abstract": "Two symmetric single-axis sweeps centered on [100] and [011] require 90 degrees of rotation each for full angular coverage of three axial reciprocal planes in the flat-Ewald model. The same centers need only a 70.53-degree diameter with full beam caps. An exact criterion gives the tradeoff between unequal spans and roll, including the special case of exact zone-axis crossings. Independent calculations agree on six held whole designs. Every flat-optimal equal-span roll has a finite-curvature blind interval at scattering vector to wavenumber ratio 0.10. The result is a planning limit for fixed centers and continuous ideal sweeps.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "electron diffraction",
+    "reciprocal space",
+    "rotation axis",
+    "missing wedge"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:3057f942d625adb919674cb9cc4aa8ef3633011968cd61497fec7724e3b719b6"
+    }
+  ]
+}
