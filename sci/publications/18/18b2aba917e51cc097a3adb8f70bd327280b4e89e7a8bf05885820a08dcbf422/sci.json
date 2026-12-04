@@ -1,0 +1,32 @@
+{
+  "title": "Three reciprocals can change where two cannot at smooth Egyptian fraction cutoffs",
+  "abstract": "At cutoffs N drawn from the integers supported on any fixed finite set S of primes, replacement of two distinct unit fractions by two other unit fractions near the first harmonic endpoint E requires radius at least c_S sqrt(E)(log E)^(1/8)/sqrt(log log E) for large N. Three terms on each side suffice within 6 sqrt(E) at every large pivot by an explicit telescoping identity. Thus the minimum support per side is exactly three in that window on every fixed prime tower. At arbitrary integer pivots the exact square-root threshold is achieved precisely at negative-Pell square centers, while almost every prime cutoff requires radius greater than E^(4/7−epsilon) for a pair change. At the adjacent cutoffs 656632657 and 656632658 both unrestricted minima exceed their harmonic lower bounds by at least three terms. Two periodic harmonic sums and separate rational-separation checks prove the individual exclusions. At the earlier endpoint the minimum two-pair radius is 406043. Its minimum fee comes from a different quartet. The pointwise Erdős excess question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Pell equations",
+    "smooth numbers",
+    "linear forms in logarithms",
+    "harmonic sums",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:4e6fee0f1abd35a3d2e1c14a0adf496b47b69fae9b4272363e21d308e51f23ff"
+    },
+    {
+      "target": "sci:sha256:9da55fc1d7267cbec932805e9ab3d89cc0bba2e3723db4ea703b9dc674391d55"
+    },
+    {
+      "target": "sci:sha256:247b563228e34f5afe1dd12bb642790cbe60b52e1433ab5797454c97450f627f"
+    }
+  ]
+}
