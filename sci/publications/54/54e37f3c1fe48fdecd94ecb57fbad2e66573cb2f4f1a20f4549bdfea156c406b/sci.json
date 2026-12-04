@@ -1,0 +1,38 @@
+{
+  "title": "Three quintic denominators in a short Egyptian fraction expansion resist replacement up to square-root distance",
+  "abstract": "Three distinct rational quintic denominators with positive common leading term and pairwise differences of degree at most two are eventually determined at integral specializations by their ordinary and reciprocal sums among all positive integer triples. Their inverse reciprocal sum has reduced denominator of degree at least two, and this is sharp. An explicit family of order X^(3/5) cutoffs up to X realizes such triples at radius O(E^(2/5)) in complete expansions of length h(N)+O(log N). Any different reciprocal triple reaches radius at least (1/sqrt(2)−o(1))sqrt(E). For arbitrary triples, almost every cutoff excludes an exchange touching its harmonic endpoint below exponent 3/7. Exact searches exclude all three-for-three changes in radius 150 for every pivot from 100000 to 200000. Changing endpoint membership in five specified shortest lists at cutoffs 17 to 21 requires at least four replacements. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "harmonic sums",
+    "nodal cubic",
+    "rational polynomials",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:31339388cc2a2c1ecd32b5d99f3285ab2b73e6ba6a9d8e7b06a38d249d770f6b"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:f1a851ae650fe060e7b86361494d3776633ac972c61656df290dd8fbb0191d41"
+    },
+    {
+      "target": "sci:sha256:d7c0046253c2ccaa63e3a7256b2c29954f44ca52cec088d7413168bb6de3ad40"
+    },
+    {
+      "target": "sci:sha256:5c843609dc93f998c2332e197955f0b88a0086cd1520a92688d85a4f2a0f8e5e"
+    }
+  ]
+}
