@@ -1,0 +1,42 @@
+{
+ "title": "Gaia's onboard detection log in Gaia DR4 caught the optical afterglows of four more gamma-ray bursts: GRB 160629A, 181201A, 190106A and 190530A",
+ "abstract": "Gaia sweeps the whole sky and its onboard software records every point source brighter than about G = 20.7 that crosses its fields of view. Gaia DR4 released this onboard detection log for 2014 to 2020 (about 155 billion rows). We asked whether Gaia happened to sweep over gamma-ray bursts while their optical afterglows were still bright. For the 446 Swift bursts of the DR4 period with an arcsecond position, we predicted Gaia's transits from the DR4 scan law, with a 29.1 s timing offset calibrated on the known GRB 141221A detection, and queried the log in a 5 arcsec cone at each transit. Gaia swept 69 bursts within 5 days (155 transits). At five of them the log has a source at the afterglow position after the burst and at none of 14 to 18 other transits between a year before and a year after. One is GRB 141221A, recovered as a positive control. The other four are new Gaia detections: GRB 160629A at 3.4 h (onboard G 20.28, 1.19 arcsec from the XRT position), GRB 190106A at 30.1 h (G 20.47), GRB 181201A at 89.4 h (G 19.84) and GRB 190530A at 79.5 to 87.3 h (three detections, G 20.50 to 20.53), the last three 0.4 to 0.6 arcsec from the UVOT positions. The same queries at 140 transits before the bursts found no one-off source within 1.5 arcsec, so the expected number of chance hits is near zero (95% upper limit about 3). The onboard magnitudes agree within about 0.4 mag with afterglow photometry published in GCN circulars at similar times. Test: each Gaia point must lie on a power-law fit to the published light curve within about 0.4 mag; a point more than 0.7 mag off would rule it out. The method checks any timed transient against 5.5 years of all-sky Gaia detections in minutes. Done with AI research agents on 3 December 2026 from the public DR4 release.",
+ "keywords": [
+  "Gaia DR4",
+  "gamma-ray bursts",
+  "GRB afterglows",
+  "onboard detection log",
+  "onboard_detection_af_xp",
+  "scanning law",
+  "GRB 160629A",
+  "GRB 181201A",
+  "GRB 190106A",
+  "GRB 190530A",
+  "GRB 141221A",
+  "optical transients",
+  "Swift"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:db9283785e58f446d51fb0d3d0021f9628f964091e40055e7548c1aa3f7b52c7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pre-registered the GRB 141221A afterglow row in the DR4 onboard log; we recover that row as the positive control of a search over all Swift bursts, calibrate our scan-law timing on it, and adapt the log-query tool used to check it."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  }
+ ]
+}
