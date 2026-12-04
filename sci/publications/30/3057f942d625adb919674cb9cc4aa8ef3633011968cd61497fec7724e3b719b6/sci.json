@@ -1,0 +1,31 @@
+{
+  "title": "Two diffraction mounts need caps wider than 35.169 degrees to cover three axial planes",
+  "abstract": "Two freely chosen beam caps cannot cover all directions in three perpendicular reciprocal planes at radius 35.1696929 degrees in the flat-Ewald model. A pair with one axial center and one face-diagonal center covers all directions at 35.2643897 degrees. An exact integer certificate checks every pair of centers and reduces the uncertainty in the minimum radius to 0.0947 degrees. A separate checker verifies 47,635 boxes, and direct ray scans agree with the fixed-pair calculation on five held designs and two controls. The limit applies to ideal caps and continuous directions.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "keywords": [
+    "electron diffraction",
+    "reciprocal space",
+    "missing wedge",
+    "beam cap",
+    "integer certificate"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:e412e8355e5ed04f493fed3c27eb247114754f68f3fe3b54e104b20b1fa752e7"
+    }
+  ]
+}
