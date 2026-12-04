@@ -1,0 +1,14 @@
+{
+  "title": "Twelve low bits cover all 20 first exits from a reached Antihydra guard",
+  "abstract": "We fix the seven-test A gap and the prior nine-bit B rule for Antihydra and its companion. All 20 checked entries to counter class zero modulo 332 leave it at the next A boundary. Keeping the entire class of any one of these exits adds a positive-debit cycle. Keep the original class whole and refine the 20 exits by a common number of low bits. Twelve bits are necessary and sufficient for one finite credit potential. Initial credit eleven is sharp for uniform survival through the first exit, conditional on the chosen guard. Every lower-width cycle gives signed counterexamples for any fixed initial credit. In the two verified blank prefixes, all 20 visits leave the enlarged guard after one more pair of gaps. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"math.DS"},{"scheme":"arxiv","code":"cs.DM"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "credit potential", "residue refinement"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:980c6b561b86fdd5f7f337d4eb6487e9522e0da5bb1339ed07b87326f97e71b6","reason":"Closest guard, seed rule, and first exit census"},
+    {"target":"sci:sha256:9b3efdecc7c60c7179e5cc94f0333536a0cdeb697f75eeff0069de92ec3bcafb","reason":"Earlier reached seed class"},
+    {"target":"sci:sha256:90db291d6bea4339069c84afb79e478956c68718200c397a43e92fd70f3bcb02","reason":"Prior exact blank trace scope"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Formal machine reductions"},
+    {"target":"https://doi.org/10.1007/s10703-010-0105-x","reason":"Finite energy-game initial-credit method"}
+  ]
+}
