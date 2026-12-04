@@ -1,0 +1,16 @@
+{
+  "title": "A 37-bit Antihydra recovery certificate fails at the next reached Q",
+  "abstract": "The previous exact Antihydra counter recovery needs 37 low bits given a fixed-length sparse-edit history with two checksums and 15 paid predecessors. At the next reached Q state, the same observation needs exactly 41 bits. A one-test overlap accounts for all paired candidates. An odd immediate predecessor raises the free recovery cutoff to 40 at depths 16 and 17, where the paired cutoffs are 36 and 35. At a delayed reached state, one distinct counter shares 53 low bits and the full incoming and predecessor words. The exact word period excludes every such alternative at 54 bits. These claims are finite and both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "height interval", "inverse reachability"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:6adec193b4aaa7960c9581f0ccff7fbda09c1bf4711ebec02dc52101b33302f3", "reason": "Original reached Q and sharp paid-predecessor cutoffs"},
+    {"target": "sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4", "reason": "Joint binary and ternary word classes"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Verified blank-tape reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Primary parity-cylinder method"}
+  ]
+}
