@@ -1,0 +1,16 @@
+{
+  "title": "One credit sample extends the Antihydra observation obstruction",
+  "abstract": "For either signed Antihydra map, fix a native starting credit and a starting magnitude modulo 83. At every uniform phase gap of at least nine that is not divisible by 81, we construct a finite schedule with one dyadic height band, endpoint credits and one interior credit sample. Exactly two initial magnitudes match all observations and pay every test. Their parity words differ in arbitrarily many sampled blocks. The earlier gap-eight proof used only endpoint credits, with a singleton phase row that disappears at gap nine. At gaps divisible by 81 an exact finite carry graph excludes the consecutive-index exact-ratio construction at every body length. The modular relaxation permits at most one body block with matching phases, and a finite paid witness attains the bound at gap 81. This result concerns free seeds. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "math.DS"},
+    {"scheme": "arxiv", "code": "cs.DM"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "modular arithmetic", "finite observation", "carry graph"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign target"},
+    {"target": "sci:sha256:1ad6c8dbe75c51981072bfdd50755ede381193ad15d1fc008caebea0fe9e457c", "reason": "Uniform eight-test phase gaps with endpoint credits"},
+    {"target": "sci:sha256:4341e34e66d0b389751b4142d4898b21a2a88fff197cb2663fed543d520010dc", "reason": "Earlier exact-height obstruction with a densely sampled suffix"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252", "reason": "Parity cylinders"}
+  ]
+}
