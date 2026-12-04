@@ -1,0 +1,14 @@
+{
+  "title": "A sharp 32-bit return selector for two Antihydra labels",
+  "abstract": "Use the exact signed Antihydra map with low labels 150 and 225 at residue zero modulo 83. Allow gaps 7 or 8 in phase A and 7 to 9 in phase B. A deterministic rule with 32 low bits and the credit preserves every feasible finite return horizon. Two live first choices have nested successor sets. Signed witnesses prove that 31 bits are insufficient. Exact two-return densities and independent finite blank checks are provided. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity words", "credit", "finite observation"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:e5f1947ffa5e8f228f3d3445615d3f07dd24f1419c556bbfb8545d5d616bc7ac"},
+    {"target": "sci:sha256:011853e787a1c35678e261871b5d5c8e2616d837e665d0b1513aa62a8b383e1d"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4153/CJM-1996-060-x"},
+    {"target": "https://doi.org/10.1017/CBO9781139195768"}
+  ]
+}
