@@ -1,0 +1,43 @@
+{
+  "title": "The smallest largest denominator for three or four unit fractions at every prime power",
+  "abstract": "For four distinct positive unit fractions summing to the reciprocal of a prime power, we determine all lists that minimize the largest denominator. Dividing by the prime power, the minimum is constant from exponent five and the minimizing lists are constant from exponent six. Both bounds are sharp. Exactly 43 prime bases have exceptional lists. For triples there are six exceptional bases and exponent three suffices. More generally every bounded normalized list of fixed length on one prime tower descends to an explicit finite exponent. Applied to two adjacent Egyptian fraction cutoffs, a prescribed rank-two exchange fails at a certified prime, succeeds at its square and works at every higher power. Five other prime towers exclude the four-site completion at every exponent. The local result leaves Erdős problem 295 open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "least largest denominator",
+    "prime powers",
+    "exact certificates",
+    "unit fraction equations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic cost of short unit-fraction expansions."
+    },
+    {
+      "target": "sci:sha256:247b563228e34f5afe1dd12bb642790cbe60b52e1433ab5797454c97450f627f",
+      "reason": "Bounds for the cost and allowable cofactors of the marked exchange."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent finite certificate at cutoff 22."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-95-3-231-260",
+      "reason": "Original fixed-length height function and a different asymptotic regime."
+    },
+    {
+      "target": "https://arxiv.org/abs/2107.05076v1",
+      "reason": "Exact search on finite sets of allowed denominators."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical source on minimum-length expansions at a cutoff."
+    }
+  ]
+}
