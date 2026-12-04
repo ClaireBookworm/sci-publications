@@ -1,0 +1,71 @@
+{
+  "title": "Two extra terms realize every pattern of prime choices on a shortest Egyptian fraction expansion",
+  "abstract": "Fix m. At every sufficiently large cutoff N, on any chosen shortest expansion, there are m consecutive primes of bounded span such that every subset is exactly the set allowed at some occupied denominator d. A prime is allowed if d can be replaced by three distinct denominators including that prime while keeping the entire exterior and the sum. Both companions are unrestricted. Each allowed triple in the construction is unique. One can make the changes simultaneously for distinct prime labels and donors. There are at least c_m N/(log N)^k disjoint prime intervals for k≤exp(Cm). The local exclusion has an explicit sharp integer boundary and an actual prime example at equality. At cutoff 22 a published 41-term optimum realizes all eight subsets of 53,59,61. On each of the two published 41-term lists the maximum consecutive size is three, with all prime heights covered. This is a theorem about local changes of complete lists. The original pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime clusters",
+    "unit fractions",
+    "Erdős problem 295",
+    "set systems"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:461912f03d4ae36fa7baeb913b63a41f2f070b6c8d6b009dc7550bdedfa60008",
+      "reason": "Previous signed compensation for chosen prime changes."
+    },
+    {
+      "target": "sci:sha256:17e00c7c497424bc425da95b7b7a63e94d80b7a4b97946beedabc1b0e9647b05",
+      "reason": "Previous families of interchangeable pairs."
+    },
+    {
+      "target": "sci:sha256:f1a851ae650fe060e7b86361494d3776633ac972c61656df290dd8fbb0191d41",
+      "reason": "Earlier bounded-cost insertion theorem on every shortest list."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Prior candidate-tail reconstruction."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent proof of the cutoff-22 optimum."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact unrestricted optimum at 23."
+    },
+    {
+      "target": "https://arxiv.org/abs/1405.2593v2",
+      "reason": "Quantitative prime-cluster theorem, Theorem 3.1."
+    },
+    {
+      "target": "https://raw.githubusercontent.com/oakplank/mathematics/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform logarithmic upper bound, section 5."
+    },
+    {
+      "target": "https://raw.githubusercontent.com/oakplank/mathematics/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/Certificate.lean",
+      "reason": "The two named cutoff-22 optima."
+    },
+    {
+      "target": "https://ics.uci.edu/~eppstein/numth/egypt/force.html",
+      "reason": "Classical factorization for two unit fractions."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Classical uniform length estimate."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Corrected public frontier and original certificates."
+    }
+  ]
+}
