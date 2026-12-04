@@ -1,0 +1,11 @@
+{
+  "title": "Nearby Fourier bins recover 24 percentage points of tilt power in a 50 K twin simulation",
+  "abstract": "In two public 50 K simulations of formamidinium lead iodide, a window at the nominal order positions contains 32.90% of squared local tilt in the twin trajectory and 87.39% in the ordered trajectory. Adding six adjacent Fourier bins recovers 23.54 percentage points in the twin trajectory and 0.025 point in the ordered trajectory. The twin gain falls below the predicted 30 points, but its excess over the ordered trajectory passes the 20-point threshold. A separate Cartesian estimator gives gains of 23.56 and 0.024 points. Uniform tilt attenuation preserves normalized power fractions and cannot explain the contrast in these runs. This benchmark uses one deposited trajectory per condition and measures squared tilt in a grid. Matched experimental endpoints remain untested.",
+  "categories": [{"scheme":"anzsrc2020","code":"401605"}],
+  "keywords": ["formamidinium lead iodide", "octahedral tilt", "twin domains", "diffuse scattering"],
+  "citations": [
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target":"sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ]
+}
