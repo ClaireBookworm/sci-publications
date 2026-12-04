@@ -1,0 +1,51 @@
+{
+  "title": "Large prime factors give the sharp size of a harmonic edit in short Egyptian fractions",
+  "abstract": "For almost every cutoff, among full Egyptian fraction expansions with exactly h+floor((log B)^2) terms, the maximum log denominator of the signed change through CB is asymptotic to sqrt(3/2) sqrt(B) (log B)^2. Here B ends the first crossing block of length h, and C>1 is fixed. At fixed logarithmic allowance A log B the normalized coefficient is strictly smaller. For all polynomial charge scales we give the exact density-one coefficient for signed edits, characterize near-maximizers by their large prime factors, and realize the coefficient in actual lists at superlogarithmic power-log allowances below linear. The earlier fixed-budget mean upper bound was sqrt(3/2). Finite certificates give exact edit extrema at cutoffs 8, 17, 21 and 22. At 22 a 44-term list attains the maximum under the specified half-unit budget and no 41-term optimum does. The pointwise divergence question remains open.",
+  "keywords": [
+    "Egyptian fractions",
+    "Erdős problem 295",
+    "harmonic sums",
+    "multiplicative functions in short intervals",
+    "large prime factors"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on length above the harmonic lower bound."
+    },
+    {
+      "target": "sci:sha256:225247512799ac81267e548175aa7ae8aec723c91cd19dc07b850a9389285eb3",
+      "reason": "Preceding mean upper bound and the single scaled reference."
+    },
+    {
+      "target": "https://www.erdosproblems.com/295",
+      "reason": "Original pointwise question."
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact",
+      "reason": "Updated finite report and published proof sources."
+    },
+    {
+      "target": "sci:sha256:d89fa7821da687fa4eababdc1f0637a22ae0fdf3cd41514b6d4ca822db8f500b",
+      "reason": "Positive completion and earlier counting of omission sets."
+    },
+    {
+      "target": "https://arxiv.org/abs/1501.04585v4",
+      "reason": "Theorem 1 on bounded real multiplicative functions."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform short expansion of a residual."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Remote terms on almost all logarithmic-length lists."
+    }
+  ]
+}
