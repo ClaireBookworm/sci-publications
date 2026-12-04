@@ -1,0 +1,27 @@
+{
+  "title": "Two public X-ray tables cannot replay the reported surface contrast in printed PLA",
+  "abstract": "The public top and bottom X-ray diffraction tables for neat printed polylactide in Zenodo record 18940798 are byte-identical. They agree at all 2,103 paired intensities. Figure 10 shows distinct trace shapes at both 90 and 115 \u00b0C bed temperatures, even with independent vertical gains and offsets. Blend controls show that the audit distinguishes separate tables and plotted profiles. The source comparison does not identify the original scans or estimate crystallinity.",
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "510404"
+    }
+  ],
+  "keywords": [
+    "polylactide",
+    "X-ray diffraction",
+    "thermal history",
+    "data reproduction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
