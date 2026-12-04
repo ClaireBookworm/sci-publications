@@ -1,0 +1,32 @@
+{
+  "title": "Complementary divisor exchanges beat quadratic identities at logarithmically many square cutoffs",
+  "abstract": "For square cutoffs N=m²≤X, the number at which a complementary-divisor exchange of three reciprocals against three has smaller local harmonic fee than every integral specialization of a rational quadratic identity of the same support is Θ(log X). Every six-site quadratic identity with common leading coefficient comes from three paths of lengths 1, 2 and 3. Rounding a Pell orbit to square cutoffs beats its optimal fee because 18e<49. For all sufficiently large cutoffs supported on a fixed finite set S of primes, a complementary exchange requires radius at least c(S) sqrt(E)(log E)^(1/4)/log log E at the first harmonic crossing E. Arbitrary three-against-three changes have radius at least c E^(2/5). The finite cutoffs 656632657 and 22885² give opposite fee comparisons. The unrestricted pointwise Egyptian fraction minimum remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Pell equations",
+    "Barth–Nieto quintic",
+    "quadratic identities",
+    "harmonic sums",
+    "Erdős problem 295"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:18b2aba917e51cc097a3adb8f70bd327280b4e89e7a8bf05885820a08dcbf422"
+    },
+    {
+      "target": "sci:sha256:4e6fee0f1abd35a3d2e1c14a0adf496b47b69fae9b4272363e21d308e51f23ff"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    }
+  ]
+}
