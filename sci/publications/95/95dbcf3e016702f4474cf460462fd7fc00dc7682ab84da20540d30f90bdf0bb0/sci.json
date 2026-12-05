@@ -1,0 +1,35 @@
+{
+  "title": "Before-replay phase randomization reduces curvature-reference error in two held-out ReadyNeuro samples",
+  "abstract": "ReadyNeuro fills seconds between some acquired MRI images by interpolation. We tested where to randomize signal phases when making artificial reference series. Randomization on the stored one-second grid gave a poor reference for the ratio of signal curvature at acquired and inserted seconds. Randomizing on the acquired two-second grid before cubic replay reduced this reference error by 99.68% and 88.42% in two held-out cortical samples from separate source studies. Both passed a rule fixed before retrieval. Residual errors were 0.25% and 8.65%. The result is target-specific. The resting sample remained outside the reference range, and another cortical sample missed the absolute-error bound. This does not validate a general test for neural nonlinearity or a population effect.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "surrogate data",
+    "temporal interpolation",
+    "acquisition grid",
+    "measurement reference"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:840ae3007feabbed4243bf0c7c0056bc79c36c099442ffa4c1d41fdc0e25c7f5"
+    },
+    {
+      "target": "doi:10.1016/0167-2789(92)90102-S"
+    },
+    {
+      "target": "doi:10.1016/S0167-2789(00)00043-9"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003849.v1.0.1"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004765.v1.0.0"
+    }
+  ]
+}
