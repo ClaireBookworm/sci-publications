@@ -1,0 +1,37 @@
+{
+  "title": "Reported axial compressibilities account for about one third of the bulk response in mordenite compressed in water and oil",
+  "abstract": "For an orthorhombic crystal the three axial compressibilities sum to the volume compressibility at the same pressure. In six matched water fits for ion-exchanged mordenite, the reported axial sum is 0.312\u20130.376 of the value inferred from the bulk modulus. Six held-out silicone-oil runs give 0.325\u20130.364. The refined lengths reproduce the measured volume strains. The reported coefficients require a scale check before use for absolute strain. The data do not establish a universal correction.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "mordenite",
+    "axial compressibility",
+    "equation of state",
+    "diffraction",
+    "hydration"
+  ],
+  "display": [
+    {
+      "path": "files/closure.png",
+      "caption": "Bulk modulus times the sum of reported axial compressibilities. Lines show simultaneous shifts of one reported uncertainty in all terms. For local derivatives of one orthorhombic cell at one pressure, the product equals one."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1080/14686996.2025.2604928"
+    },
+    {
+      "target": "doi:10.6084/m9.figshare.30911616.v1"
+    }
+  ]
+}
