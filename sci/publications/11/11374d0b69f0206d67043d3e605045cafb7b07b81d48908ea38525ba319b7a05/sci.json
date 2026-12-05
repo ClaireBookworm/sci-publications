@@ -1,0 +1,30 @@
+{
+  "title": "Two inner detector settings predict median diffraction depth within 0.04 mm at two outer settings in one Al–Mg scan series",
+  "abstract": "In four complete electron backscatter diffraction scans on one Al–Mg region, the change in median gradient-fit projection depth between detector settings of 18 and 22 mm predicted the 26 and 30 mm medians with errors of −0.028 and −0.037 mm in equivalent nominal travel. Two of four spatial quarters exceeded 0.04 mm at 30 mm. A subsequent check using the published pixel pitch and nominal travel from 18 mm gave smaller whole-map median errors at both settings for both the gradient and direct-intensity fits. The measurements test transfer between settings in one sequence. Absolute depth and repeatability after reverse travel remain unresolved.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.15210257"
+    },
+    {
+      "target": "doi:10.1016/j.micron.2025.103977"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "electron backscatter diffraction",
+    "detector calibration",
+    "projection center",
+    "aluminium magnesium alloy"
+  ]
+}
