@@ -1,0 +1,15 @@
+{
+  "title": "Exact score intervals for first failure with one extra Antihydra credit",
+  "abstract": "For two exact parity credit rules, the scores that admit first failure of a credit with an infinite continuation funded by one extra credit form the known funded interval with its lower endpoint removed. The lower endpoint is included only when the higher credit pair is (1,0). Ten credit-decreasing return words and six exact terminal covers prove the result. The sharp uniform terminal depths on the stated compact bands are 1, 26, 30, 31, 35 and 36. The theorem gives first-failure witnesses after up to 224 actual parity pins of Antihydra and its companion. Two native seeds realize the pinned halts. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity credits", "beta expansions", "first passage"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:685602272c99ba27877455fbbe5c14cac5713f0fc0ec3ba94fedf42889ceea43"},
+    {"target": "sci:sha256:fac5a31715df7375397141b73ad74e3a9eb33b4076926bf7bcea1267b19e302d"},
+    {"target": "sci:sha256:fbe439cd99ade92ee45203f8b6b4635ef05c906a6da9d9ee93b754c9327e1dfe"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://arxiv.org/abs/1711.10397v1"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
