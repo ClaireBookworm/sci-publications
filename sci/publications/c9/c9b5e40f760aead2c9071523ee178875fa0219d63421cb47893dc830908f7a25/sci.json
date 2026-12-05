@@ -1,0 +1,68 @@
+{
+  "title": "Prime multiples determine the length cost of prescribing a large Egyptian fraction denominator",
+  "abstract": "Let q be prime, L=log q, l=log L, g=b/(L l), and let the cutoff N be comparable to b. For fixed ε,A>0 and (log l)^(1+ε)≤g with b≤L^(1+A), every sufficiently large q admits an expansion of one with exact maximum bq. For almost every prime the least excess above the first consecutive harmonic crossing is of order b/L+L/log(2g), and this upper bound holds at every sufficiently large prime. The least number of q-multiples has typical order L/log(2g). For b≤L^(2−δ), δ>0 fixed, it determines the full excess up to relative o(1) even at exceptional primes. A sparse rational grid gives corresponding length bounds for every numerator at height nb, with L=log n. At cutoff 22 the last prime q for maximum 22q is 822981689. Exactly 20 multiples are compulsory and the minimum full length lies between 60 and 68. The unrestricted pointwise divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "harmonic sums",
+    "prime factors",
+    "additive combinatorics",
+    "rational approximation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of short unit-fraction sums."
+    },
+    {
+      "target": "sci:sha256:2a5efe81ebb732212378921d3837f0c19e18a4f307224cd425ca91cee61d1570",
+      "reason": "Earlier exact-maximum theorem and uniform ordinary completion."
+    },
+    {
+      "target": "sci:sha256:2a75385c99a2fd9b4586b88fc4377c48be8309710d83544fe750cbab7985deb2",
+      "reason": "Sparse grid at fixed powers of log log and earlier theorem for rational numerators."
+    },
+    {
+      "target": "https://arxiv.org/abs/2404.07113v1",
+      "reason": "Two-part rational assembly of Liu and Sawhney."
+    },
+    {
+      "target": "https://doi.org/10.1016/0022-314X(90)90109-5",
+      "reason": "Classical simultaneous bounds of Tenenbaum and Yokota."
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650",
+      "reason": "Earlier count of distinct harmonic subsums."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Prime divisors of differences in a residue collision estimate."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Height lower bound for the full excess."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independently certified k(22)=41 used in the ordinary length lower bound."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Later exact value k(23)=43 and finite control."
+    },
+    {
+      "target": "sci:sha256:18cb259d567d4ef84f9ec1f3d9dade1bf1f88fe9d756114fce98c29a111019a8",
+      "reason": "Comparison with a fixed column at a fourth-power cutoff."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus source for problem 295."
+    }
+  ]
+}
