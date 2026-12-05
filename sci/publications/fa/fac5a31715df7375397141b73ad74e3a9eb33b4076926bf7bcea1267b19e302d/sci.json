@@ -1,0 +1,36 @@
+{
+  "title": "Jointly funded Antihydra words fill the interval from 4/19 to 15/19",
+  "abstract": "If an infinite binary word and its complement both obey the Antihydra credit rule from credit two, the set of their normalized word scores is exactly [4/19,15/19]. Every interior score has a representation in which both credits grow without bound. The exact interval formula also holds with arbitrary nonnegative initial credits of positive sum. A five-prefix sweep has two open ranges of child centers whose in-range parent pulls all lie in the funded interval. Two narrower fixed balanced-block bands each miss at least two pulls throughout the tested range. At depth 20, all five pulls at the stated center contain legal descendant labels whose parent words fail from credit two. They obstruct clearing these holes by moving only credit-two parent labels. The interval theorem concerns arbitrary words and both rooted blank-tape decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "credit invariant",
+    "digit expansions"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:eadd0e3191d4f4bf7b57b63f61a4fa86bd21ec1787080b48af2e485af53a224c"
+    },
+    {
+      "target": "sci:sha256:71f73855b7ba0b624af8ab351209080046597117b17da27087879e6acabff2ff"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    },
+    {
+      "target": "https://doi.org/10.1512/iumj.1981.30.30055"
+    },
+    {
+      "target": "https://doi.org/10.1090/S0002-9947-1988-0961615-4"
+    }
+  ]
+}
