@@ -1,0 +1,13 @@
+{
+  "title": "The Antihydra companion's exact score permits first failures after 85 actual bits",
+  "abstract": "For 59 to 85 pinned parity bits of the Antihydra companion we compute the earliest actual-credit failure in an expansion with its exact real score and both credits funded from three. The clocks are 147, 153, 165 and 174 for ranges 59–62, 63–64, 65–77 and 78–85. At 64 and 72 pins fixed-count score spacing alone excludes earlier clocks. At 80 pins forgetting proper-prefix guards admits a unique earlier word at clock 171, which fails higher credit at test 166. Exact checks cover the whole interval from 224 measured bits. Halting integer seeds in the certified classes can approach the root's real score arbitrarily closely. Both fixed blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "beta expansion", "parity residues", "halting seeds"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:8617bb7954a5d32aa5011a8bd4e08d45c7d18855e7266221e01a09901ae48882"},
+    {"target": "sci:sha256:fac5a31715df7375397141b73ad74e3a9eb33b4076926bf7bcea1267b19e302d"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
