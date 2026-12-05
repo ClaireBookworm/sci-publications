@@ -1,0 +1,22 @@
+{
+  "title": "Inserted midpoint samples had lower sample entropy at equal spacing in four selected ReadyNeuro scans",
+  "abstract": "Sample entropy measures how predictable short signal segments are. We compared two phases of four selected ReadyNeuro brain scans acquired every two seconds and stored every second. One phase follows the acquired grid. The other contains inserted midpoint samples. Both phases had the same spacing and sample count. Cortical sample entropy was lower on the inserted phase by 0.102\u20130.151 natural-log units. Two fixed independent confirmation scans passed a 0.05-unit test after two discovery scans. Raw reruns and alternative pair counters agreed. This is a finite processed-array result. It does not measure a difference in neural activity or identify which preprocessing step caused the gap.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "sample entropy",
+    "temporal interpolation",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.3389/fneur.2024.1331365"
+    },
+    {
+      "target": "doi:10.1152/ajpheart.2000.278.6.H2039"
+    }
+  ]
+}
