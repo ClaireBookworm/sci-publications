@@ -1,0 +1,27 @@
+{
+  "title": "A factor of 0.92 reproduces five published 10,000-cycle heat-capacity curves",
+  "abstract": "In the public RT54 HC/Sm₂O₃ workbook, every stored 10,000-cycle heat-capacity value in five formulations equals the corresponding 5,000-cycle value multiplied by 0.92 within half the fifth decimal place. The five curve pairs include 475 late values. Two other formulations contain deviations. A fresh download and exact decimal checks reproduce the result. The relation describes the numerical archive and does not identify the cause of the shared curve shapes.",
+  "keywords": [
+    "phase change materials",
+    "heat capacity",
+    "thermal cycling",
+    "data provenance"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
