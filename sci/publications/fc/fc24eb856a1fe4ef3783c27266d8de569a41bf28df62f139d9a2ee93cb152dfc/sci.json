@@ -1,0 +1,12 @@
+{
+  "title": "Two disjoint conflicts rule out one launch deletion across 118,159 Antihydra cuts",
+  "abstract": "For a fixed Antihydra launch cohort of 170 roots and two fixed 24-label registers, one deletion permits radius-two decoding exactly through target clock 17,887,529 in the tested range. It fails at all targets from 17,887,530 through 18,005,688. Each allowed path may take at most one charged edge. Two interval calculations agree through the previously studied later cut. A single zero-charge suffix after two pairwise first crossings carries both disjoint conflicts farther. This is a finite obstruction to the specified registers. The blank-tape decision remains open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","credit register","first crossing","funded continuation"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:f41632d925becdcf5a7e254f474214c69f9b0aa63dbd070b46ea314ad097e3a7","reason":"Closest fixed-cut result and exact first-crossing criterion"},
+    {"target":"sci:sha256:e83579bf85044784979a402b68a15229b23bbad42a423b2e2435f780cca1d029","reason":"Fixed shifted-residue register encoders"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Verified machine accelerations"}
+  ]
+}
