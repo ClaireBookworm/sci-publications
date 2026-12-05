@@ -1,0 +1,68 @@
+{
+  "title": "The length cost of a stretched-exponential ceiling on Egyptian fraction denominators",
+  "abstract": "For every fixed 0<α<1, the shortest sum of distinct unit fractions equal to one with denominators in [N, exp(N^α)] exceeds the first consecutive harmonic crossing by Θ_α(N^(1−α)) terms, at every sufficiently large cutoff. This removes the logarithmic factor in the previous upper bound and matches Tienxion’s lower order. With U=log H, log N=o(U), U≤N and g=N/U, we give the uniform upper bound O(g log N/log(2g)). A prime chosen in one residue class clears a whole block of prime powers. Two more unit fractions move the auxiliary prime into smaller factors. For a required maximum bq with b comparable to N and q prime, the excess has order N/log q + (log q)/log N in the polynomial-slack range. We determine how large a prime can serve all residues with two smooth cofactors, and certify the distinct costs of pairing prime factors at cutoffs 22 and 23. The unrestricted pointwise divergence problem remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "height and length",
+    "harmonic sums",
+    "primes in arithmetic progressions",
+    "smooth numbers",
+    "finite fields"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the excess length of a short sum of unit fractions."
+    },
+    {
+      "target": "sci:sha256:56a62f97725529dd614588045e6f826cd01bcf96cd1b56d26bf0c02a97f74a5a",
+      "reason": "Earlier upper bound with an additional logarithm and its prime grid and rational-height lemma."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Theorem 1 and Corollary 1.2 supply the height-dependent lower bound."
+    },
+    {
+      "target": "https://arxiv.org/abs/2108.10878v2",
+      "reason": "Uniform lower prime count in each specified progression, including the exceptional zero case."
+    },
+    {
+      "target": "https://arxiv.org/abs/0705.4256v1",
+      "reason": "Dot products and the two-product covering lemma in a finite field."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Collision count for primes and an independent short rational construction."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.pdf",
+      "reason": "Logarithmic upper bound and density-one lower bound for the unrestricted problem."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent exact cutoff-22 computation."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff-23 computation and positive control."
+    },
+    {
+      "target": "sci:sha256:ea82917a4f1e228613541e83c6e4f2e1f51e3f73f1371aaf7abee0b243ab240a",
+      "reason": "Prime corrections for a fixed dense prefix under smaller ceilings."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Candidate-tail comparison at bounded excess."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus solution of E2232."
+    }
+  ]
+}
