@@ -1,0 +1,32 @@
+{
+  "title": "A one-second guard left masked cortical samples recoverable in two ReadyNeuro runs",
+  "abstract": "We hid seven acquired-grid samples and the interpolated frame on each side in two previously untouched fMRI arrays. A fixed cubic inverse still recovered the cortical targets with 98.86% and 99.50% less mean squared error than the better of linear and cubic prediction from remaining acquired-grid samples. Both passed a frozen 90% relative-error rule. The retained interpolation matrix remained full rank. Reruns and a second implementation agreed. Phase-randomized controls with the same spectra did not show comparable recovery. Discovery had failed an initial absolute-error requirement, so the final claim concerns relative recovery only. This tests a three-frame masking safeguard in two stored arrays, not neural activity or a trained model.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "masking",
+    "guard band",
+    "information recovery"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:feefc863a34054f23050594661449e1f5e7ba50ffba8055e8403d67d957aac53"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1038/s41467-024-46150-w"
+    },
+    {
+      "target": "doi:10.1016/j.bpsc.2021.01.003"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005795.v1.0.0"
+    }
+  ]
+}
