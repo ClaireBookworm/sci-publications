@@ -1,0 +1,48 @@
+{
+  "title": "The sharp prime-density threshold for m fixed ternary Egyptian-fraction constructions is 2^(−m−1)",
+  "abstract": "For every positive integer m, a preassigned list of m ternary weight vectors gives disjoint three-term replacements for a reduced subtotal a/D whenever the fraction of available divisor primes in a fixed linear band exceeds 2^(−m−1) by a fixed margin and log a≤cN^(1/6). The previous result gave the sharp one-vector threshold 1/4 and a finite list of unknown size at each density. Each additional failed vector now costs a factor two in subgroup index, even when character restrictions couple many primes. Hilbert reciprocity supplies a matching common obstruction for every list. At four or more sites one vector suffices at each fixed positive density. For the family (1,1,1,b) the least positive b covering every fixed margin above 1/8 is 3830397. Two implementations check 1018 local prime-index panels and an explicit 50-digit second ternary coefficient. In two subgroups of index eight modulo 8648 it gives 242 and zero normalized solutions. The sharpness examples concern weighted divisor constructions. The pointwise growth of the optimal length excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime divisors",
+    "multiplicative subgroups",
+    "coset sumsets",
+    "Hilbert reciprocity",
+    "diagonal congruences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:d348794bacfb44736b8946e9549bd2ff81aa9b95c35351fb7f2feb6ab8f4f79e",
+      "reason": "Sharp one-vector threshold, Fourier estimates and disjoint-row transfer."
+    },
+    {
+      "target": "sci:sha256:689db6f734e3d650baaa2e60f7931df18a953b5d7fd691fc284a308382b63649",
+      "reason": "Earlier canonical tail numerator theorem."
+    },
+    {
+      "target": "sci:sha256:10c91929e69b210cf1c9fe6988db90acdb4dbe58ebef47e5b8c3bafd0bfeaa39",
+      "reason": "Companion theorem at two replacement sites with actual binary obstructions."
+    },
+    {
+      "target": "https://doi.org/10.1007/978-3-030-56694-4",
+      "reason": "Voight gives Hilbert reciprocity and the local ternary-form obstruction."
+    },
+    {
+      "target": "https://doi.org/10.1515/crelle-2023-0096",
+      "reason": "Prime products and multiplicative subgroup constraints."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Short general unit-fraction constructions of Bloom and van Doorn."
+    }
+  ]
+}
