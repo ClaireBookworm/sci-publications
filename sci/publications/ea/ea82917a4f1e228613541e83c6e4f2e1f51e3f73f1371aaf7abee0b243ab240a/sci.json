@@ -1,0 +1,61 @@
+{
+  "title": "The first height after a dense Egyptian fraction prefix and the square-root threshold for two prime corrections",
+  "abstract": "Keep every denominator from prime p through 2p and leave a gap through 3p. An exact finite residue test gives the first height of a complete unit sum with j further p-multiples, simultaneously through (1−ε)log p/log log p at all large primes. With the number of further sites free, this prefix first completes at height n log n (log log n)^(1+o(1)) at every integer cutoff n. The sharp subquadratic length coefficient 2.595167411… is attained at every ceiling H=o(n²) with H/[n^(3/2)(log n)²] tending to infinity, improving the previous sufficient height 100 n^(7/4). Below n^(3/2)(log n)^α for α<0.043035… the larger coefficient 3.020349046… applies. Thus 1/2 is the threshold power of the ordered suffix budget for the smaller coefficient. At 19 of 22 small prime cutoffs a second prime blocks the first locally feasible binary height. The unrestricted Erdős question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "large sieve",
+    "shifted primes",
+    "bounded denominators",
+    "prime cancellation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:9fb3565809423b144bba7a76800590e6d5ebfe8add1a3f820578e32d2eefcda2"
+    },
+    {
+      "target": "sci:sha256:1889b6c4e4bc205c60b130160400ab5f1beb40b119cc918feaa424ae217599d7"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:43b63c697ed2e7ade3cae5ef543322992f431ec6f4b03abc9a30b6bb233d4e0b"
+    },
+    {
+      "target": "sci:sha256:ab8fa0150c116021858eb1842697d4b27d398f47ae6b78ec0c48d94e75daf20b"
+    },
+    {
+      "target": "sci:sha256:af0c3a4bc0283bbb6dfcf3fbee6c78398b24133dc93650656d482824bdf3f737"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://doi.org/10.1090/S0002-9939-05-07962-1"
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300004708"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    }
+  ]
+}
