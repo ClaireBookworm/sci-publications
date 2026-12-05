@@ -1,0 +1,16 @@
+{
+  "title": "Deciding fixed-size synchronized covers for Antihydra score bands",
+  "abstract": "For a finite alphabet with contracting rational affine score maps and a computable finite list of admissible terminal intervals for each prefix, an exact algorithm decides whether a rational band has a cover of at most a specified number of prefixes. The proof bounds the next prefix length by the uncovered length divided by the remaining budget. Applied to the Antihydra companion, 63 or 64 fixed actual parity bits give sharp request width 144 from band precision 151 onward. The minimum cover sizes are three at precision 151, two at 152, and one at every precision at least 153. Width 144 is excluded at 65 pins. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "discounted sum", "first passage", "interval cover"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question about halting certificates"},
+    {"target": "sci:sha256:c384a542d8b204dc1020179d5298cfb06e36cf59c1179fb3204cb2e712dbed2c", "reason": "Closest width-132 result and earlier two-prefix exclusion"},
+    {"target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45", "reason": "Width-three continuation intervals"},
+    {"target": "sci:sha256:bf4bc5bc2e8ec8235ce1d7e476a94381c28f152cd8f2e4d2794330dd374bf150", "reason": "Height obstruction for switches on the actual integer words"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and formal proof sources"}
+  ]
+}
