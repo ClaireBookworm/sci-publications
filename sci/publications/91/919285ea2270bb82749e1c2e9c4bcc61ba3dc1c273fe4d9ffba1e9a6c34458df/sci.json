@@ -1,0 +1,17 @@
+{
+  "title": "First-return constraints give sharp Antihydra companion widths through 37 pinned bits",
+  "abstract": "In the paired funded request model, fixing 10 through 37 actual companion parity bits gives exact first-passage widths 30, 39, 60, 72, 81 and 90 on pin ranges 10–13, 14–21, 22–23, 24–28, 29–35 and 36–37. The bounds hold throughout the specified measured score bands. The scored-side proof uses a funded tail score bound at a return to credit two, and at 24 pins excludes a second return forced by the first. The witnesses vary their unpinned suffixes. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "discounted sum", "first passage", "parity prefix"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question"},
+    {"target": "sci:sha256:45f3213cd01d866cc529ebd2473030e56129668a6f6bbad88615edc1ad0348c8", "reason": "Closest pinned score theorem"},
+    {"target": "sci:sha256:e1ab3a6864b140af969d82802b41f128e339ba51f28975d28c449a0215596265", "reason": "Width-fifteen replay control"},
+    {"target": "sci:sha256:e11ef6d9f80dd0d4efe42a7573b8316fe66662abd22b27c8d25a76d0c78298eb", "reason": "Width-six replay control and funded score upper bound"},
+    {"target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45", "reason": "Width-three concurrent tail cover"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions and proof sources"}
+  ]
+}
