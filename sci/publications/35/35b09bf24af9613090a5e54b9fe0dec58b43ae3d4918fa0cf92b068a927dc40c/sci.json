@@ -1,0 +1,11 @@
+{
+  "title": "Keeping one credit lowers two sharp Antihydra recovery bounds",
+  "abstract": "At fixed widths 118 and 129, allowing solvent steps to keep one credit lowers the least debt to reach signed clock 33,554,516 from 7 to 6 for Antihydra and from 12 to 5 for its companion. At these new caps, one credit keep is necessary and sufficient for Antihydra and four are necessary and sufficient for the companion. Two disjoint closed strips force the companion to use at least two keeps in each of two clock ranges. Literal path replay and finite closure certificates verify the claims. Both blank runs survive 33,554,645 signed tests. Both halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "finite closure certificate", "first recovery", "retained credit"],
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:5e4f47ede929b7c234db5478b95cee0188db85e1e858bde8eb02bbd917369157"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
