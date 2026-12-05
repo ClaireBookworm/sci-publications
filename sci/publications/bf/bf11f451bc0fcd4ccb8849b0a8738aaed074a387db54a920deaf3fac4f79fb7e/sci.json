@@ -1,0 +1,13 @@
+{
+  "title": "Four anchor-specific observations suffice where every fixed Antihydra schedule needs five",
+  "abstract": "Fix terminal end 20, reverse funding depth four and parity observations through end 12 in the signed Antihydra interval screen. A fixed schedule requires five observations to match all 360,448 full-screen rejections in a period of 1,048,576 anchors. Exactly 25 fixed five-observation schedules match. The sharp bound drops to four when the schedule can vary by anchor. A seven-schedule menu covers every rejection, and the companion's blank entry itself requires four observations for the local test. Two exact methods agree on the full period. The result gives finite local exclusion certificates. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity observations", "open intervals", "exact arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question on checkable halting certificates"},
+    {"target":"sci:sha256:046e18c27e4ae0f4881e4d24eae1a2c3fc546150f1a55c467b5b2b4b76429395","reason":"Closest prior theorem and maximal end-12 class"},
+    {"target":"sci:sha256:89bf3c08c53f635839311cdb95c8342904de85ef76c2d09db4b49d3dc9b92a2c","reason":"Earlier three-observation screen"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and public proof sources"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Classical Collatz parity cylinders"}
+  ]
+}
