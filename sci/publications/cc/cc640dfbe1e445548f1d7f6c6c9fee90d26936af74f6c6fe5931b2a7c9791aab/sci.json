@@ -1,0 +1,14 @@
+{
+  "title": "The width-155 repair leads to a six-phase trap in the companion Antihydra graph",
+  "abstract": "At debt three every path from the reached companion phase at clock 27,688,898 that crosses clock 30,057,870 with widths through 155 uses the same edge. The destination has exactly six reachable phases even with all positive widths and stops at clock 30,057,871. Width 156 is sharp for crossing that next clock from the original phase. The width-156 edge leaves the same source and avoids the trap. Two exact graph scans and a literal strip and trap check verify the claims. The checked companion blank prefix survives 33,554,645 signed tests. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "reachability", "width", "local debt"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:e6a066a6bb80629d0db7532a5aec896a440ee2f44328ffafe8f28d9b9628bc08","reason":"Prior sharp width-155 result and reached start"},
+    {"target":"sci:sha256:40a248b0b40c2f1c652420e19d305a83b2ce51895617165955293c5dd0d42819","reason":"Previous fixed-debt width repairs"},
+    {"target":"sci:sha256:418d308c49df73da7c56c120a9755cd0556052632297dd98b37f729622e7f443","reason":"Blank-origin funded companion join"},
+    {"target":"sci:sha256:5e4f47ede929b7c234db5478b95cee0188db85e1e858bde8eb02bbd917369157","reason":"Sharp depth exceptions under fixed widths"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and formal proof sources"}
+  ]
+}
