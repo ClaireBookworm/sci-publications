@@ -1,0 +1,52 @@
+{
+  "title": "Two, three and four extra prime multiples have different height costs in Egyptian fraction expansions",
+  "abstract": "Retain every multiple of p in [p⁴,3p⁴] in a sum of distinct unit fractions, all denominators at least p⁴. With exactly four further multiples, the least largest denominator has exponent 9/2 in p at almost every prime. At every large prime a family of p nearby cutoffs permutes one harmonic digit. The least heights with two or three further multiples have exponents 11/2 and 5 at almost all its cutoffs. For fixed 0<θ<1/2, exactly p^(2θ+o(1)) cutoffs admit two by p^(5+θ). With at most m further multiples for fixed m≥4, every cutoff in the family needs height at least c_m p^(4+1/(m−2)). At p=13, one of thirteen cutoffs needs two exterior multiples at height 456976 and the other twelve need three. All 25 finite full witnesses and independent checks are supplied. The unrestricted pointwise length question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime powers",
+    "modular hyperbolas",
+    "Kloosterman sums",
+    "largest denominator"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:18cb259d567d4ef84f9ec1f3d9dade1bf1f88fe9d756114fce98c29a111019a8"
+    },
+    {
+      "target": "sci:sha256:2a5efe81ebb732212378921d3837f0c19e18a4f307224cd425ca91cee61d1570"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa164-1-4"
+    },
+    {
+      "target": "https://doi.org/10.1073/pnas.34.5.204"
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300004277"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-95-3-231-260"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    }
+  ]
+}
