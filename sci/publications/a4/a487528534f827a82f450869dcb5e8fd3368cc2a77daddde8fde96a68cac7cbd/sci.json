@@ -1,0 +1,37 @@
+{
+  "title": "Five-gain switches need a starting part above $2^{20}$ on two Antihydra words",
+  "abstract": "Every funded switch with at most five gains on the fixed signed word of Antihydra or its companion has an oriented start counter whose absolute part prime to six exceeds $2^{20}$. The proof covers both orientations and unrestricted gain spacings. An explicit 2-adic estimate bounds the last clock for any fixed gain cap and any fixed cap on that counter part. An exact modular lift below the clock cutoff bounds the gain span. The earlier reduced-height exclusion then rules out the remaining switches. Two independent implementations check the finite certificate. Both blank-tape halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "2-adic valuations",
+    "gain offsets",
+    "credit switches"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:bf4bc5bc2e8ec8235ce1d7e476a94381c28f152cd8f2e4d2794330dd374bf150"
+    },
+    {
+      "target": "sci:sha256:27bca0a54f95460e9ec280f7a6317605293d8e8dbce19f42834cde3dcb775a55"
+    },
+    {
+      "target": "sci:sha256:1287baa568a419a1fad8327779121dad2e6e986ff43e02e4611739047b0db479"
+    },
+    {
+      "target": "https://doi.org/10.1023/A:1015825809661"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
