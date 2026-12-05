@@ -1,0 +1,29 @@
+{
+  "title": "Saved white-matter weights reduce half-variance component counts in two held-out ReadyNeuro scans",
+  "abstract": "Brain-image cleaning often uses time patterns from white matter. The number of patterns can depend on whether each voxel has equal variance. We tested this choice in ReadyNeuro, which supplies standardized signals and saved standard deviations. In two untouched source studies, multiplying 512 standardized white-matter signals by their saved deviations reduced the number of components needed for half the variance from 17 to 9 and from 25 to 16. Both reductions passed a frozen 20 percent threshold and row-subsampling check. Raw-data reruns and a separate numerical calculation agreed. The result concerns selected 300-second processed windows, not a population estimate or proof of better noise removal.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "white matter",
+    "principal component analysis",
+    "variance normalization",
+    "CompCor"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2007.04.042"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.03.028"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002603.v1.0.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002878.v2.0.0"
+    }
+  ]
+}
