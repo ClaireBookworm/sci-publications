@@ -1,0 +1,37 @@
+{
+  "title": "Four copper diffraction peaks narrow at the same reported lattice spacing in two Si/graphite cells",
+  "abstract": "In two of four held-out Si/graphite cells, the fitted copper strain-broadening coefficient differed by at least 0.0030 between early and late scans at exactly the same reported lattice parameter. At the selected spacing in both cells, every late scan had narrower 111, 200, 220 and 311 peaks than every early scan. Other cells measured in the same rounds narrowed as much on average in one case. In the other case, two lines narrowed more than in any peer, but the source flagged noisy electrochemistry. A return in mean lattice spacing alone does not establish recovery of the line profile.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.18710/MXJZMR"
+    },
+    {
+      "target": "doi:10.1039/D5CC04995D"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "copper current collector",
+    "operando diffraction",
+    "line broadening",
+    "lattice strain",
+    "silicon graphite electrodes"
+  ],
+  "display": [
+    {
+      "path": "files/returns.png",
+      "caption": "Each point is a scan. Blue and orange show the first and second halves of the four held cell records. At a repeated horizontal coordinate, the vertical separation measures how much the fitted width coefficient changed."
+    }
+  ]
+}
