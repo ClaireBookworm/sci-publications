@@ -1,0 +1,55 @@
+{
+  "title": "The cost of putting a unit subtotal last in an Egyptian fraction expansion",
+  "abstract": "At cutoff n+1, requiring a final segment of mass 1/n costs (2.595167411…+o(1))n/log n terms above the unrestricted minimum, at every large integer n and with no height ceiling. Requiring that mass in an arbitrary subset costs O(log n). Every full-length minimizer under the order condition uses more than sqrt(n) final terms by a factor tending to infinity. At prime n=p the least attainable final length is between y(p)+2 and y(p)+O(log log p), where y(p) is the first cancelling cofactor endpoint. A prime family attains the additive two at each separately prescribed floor rp+1. At cutoff 15, every shortest ordered list uses eight final terms, while seven suffice after another head. The unrestricted pointwise excess in Erdős problem 295 remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime residues",
+    "ordered final segment",
+    "subquadratic height",
+    "minimum length"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:9fb3565809423b144bba7a76800590e6d5ebfe8add1a3f820578e32d2eefcda2"
+    },
+    {
+      "target": "sci:sha256:a3149176622c1a9aba4727d89cd14fb9963e3ad553c4fde4b29438ff0ead76cc"
+    },
+    {
+      "target": "sci:sha256:ab8fa0150c116021858eb1842697d4b27d398f47ae6b78ec0c48d94e75daf20b"
+    },
+    {
+      "target": "sci:sha256:6a56cc7ed430b83665e852b26389183eea9323e3df991dcaad848d2bb9d1fb12"
+    },
+    {
+      "target": "sci:sha256:2f4feee54ae33363893b2588ef2a7dc21389a0f744d02d4f18469951cb2ab8ed"
+    },
+    {
+      "target": "sci:sha256:7a6a78add2ea9268458a3067641604f4520ea5336c7f9f3d8ffaf529bed225d4"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf"
+    }
+  ]
+}
