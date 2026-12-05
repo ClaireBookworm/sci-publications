@@ -1,0 +1,18 @@
+{
+  "title": "Extra temporal directions in two ReadyNeuro runs contain rounding-scale energy",
+  "abstract": "ReadyNeuro adds one-second frames between measurements acquired every two seconds. We tested whether integer storage adds apparent independent temporal directions. In two new source studies, selected non-saturated cortical traces had full numerical rank. Energy outside the documented cubic interpolation space was only 0.00252\u20130.00355% of total signal energy. Its mean matched the integer-rounding prediction within 0.6%. Both studies passed a frozen test after an earlier technically infeasible confirmation design was replaced prospectively. This is a storage-format result, not evidence for extra independent brain activity. It does not show damage to useful neural estimates.",
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/16202626/"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/25132113/"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
