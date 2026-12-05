@@ -1,0 +1,64 @@
+{
+  "title": "Four far denominators force a stretched-exponential numerator in every shortest Egyptian fraction expansion",
+  "abstract": "In any shortest expansion of one with denominators at least N, retain the sites through U and write the remaining sum as a/D in lowest terms. For each fixed r≥3, if more than r sites remain, then log a exceeds cᵣ N^(1/2−1/r) at every sufficiently large cutoff, uniformly for N+k(N)−1≤U≤exp(N^λ) at each fixed 0<λ<1. Four remaining sites already give log a>cN^(1/6). A previous exponential numerator theorem held on a density-one set at a linear height. We form r replacement sites from products of prime divisors of the actual denominator. A scale-dependent Fourier estimate gives an exponential number of disjoint choices on the identical retained list for smaller numerators. At cutoff one million and slack at most six, forty exact semiprime rows certify a three-term bound for 9216 numerators through height one billion. The unrestricted length excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "tail numerators",
+    "large sieve",
+    "prime products",
+    "exceptional cutoffs",
+    "quadratic nonresidues"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the length of Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:37d693e0bc12328ffb779a8647a5dfb599c89d8f9358a2eba48b85e414bf3431",
+      "reason": "Density-one exponential numerator theorem and harmonic denominator comparison."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Bounded list of candidate tail sums at fixed slack."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent cutoff-22 minimum used for finite controls."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact minimum and control at cutoff 23."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact cutoff-24 minimum and native control."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus solution to E2232."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01218882",
+      "reason": "Siegel–Walfisz input at small frequency orders."
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300004708",
+      "reason": "Classical additive large sieve."
+    },
+    {
+      "target": "https://doi.org/10.1007/s00209-023-03414-3",
+      "reason": "Uniform prime counts including a possible exceptional zero."
+    },
+    {
+      "target": "https://doi.org/10.1515/crelle-2023-0096",
+      "reason": "Prime product residues and subgroup obstructions."
+    }
+  ]
+}
