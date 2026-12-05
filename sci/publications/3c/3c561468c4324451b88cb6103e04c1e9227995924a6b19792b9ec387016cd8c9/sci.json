@@ -1,0 +1,44 @@
+{
+  "title": "Posterior rather than random cortical omission increases projection loss over 50-fold in two held-out ReadyNeuro runs",
+  "abstract": "We removed one quarter of stored cortical voxels from fMRI data in software. Removing a contiguous posterior region changed the cortical average much more than removing the same number at random. After an absolute-error discovery claim failed precision, we froze one relative-error test before opening two new source studies. In their selected rest and cue-exposure runs, posterior omission caused 403.54 and 970.93 times the average projection loss from 100 random omissions. Absolute losses were 6.65% and 3.37% of the full cortical mean variance. Conditional temporal jackknife lower bounds exceeded the frozen 50-fold minimum. Full-input author reruns and a direct least-squares check reproduced the result. This finite-sample measurement result warns that dispersed missing-voxel tests can understate contiguous-coverage sensitivity. It does not estimate neuronal activity, actual acquisition dropout, population prevalence or downstream connectivity error.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "cortical coverage",
+    "global signal",
+    "missing data",
+    "projection loss"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1089/brain.2012.0080"
+    },
+    {
+      "target": "doi:10.4172/2155-6180.1000335"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2009.03.014"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0295142"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5321814/"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/outputs/coverage.png",
+      "caption": "Posterior-quarter versus count-matched random cortical omission. Left: loss ratios and conditional temporal jackknife intervals. Right: absolute losses. There is one selected person and run per study; these intervals are not population uncertainty."
+    }
+  ]
+}
