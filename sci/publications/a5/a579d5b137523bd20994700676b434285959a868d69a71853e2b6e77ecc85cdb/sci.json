@@ -1,0 +1,43 @@
+{
+  "title": "Acquisition-aligned seconds contain more cortical local maxima in four selected ReadyNeuro runs",
+  "abstract": "We tested where strict local peaks occur in four selected cortical fMRI runs acquired every two seconds and stored by ReadyNeuro every second. Two discovery runs supported a frozen test. In two held-out source studies, the median row preference for acquisition-aligned seconds exceeded equal preference by 21.38 and 24.96 percentage points. Conditional time-bootstrap intervals were 20.94\u201321.76 and 24.36\u201325.99 points. Random tie-breaking retained the effect. Exact reruns and a separate array reader agreed. This extends known interpolation signatures to discrete peak timing in these released arrays. It does not measure neural event times or estimate corpus-wide prevalence. Live SCI duplication search was unavailable; novelty coverage is limited.",
+  "keywords": [
+    "fMRI",
+    "ReadyNeuro",
+    "temporal interpolation",
+    "local maxima",
+    "quantization"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:484e56978e423c419188fc485d3b5407138e1df87f964ad68acc40b8fb320dda"
+    },
+    {
+      "target": "doi:10.1109/TSP.2004.839932"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1126/science.1134239"
+    },
+    {
+      "target": "doi:10.1093/pnasnexus/pgaf204"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ]
+}
