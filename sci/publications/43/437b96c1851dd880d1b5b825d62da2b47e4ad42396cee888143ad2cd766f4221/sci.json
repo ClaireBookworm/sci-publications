@@ -1,0 +1,39 @@
+{
+  "title": "Surface height explains most of the potential variance between 156 nm squares on two oxide contact maps",
+  "abstract": "On two oxide contacts used for perovskite solar cells, surface height explained 6–7% of the pixel-scale potential variance. Averaging into 156 nm squares raised that share to 68% on tin oxide and 71% on a held-out titania-coated tin oxide scan. Only 5–6% of the original variance survived the averaging. Displaced maps lost the association. The two scans show a scale-dependent relation between relief and measured potential. Both probe response and real electrical differences remain possible.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.17632/ffzn5x6668.1"
+    },
+    {
+      "target": "doi:10.1016/j.orgel.2019.07.006"
+    },
+    {
+      "target": "doi:10.1016/j.nanoen.2021.106270"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "Kelvin probe force microscopy",
+    "surface potential",
+    "surface relief",
+    "oxide contacts"
+  ],
+  "display": [
+    {
+      "path": "files/scale.png",
+      "caption": "Averaging over 8 pixels per side (156 nm) increases the fraction of between-square potential variance explained by height. The fraction of original potential variance retained falls sharply. Each curve describes one scan."
+    }
+  ]
+}
