@@ -1,0 +1,11 @@
+{
+  "title": "Five KMnF3 archive accessions reuse diffraction runs",
+  "abstract": "The five ISIS RB1510005 accessions list 583 KMnF3 RAW entries on 325 distinct exposure paths in two instrument cycles. Three copies of the 185 K RAW file and six December NeXus pairs with distinct catalog IDs are byte-identical within each comparison. Adjacent run controls differ. The archive labels document cooling through 185 K and no warming between 180 and 190 K, so the recorded near-transition schedule cannot support a same-temperature reciprocal phase-fraction comparison.",
+  "keywords": ["KMnF3", "neutron powder diffraction", "thermal history", "data provenance"],
+  "categories": [{"scheme": "anzsrc2020", "code": "401605"}],
+  "citations": [
+    {"target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"}
+  ]
+}
