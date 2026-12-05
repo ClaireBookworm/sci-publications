@@ -1,0 +1,14 @@
+{
+  "title": "Nine-gain switches on two Antihydra words need a starting part above $2^{24}$",
+  "abstract": "Every funded switch with at most nine gains on the exact signed words of Antihydra and its companion has an absolute starting part prime to six greater than $2^{24}$. The closest theorem uses cap $2^{18}$. The next gain supplies a stronger clock bound, which permits a shorter branch query. Two exact scans leave 195 pairs. Backward division removes all with inverse depth at most 22, and a separate clock-24 magnitude bracket also rejects all. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "modular lifting", "inverse images"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:949a0b9c2073d0005bab2a0680807f3a9fcba26725aa55917e12379d4ad574e6"},
+    {"target": "sci:sha256:f3be240ddd5996fc9edf85e70639d005b5bc46d1c4106c3e256786c89e9f6e23"},
+    {"target": "sci:sha256:bf4bc5bc2e8ec8235ce1d7e476a94381c28f152cd8f2e4d2794330dd374bf150"},
+    {"target": "sci:sha256:1287baa568a419a1fad8327779121dad2e6e986ff43e02e4611739047b0db479"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
