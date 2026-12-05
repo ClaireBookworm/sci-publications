@@ -1,0 +1,47 @@
+{
+  "title": "One funded phase can require any number of gain changes to cross a cut",
+  "abstract": "For each order m at least two, an explicit cut from one funded source in an Antihydra request graph opens after all m designated gain changes. Every proper subset leaves the same cut closed. The construction applies to every positive integer gain, unit spends, and each nonnegative integer debt allowance. A triple is exhibited at width twelve for the two Antihydra reductions. Two exact replay programs check the finite controls and both signed seed directions. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "reachability",
+    "parity observations",
+    "block sensitivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:45b868caf1f07cc344250f1724721a30acecb333ce4b8327bebd1f40a627a3c1",
+      "reason": "Closest single-root pair theorem and existing exclusions"
+    },
+    {
+      "target": "sci:sha256:63882db9d22ba524c2c07e79dd178e2ce5723eafc5ad2e57a8faa6f99d07eb16",
+      "reason": "Arbitrary-order theorem with all entrances"
+    },
+    {
+      "target": "sci:sha256:6848f40f9b929d9a0eb92e86aafdbc1b83e506d70fc17a1079d30c69bbcbf033",
+      "reason": "Endpoint observations and exact score convention"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions and linked proof sources"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity-to-residue method"
+    }
+  ]
+}
