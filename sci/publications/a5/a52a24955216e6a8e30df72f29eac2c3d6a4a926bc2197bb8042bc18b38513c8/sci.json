@@ -1,0 +1,31 @@
+{
+  "title": "A fraction-reference offset leaves a time-dependent error in one NiTi martensite hold",
+  "abstract": "At 100 K and 200 MPa on unloading, one published NiTi hold requires 2.80 percentage points of extra error even after allowing a constant additive fraction offset, the published ±2 K model band, 1.5 points of display-reading error, and three pixels of horizontal placement. The registered five-point forecast missed. A wider timing allowance can remove the primary bound. A separate three-landmark check and exactly solved gain constraints delimit when a joint clock and vertical calibration can account for the discrepancy. All compression histories came from one specimen, and phase fraction was estimated from strain.",
+  "keywords": [
+    "NiTi",
+    "martensite",
+    "isothermal hold",
+    "time-temperature-transformation",
+    "strain calibration"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
