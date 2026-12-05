@@ -1,0 +1,12 @@
+{
+  "title": "Optimal credit registers on two finite Antihydra cuts are cyclic",
+  "abstract": "At Antihydra clock 17886853 every optimum radius-two phase-aware register with realized earns and burns uses one 24-label cycle, with two possible relative shifts. At companion clock 24867750 every optimum register uses a 31-label cycle with one relative shift. The companion burn obligations alone force its long-chain shape. The closest prior proves the minima and gives examples. Exact terminal conflicts, realized internal earns and one anchor per optimum origin determine both update maps and every observed label, up to separate relabeling in each phase. The result gives an exact obstruction to extending a tight register when a further terminal conflicts with one of its shifted residues. The two blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}, {"scheme": "arxiv", "code": "cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "credit register", "finite-state reduction"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Exact campaign target"},
+    {"target": "sci:sha256:9253a6ea600cdfd862953bdf5ddec0fb9a1819ed74d560ebd77f344281c00630", "reason": "Closest prior exact minima and graph definition"},
+    {"target": "sci:sha256:10504680885d52abbb5ef669cef728252bd00117cefa84953f57792e5ee659ec", "reason": "Cut-dependent burn bounds and previous necessary conditions"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Primary machine reductions"}
+  ]
+}
