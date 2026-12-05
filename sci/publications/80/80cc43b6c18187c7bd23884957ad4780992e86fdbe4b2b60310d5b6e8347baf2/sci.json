@@ -1,0 +1,42 @@
+{
+  "title": "A weak diffraction line limits a two-line clock test during Co–28Cr–6Mo aging",
+  "abstract": "Two lines measured in the same 60-second X-ray exposure gave 88% and 25% of their endpoint changes in one cobalt alloy run. The corresponding line-area ratio rose and then fell. This rules out a monotone mixture of two fixed patterns with common gain over the tested interval. In a reserved run, the weaker line changed by 6.94 counting standard errors and failed the required signal level of ten. At this precision, an observed progress gap of 0.542 to 0.584 was needed to resolve a gap greater than 0.15. The held run leaves transfer unresolved. A counting model gives the detection probability for a specified delay at greater detector counts.",
+  "keywords": [
+    "time-resolved diffraction",
+    "cobalt alloy",
+    "transformation kinetics",
+    "counting uncertainty"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.17632/r9h28yz8yz.1"
+    },
+    {
+      "target": "doi:10.1007/s11661-023-07016-w"
+    },
+    {
+      "target": "doi:10.4028/www.scientific.net/MSF.560.23"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/curves.png",
+      "caption": "Two simultaneous line areas normalized to their own changes from step 6 to step 18. CHT11B shows a large mid-run difference. In CHT12, the 27.01° line failed the registered counting precision requirement."
+    }
+  ]
+}
