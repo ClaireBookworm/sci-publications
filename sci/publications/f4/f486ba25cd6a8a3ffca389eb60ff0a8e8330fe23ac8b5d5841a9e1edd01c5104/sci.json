@@ -1,0 +1,36 @@
+{
+  "title": "Equal light output during CsI-assisted perovskite growth spans a peak wavelength difference of at least 126 nm",
+  "abstract": "During vacuum deposition on a CsI layer, the same normalized light output gave early and late emission peaks separated by at least 126.8 nm under local wavelength bracketing. Any calibration from light output alone must then miss one crossing by at least 63.4 nm. An independent source-row calculation reproduced the bound. The largest gap was 90.3 nm on the discovery control and 2.1 nm on the held PbI₂ condition. Each condition contributed one trajectory.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.20392840"
+    },
+    {
+      "target": "doi:10.1016/j.joule.2026.102576"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite growth",
+    "vacuum deposition",
+    "photoluminescence",
+    "emission wavelength"
+  ],
+  "display": [
+    {
+      "path": "files/returns.png",
+      "caption": "Peak wavelength versus area, normalized to the maximum of each deposited film. Points before 2 min are red. At the same light output, early CsI spectra can peak at much shorter wavelengths than later spectra."
+    }
+  ]
+}
