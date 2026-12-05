@@ -1,0 +1,14 @@
+{
+  "title": "Four balanced changes cannot minimally open a rooted Antihydra cut at one score unit",
+  "abstract": "For a tight cut at clock r in the one-root gain-two debt-two Antihydra request graph, measure the affine score through r plus the width W. No block of exactly two gain and two spend changes within one natural score unit opens the cut while every proper subset leaves it closed. A terminal localization proof covers widths at least twelve. Two finite-state closures cover the smaller widths and arbitrary approaches. A width-four witness at larger score error and a one-unit witness with admissibility imposed on the proper subsets show the scope. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "reachability", "affine score"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:11b707c5b07ea65f5749c02171c62abf2520fc18ba8c89cfb90eadfa1bad3d54","reason":"Closest single-root obstruction for gain-only changes"},
+    {"target":"sci:sha256:45b868caf1f07cc344250f1724721a30acecb333ce4b8327bebd1f40a627a3c1","reason":"Single-root gain pairs and exact machine controls"},
+    {"target":"sci:sha256:6848f40f9b929d9a0eb92e86aafdbc1b83e506d70fc17a1079d30c69bbcbf033","reason":"Exact endpoint observations and score convention"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Published machine reductions and verification code"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Parity to residue method"}
+  ]
+}
