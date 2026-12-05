@@ -1,0 +1,12 @@
+{
+  "title": "A sharp nine-test bound at companion Antihydra clock 162",
+  "abstract": "At the companion Antihydra score band of precision 138, the funded interval screen needs exactly nine tests to exclude a first return at signed clock 162 when early observations stop at clock 152. We determine the full seven-test frontier for score precisions 138 to 144 and early deadlines 152 to 159. We also prove a sharp universal cutoff for depth-four terminal-only screening. An independent exact interval replay matches every tested rejection set. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","funded suffix","parity observations","interval arrangement"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question on checkable halting certificates"},
+    {"target":"sci:sha256:abf831a662652b0bedf6f20b1b382b23e417fa458f6e8a24ad1918d645963ea9","reason":"Closest prior result on fixed early schedules and saturation"},
+    {"target":"sci:sha256:a533f5cf817685999a8322af354f49d6604b99a479500f2c56ebcd3de5e9ac0f","reason":"Earlier first-return exclusion and funded endpoint saturation"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and source proofs"}
+  ]
+}
