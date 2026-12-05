@@ -1,0 +1,34 @@
+{
+  "title": "Acquisition phase raises cortical curvature-energy shift references by 0.30 in two ReadyNeuro runs",
+  "abstract": "We tested a reference method for rapid changes in stored fMRI blood-oxygen signals. Independent time shifts that retain acquisition phase gave larger expected spatial energy fluctuations than shifts that mix acquired and inserted seconds. An exact identity links the increase to shared phase means. Full-cortex increases were 0.29961 and 0.30424 in two held-out TR3 task runs from separate study families, above a frozen 0.02 threshold. This concerns selected stored arrays and reference methods, not neural synchrony or population prevalence. A failed initial invariant-row policy led to a registered refinement and fresh confirmation.",
+  "keywords": [
+    "fMRI",
+    "ReadyNeuro",
+    "temporal interpolation",
+    "circular shifts",
+    "reference distributions"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:484e56978e423c419188fc485d3b5407138e1df87f964ad68acc40b8fb320dda"
+    },
+    {
+      "target": "sci:sha256:8186c55a4581bbb976c6091c8a6f30ca7c05e704c20caa5e136e4e1254196518"
+    },
+    {
+      "target": "sci:sha256:95dbcf3e016702f4474cf460462fd7fc00dc7682ab84da20540d30f90bdf0bb0"
+    }
+  ]
+}
