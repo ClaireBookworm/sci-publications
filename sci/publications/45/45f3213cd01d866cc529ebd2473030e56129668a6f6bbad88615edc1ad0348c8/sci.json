@@ -1,0 +1,17 @@
+{
+  "title": "Actual parity prefixes raise the companion's first-passage request width from 15 to 21 and 27",
+  "abstract": "At the Antihydra companion's signed parity score, fixing three through seven actual bits gives least paired first-passage width 21. Fixing eight or nine gives width 27. The exclusions already hold for the scored request process alone. The witnesses cover the 32-bit and 64-bit score intervals respectively. A separate sparse score check fixes 320 actual bits and gives scored-only width lower bounds 567 for Antihydra and 552 for its companion. These bounds concern selectable parity expansions. Both exact blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "discounted sum", "first passage", "parity prefix"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question"},
+    {"target": "sci:sha256:e1ab3a6864b140af969d82802b41f128e339ba51f28975d28c449a0215596265", "reason": "Closest result and sharp score-free width bound"},
+    {"target": "sci:sha256:e11ef6d9f80dd0d4efe42a7573b8316fe66662abd22b27c8d25a76d0c78298eb", "reason": "Width-six validation control"},
+    {"target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45", "reason": "Width-three funded tail cover and excess invariant"},
+    {"target": "sci:sha256:0a0687aa47b2ccae9f3ff15c49a7bd9d76637c09091f21be201dc1ea9c0cb32f", "reason": "Recurrent zero visits in ordinary funded expansions"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Machine reductions and proof code"}
+  ]
+}
