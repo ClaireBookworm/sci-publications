@@ -1,0 +1,23 @@
+{
+  "title": "Phase balancing lowers two-second curvature-energy correlation in two held-out ReadyNeuro runs",
+  "abstract": "ReadyNeuro fills some seconds between acquired MRI images by interpolation. We tested a measure of how the size of rapid cortical signal changes correlates with its value two seconds later. Equalizing the mean squared change separately at acquired-grid and inserted seconds reduced this correlation by 0.224 and 0.285 in two held-out task runs from separate studies. Both passed a rule fixed before confirmation. Exact reruns and time-block, scaling and row-support challenges supported the finite-run result. This concerns selected stored BOLD signals, not a neural mechanism or a population rate.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "curvature energy",
+    "phase balancing",
+    "temporal correlation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:484e56978e423c419188fc485d3b5407138e1df87f964ad68acc40b8fb320dda"
+    }
+  ]
+}
