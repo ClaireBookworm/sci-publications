@@ -1,0 +1,37 @@
+{
+  "title": "A strain-based forecast of austenite loss in DH800 steel fails to transfer to TRIP700",
+  "abstract": "We calibrated two one-parameter forecasts of retained austenite at 2.5% true strain and predicted the fraction near 5%. Reciprocal decay beat exponential decay in all seven DH800 tensile tests, with a median paired error reduction of 0.0666 of the initial austenite. In a reserved grade, TRIP700, it won in three of eight tests and increased median paired error by 0.0312. Matching the fraction remaining at calibration also removed the DH800 advantage at 70% survival. These results bound transfer of a strain-based forecast between two steels and across stages of deformation.",
+  "keywords": [
+    "austenite",
+    "martensitic transformation",
+    "synchrotron diffraction",
+    "tensile strain",
+    "forecast"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4017"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5281/zenodo.10812151"
+    },
+    {
+      "target": "doi:10.1016/j.msea.2024.147724"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/forecast.png",
+      "caption": "One paired forecast score per tensile specimen near 5% true strain. Positive values favor the reciprocal law. Vertical marks show grade medians."
+    }
+  ]
+}
