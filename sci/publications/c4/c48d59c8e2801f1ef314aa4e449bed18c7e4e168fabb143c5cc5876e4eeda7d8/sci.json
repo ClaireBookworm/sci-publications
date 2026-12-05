@@ -1,0 +1,31 @@
+{
+  "title": "Two energy and distance pairs fit six rings in the archived NiTi calibration image",
+  "abstract": "A public nickel titanium diffraction archive gives 73.175 keV in its powder calibration file, while the paper gives 87.1 keV and an approximate detector distance of 1.3 m. On one lanthanum hexaboride image the first six measured rings give spacing errors of +2.11% to +2.35% when 87.1 keV and exactly 1.300 m are used together. At the same energy, a distance calculated from the archived distance times wavelength gives 1.27098 m and places all six lines within 0.17% of their reference spacings. Both distances round to 1.3 m at the precision used in the paper. The low-angle ring positions constrain the combined scale and leave the specimen beam energy unresolved.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.11549306"
+    },
+    {
+      "target": "doi:10.1016/j.actamat.2024.120217"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "powder diffraction",
+    "beam energy",
+    "detector distance",
+    "lanthanum hexaboride",
+    "calibration"
+  ]
+}
