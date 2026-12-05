@@ -1,0 +1,18 @@
+{
+  "title": "Sharp paired first-passage widths after 38 Antihydra parity pins",
+  "abstract": "The Antihydra companion admits paired first passage at sharp request width 117 for 38 through 51 actual parity pins over its 160-bit score band. For 52 through 57 pins the sharp paired width is 123. At 58 pins width 123 is excluded throughout the band. At the positive signed entry the complementary side fails within six pins when it starts at credit two, for every width and score. Starting that side at credit three and surplus one gives sharp width 81 for 38 through 43 pins. Independent exact return searches and literal paired paths verify these claims. The witnesses select unpinned suffixes. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "discounted sum", "first passage", "parity prefix"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question about halting certificates"},
+    {"target": "sci:sha256:919285ea2270bb82749e1c2e9c4bcc61ba3dc1c273fe4d9ffba1e9a6c34458df", "reason": "Closest result through 37 companion pins and the previous forced second excursion"},
+    {"target": "sci:sha256:e11ef6d9f80dd0d4efe42a7573b8316fe66662abd22b27c8d25a76d0c78298eb", "reason": "Width-six control and the funded score bound"},
+    {"target": "sci:sha256:e1ab3a6864b140af969d82802b41f128e339ba51f28975d28c449a0215596265", "reason": "Width-fifteen replay control"},
+    {"target": "sci:sha256:45f3213cd01d866cc529ebd2473030e56129668a6f6bbad88615edc1ad0348c8", "reason": "Width-27 replay control"},
+    {"target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45", "reason": "Width-three common score cover"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions and proof sources"}
+  ]
+}
