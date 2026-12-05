@@ -1,0 +1,14 @@
+{
+  "title": "Odd-count ambiguity with two observed endpoints in the Antihydra reductions",
+  "abstract": "For either signed blank seed, any length-n word with at most 4n/7 odd tests, n at least 1799, has alternatives on both sides of its normalized endpoint score within error (2/3)^n. The alternatives have more than 4n/7 odd tests and preserve the first floor(n/10) and last 11 parity observations. The proof joins a dense return cover to an exact weighted length-25 binary score gap. A separate finite witness check allows n/8 observed bits at each end through sampled clock 128. The alternatives are unguarded histories from other counters. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "endpoint scores", "binary spectra", "digit weight"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:4437442cf1fe737fc936320acd467215142225288254d5872df6d49f74504b21"},
+    {"target": "sci:sha256:6e633a1bde297617293b855069fd0dce031e403e82b5e78c21fd08b114c99282"},
+    {"target": "sci:sha256:d20e7275a679389608b52df1f8be3d71026bac94222bcc13ee51578277ffb6fd"},
+    {"target": "https://arxiv.org/abs/1103.4508"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
