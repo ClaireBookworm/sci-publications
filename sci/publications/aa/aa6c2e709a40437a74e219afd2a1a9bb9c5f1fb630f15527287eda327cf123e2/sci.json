@@ -1,0 +1,19 @@
+{
+  "title": "Known-noise correction reduces added quantization error in two held-out one-second ReadyNeuro runs",
+  "abstract": "Coarse numerical storage can alter measures of how slowly an MRI signal changes. We added controlled quantization to selected cortical BOLD signals in ReadyNeuro. A known noise correction reduced mean absolute one-second lag-correlation error by 66.9% and 94.8% in two held-out study runs. Remaining errors were 0.00538 and 0.00112. Both runs passed a rule fixed before confirmation. The benefit did not meet the same threshold when inserted frames were removed in a sensitivity check. This is a result for the stored one-second signals, not native brain activity or a new quantization theory.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "quantization",
+    "subtractive dither",
+    "temporal correlation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:1179dc20e4b7fed382256b59dda9fe951db50910be75fe6d973bc66fb16c045a"
+    }
+  ]
+}
