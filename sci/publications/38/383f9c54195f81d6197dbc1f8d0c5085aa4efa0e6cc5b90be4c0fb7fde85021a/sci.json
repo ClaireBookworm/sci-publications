@@ -1,0 +1,67 @@
+{
+  "title": "Equal pairs with remote site p(p+1) attain a shortest ordered tail on a zero-density set of primes",
+  "abstract": "At cutoff p+1, minimize the length of a final segment of mass 1/p on a complete Egyptian fraction expansion of one. Let r be the first possible head cofactor endpoint. The proportion of primes in (X,2X] attaining r+2 terms by equal pairs and remote site p(p+1) lies between (log X)^(−2.700661…−o(1)) and (log X)^(−0.270169…+o(1)). The upper estimate allows moving remote multipliers from a growing set. With arbitrary low masses, every fixed slack s≥2 forces height above p^(1+1/s) for sufficiently large primes. At p=33119 the exact minimum length is 17 and the least possible height of a minimum tail is 1059808. Seven of eight low pairs can have the same mass, while eight fail for every positive multiplier. A full head and two independent exact traversals are supplied. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shortest ordered tails",
+    "divisor concentration",
+    "shifted primes",
+    "exact height certificates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic of short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:500a8554a82165b30f67ab2993598c8a6f56a588af1c670efca564bff0ab8c73",
+      "reason": "Closest divisor construction and previous dyadic lower bound at an attained head."
+    },
+    {
+      "target": "sci:sha256:1889b6c4e4bc205c60b130160400ab5f1beb40b119cc918feaa424ae217599d7",
+      "reason": "Unrestricted one-extra-term exclusion at an ordered prime tail."
+    },
+    {
+      "target": "sci:sha256:ab8fa0150c116021858eb1842697d4b27d398f47ae6b78ec0c48d94e75daf20b",
+      "reason": "First cofactor endpoint and its unconditional upper bound."
+    },
+    {
+      "target": "sci:sha256:ea82917a4f1e228613541e83c6e4f2e1f51e3f73f1371aaf7abee0b243ab240a",
+      "reason": "Prior balanced-affine-factor logarithmic obstruction for two corrections."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent original cutoff-22 certificate."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF02392880",
+      "reason": "Nair and Tenenbaum polynomial-value and prime sieves."
+    },
+    {
+      "target": "https://arxiv.org/abs/1102.1643v1",
+      "reason": "Relatively prime irreducible reformulation with the discriminant dependence."
+    },
+    {
+      "target": "https://arxiv.org/abs/2408.03803v4",
+      "reason": "Poisson approximation for small prime factors of shifted primes."
+    },
+    {
+      "target": "https://doi.org/10.1090/S0002-9939-05-07962-1",
+      "reason": "Modular inverse width and balanced factor counts."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus solution."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1",
+      "reason": "Attaining head via the short-interval proposition."
+    }
+  ]
+}
