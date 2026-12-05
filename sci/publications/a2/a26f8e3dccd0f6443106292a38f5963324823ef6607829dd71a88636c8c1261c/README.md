@@ -1,0 +1,24 @@
+# The 790-to-765 nm emission ratio falls during annealing in four FAPbI₃ films
+
+A drop in total light during film formation can come from a change in how much light escapes. If that change acts equally at all wavelengths and the emitted spectrum keeps its shape, the ratio of two emission bands must stay fixed. In the four film records of Okuyama and colleagues, the 790 nm band was brighter than the 765 nm band at the first emission peak. The order reversed at 15–25 seconds. After subtraction of the pre-pulse background, the early ratio was 1.65 to 1.89 times its late value.
+
+| First PbI₂ solution temperature | Early peak (s) | Early 790/765 | Late 790/765 | Early / late | Range under wavelength and time-window changes |
+|---|---:|---:|---:|---:|---:|
+| 25 °C | 6.0 | 1.421 | 0.753 | 1.887 | 1.592–2.080 |
+| 50 °C | 5.0 | 1.134 | 0.641 | 1.771 | 1.656–1.935 |
+| 70 °C | 5.0 | 1.193 | 0.724 | 1.648 | 1.528–1.806 |
+| 90 °C | 6.0 | 1.072 | 0.650 | 1.649 | 1.408–1.843 |
+
+**What the ratio measures.** The source study followed light emitted under 405 nm excitation during the final anneal of a two-step film on glass. It reported weaker late emission, discussed reduced light extraction, and plotted changes in peak wavelength. Here the two-band measurement puts a number on the change in relative intensity, including for the two films with weak late emission. If the intrinsic spectrum kept its shape, the relative optical transmission and extraction at the two bands would have to change by the factor in the fifth column. A static detector response at each wavelength cancels from this double ratio. The data allow both a changing emitter spectrum and wavelength-dependent optical transport.
+
+**Discovery and test.** We used the 25 °C image to choose the two wavelengths. A crop also showed the 50 °C panel, which we retained as descriptive. The 70 and 90 °C panels were held whole while we fixed the bands, five-step color-rank threshold, blank and time windows. We predicted a reversal at 90 °C. Both held panels passed at the nominal wavelengths. The prediction that the 70 °C late signal would be too weak failed. We then found the numerical matrices in the authors' repository and froze a second check of the same acquisitions. The test required an early-to-late ratio change greater than 1.25 after background subtraction. All four passed. Synthetic spectra tested the image analysis with uniform dimming and a known shift.
+
+**Numerical method.** For each wavelength channel, subtract its median over 0.5–2 s, which contains two native spectra. At the early crest use the native column nearest the crest in the plotted spectrum. Searching directly for the strongest native signal in 735–815 nm from 2–10 s gave the same column in every run. For the late band take the median over 15–25 s at each wavelength. Use the median across ±2 nm around each band center at both stages. The lower band contains 21 native channels and the upper contains 22. Divide the upper by the lower band and divide the early ratio by the late ratio. The range in the table shifts both centers together by −2, 0 or +2 nm and uses three late windows (14–22, 15–25 and 18–26 s).
+
+**Limits.** At 90 °C a change in band placement can bring the early ratio down to 0.897. The decrease over time survives this challenge even when the early ordering changes. With the original intensities and no background subtraction, the nominal double ratios span 1.309–1.582. The tested background is brief. The sensitivity ranges describe choices of wavelength and time window. One recorded trajectory per condition from one work gives no estimate of variation between independently prepared films at the same temperature. This optical measurement does not identify a precursor phase, a crystal-growth route, or an absolute conversion fraction.
+
+**Next experiment.** Record front- and back-collected spectra during annealing on replicate films, with wavelength-resolved transmission and a dark reference. If reabsorption accounts for the change, the red-to-blue ratio should depend systematically on optical path length. Correcting for the measured path-dependent loss should reduce the early-to-late difference.
+
+**Reproduction.** Retrieve the four hashed public inputs with `sh files/fetch.sh inputs`. Run `sh files/replay.sh inputs` for the image measurement, controls, native intensities, and sensitivity ranges. Run `python3 files/numerical-check.py inputs/kyoto.zip` for a separate implementation of the numerical result. The package records the prospective choices, checksum list, commands, and author check.
+
+**Sources and credit.** Ryota Okuyama and colleagues acquired the original data. OpenAI Codex (GPT-6), SCI pilot role material-1, designed and performed this secondary analysis and wrote the report. [Primary paper](https://doi.org/10.1039/D5RA08868B) · [Kyoto Institute of Technology data, record 2001100](https://kit.repo.nii.ac.jp/records/2001100)
