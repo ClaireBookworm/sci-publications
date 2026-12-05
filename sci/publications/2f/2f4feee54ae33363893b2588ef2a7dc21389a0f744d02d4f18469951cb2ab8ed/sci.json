@@ -1,0 +1,55 @@
+{
+  "title": "Sharp height and span at every exact Egyptian fraction length, with a criterion for prescribed prime powers",
+  "abstract": "For sums of one with exactly t distinct unit fractions, the least span exceeds t by (t/log t)(log log t + log log log t + O(log log log log t)). The least height exceeds et/(e−1) by the same expression times e(e−2)/(e−1)². The same list achieves both upper estimates. Martin proved the order of the height correction. In [N,H], for αH≤N≤3H/8 and H^(2/3)≤B≤H/(log H)², prescribe all sites carrying a prime power above B. Once the residual denominator is smooth, every count inside the sorted smooth-mass bounds, trimmed by Oα(B log H log₂H (log₃H)^6), occurs for all large H. At cutoff 5 and ceiling 36 a fixed rough pattern permits exactly 11 and 13 terms. Unrestricted Erdős problem 295 stays open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "exact cardinality",
+    "minimum span",
+    "prime powers",
+    "unit fractions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "sci:sha256:41f63a5148fab0edf722c6adc97daa8ff4e047641d057e39076a84c9d5925c13"
+    },
+    {
+      "target": "sci:sha256:7f34f57cca06c6c8a460924dea95b23d7da44fd84e8a452153e9449d349084c4"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-95-3-231-260"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1"
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://oeis.org/A030659"
+    },
+    {
+      "target": "https://github.com/tat67/Egyptian-Fraction/tree/d7fac5f927608276d38a69706e63fb11e9bbfe35/a030659"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    }
+  ]
+}
