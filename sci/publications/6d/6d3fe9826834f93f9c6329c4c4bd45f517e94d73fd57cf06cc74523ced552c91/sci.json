@@ -1,0 +1,15 @@
+{
+  "title": "Linked binary and ternary residues still permit nearly undiminished score gaps",
+  "abstract": "Synthetic base-3/2 score sets can retain almost the full parent gap while matching, for each binary residue, the genuine suffix label. The construction preserves endpoints, reflection and any fixed number of exact prefix steps. Only a vanishing fraction of genuine scores need to move, and the largest normalized displacement tends to zero. The result permits a suffix length ell growing with the initial depth m whenever 3^ell is little-o of (3/2)^m. At fixed ell the result also respects the genuine half-unit global gap cap. In a separate finite census on genuine scores, all eight three-bit suffixes are necessary to detect every wide return-chart overlap with a child score at parent depths 5–23. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "binary spectra", "rational bases", "gap bounds"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:eec3e3360e389ca0d94ff592f1d5e0f81dc6e9398807135b747342f879f30576"},
+    {"target": "sci:sha256:72a74ede0f7d8c1f4d4f015d0ad647dda48f4aee53a54437e9f5ffae7046979d"},
+    {"target": "https://doi.org/10.1007/s00605-010-0192-1"},
+    {"target": "https://arxiv.org/abs/1103.4508"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.1007/BF01475864"}
+  ]
+}
