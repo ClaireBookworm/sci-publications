@@ -1,0 +1,34 @@
+{
+  "title": "Local matching keeps five suffix bits in depth-20 Antihydra score sets",
+  "abstract": "At depth 20, 35,414 fixed score windows can receive distinct reflection pairs while every label keeps its genuine five-bit suffix. The minimum movement radius for these windows is five periods, or 1,215 natural score units. Requiring both members of every donor pair to pass the finite credit guard from credit two raises the minimum to six periods. At arbitrary depth such guarded donors stay a normalized distance of at least 4/19 in the limit from the endpoints, which obstructs vanishing displacement for a full mesh. The unguarded matching extends to a complete linked score set with maximum gap below one half and a central gap of at least three eighths after five exact prefix steps. A local Hall bound also gives synthetic sets with improved displacement at arbitrary depth when the suffix length is logarithmic. Both blank-tape halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "Hall matching",
+    "binary spectra",
+    "prefix credit"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:71f73855b7ba0b624af8ab351209080046597117b17da27087879e6acabff2ff"
+    },
+    {
+      "target": "sci:sha256:8c8605d9218e987bcad68d0b6c9d50929993335e877851cb9040dce8cf2e6db9"
+    },
+    {
+      "target": "https://doi.org/10.1112/jlms/s1-10.37.26"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
