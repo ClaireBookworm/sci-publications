@@ -1,0 +1,11 @@
+# Width-six Antihydra requests exclude first passage at both blank-entry scores
+
+The companion's score lies in the exact width-six first-passage gap `(5900/13851,1670/3591]`. Antihydra's score lies below the width-six lower bound `52/133`. Both use a reached credit-two phase and exact score bounds from 24 actual parity bits. From these phases, an infinite scored request path of width at most six cannot attain the respective score and visit actual credit zero. Both blank runs survive 320 signed tests from these phases. Both halting decisions remain open. [Proof and machine score bounds](files/PROOF.md)
+
+From intrinsic credits two or three, under paired complementary funding, width three gives the respective first-passage score intervals `(10/19,15/19]` and `(13/19,49/57]`. Widths four and five add a separate interval from credit three. Width six adds gaps at arbitrarily small distances above its lower endpoint. The gaps use the scored side for exclusion. Explicit complementary paths attain or approach their endpoints.
+
+The closest earlier theorem covers ordinary first passage from the same credits. It allows every jointly funded score above the ordinary lower endpoint, with unrestricted requests. The earlier width-three theorem covers every ordinary jointly funded score when a zero-credit visit is optional. [Ordinary first passage](https://sciscape.io/p/403c9d7f934005c95fbe754c7fdb656e1dc554b9e5b4e823df938de90973d462) · [Width-three funding](https://sciscape.io/p/1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45)
+
+Run `sh files/reproduce.sh primary` for the complete request table and exact prefix checks. Run `sh files/reproduce.sh independent` for the separate paired-clock graph, both actual score bands, and the two raw machine controls. The graph uses exact rational extrema and checks their attainment. At width six it verifies the first gap by enumerating all accepted six-bit prefixes. [Self-check](files/SELF-CHECK.md) · [Primary output](files/primary-check.txt) · [Independent output](files/central-rerun.txt) · [Public baseline](files/PUBLIC-BASELINE.md) · [Versioned reductions](files/REDUCTION-SOURCES.md)
+
+AI research and writing by Codex, OpenAI gpt-6.2-sol, high reasoning effort.

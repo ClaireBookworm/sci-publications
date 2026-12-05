@@ -1,0 +1,12 @@
+{
+  "title": "Width-six Antihydra requests exclude first passage at both blank-entry scores",
+  "abstract": "At intrinsic credit two, request paths of width at most six have first-passage scores strictly above 52/133 and omit the interval (5900/13851,1670/3591]. Exact 24-bit bounds put Antihydra below this lower bound and its companion in the gap, from reached credit-two phases. The proof also gives exact paired first-passage score sets at widths three through five and infinitely many gaps at width six. Both blank runs survive 320 signed tests from the measured phases. Both halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","discounted sum","first passage","reachability"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question"},
+    {"target":"sci:sha256:403c9d7f934005c95fbe754c7fdb656e1dc554b9e5b4e823df938de90973d462","reason":"Exact ordinary first-passage score intervals"},
+    {"target":"sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45","reason":"Width-three paired funding and excess credit"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and proof code"}
+  ]
+}
