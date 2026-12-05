@@ -1,0 +1,18 @@
+{
+  "title": "The 149-bit Antihydra companion score band needs 47 prefixes at width 147",
+  "abstract": "For the Antihydra companion with 63 or 64 actual parity bits pinned, the 149-bit score band has sharp paired request width 147. Exactly 47 synchronized prefixes cover the band at that width. The previous five-prefix result for the 150-bit band is an exact control. A witnessed extension gives a finite length bound for every prefix that can extend the endpoint farther. Two independent checks use this bound to establish optimal greedy reach. All 13 necessary first returns fail actual pin 65. Exact reached terminal residues exclude them at depths one or two. A magnitude interval from the actual counter at test 64 excludes them at depths 32 to 35. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "first passage", "interval cover", "inverse residue"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question on checkable halting certificates"},
+    {"target": "sci:sha256:e37517758f64928f79649c563f796cf7a78de9d68430bba4d6b7e618d8cdb906", "reason": "Five prefixes at precision 150 and the earlier precision-149 relaxed scan"},
+    {"target": "sci:sha256:0bc3aff5b1cc37b713e277f15fdb0fde2e49c43e32acb1a98310c70169cc29c3", "reason": "Prior fixed-cardinality cover procedure"},
+    {"target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45", "reason": "Funded width-three tail intervals"},
+    {"target": "sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4", "reason": "Prior inverse histories for the exact floor map"},
+    {"target": "sci:sha256:f107891d0a8c276d04f4c2dde7ed4e33e81e5093b4c8218939cd8eba8f313bc1", "reason": "Related actual-word inverse predecessor restrictions"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and proof sources"}
+  ]
+}
