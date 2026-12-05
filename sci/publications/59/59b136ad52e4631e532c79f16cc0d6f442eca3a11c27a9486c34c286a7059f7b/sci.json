@@ -1,0 +1,31 @@
+{
+  "title": "A low-frequency band has a larger cortex\u2013white-matter correlation gap in four ReadyNeuro scans",
+  "abstract": "We compared correlations from a cortical location to opposite, equally distant cortical and white-matter neighbors. In four selected ReadyNeuro resting scans, the cortical-neighbor advantage was larger at 0.01\u20130.08 Hz than at 0.12\u20130.18 Hz. Median differences were 0.04765 and 0.06287 in discovery and 0.03462 and 0.03148 in two reserved source studies. Both reserved scans passed a frozen 0.03 criterion with positive spatial-block interval lower bounds. The direction persisted without shared-cortical-mean regression and after startup trimming. These are finite-scan results, not population estimates or evidence of neural transmission.",
+  "keywords": [
+    "BOLD fMRI",
+    "ReadyNeuro",
+    "gray-white interface",
+    "frequency-specific correlation",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0082107"
+    },
+    {
+      "target": "doi:10.1038/s41467-025-61251-w"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001796.v1.5.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003871.v1.0.2"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002785.v2.0.0"
+    }
+  ]
+}
