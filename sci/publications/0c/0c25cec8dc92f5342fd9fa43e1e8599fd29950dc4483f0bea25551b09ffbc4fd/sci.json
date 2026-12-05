@@ -1,0 +1,12 @@
+{
+  "title": "The DSC baseline changes a UV post-cure heat limit for a polymer printed at 100 °C",
+  "abstract": "In a public polymer calorimetry archive, changing the baseline in the same 125–175 °C window changes the first-heating cumulative heat difference for a 100 °C print from 1.726 to 3.277 J/g. This crosses a registered 3 J/g limit. All four reserved comparisons pass the limit with the endpoint baseline. A wider 120–180 °C window gives 4.036 J/g for the same pair. Independent quadrature and a planted signal with zero net area check the cumulative measure. The archive does not identify batch effects or phase fractions.",
+  "keywords": ["polymer printing", "post-curing", "calorimetry", "baseline sensitivity"],
+  "categories": [{"scheme":"anzsrc2020","code":"401605"}],
+  "citations": [
+    {"target":"sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"},
+    {"target":"sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"},
+    {"target":"sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"},
+    {"target":"sci:sha256:ebd8f3b7946c2908217152b69f1d1dff981e16c7a6cbb52e211f55997b4b8186"}
+  ]
+}
