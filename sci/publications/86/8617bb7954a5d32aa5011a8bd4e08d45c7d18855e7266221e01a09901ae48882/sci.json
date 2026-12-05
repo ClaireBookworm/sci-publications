@@ -1,0 +1,13 @@
+{
+  "title": "The Antihydra companion's exact score admits a failure after 58 actual bits",
+  "abstract": "A word with the exact real score of the Antihydra companion matches its first 58 blank-tape parity bits and fails its actual credit-two guard at test 132. The word and its complement remain funded from credit three. For words with at least 40 actual bits, test 132 is the earliest such failure. With 59 actual bits, no such failure is possible by that clock. Exact checks use the entire interval from 192 actual parity bits. Halting integer seeds sharing the first 58 bits can approximate the companion's real score arbitrarily closely. Both fixed blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "beta expansion", "halting seeds", "parity residues"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:fac5a31715df7375397141b73ad74e3a9eb33b4076926bf7bcea1267b19e302d"},
+    {"target": "sci:sha256:e46041c523b4af2b8a1cfa4b7d46e19741612a9b7a3b06a89abf991bc5ed86a8"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
