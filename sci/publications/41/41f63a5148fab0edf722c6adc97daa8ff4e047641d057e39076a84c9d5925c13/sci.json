@@ -1,0 +1,56 @@
+{
+  "title": "A sparse list of possible numerator divisors for shortest Egyptian fraction partitions",
+  "abstract": "For fixed m,K there are X^o(1) odd squarefree integers, each at least X^c for a constant c>0, that constrain shortest expansions simultaneously at all X≤N≤2X. For N+k(N)−1≤U≤exp(N^λ) and fixed 0<λ<1, partition the sites above U into groups of at least three. If at most m groups meet (4N,∞) and their reduced numerators are at most N^K, one of these numerators is divisible by a listed integer. In every numerator box the proportion of tuples possible anywhere in the interval has a fixed power saving. The closest earlier theorem assumed a fixed prime support. At all 1000000≤N≤2000000 with slack at most six, U≤4·10^12 and marked numerators at most 2048, at least 10856 specified-band primes divide the reduced unmarked sum. An upper-band deficiency forces the two exact numerators 1219 and 1243. Arithmetic-progression triples raise the joint lower bound to 10926. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Dirichlet characters",
+    "multiplicative large sieve",
+    "harmonic sums",
+    "prime divisors",
+    "arithmetic progressions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic of short sums of unit fractions."
+    },
+    {
+      "target": "sci:sha256:7f34f57cca06c6c8a460924dea95b23d7da44fd84e8a452153e9449d349084c4",
+      "reason": "Closest theorem for partitions with restricted joint numerator support."
+    },
+    {
+      "target": "sci:sha256:10c91929e69b210cf1c9fe6988db90acdb4dbe58ebef47e5b8c3bafd0bfeaa39",
+      "reason": "One-block binary obstruction with occupied exterior sites."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Previous independent finite check at cutoff 22."
+    },
+    {
+      "target": "https://arxiv.org/abs/2108.10878v2",
+      "reason": "Interval prime counts with a possible exceptional character."
+    },
+    {
+      "target": "https://www.numdam.org/item/ASNSP_1969_3_23_2_223_0/",
+      "reason": "Large-sieve inequalities for trigonometric polynomials."
+    },
+    {
+      "target": "https://doi.org/10.1112/blms/bdt020",
+      "reason": "Classical binary Egyptian fraction and divisor criterion."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus solution of E2232."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform upper bound and density-one logarithmic excess."
+    }
+  ]
+}
