@@ -1,0 +1,59 @@
+{
+  "title": "A penultimate height bound for ordered Egyptian fraction tails and the full height profile at 33119",
+  "abstract": "For a prime p let r be the first head cofactor endpoint of a complete expansion at cutoff p+1 ending in mass 1/p. In every r+2-site terminal segment the penultimate site is at most p^(365/186+o(1)). Two comparable final sites have maximum at most p^(7/4+o(1)), where comparable means their ratio is p^o(1). A positive moment determinant bounds the denominator and signed compression of any positive set of reciprocals in a short interval. At p=33119 the shortest tail has 17 sites. With one to six multiples of p the exact least heights are p times 33120,185,79,32,42,5911. Six multiples first pass the prime congruence at 3404p, but the remaining eleven sites cannot complete there. Two independent searches certify the gap. A displacement inequality rejects 178308 further finite candidates. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "Hankel determinants",
+    "prime cofactors",
+    "exact height certificates",
+    "arithmetic of reciprocal sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic of short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:383f9c54195f81d6197dbc1f8d0c5085aa4efa0e6cc5b90be4c0fb7fde85021a",
+      "reason": "Closest result, giving the largest-site lower bound, the first 33119 head and the four-carrier minimum."
+    },
+    {
+      "target": "sci:sha256:500a8554a82165b30f67ab2993598c8a6f56a588af1c670efca564bff0ab8c73",
+      "reason": "Explicit 21839 head and shortest terminal length."
+    },
+    {
+      "target": "sci:sha256:ab8fa0150c116021858eb1842697d4b27d398f47ae6b78ec0c48d94e75daf20b",
+      "reason": "Cofactor endpoint and its asymptotic bound."
+    },
+    {
+      "target": "sci:sha256:7d471ccdeece7948259d0e0a3d435c0cadfa77ae62c08dba6abdd8bea07d5cb5",
+      "reason": "Signed approximation bounds for a consecutive reciprocal block."
+    },
+    {
+      "target": "sci:sha256:767741a550e633ae5d752d7ba2412c2990d9c6a7935b9d978b0348cbe2bd9b6e",
+      "reason": "Selected signed patterns with nonvanishing moment determinants."
+    },
+    {
+      "target": "sci:sha256:ea82917a4f1e228613541e83c6e4f2e1f51e3f73f1371aaf7abee0b243ab240a",
+      "reason": "First height and balanced-factor restrictions with a dense prescribed prefix."
+    },
+    {
+      "target": "https://arxiv.org/abs/2107.05076v1",
+      "reason": "Finite-pool Egyptian fraction search by greatest prime powers."
+    },
+    {
+      "target": "https://arxiv.org/abs/math/9902004v1",
+      "reason": "Classical Cauchy and Vandermonde determinant evaluations."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus solution."
+    }
+  ]
+}
