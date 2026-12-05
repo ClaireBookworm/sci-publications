@@ -1,0 +1,39 @@
+{
+  "title": "A separated parity bit has sharp saturation thresholds in the funded Antihydra screen",
+  "abstract": "An early parity observation restores rejection to a funded terminal screen that passes every anchor at gap 18 with eight terminal tests. One placement rejects 93,298 of 262,144 anchor residues. At fixed distances of 17 and 19 after the early observation, thresholds of five before the observation are sharp for eight and nine terminal tests respectively. The bound follows from runs of rejecting residues stepped by three. On the companion anchor at clock 138, eight terminal tests and an earlier bit exclude a return to credit two at clock 156. Every single-bit placement passes with seven or fewer terminal tests. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity windows",
+    "funded suffix",
+    "residue coverage"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign question on checkable halting certificates"
+    },
+    {
+      "target": "sci:sha256:a533f5cf817685999a8322af354f49d6604b99a479500f2c56ebcd3de5e9ac0f",
+      "reason": "Closest terminal-only saturation and finite return proof"
+    },
+    {
+      "target": "sci:sha256:1eed671b173f4aabdadacf32d515dad8d8df06bd97ff4fc596b118e6f7b2732c",
+      "reason": "Earlier fixed-census use of separated windows"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact signed machine reductions and source proofs"
+    }
+  ]
+}
