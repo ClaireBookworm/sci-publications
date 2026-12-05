@@ -1,0 +1,28 @@
+{
+  "title": "One PEEK validation trace repeats a rescaled cooling record under a different set label",
+  "abstract": "In two public PEEK calorimetry workbooks, a Figure 2 cooling trace labeled Set A test 3 matches the Figure 7 validation trace labeled Set B test 3. All 5227 times are exactly equal. With one gain of 1.1876981155, the largest absolute crystallinity difference is 5.0 × 10⁻¹⁶. The validation maximum equals the initial reheating estimate of the Figure 2 test. Excluding the repeated curve reduces a guarded shared monotone prediction error floor in Set B from 0.892 to 0.213 percentage points. The files do not establish which label belongs to the original calorimeter program.",
+  "keywords": [
+    "PEEK",
+    "calorimetry",
+    "crystallinity",
+    "thermal history",
+    "validation data"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    }
+  ]
+}
