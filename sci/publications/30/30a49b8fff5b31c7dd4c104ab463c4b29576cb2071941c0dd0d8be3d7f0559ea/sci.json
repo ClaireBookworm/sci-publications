@@ -1,0 +1,29 @@
+{
+  "title": "Early-run white-matter components improved later cortical prediction in two held-out ReadyNeuro resting-state runs",
+  "abstract": "We tested whether a signal relationship learned early in a functional MRI run remains useful later. Five spatial components of eroded white matter were learned from the first half. Their cortical regression weights were also fitted only there. They then predicted cortical BOLD from concurrent white-matter signals in the second half. The baseline used the white-matter mean. Two discovery runs passed a dated plan. Two new source studies then passed the frozen test. Median voxelwise gains in test R-squared were 0.0927 and 0.4146, above the 0.01 minimum. Conditional time-block 95% intervals were 0.0817\u20130.1049 and 0.3809\u20130.4388. Time-shift controls, exact reruns and a separate author arithmetic check passed. Each study contributed one selected person and run. The two-study population interval is wide and crosses zero. The result concerns shared signal in this processed representation. It does not identify physiological noise or establish that removing the predicted signal improves neuroscience measurements.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "white matter",
+    "principal components",
+    "forward prediction",
+    "CompCor"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:4bc15ded3a6cbd09e4f9fb0b37942b7e572f7871b009574881c715b6911fce03"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2007.04.042"
+    },
+    {
+      "target": "doi:10.1002/hbm.24433"
+    },
+    {
+      "target": "doi:10.1016/j.jneumeth.2014.11.015"
+    }
+  ]
+}
