@@ -1,0 +1,13 @@
+{
+  "title": "Four disjoint paths match the two-payment Antihydra cut",
+  "abstract": "On a fixed suffix of the Antihydra blank-tape word, four disjoint physical paths use 1, 2, 2 and 2 extra debt-three edges and match the known four-phase cut. A four-path packing survives removal of any one of the 16 root phases. The exact maximum packings at budgets one and two are two and four for Antihydra, and three and three for its companion. Each packing has a matching cut. An independent replay verifies each literal path against the exact guarded parity word. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "vertex-disjoint paths", "budgeted cuts", "finite certificate"],
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:07bdcc258900d214115e736139705e5a22b8de1d50e9afde57c97966b8fe73d8"},
+    {"target": "sci:sha256:35ac7aafd2f3e62f28cf9447d5bedaecee245482ec85884f415d9844e996cd2e"},
+    {"target": "https://doi.org/10.1145/1868237.1868241"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
