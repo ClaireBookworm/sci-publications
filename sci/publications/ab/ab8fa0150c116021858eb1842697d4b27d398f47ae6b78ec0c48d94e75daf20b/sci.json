@@ -1,0 +1,58 @@
+{
+  "title": "One prescribed prime costs a power of the cutoff in an Egyptian fraction expansion at a fixed denominator ceiling",
+  "abstract": "Fix 0<α<1 and choose any prime 2^N<p<2^(N+1). At the same height p·2^(N^α), requiring denominator p costs N^(1−α+o(1)) terms compared with the free minimum, which has logarithmic harmonic excess. Positive cofactor cancellation gives the lower bound. A two-stage Chinese remainder construction supplies the upper bound and gives every a/b a distinct expansion of Oε(log log b) terms at height b^(1+ε). Across all lengths the first local cofactor cancellation gives the exact minimum height for 2≤N≤p^(1/4−η). At cutoffs 16, 25 and 36 the first primes above 2^N require exact heights 17p, 34p and 50p. The unrestricted pointwise question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prescribed denominator",
+    "prime cofactors",
+    "Chinese remainder theorem",
+    "denominator height"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:2a75385c99a2fd9b4586b88fc4377c48be8309710d83544fe750cbab7985deb2"
+    },
+    {
+      "target": "sci:sha256:d348794bacfb44736b8946e9549bd2ff81aa9b95c35351fb7f2feb6ab8f4f79e"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/capped-excess.md"
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1"
+    },
+    {
+      "target": "https://arxiv.org/abs/2404.07113v1"
+    },
+    {
+      "target": "https://arxiv.org/abs/2512.22083v2"
+    },
+    {
+      "target": "https://tenenb.perso.math.cnrs.fr/PPP/Egyptian.pdf"
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf"
+    }
+  ]
+}
