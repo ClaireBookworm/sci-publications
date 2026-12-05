@@ -1,0 +1,51 @@
+{
+  "title": "Nine terminal digits exclude companion Antihydra returns through clock 156 at score precision 138",
+  "abstract": "Selecting the terminal endpoints before searching earlier bits excludes all linked Antihydra companion first-return candidates through signed clock 156 at 138 bits of score precision and nine terminal digits. The search considers 71 inverse endpoints and visits 125 prefix nodes. A separate word-first comparison generates 35,892 relaxed words. One linked word survives at precision 137 with nine digits, and 24 survive at precision 138 with eight. The integer interval preimage proof transfers the enumeration method to other expanding floor maps. With eight terminal digits the funded endpoint screen excludes no anchor when the score-to-terminal gap is 18 or greater. With nine digits the corresponding gap is 20. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "interval preimage",
+    "discounted score",
+    "first return"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign question on checkable halting certificates"
+    },
+    {
+      "target": "sci:sha256:9aafd3cb3a371b87170f83ba96127df9c394c6108fd664b7db16021818ae93b9",
+      "reason": "Prior end-to-end score certification and shared-cylinder condition"
+    },
+    {
+      "target": "sci:sha256:1eed671b173f4aabdadacf32d515dad8d8df06bd97ff4fc596b118e6f7b2732c",
+      "reason": "Prior two-window certificate on a fixed census"
+    },
+    {
+      "target": "sci:sha256:8243c83ef0fafb27be66446cab04f8d986a4a0bd29f33b9555b370a12174a69f",
+      "reason": "Earlier score-conditioned endpoint lift"
+    },
+    {
+      "target": "sci:sha256:6d3fe9826834f93f9c6329c4c4bd45f517e94d73fd57cf06cc74523ced552c91",
+      "reason": "Earlier scope limit for a distinct linked residue test"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions and proof sources"
+    },
+    {
+      "target": "https://doi.org/10.1017/S0017089500008272",
+      "reason": "Classical rounding-offset method"
+    }
+  ]
+}
