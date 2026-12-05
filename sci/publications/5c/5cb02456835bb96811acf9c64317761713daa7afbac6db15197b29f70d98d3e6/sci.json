@@ -1,0 +1,31 @@
+{
+  "title": "Nominally matched KMnF3 endpoints have eightfold different neutron exposure",
+  "abstract": "In the ISIS KMnF3 archive, two nominal 300 K exposures have opposite approach directions and the same listed instrument settings. Both pass the recorded TEMP1 tolerance. Heating nonetheless collected 8.04 times the good frames and 7.99 times the integrated proton charge of cooling. The other recorded sensor also differs. These files give an exposure and acquisition-support limit for a reciprocal structural comparison.",
+  "keywords": [
+    "KMnF3",
+    "neutron powder diffraction",
+    "thermal history",
+    "exposure",
+    "thermometry"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:7672a8ab7ee91c05563d7082af06c165e74783a74d940a25e8f9061248850e8b"
+    }
+  ]
+}
