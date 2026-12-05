@@ -1,0 +1,40 @@
+{
+  "title": "One-second grids raise a correlation-uncertainty ratio by over 67% in two selected ReadyNeuro runs",
+  "abstract": "A common statistical shortcut uses only correlation between neighboring time points to estimate uncertainty in a brain-signal correlation. We compared this shortcut with the distribution from circular time shifts of the same signals. ReadyNeuro stores many scans on a one-second grid, including values between acquired frames. After a discovery threshold failed, we froze one smaller, 20% increase threshold. Two fresh source studies met it: the one-second to acquisition-aligned grid ratios were 1.675 and 1.689. All 128 selected cortical pairs in each run changed in the predicted direction. Exact author reruns and a direct calculation reproduced the result. This finite-array measurement result does not show that either correction gives valid brain-connection tests or estimate an effect across people.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "temporal interpolation",
+    "autocorrelation",
+    "correlation variance"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.05.011"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.07.045"
+    },
+    {
+      "target": "doi:10.1007/s11682-015-9366-8"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004656.v1.1.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005040.v1.2.0"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
