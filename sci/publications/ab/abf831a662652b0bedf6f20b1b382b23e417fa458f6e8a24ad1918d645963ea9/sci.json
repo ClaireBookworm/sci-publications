@@ -1,0 +1,43 @@
+{
+  "title": "Six tests suffice to exclude either of two companion Antihydra returns",
+  "abstract": "At the companion Antihydra score band of precision 138, a local interval screen needs exactly six early parity observations and terminal inverse tests in total to exclude a first return to credit two at either signed clock 156 or 159. A fixed schedule for both clocks needs seven tests. The proof classifies exact interval cells, and an independent direct intersection reproduces every checked rejecting schedule. A nesting bound explains why this fixed schedule passes the screen at clock 162. The finite result leaves both blank-tape halting decisions open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observations",
+    "funded suffix",
+    "interval arrangement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign question on checkable halting certificates"
+    },
+    {
+      "target": "sci:sha256:495542ef3b4a242509276a232fbce5a2547cfe8c6acc22a92c2ec77477ac53e1",
+      "reason": "Closest one-bit funded screen and saturation proof"
+    },
+    {
+      "target": "sci:sha256:a533f5cf817685999a8322af354f49d6604b99a479500f2c56ebcd3de5e9ac0f",
+      "reason": "Prior first-return certificate and terminal-only screen"
+    },
+    {
+      "target": "sci:sha256:6848f40f9b929d9a0eb92e86aafdbc1b83e506d70fc17a1079d30c69bbcbf033",
+      "reason": "Minimum parity observations for a distinct companion graph cut"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact signed reductions and source proofs"
+    }
+  ]
+}
