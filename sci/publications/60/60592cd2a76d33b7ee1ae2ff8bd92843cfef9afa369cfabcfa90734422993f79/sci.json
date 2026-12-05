@@ -1,0 +1,31 @@
+{
+  "title": "A pulse-width rule transfers between two polymers but misses the long decay at the hot end of the D18 series",
+  "abstract": "A factor of 2.118 from ten PTQ10 crystallization pulses predicted D18 falling half-widths with 13.3% median absolute relative error among thirteen measurable pulses. A symmetric pulse gave 50.4%. At the hot end the tail lengthened. Even fitting a constant to the D18 data leaves at least 71.1% worst-case error with the initial baseline and 64.8% with a trailing baseline. One initial-baseline crossing was missing. Matching ten experimental traces across two source tables resolves inconsistent temperature headers.",
+  "keywords": [
+    "isothermal crystallization",
+    "fast scanning calorimetry",
+    "D18",
+    "PTQ10",
+    "pulse shape"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4017"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.1021/jacs.6c07715"
+    },
+    {
+      "target": "doi:10.5281/zenodo.21719796"
+    }
+  ]
+}
