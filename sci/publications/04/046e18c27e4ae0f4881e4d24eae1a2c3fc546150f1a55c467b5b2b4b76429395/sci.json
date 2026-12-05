@@ -1,0 +1,13 @@
+{
+  "title": "Six early parity observations exactly classify funded Antihydra suffixes",
+  "abstract": "For the signed Antihydra interval screen at terminal end 20 and inverse depth four, end 16 is the earliest observation deadline that recovers actual terminal funding on all signed anchors. The six consecutive observations at ends 11 through 16 suffice. A rational witness cover disproves every fixed schedule of at most five observations ending by 16. Observing every end through 12 excludes 360,448 of the 917,504 anchors with unfunded actual terminal words in one period of 1,048,576 residues. An independent signed scan confirms all counts. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity observations", "funded suffix", "interval screen"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question on checkable halting certificates"},
+    {"target":"sci:sha256:89bf3c08c53f635839311cdb95c8342904de85ef76c2d09db4b49d3dc9b92a2c","reason":"Closest prior fixed screen and its full-period three-bit census"},
+    {"target":"sci:sha256:5884c823ed110fa63adea50f8383668b7929da69128ffd653edece38aac3a457","reason":"Sharp parity observation counts for a different conditioned return event"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and source proofs"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Related classical parity-vector method"}
+  ]
+}
