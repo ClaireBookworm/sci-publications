@@ -1,0 +1,43 @@
+{
+  "title": "The Antihydra companion score first admits paired first passage at width fifteen",
+  "abstract": "From intrinsic credit two and surplus zero on both sides, paired requests of width fourteen or less exclude the companion’s exact 32-bit score band. A width-fifteen word reaches zero and has a funded tail at every score in the band. At that width a witness can match the first two actual parity bits, and matching the third is impossible. A separate sharp one-sided bound gives required widths 501 and 495 for arbitrary first-passage extensions of the two measured 320-bit prefixes. Both blank decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "discounted sum",
+    "first passage",
+    "parity prefix"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign question"
+    },
+    {
+      "target": "sci:sha256:e11ef6d9f80dd0d4efe42a7573b8316fe66662abd22b27c8d25a76d0c78298eb",
+      "reason": "Closest width-six first-passage obstruction"
+    },
+    {
+      "target": "sci:sha256:403c9d7f934005c95fbe754c7fdb656e1dc554b9e5b4e823df938de90973d462",
+      "reason": "Ordinary first-passage interval"
+    },
+    {
+      "target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45",
+      "reason": "Width-three joint funded interval and excess invariant"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Machine reductions and proof code"
+    }
+  ]
+}
