@@ -1,0 +1,28 @@
+{
+  "title": "Two alloy diffraction files reproduce the same plotted compartment",
+  "abstract": "Two public diffraction files for compartments S2_C31 and S2_C32 of an Al–Ti–Nb–Zr–Ta study are identical in both repository releases. The repeated vector contains 2143 points. On the printed angular scale its square-root intensity agrees with the C32 plot at Pearson r = 0.997484, versus 0.517332 for C31. In one window the published maxima differ by 1.738 degrees and the archive maximum is within 0.005 degrees of C32. Vector and raster extraction agree. The two files cannot supply separate evidence for the different published BCC lattice parameters.",
+  "keywords": [
+    "powder diffraction",
+    "file provenance",
+    "lattice parameters",
+    "phase equilibria",
+    "data reproducibility"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc2020",
+      "code": "401605"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    }
+  ]
+}
