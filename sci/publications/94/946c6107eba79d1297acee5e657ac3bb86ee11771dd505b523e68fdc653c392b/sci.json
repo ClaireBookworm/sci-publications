@@ -1,0 +1,33 @@
+{
+  "title": "Echo changes disrupt cortical persistence ranks more than time halves in two ReadyNeuro scans",
+  "abstract": "We compared maps of signal persistence in two selected public fMRI acquisitions. Persistence is correlation with the same signal four stored seconds later. Each acquisition read several echoes after each magnetic excitation. Cortical rankings agreed less across simultaneous echoes than across consecutive time halves of one echo. The agreement gap was 0.146 in a Cambridge resting scan and 0.357 in a frozen Northwestern sensory-task confirmation scan. Both exceeded the 0.10 threshold. This finite-array result concerns the stored measurement and per-echo processing. It does not measure neural timescales or establish a population effect.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "autocorrelation",
+    "rank stability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:93a4d3f5bbf4e747b4b172fe109a2638b2ccc24ccab86920bf962bc422033d68"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.neuroimage.2011.12.028"
+    },
+    {
+      "target": "https://doi.org/10.3389/fnins.2021.619412"
+    },
+    {
+      "target": "https://doi.org/10.1093/cercor/bhae273"
+    }
+  ]
+}
