@@ -1,0 +1,35 @@
+{
+  "title": "Cubic gap filling increases retained-frame correlation error after filtering in two held-out ReadyNeuro scans",
+  "abstract": "Missing-frame interpolation can affect measured frames that remain after filtering. We hid three blocks of 20 stored one-second frames in each of four ReadyNeuro scans. We filled each gap with a cubic spline or a straight line, applied a 0.01\u20130.10 Hz bandpass, and removed the filled frames. The reference filtered the complete measured signal and removed the same frames. In two prospectively held-out scans, the mean mask-wise median increase in absolute cortical-pair correlation error for cubic versus linear filling was 0.0518 and 0.0884. Conditional 95 percent intervals were 0.0477\u20130.0561 and 0.0806\u20130.0957. Exact reruns agreed. Without filtering, the contrast was zero. Shorter gaps reduced the effect. This is a controlled missingness result for selected measured signals, not evidence that linear filling better removes real motion artifacts.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "censoring",
+    "gap interpolation",
+    "temporal filtering",
+    "correlation error"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.08.048"
+    },
+    {
+      "target": "doi:10.1162/imag_a_00257"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.10.044"
+    },
+    {
+      "target": "doi:10.1523/ENEURO.0083-18.2018"
+    },
+    {
+      "target": "doi:10.1038/s41593-025-02037-7"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
