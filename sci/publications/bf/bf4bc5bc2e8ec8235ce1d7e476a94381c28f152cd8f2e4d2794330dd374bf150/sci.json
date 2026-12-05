@@ -1,0 +1,14 @@
+{
+  "title": "Funded switches on two Antihydra words require reduced height above $2^{2600}$",
+  "abstract": "Every funded switch with a positive gain count on the fixed signed word of Antihydra or its companion requires a reduced rational of height greater than $2^{2600}$. The rational divides the weighted gain numerator by the part of the oriented start counter prime to six. The earlier fixed-gain count gives no upper bound on a switch clock. A terminal congruence and Bugeaud's explicit estimate for two 2-adic logarithms give a late-clock exclusion at bounded height, uniformly over the gain budget. An exact blank-prefix replay excludes the sole early start under that height bound. For one gain the bound applies to the counter part alone. Both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit switches", "2-adic logarithms", "effective bounds"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:27bca0a54f95460e9ec280f7a6317605293d8e8dbce19f42834cde3dcb775a55"},
+    {"target": "sci:sha256:1287baa568a419a1fad8327779121dad2e6e986ff43e02e4611739047b0db479"},
+    {"target": "sci:sha256:ce712152001678ac70493de4e08202e2961fca47f0f4b2cc72366e45529dc5aa"},
+    {"target": "https://doi.org/10.1023/A:1015825809661"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
