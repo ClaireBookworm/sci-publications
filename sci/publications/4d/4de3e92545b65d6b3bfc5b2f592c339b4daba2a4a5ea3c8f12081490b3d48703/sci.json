@@ -1,0 +1,61 @@
+{
+  "title": "A subtotal of 9/p in any shortest expansion at N ≤ p/13 has exactly three terms for almost every prime p ≡ 1 mod 9",
+  "abstract": "Fix an integer a≥3. For almost every prime p, at every cutoff N with eaN/p≤2−(log p)^(-1/1000), any subset of a shortest Egyptian fraction expansion of one of sum a/p has at most three terms. It has exactly three if p is not −1 modulo a. For each fixed l≥2 the bound becomes l+1 when eaN/p≤l−(log p)^(-γ_l) for an explicit γ_l>0. Close divisor ratios of dp+1 with a specified residue give many choices for the smaller sites. If their shared last denominator is occupied, two fresh sites replace two copies of its reciprocal. In a list within fixed slack of the consecutive harmonic crossing, the savings from disjoint qualifying subtotals add and their sum is at most the excess over the minimum. At cutoff 19 every triple of mass 18/1093 shares one last site. The least full-list length permitting four or more sites of that mass is between 38 and 40, compared with the unrestricted minimum 36. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "shifted primes",
+    "shortest expansions",
+    "divisor ratios",
+    "reciprocal subsums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:d2af34ffa9f24d21bf9abe8b5414cdb15c1cfffd7e04397633cffccc880af5d1"
+    },
+    {
+      "target": "sci:sha256:e726178a57d370b57fd5b3d066f5f9297e6d02936d7965342def0508e80f17ea"
+    },
+    {
+      "target": "sci:sha256:2433fddef0f3bed76d01015e3b182683b4759b6d4b8e25a441f1618880bc3911"
+    },
+    {
+      "target": "sci:sha256:17e00c7c497424bc425da95b7b7a63e94d80b7a4b97946beedabc1b0e9647b05"
+    },
+    {
+      "target": "sci:sha256:519ea8e3cd9fa176fc070b8206bc044b2624ad670280fb109ebb94a7dafd5a6a"
+    },
+    {
+      "target": "sci:sha256:8b7302556ee83005828c9b3df36e92fc94c8e9de27251f53645905a37efa68d3"
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56"
+    },
+    {
+      "target": "https://arxiv.org/abs/1107.1010v6"
+    },
+    {
+      "target": "https://arxiv.org/abs/1908.00378v3"
+    },
+    {
+      "target": "https://arxiv.org/abs/2408.03803v2"
+    },
+    {
+      "target": "https://doi.org/10.1112/S0025579300005313"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    }
+  ]
+}
