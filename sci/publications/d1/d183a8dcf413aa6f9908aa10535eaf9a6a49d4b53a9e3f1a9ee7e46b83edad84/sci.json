@@ -1,0 +1,72 @@
+{
+  "title": "A quartet forced at cutoff 22 has a sharp quadratic height for competing prime dilates",
+  "abstract": "On a specified shortest 41-term expansion at cutoff 22, the 37-site exterior forces the quartet 30,40,50,60. Its mass 19/200 admits two triples and 96 quartets at that cutoff before occupancy. Eleven occupied sites are necessary and sufficient. Under prime dilation, each different completion of the scaled subtotal with at most four terms has height at least p(p+48600)/4417 for p>2221673211, with equality on an explicit prime progression. For a general arithmetic-progression subtotal at fixed reduced denominator D, all lengths together permit D^o(1) reduced numerators. The minimum number of denominator primes at length r is asymptotic to r/log r, with twice that constant for odd D. There are four primitive shapes of length at least four at support at most two, and eleven of length at least five at support at most three. The scaled problem has total 1/p. The unrestricted limit for k(N) remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic sums",
+    "arithmetic progressions",
+    "prime divisors",
+    "least common multiples",
+    "exact search"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic of short sums of unit fractions."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent finite optimum at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff 23 and witness."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact cutoff 24 and witness."
+    },
+    {
+      "target": "sci:sha256:41f63a5148fab0edf722c6adc97daa8ff4e047641d057e39076a84c9d5925c13",
+      "reason": "Previous numerator spectrum at fixed progression length."
+    },
+    {
+      "target": "sci:sha256:2f4feee54ae33363893b2588ef2a7dc21389a0f744d02d4f18469951cb2ab8ed",
+      "reason": "Fixed-exterior and two-prime triple comparison."
+    },
+    {
+      "target": "sci:sha256:cd024bd0f7c360b6f5c26535bab2e14ed291ec3e58a52ccfcb330a5b0ebc1913",
+      "reason": "Comparison with prime-power height constraints."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Original Erdős–Straus result."
+    },
+    {
+      "target": "https://doi.org/10.2307/2695513",
+      "reason": "Leading fixed-step lcm constant."
+    },
+    {
+      "target": "https://arxiv.org/abs/1204.5415v2",
+      "reason": "Moving-interval lcm asymptotic."
+    },
+    {
+      "target": "https://doi.org/10.1016/S0019-3577(04)80015-6",
+      "reason": "Number of distinct primes in a progression product."
+    },
+    {
+      "target": "https://arxiv.org/abs/1607.02863v2",
+      "reason": "Prime cancellations for fixed-origin harmonic numbers."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Closest unrestricted excess estimates."
+    }
+  ]
+}
