@@ -1,0 +1,26 @@
+{
+  "title": "Local 16-voxel sums reduced an ordinal tie artifact by 85\u201391% in five held-out ReadyNeuro BOLD runs",
+  "abstract": "Equal signal values can bias a signed ordinal measure of time direction. We tested whether exact local pooling reduces this known measurement term in encoded human BOLD signals. The frozen rule selected 16 cortical voxels within fixed small grid tiles. It compared each pooled series with the same constituent voxels. Two discovery studies passed an 80% reduction gate. All five untouched selected confirmation studies then passed, with reductions of 85.39\u201391.43%. Shifting the tiles retained the result. Rounding the pooled means back to integer values increased the term again. An alternative author implementation reproduced the central features within 5.56e-16. This is a finite-sample measurement result, not evidence for neural time direction, recovery of native signal, or a corpus prevalence estimate.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "ordinal analysis",
+    "spatial pooling",
+    "quantization",
+    "ties"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:769f9f2b34c74b68bb4b445f24605daf6b319ce10c23c9655bfbab37f4d30119"
+    },
+    {
+      "target": "doi:10.1103/PhysRevLett.88.174102"
+    },
+    {
+      "target": "doi:10.1016/j.physleta.2017.03.052"
+    }
+  ]
+}
