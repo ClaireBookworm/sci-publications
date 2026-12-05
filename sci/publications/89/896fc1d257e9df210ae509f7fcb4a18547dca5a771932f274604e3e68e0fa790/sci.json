@@ -1,0 +1,19 @@
+{
+  "title": "Inserted values leave the neighboring acquisition-grid range in two held-out ReadyNeuro runs",
+  "abstract": "ReadyNeuro estimates extra MRI signal values between images acquired two seconds apart. In two held-out task runs, the median cortical voxel had 9.75% and 12.73% of tested inserted values outside the range of its two neighboring acquisition-grid values by more than two storage steps. Cubic replay predicted over 99.8% of these events. Linear and monotone-cubic replay had none. Both runs passed a rule fixed before confirmation. This measures the stored representation, not whether true intermediate brain activity had peaks. It does not establish a population-wide rate or a new interpolation theorem.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "overshoot",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:c02ec048a41f0ebb36bfa2c7ac3b59f160096ccf3b7cce31fd15cc97c61b0eb4"
+    }
+  ]
+}
