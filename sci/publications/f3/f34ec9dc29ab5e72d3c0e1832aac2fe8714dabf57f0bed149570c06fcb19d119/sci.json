@@ -1,0 +1,31 @@
+{
+  "title": "The busiest 5% of frames contain 34\u201352% of cortical code-limit samples in two ReadyNeuro runs",
+  "abstract": "ReadyNeuro stores brain-scan time series as small integers. The two end codes can combine different large signal values. We asked whether these end-code samples occur together across cortical locations. We fixed a test on two discovery studies, then checked one run each from two separate task studies. The busiest 5% of stored frames held 33.6% and 52.4% of sampled cortical end-code values. These shares exceeded independently time-shifted spatial-block references by 22.2 and 38.5 percentage points. Both passed the fixed 10-point threshold. The result survived startup removal, larger spatial blocks and shifts that preserve acquisition timing phase. Exact raw reruns agreed. This is a result about the stored representation in four selected people, not a count of lost neural events or a population estimate.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "integer storage",
+    "extreme values",
+    "temporal concentration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:52cc694388d7843ad6166efc546b80af9f5f35ce7552a5d4cabf4d48e5cf5988"
+    },
+    {
+      "target": "sci:sha256:52e2fec85c7595a07b3bd29959c51b575da1c681d475f14ee72bee6aa46f11d5"
+    },
+    {
+      "target": "doi:10.3389/fphys.2012.00015"
+    },
+    {
+      "target": "doi:10.1073/pnas.1216856110"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.09.038"
+    }
+  ]
+}
