@@ -1,0 +1,30 @@
+{
+  "title": "Every 45-minute window in the archived NiTi current trace carries about 16.54 C",
+  "abstract": "A published NiTi hydrogen-charging experiment lists 2.94 C and 45 minutes for its in-situ diffraction specimen. The archive assigns that specimen a current trace with a constant 6.125 mA cathodic setting. Integration gives 35.4473 C over 96.46 minutes. Every continuous 45-minute interval of the linearly interpolated charge counter delivers 16.53662 to 16.53671 C. A time shift alone cannot align the archived electrical dose with the table. A record linking the current channel and the detector exposures is needed to assign charge to the observed peaks.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.11549306"
+    },
+    {
+      "target": "doi:10.1016/j.actamat.2024.120217"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "nickel titanium",
+    "hydrogen charging",
+    "operando diffraction",
+    "charge integration"
+  ]
+}
