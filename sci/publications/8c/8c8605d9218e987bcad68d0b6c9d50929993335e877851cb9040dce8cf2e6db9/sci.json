@@ -1,0 +1,47 @@
+{
+  "title": "Eight balanced edits cannot minimally open a rooted Antihydra cut without a fixed suffix",
+  "abstract": "In the gain-two debt-two Antihydra request graph, take a rooted reference with last arrival r and full horizon r plus the width. Any escaping block of four gain and four spend edits within one natural score unit of the reference has a single deletion that still escapes. This removes the seven-fixed-test hypothesis of the earlier theorem. Exact arithmetic enumerates 6751 support-length pairs. Deletion bounds reduce all widths to at most 24, which two independent state representations exhaust. The result concerns edit necessity at rooted cuts. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity",
+    "reachability",
+    "affine score"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Campaign question"
+    },
+    {
+      "target": "sci:sha256:11c538f21e832de829787b287545379c5f1ca25c9132d2cfbd1ba9ca09d0ca17",
+      "reason": "Closest theorem with seven final tests fixed"
+    },
+    {
+      "target": "sci:sha256:8616bed348fbd9932674dd753a215f21a54faf7a6252fa54b4b826ef55c6a247",
+      "reason": "Closest six-change theorem and cut bounds"
+    },
+    {
+      "target": "sci:sha256:e821add66f2c1f1dba02eca3b0b842a5e62d965f4c1ef47037fc91cd9dacc37b",
+      "reason": "Four-change theorem and positive control"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Published reductions and proof code"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Parity residue method"
+    }
+  ]
+}
