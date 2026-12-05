@@ -1,0 +1,67 @@
+{
+  "title": "The length cost of retaining almost every multiple of a prime in a short Egyptian fraction expansion",
+  "abstract": "At prime p set N=floor(exp(p)) and H=3N. Among expansions of one with distinct denominators in [N,H], the fewest missing multiples of p is asymptotic to d=2N log log log N/(p log N). For every fixed epsilon>0 the shortest list missing at most (1+epsilon)d such sites costs (3−e log 3+o(1))N/p terms above the true capped minimum. Keeping every marked site requires height N(log log N)^(1+o(1)). At N=2^23 two integer checks exclude 7671 of 7897 sampled marked sites below 3N. A second theorem prices the exact count of further p-multiples after the dense prefix [p,2p] and a gap through 3p, including a scale at which reciprocal mass and forbidden prime cofactors both contribute leading terms. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "prime divisors",
+    "minimum length",
+    "restricted denominators",
+    "reciprocal sums"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:ea82917a4f1e228613541e83c6e4f2e1f51e3f73f1371aaf7abee0b243ab240a"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:2f4feee54ae33363893b2588ef2a7dc21389a0f744d02d4f18469951cb2ab8ed"
+    },
+    {
+      "target": "sci:sha256:a3149176622c1a9aba4727d89cd14fb9963e3ad553c4fde4b29438ff0ead76cc"
+    },
+    {
+      "target": "sci:sha256:ab8fa0150c116021858eb1842697d4b27d398f47ae6b78ec0c48d94e75daf20b"
+    },
+    {
+      "target": "sci:sha256:383f9c54195f81d6197dbc1f8d0c5085aa4efa0e6cc5b90be4c0fb7fde85021a"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-95-3-231-260"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://erdosproblemaday.com/day/295-k17-exact"
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    },
+    {
+      "target": "sci:sha256:6956dd9a761c074470d82b4396b081d2316b7e59ac2b3ea2199afc5e66da68a1"
+    },
+    {
+      "target": "https://doi.org/10.1215/ijm/1256049650"
+    },
+    {
+      "target": "sci:sha256:753ad2004d9ad404011f955ab1a8ae09eaba0fb6e6f57dc775fd1de504ec21d6"
+    }
+  ]
+}
