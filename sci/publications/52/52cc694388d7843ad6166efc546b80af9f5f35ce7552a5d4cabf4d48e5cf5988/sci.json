@@ -1,0 +1,33 @@
+{
+  "title": "Rail-bearing cortical traces have over fivefold extra-direction energy in two ReadyNeuro runs",
+  "abstract": "Brain scan archives can add calculated time points between acquired frames. We compared stored cortical traces that reached the integer storage limit with traces far from that limit. In two new ReadyNeuro study runs, the first group had 5.39 and 8.22 times as much energy outside the specified cubic interpolation space. Both passed a frozen fourfold test. The rail-free reference matched integer-rounding noise. The extra energy was only 0.0145\u20130.0247% of centered signal energy in the limit-reaching group. This is a stored-signal finding, not evidence for extra independent brain activity. It does not measure lost neural information.",
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "https://doi.org/10.1002/j.1538-7305.1948.tb01340.x"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6871992/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5589107/"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "https://doi.org/10.18112/openneuro.ds003791.v1.0.0"
+    },
+    {
+      "target": "https://doi.org/10.18112/openneuro.ds004141.v1.0.2"
+    }
+  ],
+  "keywords": [
+    "fMRI",
+    "quantization",
+    "temporal interpolation",
+    "BOLD"
+  ]
+}
