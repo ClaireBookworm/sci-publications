@@ -1,0 +1,14 @@
+{
+  "title": "Two separated suffix windows reject 101 Antihydra companion return candidates",
+  "abstract": "At score precision 137, one inverse trit at clock 139 and seven at the candidate return clock exclude all 101 relaxed Antihydra companion returns through clock 153. Eleven candidates pass both windows separately. Their permitted real scores have empty intersection. Clock 138 gives a second schedule, and both schedules leave three candidates at precision 136. Eight is the least uniform terminal-pair budget that excludes all candidates and requires a joint exclusion. The root census uses 63 pinned bits and the previous 148-bit band. A single fixed five-trit window at clock 143 suffices without the terminal-window constraint. Two exact replays check the finite claims. Both blank-tape decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}, {"scheme": "arxiv", "code": "cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "discounted score", "inverse residue", "first return"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question on checkable halting certificates"},
+    {"target": "sci:sha256:8243c83ef0fafb27be66446cab04f8d986a4a0bd29f33b9555b370a12174a69f", "reason": "The fixed 101-word census and the one-window score precision threshold"},
+    {"target": "sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4", "reason": "Inverse suffix residues for the companion"},
+    {"target": "sci:sha256:b217943b673006d5febdf5e23333e851df825aed0343b63c1552d49591d2e45d", "reason": "Real score and exact rounding offsets for the signed counter map"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and formal proof sources"},
+    {"target": "https://doi.org/10.1017/S0017089500008272", "reason": "Classical rounding offsets for a related integer iteration"}
+  ]
+}
