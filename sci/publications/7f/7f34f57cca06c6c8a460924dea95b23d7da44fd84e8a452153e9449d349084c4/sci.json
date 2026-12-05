@@ -1,0 +1,48 @@
+{
+  "title": "Shortest Egyptian fractions with polynomial block numerators on a fixed prime support have logarithmic excess",
+  "abstract": "Write h(N) for the first consecutive harmonic crossing. Partition the far sites of a shortest list into groups of at least three. If their reduced numerators are at most N^K and R is the product of their distinct odd prime factors, then k(N)−h(N)+log(2R) is at least a positive constant times log N. The height cut U ranges from N+k(N)−1 through exp(N^λ), with K fixed and 0<λ<1 fixed. At bounded excess and bounded R, some numerator is at least exp(c(log N)^2/log log N). The earlier binary theorem treated one marked subtotal. Here signed products of distinct band primes force all obstructing characters through one small common modulus. At N=1000000 and slack at most six, with U≤10^9, marking any disjoint groups of at least three with power-of-two numerators at most 2^21 leaves at least 4390 distinct band primes in the reduced unmarked sum. Two exact computations check all 524288 odd characters. The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "unit fractions",
+    "prime divisors",
+    "Dirichlet characters",
+    "subset products",
+    "shortest representations"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on the arithmetic of short Egyptian fractions."
+    },
+    {
+      "target": "sci:sha256:10c91929e69b210cf1c9fe6988db90acdb4dbe58ebef47e5b8c3bafd0bfeaa39",
+      "reason": "One-block odd-character theorem, baseline prime interval and exact controls."
+    },
+    {
+      "target": "sci:sha256:d348794bacfb44736b8946e9549bd2ff81aa9b95c35351fb7f2feb6ab8f4f79e",
+      "reason": "Previous pole transfer for larger marked groups."
+    },
+    {
+      "target": "https://arxiv.org/abs/2108.10878v2",
+      "reason": "Effective interval prime estimates with a possible exceptional character."
+    },
+    {
+      "target": "https://doi.org/10.1112/blms/bdt020",
+      "reason": "Binary divisor criterion and classical exceptional subgroups."
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-80-3-197-212",
+      "reason": "Classification of odd moduli with a power equal to minus one."
+    },
+    {
+      "target": "https://arxiv.org/abs/1611.04539v3",
+      "reason": "Corrected conditions at powers of two."
+    }
+  ]
+}
