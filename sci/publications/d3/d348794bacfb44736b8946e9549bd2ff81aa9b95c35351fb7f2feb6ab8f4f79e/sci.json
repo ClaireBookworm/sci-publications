@@ -1,0 +1,68 @@
+{
+  "title": "A small subtotal numerator forces almost every prime below eN into the complementary far sum",
+  "abstract": "In a shortest Egyptian fraction expansion of one at cutoff N, mark more than r≥3 denominators above U and write their sum as a/D in lowest terms. For every ε>0, when log a≤cN^(1/2−1/r), the reduced denominator of the unmarked sum above U contains distinct primes up to eN of total log weight at least (e−ε)N. The estimate holds at all large cutoffs for N+k(N)−1≤U≤exp(N^λ), with fixed 0<λ<1. The previous numerator theorem treated the complete tail. We construct disjoint shorter replacements at any fixed positive density of divisor primes. The fixed weights (1,1,250) suffice at any relative divisor-prime density strictly above one quarter with fixed margin. No smaller last coefficient works for all such densities. Hilbert reciprocity obstructs every fixed ternary vector at limiting density at least one quarter. At cutoff one million, with at most six terms above the harmonic crossing, four or more marked terms of numerator at most 36 force at least 15959 of 17395 tested primes into the complementary reduced denominator through height one billion. The pointwise length excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "subtotal numerators",
+    "prime divisors",
+    "large sieve",
+    "Hilbert reciprocity",
+    "subset products"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:689db6f734e3d650baaa2e60f7931df18a953b5d7fd691fc284a308382b63649",
+      "reason": "The full-tail theorem and the high-order frequency estimate."
+    },
+    {
+      "target": "sci:sha256:37d693e0bc12328ffb779a8647a5dfb599c89d8f9358a2eba48b85e414bf3431",
+      "reason": "Density-one exponential numerator result."
+    },
+    {
+      "target": "sci:sha256:0b119c0eba7019e8cadf77f1d593c323bec1ccf0ebb48c8d57a7b0aaf8759e56",
+      "reason": "Prior restriction on candidate tail sums."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent cutoff-22 certificate for the control lists."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff-23 control."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact cutoff-24 control."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus solution to problem E2232."
+    },
+    {
+      "target": "https://doi.org/10.1007/BF01218882",
+      "reason": "Prime distribution input at logarithmic moduli."
+    },
+    {
+      "target": "https://doi.org/10.1515/crelle-2023-0096",
+      "reason": "Prime-product residue sets and subgroup obstructions."
+    },
+    {
+      "target": "https://doi.org/10.1007/978-3-030-56694-4",
+      "reason": "Hilbert reciprocity and ternary quadratic forms."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform logarithmic upper bound on the shortest length."
+    }
+  ]
+}

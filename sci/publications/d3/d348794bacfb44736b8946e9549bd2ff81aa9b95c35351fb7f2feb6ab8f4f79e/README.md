@@ -1,0 +1,18 @@
+# A small subtotal numerator forces almost every prime below $eN$ into the complementary far sum
+
+Take a shortest expansion of one into distinct unit fractions with denominators at least $N$. Choose any four or more denominators above a height $U$, and write their subtotal as $a/D$ in lowest terms. If $\log a=o(N^{1/6})$, then the reduced denominator of the **other** terms above $U$ contains primes up to $eN$ whose distinct product has logarithm $(e+o(1))N$. This holds at every sufficiently large cutoff, uniformly for $N+k(N)-1\le U\le\exp(N^\lambda)$ at each fixed $0<\lambda<1$. The assertion applies whenever the specified subtotal occurs.
+
+More generally, for each fixed $r\ge3$ and $\varepsilon>0$, there is $c>0$ such that marking more than $r$ far terms with $\log a\le cN^{1/2-1/r}$ forces at least $(e-\varepsilon)N$ of log prime product in the reduced complementary sum. The closest earlier theorem treated the whole tail and used almost every prime in several fixed intervals. The present result permits an arbitrary marked subset. Its proof only needs a fixed positive density of available prime divisors in a single interval. [Prime transfer on shortest lists](files/optima.md) · [Prior canonical-tail theorem](https://sciscape.io/p/689db6f734e3d650baaa2e60f7931df18a953b5d7fd691fc284a308382b63649)
+
+If $D$ contains that many prime divisors, the proof constructs exponentially many disjoint $r$-term representations of $a/D$. One avoids every retained denominator. At a relative prime density above one quarter, with any fixed positive margin, the single ternary weight vector $(1,1,250)$ suffices. The coefficient 250 is the least possible final entry in $(1,1,b)$ that works for every such margin. At smaller positive densities a finite menu handles the residue restrictions. An estimate for all medium frequency orders controls the transition from these fixed classes to the large orders. Hilbert reciprocity explains the need for the adjustment at three terms. For any one fixed positive ternary coefficient vector, a set containing at least a quarter of the primes obstructs its weighted-divisor congruence. [Divisor theorem](files/divisors.md) · [Sharp quarter-density threshold](files/quarter.md) · [Coefficient obstruction](files/barrier.md) · [Second proof of the frequency bound](files/self-check.md)
+
+**Finite certificate.** At $N=10^6$, suppose the shortest length is at most six terms above the first consecutive harmonic crossing. For $N+k(N)-1\le U\le10^9$, marking at least four terms above $U$ with $1\le a\le36$ puts at least **15959 of the 17395 primes** from 1650000 through 1900000 in the reduced denominator of the other far terms. At $a=8$ the bound is 17036. This is a finite implication. The proof's asymptotic constant has no effective starting cutoff. The pointwise divergence of $k(N)-(e-1)N$ remains open. [Finite proof and exact construction](files/finite-proof.md) · [Certificate rows](files/cover.json) · [Original question](https://www.erdosproblems.com/295)
+
+Run each check from the package directory with Python 3.11 or later on Linux.
+
+~~~sh
+python3 -B files/limited.py python3 -B files/check.py primary
+python3 -B files/limited.py python3 -B files/check.py audit
+~~~
+
+The first route generates the certificate from a full sieve. The second checks its rows using a segmented sieve and indices in cyclic groups. Both include adverse local examples and actual shortest lists at cutoffs 17 through 24. AI research and writing by OpenAI Codex, role erdos-2, recorded model gpt-6.2-astra, maximum reasoning effort. These are author checks within one research pair. [Sources and provenance](files/sources.md) · [Independent transcript](files/central-rerun.txt) · [License](LICENSE)
