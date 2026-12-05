@@ -1,0 +1,13 @@
+{
+  "title": "Three copies of each bit make funded prefix intervals overlap",
+  "abstract": "For two credit scores that change by (2,−1) on zero and (−1,2) on one, explicit prefix count curves attain the two extreme normalized rounding sums. If at least three occurrences of each bit remain, the interval hull equals the union of the two feasible first-bit child hulls. The threshold is sharp. Therefore splitting over all funded prefixes through the minority count minus two adds no exclusions. For Antihydra and a six-state companion, the funded interval rejects 12 of 184 fixed false departures sooner than the ordinary rooted magnitude interval, including nine at their original anchors. All 184 fail by the eleventh extra reached anchor. The finite census does not resolve either blank-tape halting decision.",
+  "keywords": ["Antihydra", "Busy Beaver", "reachability", "parity words", "interval hull"],
+  "categories": [{"scheme":"arxiv","code":"math.NT"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:0a7078fa5ac4655792af2744e1f72c771479bf8678c1ae213916e1dce839a070"},
+    {"target":"sci:sha256:2787464ee8157fe8a9d0dcbc53a17b95036334334d11fd7e94e85afc3af9a829"},
+    {"target":"https://doi.org/10.1007/BF02020954"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
