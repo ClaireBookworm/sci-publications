@@ -1,0 +1,37 @@
+{
+  "title": "Strain predicts a weak \u03b5-martensite reflection better than the \u03b1\u2032 fraction in two faster tensile tests of 301LN steel",
+  "abstract": "In 301LN steel, we used a slow tensile specimen to forecast two weak \u03b5-martensite reflections at higher loading rates. Both forecasts used the same early measurement to calibrate each line. At 9.25\u00b0, matching true strain reduced later absolute error by 66% at 0.1/s and 91% at 1/s compared with matching the \u03b1\u2032 fraction. At 0.1/s the reduction averaged over both lines was 58.5%. At 1/s the second line failed the positive calibration rule. The comparison concerns local diffraction signals in these specimens; broadening and texture can affect them.",
+  "keywords": [
+    "martensite",
+    "tensile strain",
+    "301LN",
+    "diffraction",
+    "phase transformation"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4017"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "doi:10.5281/zenodo.8387004"
+    },
+    {
+      "target": "doi:10.1016/j.msea.2024.146481"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/forecast.png",
+      "caption": "Measured 9.25\u00b0 excess and both predictions after calibration at 0.100 true strain. The two panels show separate held specimens."
+    }
+  ]
+}
