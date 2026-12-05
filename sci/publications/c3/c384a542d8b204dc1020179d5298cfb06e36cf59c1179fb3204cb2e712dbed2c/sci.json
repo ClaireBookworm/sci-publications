@@ -1,0 +1,15 @@
+{
+  "title": "Three synchronized prefixes cover the companion's 160-bit score band at width 132",
+  "abstract": "At the Antihydra companion signed entry, fix 58 through 62 actual parity bits. Paired first passage over the 160-bit score band has sharp request width 132. The unique necessary first return at this width violates pin 63. Three synchronized prefixes with width-three continuations cover the entire band. Exact endpoint counts and a length bound exclude any pair of prefixes using the specified tail intervals. The minimum remains three for the 161-bit band. The 162-bit band has a one-prefix certificate. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "discounted sum", "first passage", "interval cover"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question about halting certificates"},
+    {"target": "sci:sha256:7158fb7addc9a979efff6cd1531c0bb6ad6ed96c895f324e0adc82e0f64d9873", "reason": "Prior paired first-passage widths through 57 companion pins"},
+    {"target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45", "reason": "Width-three continuation intervals"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and proof sources"}
+  ]
+}
