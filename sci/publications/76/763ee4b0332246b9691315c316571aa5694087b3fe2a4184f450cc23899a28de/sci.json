@@ -1,0 +1,13 @@
+{
+  "title": "Fixed path packings can fail at the next Antihydra cut",
+  "abstract": "At the next translated cut, three of four fixed Antihydra paths extend disjointly within two more debt-three payments. The fourth terminal phase has no allowed edge. The companion has 30 optimal crossings, all with one payment on each side of the cut, so none is a root with a free suffix. Admitting all optimal crossings restores disjoint continuations for all three fixed companion paths. The signed blank words survive 18,041,881 and 25,449,316 tests. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "vertex-disjoint paths", "inductive invariants", "finite certificate"],
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:0474b6a0594c7b84726abb3302c128e556d0d5747be434cc2379c95d4232393b"},
+    {"target": "sci:sha256:07bdcc258900d214115e736139705e5a22b8de1d50e9afde57c97966b8fe73d8"},
+    {"target": "https://doi.org/10.1145/1868237.1868241"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
