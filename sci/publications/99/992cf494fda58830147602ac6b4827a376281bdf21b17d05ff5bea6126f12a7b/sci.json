@@ -1,0 +1,13 @@
+{
+  "title": "Integer parity rules exclude minimum credit switches for Antihydra and a companion",
+  "abstract": "Antihydra and a second BB(6) holdout share a signed counter and a credit rule. At their reached credit-two entries, with auxiliary credit three, neither fixed parity word can make a minimum-duration switch between zero credit boundaries. A constant parity block would require divisibility by a power of two that exceeds the counter magnitude. For selectable funded expansions, scores admitting infinitely many minimum switches in one word contain a dense countable intersection of open sets but have zero length. Their Hausdorff dimension is between one half and one half plus log(2) divided by six log(3/2). Exact interval and divisibility checks support the proof. The actual runs survive 320 signed tests from the entries. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit switches", "beta expansions", "Hausdorff dimension", "two-adic divisibility"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:0a0687aa47b2ccae9f3ff15c49a7bd9d76637c09091f21be201dc1ea9c0cb32f"},
+    {"target": "sci:sha256:fac5a31715df7375397141b73ad74e3a9eb33b4076926bf7bcea1267b19e302d"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa168-3-4"}
+  ]
+}
