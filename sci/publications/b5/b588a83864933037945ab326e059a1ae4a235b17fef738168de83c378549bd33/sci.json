@@ -1,0 +1,13 @@
+{
+  "title": "A unique menu of three four-observation schedules covers the Antihydra end-12 screen",
+  "abstract": "Fix terminal end 20, reverse funding depth four and parity observations through end 12 in the signed Antihydra interval screen. Three schedules of size four are necessary and sufficient to recover all 360,448 rejections in an anchor period of length 1,048,576. The minimum menu is unique and improves the prior seven-schedule upper bound. Selecting a schedule from it by low anchor bits requires 20 bits. If any four-observation schedule is available, exactly 12 bits are needed. An independent signed scan verifies the menu and the selection table. These are finite local exclusions. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity observations", "hitting set", "exact arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question on checkable halting certificates"},
+    {"target":"sci:sha256:bf11f451bc0fcd4ccb8849b0a8738aaed074a387db54a920deaf3fac4f79fb7e","reason":"Closest result gives the fixed and pointwise observation budgets and a seven-schedule menu"},
+    {"target":"sci:sha256:046e18c27e4ae0f4881e4d24eae1a2c3fc546150f1a55c467b5b2b4b76429395","reason":"Maximal funded screen and exact terminal deadline"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact reductions and public proof sources"},
+    {"target":"https://arxiv.org/abs/2110.11697v2","reason":"Packing and branching for exact hitting set"}
+  ]
+}
