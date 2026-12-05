@@ -1,0 +1,37 @@
+{
+  "title": "False Antihydra departures pass logarithmically growing checks",
+  "abstract": "On each orientation of Antihydra and its companion, false score-zero departures pass forward parity, paid inverse history, and exact early rooted magnitude bounds at observation sizes that grow at least as a constant times the logarithm of the exponent. The clock has the required residue. The next inverse step fails, proving nonreachability. The closest earlier approach holds observation sizes fixed. The proof uses two congruences and a uniform irrational rotation bound from Matveev. Sixteen independent integer replays check the construction. Both blank-tape halting decisions remain open.",
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "reachability",
+    "irrational rotation",
+    "linear forms in logarithms"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "math.NT"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"
+    },
+    {
+      "target": "sci:sha256:8b682f0a9c7d3fa3bbbf11228906f2ad063f845b4a02aee99f6aa613b8a56ac3"
+    },
+    {
+      "target": "sci:sha256:b6b7e2f6cb14ad17ff493aedda81d07fc4335c8c9f681cc8a8d3f642c5ffb8d7"
+    },
+    {
+      "target": "sci:sha256:5dfa6254384867aa0ab0670d5d2e3ff06f489d4f1696e05b4fcd187cb37ec75e"
+    },
+    {
+      "target": "https://doi.org/10.1070/IM2000v064n06ABEH000314"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2"
+    }
+  ]
+}
