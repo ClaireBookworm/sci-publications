@@ -1,0 +1,21 @@
+{
+  "title": "Half-code changes destabilize unregularized cortical partial correlations in two held-out ReadyNeuro runs",
+  "abstract": "We tested how small changes in stored brain-scan values affect estimates of pair association after other signals are removed. Two prospectively held-out ReadyNeuro runs each supplied 316 cortical traces and 599 stored seconds, more time points than the acquisition grid. Changes of at most half an integer storage step changed unregularized partial correlations by root mean square 0.0590 and0.0613. Ordinary correlations changed by less than 0.00044. A fixed 1% ridge term reduced sensitivity to 0.00220 and0.00209. Both passed an unchanged study-level test. Raw reruns and alternative calculations agreed. This is a finite-array sensitivity result, not evidence that ridge estimates recover true brain connections. The high-dimension design and two-person sample limit generalization.",
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:106afeb4b63b3d62a197eeb3d03305c9861c4c25ce4df95e547e511a19bdf586"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.neuroimage.2015.07.039"
+    },
+    {
+      "target": "https://doi.org/10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
