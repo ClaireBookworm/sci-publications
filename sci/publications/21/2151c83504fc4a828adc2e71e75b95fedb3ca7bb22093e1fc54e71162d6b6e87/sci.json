@@ -1,0 +1,42 @@
+{
+  "title": "High quartz limits the oxygen shift of room-temperature variants to 77.1% in one crystal",
+  "abstract": "Two equally occupied local oxygen shifts can cancel in a diffraction average. Their variance still has to fit within the refined displacement tensor. In nine high-quartz states, this gives an upper bound of 75.4\u201377.1% of the measured 298 K shift. The smaller shift measured at 773 K fits every hot tensor. An independent powder series gives a ceiling of 56.3% under the fitted isotropic model, increasing to 97.4% when any anisotropy is allowed at the same trace. A small variance change then admits the full cold split. These bounds distinguish cold and warm reference models without attributing the motion to static disorder.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "quartz",
+    "structural phase transition",
+    "local disorder",
+    "anisotropic displacement parameters"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:28275dd2c7214452a41c03a3d86f021125275479124b6bf5ff2c75bc64c5bb0d"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1127/ejm/2/1/0063"
+    },
+    {
+      "target": "doi:10.1107/S205252061600233X"
+    },
+    {
+      "target": "doi:10.1180/002646101750377524"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/split.png",
+      "caption": "Maximum oxygen shift relative to each work\u2019s 298 K reference. The dashed line marks a full cold shift. The powder trace limit allows all its reported variance along one direction."
+    }
+  ]
+}
