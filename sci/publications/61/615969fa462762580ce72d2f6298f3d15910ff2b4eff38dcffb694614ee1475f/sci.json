@@ -1,0 +1,41 @@
+{
+  "title": "Median-reference regression increased cubic replay error in two ReadyNeuro cortical samples",
+  "abstract": "We tested a numerical consequence of replacing a sampled cortical mean with a spatial median as a shared regression reference. Two discovery scans led to a frozen test in two accession-disjoint source studies and people. In the two confirmation files, median-reference regression raised relative cubic interpolation replay error by 0.02260 and 0.02514 residual standard deviations compared with mean-reference regression. Both exceeded the preset 0.01 threshold. Endpoint-free rows, longer edge exclusions and a fixed target denominator retained the effect. Exact author reruns and a separate least-squares and spline-operator calculation reproduced it. Conditional block ranges were positive but do not describe population uncertainty. This finding concerns selected processed fMRI arrays. It does not show worse neural inference or a better denoising method.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "spatial median",
+    "global reference",
+    "regression"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:d404721029d93a21ed2b7118050e893a220da45e436da7ffff1415597f0af4f7"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.06.078"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0170541"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002687"
+    }
+  ]
+}
