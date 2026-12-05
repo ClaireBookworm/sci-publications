@@ -1,0 +1,12 @@
+{
+  "title": "Tight Antihydra registers allow 163 and 186 consecutive restart roots",
+  "abstract": "For two specified funded restart intervals, the previously classified 24-label Antihydra and 31-label companion registers decode normalized bank within two units for any common arrival from the first 163 and 186 roots, respectively. The same-label relation at any common clock follows from the launch credits alone. At widths 164 and 187, exact stopped-width paths merge with the same label and bank gaps 71 and 93. The companion witnesses both pay zero and the Antihydra witnesses pay one and zero. Both exact 129-root restarts also reach their chosen later targets with zero charge. The blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","credit register","funded restart"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:e83579bf85044784979a402b68a15229b23bbad42a423b2e2435f780cca1d029","reason":"Closest prior optimal encoders and observed-state rigidity"},
+    {"target":"sci:sha256:9253a6ea600cdfd862953bdf5ddec0fb9a1819ed74d560ebd77f344281c00630","reason":"Stopped-width graphs and exact optimal register budgets"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact primary machine reductions"}
+  ]
+}
