@@ -1,0 +1,15 @@
+{
+  "title": "Equal-count spatial averaging raises thalamus-relative-to-putamen BOLD persistence in seven resting runs",
+  "abstract": "Combining MRI signals across space can change a comparison between brain regions. We compared equal numbers of thalamic and putamen voxels in two discovery and five independent confirmation resting runs from ReadyNeuro. Spatial averaging shifted four-second signal autocorrelation more positively in the thalamus in all seven primary comparisons. The confirmation median difference was 0.101 correlation units, with a conditional person-bootstrap 95% interval of 0.037 to 0.235. This passed the frozen 0.02 threshold. Some alternate voxel samples reversed sign, and cortical-global-signal removal reduced the confirmation median below threshold. This is a measurement finding in selected derivatives, not evidence for a difference in neuronal timescales.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
