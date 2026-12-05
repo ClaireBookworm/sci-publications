@@ -1,0 +1,41 @@
+{
+  "title": "Exactly 96 parity observations force the companion Antihydra separated-keep cut",
+  "abstract": "For the companion Antihydra auxiliary debt-two graph at width cap 126, a unique set of 96 parity observations forces the separated-keep entrance cut. Flipping any selected bit individually opens a crossing with every other test in the full window held fixed. Later observations cannot replace a selected bit. A general stopping-deadline criterion gives shortest consecutive prefixes for four cuts. They have lengths 280, 267, 140 and 267, with a common final observed test at 32,585,260. Independent exact replay checks the finite companion blank word through 33,554,645 signed tests. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observations",
+    "first recovery",
+    "reachability certificate"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:a596eb115cff49265374af2be4707a10703c2a1556c592a43350c074dd3e68c1",
+      "reason": "Closest reference and source of the four debt-two cuts"
+    },
+    {
+      "target": "sci:sha256:d205622aaa0bbc0d48523a4091a593da9f1d30c2c82e5f0bd1e417d853081cb7",
+      "reason": "Prior sparse parity observations for a guard certificate"
+    },
+    {
+      "target": "sci:sha256:91ef42a61a5b632bb0aecc3e7a4a5423033c8fb281ae29f1031d2545b65023c8",
+      "reason": "Prior sharp pending-parity requirements for one recovering return"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions and public proof sources"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Classical Collatz parity-vector periodicity, Theorem 1.2 and Corollary 1.3"
+    }
+  ]
+}
