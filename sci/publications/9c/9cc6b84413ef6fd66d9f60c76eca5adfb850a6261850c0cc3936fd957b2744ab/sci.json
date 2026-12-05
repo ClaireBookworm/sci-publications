@@ -1,0 +1,15 @@
+{
+  "title": "All request widths exclude twelve balanced Antihydra cut edits within one score unit",
+  "abstract": "In the tight rooted gain-two, debt-two request graph, a crossing opened by six gain and six spend edits within one natural score unit has a removable edit at every width. Restoring a spend and restarting at a later clean clock gives a width congruence and a minimum spacing of one width plus two between indispensable spends. Exact rational and integer enumeration leave 172 oriented cases, all excluded by the width-four motif. A rooted witness family attains the spacing bound for arbitrary numbers of spends with no score constraint. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "reachability", "balanced edits"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question"},
+    {"target": "sci:sha256:be0f4263e923254d6ea985a74bdd9ec12c5879beb8507329787289f6bffd36dc", "reason": "Closest twelve-edit theorem, initially covering widths 32 and above"},
+    {"target": "sci:sha256:5f6a63fa39622582d4b740efe50fbd03dba5209f0c37ffdabc0aff77b52ef897", "reason": "Original necessary cut bounds and the ten-edit theorem"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reductions and proof code"}
+  ]
+}
