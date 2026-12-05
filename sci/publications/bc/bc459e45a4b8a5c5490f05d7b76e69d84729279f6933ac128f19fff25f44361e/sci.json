@@ -1,0 +1,13 @@
+{
+  "title": "A 12-bit Antihydra selector needs 18 four-observation schedules",
+  "abstract": "Fix terminal end 20, reverse funding depth four and parity observations through end 12 in the signed Antihydra interval screen. A low-bit selector must recover every maximal-screen rejection. Its minimum menu has 18 schedules at precisions 12 through 16, 17 at precision 17, 14 at precision 18, 12 at precision 19, and three at precision 20. An exact phase gap forces every valid schedule to observe end 12 through precision 17. A class at precision 18 admits a schedule that omits it. Signed open-interval checks independently verify both bounds and the observation threshold. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "hitting set", "parity observations", "interval arithmetic"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question on checkable halting certificates"},
+    {"target":"sci:sha256:b588a83864933037945ab326e059a1ae4a235b17fef738168de83c378549bd33","reason":"Closest result gives the unique three-schedule menu and the sharp 12-bit precision bound with unrestricted menus"},
+    {"target":"sci:sha256:bf11f451bc0fcd4ccb8849b0a8738aaed074a387db54a920deaf3fac4f79fb7e","reason":"Prior fixed and pointwise observation budgets for the same screen"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and code and proof sources"},
+    {"target":"https://arxiv.org/abs/2110.11697v2","reason":"Exact hitting set and packing bounds"}
+  ]
+}
