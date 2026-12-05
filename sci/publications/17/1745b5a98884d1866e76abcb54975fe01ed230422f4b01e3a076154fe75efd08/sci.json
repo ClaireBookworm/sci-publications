@@ -1,0 +1,41 @@
+{
+  "title": "Past-fitted phase scales lower later curvature-energy correlation in Japanese reading and visual-localizer BOLD",
+  "abstract": "MRI scans in ReadyNeuro can contain inserted one-second samples. Earlier work found that balancing their alternating energy scales changes a temporal-correlation measure. We tested whether scales fitted only on earlier stored samples also change later samples. After discovery in two tasks, we froze a rule and tested untouched Japanese-reading and visual-localizer runs from separate source projects. The paired median reduction in two-second cortical curvature-energy correlation was0.16310 and0.19351. Both passed the0.10 rule and positive conditional time-block interval rule. Exact reruns, scalar checks, row-support and edge-trimming challenges agreed. This confirms a previously exploratory correction in two new stored runs, not a neural mechanism, fully online calibration or population estimate.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "phase scaling",
+    "curvature energy",
+    "held-forward calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:8186c55a4581bbb976c6091c8a6f30ca7c05e704c20caa5e136e4e1254196518"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:484e56978e423c419188fc485d3b5407138e1df87f964ad68acc40b8fb320dda"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1109/ISBI.2015.7164131"
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.2948-19.2020"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ]
+}
