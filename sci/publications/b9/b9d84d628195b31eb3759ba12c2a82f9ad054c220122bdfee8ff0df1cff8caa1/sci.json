@@ -1,0 +1,58 @@
+{
+  "title": "Spatial pooling retains a phase-dependent shift-reference gap in four ReadyNeuro cortical runs",
+  "abstract": "We tested whether averaging more brain locations removes a timing pattern in resampled fMRI. We compared two random-shift references for squared second temporal differences: one keeps acquisition phase and one ignores it. An exact identity separates their expected spatial-mean variances. Discovery used two task studies. In two untouched study runs, the gap was 0.4070 and 0.4164 in dimensionless energy units. The full-cortex gap retained 100.2% and 103.1% of the 256-voxel gap. Time-block deletions and author reruns passed. Random row-phase offsets removed the gap in sampled rows. Thus spatial averaging did not remove this reference mismatch in these four arrays. This is a measurement result, not evidence of synchronized neural events.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "surrogate reference",
+    "spatial pooling"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:484e56978e423c419188fc485d3b5407138e1df87f964ad68acc40b8fb320dda"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2022.118993"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.09.007"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1109/ISBI.2015.7164131"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002236"
+    },
+    {
+      "target": "doi:10.1016/j.dib.2019.105091"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003707.v1.0.0"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2009.03.014"
+    },
+    {
+      "target": "doi:10.1126/science.1134239"
+    }
+  ]
+}
