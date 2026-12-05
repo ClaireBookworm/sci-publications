@@ -1,0 +1,14 @@
+{
+  "title": "Antihydra's exact score permits first failure after 90 actual parity bits",
+  "abstract": "Fix the first 59 to 90 parity bits of the positive Antihydra blank-tape return at (12,2) and its exact real score. We give the earliest failure clocks from actual credit two among score expansions funded forever from three on both sides. They are 126, 132, 141, 150, 162, 171, 186 and 192 on eight pin ranges. Exact certificates cover the full interval measured from 224 bits. Dropping both proper-prefix guards admits no earlier clock, including no intersection through test 195 after 91 pins. Each boundary witness lifts to a native halting seed, and these residue classes contain halting seeds of arbitrarily close unrestricted score. Both fixed blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "beta expansions", "parity residues", "halting seeds"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:322c53ebc4f19c0a2e9f63c49d602a99d594071dea68167de0109415da26c13d"},
+    {"target": "sci:sha256:8617bb7954a5d32aa5011a8bd4e08d45c7d18855e7266221e01a09901ae48882"},
+    {"target": "sci:sha256:fac5a31715df7375397141b73ad74e3a9eb33b4076926bf7bcea1267b19e302d"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"},
+    {"target": "https://doi.org/10.4064/aa-30-3-241-252"}
+  ]
+}
