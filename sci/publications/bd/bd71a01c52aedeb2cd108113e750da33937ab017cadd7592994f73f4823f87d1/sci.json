@@ -1,0 +1,42 @@
+{
+  "title": "Inserted seconds exceed acquired-grid amplitude bounds in two ReadyNeuro cortical samples",
+  "abstract": "ReadyNeuro inserts time points between acquired MRI volumes. We tested whether these inserted points stay inside the amplitude bounds of the acquired-grid values. After two discovery runs, we froze a test in two untouched studies. In the held-out cortical samples, 15.5% and 23.2% of rows had an inserted-frame absolute peak at least two stored quantization codes above every acquired-grid value. Complete-cortex fractions were 15.2% and 23.9%. Linear filling had no such exceedances. Exact reruns and edge, endpoint-code and row-support checks retained the result. This is a finite-run fact about processed BOLD arrays. It does not show that these peaks are false in the underlying continuous brain signal.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "amplitude envelope",
+    "quantization",
+    "extrema"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:840ae3007feabbed4243bf0c7c0056bc79c36c099442ffa4c1d41fdc0e25c7f5",
+      "reason": "Prior phase-curvature finding motivates a different amplitude-envelope outcome."
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.06.078"
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.2097-17.2017"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6177116/"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
