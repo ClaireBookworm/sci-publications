@@ -1,0 +1,47 @@
+{
+  "title": "Three companion Antihydra cuts need 96 parity observations and one needs 95",
+  "abstract": "Three finite debt-two entrance cuts for the companion Antihydra have the same unique minimum of 96 parity observations. The fourth needs only the 95 odd tests in that set. Each selected bit alone permits escape when flipped, and the selected bits force closure under every other change. A tight width-three one-keep cut shows the limit of this method. Five individually necessary observations leave a two-flip escape, and the exact minimum is six. Independent forward and backward computations verify the claims. The companion blank word survives 33,554,645 signed tests. Both blank-tape decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observations",
+    "sensitivity",
+    "reachability certificate"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:6848f40f9b929d9a0eb92e86aafdbc1b83e506d70fc17a1079d30c69bbcbf033",
+      "reason": "Closest result with the unique separated-keep mask and parity coding"
+    },
+    {
+      "target": "sci:sha256:a596eb115cff49265374af2be4707a10703c2a1556c592a43350c074dd3e68c1",
+      "reason": "The four companion debt-two cuts"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions with formal proof sources"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Classical Collatz parity coding"
+    },
+    {
+      "target": "https://arxiv.org/abs/1907.00847",
+      "reason": "Boolean-function sensitivity and certificate complexity background"
+    }
+  ]
+}
