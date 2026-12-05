@@ -1,0 +1,35 @@
+{
+  "title": "White-matter prediction weights transferred between separate task runs in two held-out ReadyNeuro studies",
+  "abstract": "A relationship between two measured brain signals can change when a scan ends. We tested whether a relationship learned in one functional MRI run remains useful in a separate run of the same person. We learned five spatial components of white-matter signal. We also learned their weights for predicting cortical signal. Both sets of weights were fixed before testing the second run. The model used concurrent white-matter measurements, not future information. It beat a model based on the white-matter mean in two discovery studies. It then passed the frozen test in two new source studies. Median cortical prediction gains were 0.1849 and 0.0249 R\u00b2, above the required 0.01. Conditional time-block intervals were 0.1342\u20130.2107 and 0.0185\u20130.0335. Exact reruns and a second arithmetic method agreed. This result concerns four selected people, including two confirmation people. It shows transfer of shared measured signal. It does not show that the shared signal is noise, or that removing it improves brain measurements.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "white matter",
+    "cross-run transfer",
+    "principal components",
+    "CompCor"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:30a49b8fff5b31c7dd4c104ab463c4b29576cb2071941c0dd0d8be3d7f0559ea"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2007.04.042"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.03.028"
+    },
+    {
+      "target": "doi:10.1073/pnas.1711567115"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2020.117257"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2009.03.014"
+    }
+  ]
+}
