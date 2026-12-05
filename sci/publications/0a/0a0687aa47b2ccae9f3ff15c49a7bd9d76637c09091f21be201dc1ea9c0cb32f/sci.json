@@ -1,0 +1,13 @@
+{
+  "title": "Both Antihydra credit boundaries can recur at every interior score",
+  "abstract": "For the Antihydra parity credit rule and its complement, both credits can visit zero infinitely often along one funded word exactly when its real score is in the interior of the known funded interval. The proof preserves strict residual bounds through an exact first passage and alternates the two credit sides. It also gives sharp low-state clocks of 2, 27, 32, 33, 36 and 37 for a first passage followed by entry to a common width-three request interval. The measured score bands at up to 224 pins in each actual orbit permit such recurrence in a selectable expansion. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "parity credits", "beta expansions", "recurrence"],
+  "categories": [{"scheme":"arxiv","code":"math.NT"}],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target":"sci:sha256:403c9d7f934005c95fbe754c7fdb656e1dc554b9e5b4e823df938de90973d462"},
+    {"target":"sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45"},
+    {"target":"sci:sha256:fac5a31715df7375397141b73ad74e3a9eb33b4076926bf7bcea1267b19e302d"},
+    {"target":"https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
