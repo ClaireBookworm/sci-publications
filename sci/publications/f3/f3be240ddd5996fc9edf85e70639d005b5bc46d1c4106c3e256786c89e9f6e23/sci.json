@@ -1,0 +1,15 @@
+{
+  "title": "Eight-gain switches need a starting part above $2^{24}$ on two Antihydra words",
+  "abstract": "On the exact signed words of Antihydra and its companion, every funded switch with at most eight gains starts with an absolute part prime to six greater than $2^{24}$. The closest theorem has the same part cap and allows seven gains. The new proof restarts an effective clock bound at the last known gain. A width-185 search finds no pair. A second cut schedule and literal replay agree. Both orientations and the specified score-zero and score-one starts are in scope. Both blank-tape decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "credit switch", "modular lifting", "2-adic valuation"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:5d60c3ec4ee3e21962b64b969ba81d5a800c6ef89d51e9d7dcf5df8433ef66df"},
+    {"target": "sci:sha256:a487528534f827a82f450869dcb5e8fd3368cc2a77daddde8fde96a68cac7cbd"},
+    {"target": "sci:sha256:bf4bc5bc2e8ec8235ce1d7e476a94381c28f152cd8f2e4d2794330dd374bf150"},
+    {"target": "sci:sha256:1287baa568a419a1fad8327779121dad2e6e986ff43e02e4611739047b0db479"},
+    {"target": "https://doi.org/10.1023/A:1015825809661"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
