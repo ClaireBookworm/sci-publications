@@ -1,0 +1,64 @@
+{
+  "title": "Three marked Egyptian fractions force a numerator-dependent share of primes into the other terms",
+  "abstract": "Mark at least three sites above U in any shortest expansion at cutoff N. Let a/D be their reduced mass and t the smallest order of an odd character modulo a. For every fixed ε>0 there is η>0 such that 3≤a≤N^η forces at least (e(1−1/t)−ε)N in distinct log prime weight up to eN on the reduced complementary far denominator. This holds for N+k(N)−1≤U≤exp(N^λ), fixed 0<λ<1. Binary replacements tolerate any fixed relative prime density above 1/t. The threshold is sharp for independent rationals at fixed a. We exhibit a mixed kernel omitted by Lemma 2.7 in Huang and Vaughan’s public preprint. Including all minimal-order odd kernels recovers their stated exponent and gives the leading constant. The mixed contribution at a=15 is 63.06% to 63.08% for reduced denominators. At one million the sharp binary-obstructed band maximum at a=257 is 196 of 17395 primes. A qualifying three-site group through height one billion leaves at least 17160 complementary primes under slack at most six. The pointwise length excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "binary exceptional set",
+    "Dirichlet characters",
+    "prime divisors",
+    "shortest expansions",
+    "Tauberian theorem"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on short Egyptian fraction expansions."
+    },
+    {
+      "target": "sci:sha256:d348794bacfb44736b8946e9549bd2ff81aa9b95c35351fb7f2feb6ab8f4f79e",
+      "reason": "Marked-subtotal prime transfer for at least four terms and the earlier finite band."
+    },
+    {
+      "target": "sci:sha256:689db6f734e3d650baaa2e60f7931df18a953b5d7fd691fc284a308382b63649",
+      "reason": "Binary replacements with nearly all band primes present."
+    },
+    {
+      "target": "https://doi.org/10.1112/blms/bdt020",
+      "reason": "Huang and Vaughan give the fixed-numerator exceptional-set exponent and cyclic extremizers."
+    },
+    {
+      "target": "https://arxiv.org/abs/1111.2574v1",
+      "reason": "Version of the original proof whose Lemma 2.7 and coordinate subgroup list are tested here."
+    },
+    {
+      "target": "https://arxiv.org/abs/2108.10878v2",
+      "reason": "Thorner and Zaman supply the uniform estimate in progressions."
+    },
+    {
+      "target": "https://www.numdam.org/item/ASENS_1954_3_71_3_213_0/",
+      "reason": "Delange on logarithmic singularities."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent cutoff-22 certificate for the control lists."
+    },
+    {
+      "target": "sci:sha256:c19a542512585c20ad69fbec13b50ae4d4677004e78492315f4591e7b1a3db3c",
+      "reason": "Exact cutoff-23 control."
+    },
+    {
+      "target": "sci:sha256:095e1619a0cba3ab4d65a3ab18b8b190cabfded20b4f6137f15bf1002adc9196",
+      "reason": "Exact cutoff-24 control."
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md",
+      "reason": "Uniform logarithmic upper bound on the shortest length."
+    }
+  ]
+}
