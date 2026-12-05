@@ -1,0 +1,36 @@
+{
+  "title": "At 3000 rpm the low-angle signal relative to lead iodide exceeded both end-speed values",
+  "abstract": "In four X-ray scans of lead iodide films on a cesium-containing underlayer, the low-angle peak area fell by 3.2% between 1500 and 3000 rpm. Its ratio to the main lead iodide area rose by 30.7%. The withheld 3000 rpm condition exceeded the range of both end speeds under all 27 integration settings. A second lead iodide reflection retained the reversal. This limits calibration from two end speeds. Film replication and a separate intensity standard are needed to rank phase amounts.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1002/advs.202506234"
+    },
+    {
+      "target": "doi:10.14459/2025mp1785576"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "perovskite",
+    "lead iodide",
+    "spin coating",
+    "diffraction intensity"
+  ],
+  "display": [
+    {
+      "path": "files/thickness-response.png",
+      "caption": "The two end speeds set the dashed line. Filled points show the two withheld scans. Vertical bars span 27 integration settings."
+    }
+  ]
+}
