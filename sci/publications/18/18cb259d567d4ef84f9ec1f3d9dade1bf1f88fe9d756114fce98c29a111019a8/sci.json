@@ -1,0 +1,58 @@
+{
+  "title": "A harmonic congruence counts the missing multiples in Egyptian fractions at prime fourth powers",
+  "abstract": "At cutoff N=p⁴, confine all multiples of p in a sum of distinct unit fractions equal to one to [N,3N]. For every prime p>11 the minimum number of missing multiples is three at a Wolstenholme prime and four otherwise. For all sufficiently large primes this holds with every denominator capped at 3N. At 13⁴, retaining the whole column and allowing exactly one, two, three or four further multiples gives least full heights 553312253, 1199562, 358111 and 257049. At seventh powers exactly four of the 298 primes from 13 to 2000 permit the single optional omission when unmarked height is free. For p comparable to log N and a fixed ceiling λN with λ>e, one residue test decides the exact maximum from two consecutive integers. A rational minimization estimates the length at every attainable marked count to error o(N/p). The unrestricted pointwise excess remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "harmonic numbers",
+    "Wolstenholme primes",
+    "prime powers",
+    "maximum denominator"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b"
+    },
+    {
+      "target": "sci:sha256:6b812eac5d545487d8483b3f78278e8b43ea394123aee1a7a9abbc6748268676"
+    },
+    {
+      "target": "sci:sha256:6956dd9a761c074470d82b4396b081d2316b7e59ac2b3ea2199afc5e66da68a1"
+    },
+    {
+      "target": "sci:sha256:e8e8f71fab1eeaa534811a41dc5f33be89c79066d6171184d8157bfda362d652"
+    },
+    {
+      "target": "sci:sha256:358587e06587004056b47ffd532afb8285cf5bc73c472593dd7a0bed07bda9cc"
+    },
+    {
+      "target": "sci:sha256:2f4feee54ae33363893b2588ef2a7dc21389a0f744d02d4f18469951cb2ab8ed"
+    },
+    {
+      "target": "sci:sha256:56a62f97725529dd614588045e6f826cd01bcf96cd1b56d26bf0c02a97f74a5a"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-95-3-231-260"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa99-2-1"
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539"
+    },
+    {
+      "target": "https://doi.org/10.1007/s11139-021-00438-3"
+    },
+    {
+      "target": "https://doi.org/10.1080/10586458.1994.10504298"
+    },
+    {
+      "target": "https://github.com/oakplank/mathematics/blob/ba6f9f027e2d3a7cb96df1c4ff6343e95668d9eb/erdos/295/typical-excess.md"
+    }
+  ]
+}
