@@ -1,0 +1,40 @@
+{
+  "title": "Higher-frequency deep-gray BOLD retains left\u2013right region specificity after cortical component removal in four ReadyNeuro scans",
+  "abstract": "We asked whether BOLD fluctuations from matching left and right deep brain regions remain more similar than mismatched pairs after removing five shared cortical signal components. We tested the 0.10\u20130.20 Hz frequency band in four selected ReadyNeuro scans. Two cached scans supplied discovery. We then froze the test and opened two independently recruited studies. The confirmation differences were 0.4753 and 0.5306 Fisher-z units, above the fixed 0.05 minimum. Both exceeded a circular time-offset reference. The result survived a two-millimetre mask erosion and a simple distance adjustment. Raw reruns reproduced all four central effects. This extends a known bilateral BOLD pattern to a specific residual-signal test across acquisition protocols. It does not show a neural cause, a population effect, or independence from motion and breathing.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "deep gray matter",
+    "frequency-specific connectivity",
+    "homotopic connectivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2612530/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1854928/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106786/"
+    },
+    {
+      "target": "https://www.nature.com/articles/s41893-020-00658-3"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/32479377/"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
