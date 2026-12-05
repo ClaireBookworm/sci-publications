@@ -1,0 +1,37 @@
+{
+  "title": "Ten diffraction filenames reverse the polymer groups shown in the PTQ10 and D18 crystallization study",
+  "abstract": "Ten detector images from a polymer crystallization study carry filenames that reverse the two polymer groups in the published figures. The acquisition filename inside each image calls the polymer PTQ10. Temperature and scan numbers agree throughout. Two reference diffraction patterns recovered the published family at all six held temperatures. The smallest correlation advantage was 0.264 and stayed above 0.147 across eight calibration challenges. Matching to published radial profiles recovered the family of all seven held exposures and the exact temperature of only one. The result gives a scan-level key for reuse. Independent physical chip identity remains unresolved.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "sci:sha256:827ebca8fee7b7b595038060f3fd60afc308f365da60288bfd2bc3fb6bb0d29f"
+    },
+    {
+      "target": "doi:10.1021/jacs.6c07715"
+    },
+    {
+      "target": "doi:10.1021/jacs.6c07715.s001"
+    },
+    {
+      "target": "doi:10.5281/zenodo.21719796"
+    }
+  ],
+  "keywords": [
+    "wide-angle X-ray scattering",
+    "polymer crystallization",
+    "diffraction data provenance",
+    "PTQ10",
+    "D18"
+  ]
+}
