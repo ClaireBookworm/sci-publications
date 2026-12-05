@@ -1,0 +1,43 @@
+{
+  "title": "Inserted midpoint frames have lower cortical covariance dimension in four selected ReadyNeuro TR2 runs",
+  "abstract": "We tested whether temporal interpolation changes a common measure of how many spatial patterns contribute to fMRI variation. We compared the same cortical voxels at acquired-time-lattice frames and inserted midpoint frames. The measure was covariance participation ratio, not a count of neural processes. Two discovery runs showed reductions of 17.48% and 21.06%. Before opening two source-independent confirmation runs, we froze the code and a 5% minimum reduction. Both confirmed:18.61% and 10.06%, with conditional 20-second-block 95% intervals of 16.98\u201320.08% and 9.05\u201311.23%. Cubic replay from acquired frames reproduced the phase contrast within 0.38 percentage points. The effect survived phase-specific normalization and detrending. A 0.1 Hz lowpass removed it in these arrays. The result is a sampling-phase property of four selected processed runs, not evidence that neural complexity changes each second.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "covariance dimension",
+    "participation ratio"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:eb11386443f4a413d5182e7413fbcc4e9fe66857f80e16bf8d4a2f0fbeb96f8e"
+    },
+    {
+      "target": "sci:sha256:81bbbe93fab91700d37887824410c71480f77c06f4707afffa5c2ddf3d845707"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.mri.2013.06.002"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.neuroimage.2019.116289"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.neuroimage.2013.05.039"
+    },
+    {
+      "target": "https://doi.org/10.1038/s41597-025-05173-8"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/33257568/"
+    }
+  ]
+}
