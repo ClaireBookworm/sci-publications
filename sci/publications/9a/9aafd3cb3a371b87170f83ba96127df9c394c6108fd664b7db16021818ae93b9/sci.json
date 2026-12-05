@@ -1,0 +1,14 @@
+{
+  "title": "A 136-bit self-contained score certificate for companion returns through clock 153",
+  "abstract": "One inverse trit at clock 139 and seven at the return clock exclude all 6,500 Antihydra companion first-return candidates through clock 153 when precision 137 is used both to enumerate and to reject. At precision 136 the same test leaves 127 of 9,459 candidates. Requiring a common score also in the full candidate cylinder excludes all 127. One word survives the strengthened test at precision 135. Two independent exact enumerations and three survivor witnesses verify both fixed-schedule precision thresholds. The terminal cylinder bounds the inverse endpoint scan for any coprime expanding floor map. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}, {"scheme": "arxiv", "code": "cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "score cylinder", "inverse residue", "first return"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question on checkable halting certificates"},
+    {"target": "sci:sha256:1eed671b173f4aabdadacf32d515dad8d8df06bd97ff4fc596b118e6f7b2732c", "reason": "Closest prior two-window certificate on the 101-word census"},
+    {"target": "sci:sha256:8243c83ef0fafb27be66446cab04f8d986a4a0bd29f33b9555b370a12174a69f", "reason": "One-window precision and inverse suffix tests"},
+    {"target": "sci:sha256:b217943b673006d5febdf5e23333e851df825aed0343b63c1552d49591d2e45d", "reason": "Exact rounding offset identity"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact machine reduction and formal proof sources"},
+    {"target": "https://doi.org/10.1017/S0017089500008272", "reason": "Classical related rounding offset method"}
+  ]
+}
