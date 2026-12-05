@@ -1,0 +1,43 @@
+{
+  "title": "Gain changes interact from one funded phase on both Antihydra blank prefixes",
+  "abstract": "Width seven is the least cap at which gain changes can interact from one zero-surplus source in the free-only debt-two graph. Two exact finite-state closures exclude widths one through six over every finite horizon. Each Antihydra blank prefix gives a cap-seven cut with a fixed approach from an actually funded phase. Changing a specific pair of odd tests to even opens each cut. Either change alone leaves the cut closed. An explicit pair construction works at every width 3a-2 for a at least three and can follow an arbitrarily long fixed approach. Both blank-tape halting decisions remain open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.DM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LO"
+    }
+  ],
+  "keywords": [
+    "Antihydra",
+    "Busy Beaver",
+    "parity observations",
+    "finite-state reachability",
+    "block sensitivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490",
+      "reason": "Exact campaign target"
+    },
+    {
+      "target": "sci:sha256:63882db9d22ba524c2c07e79dd178e2ce5723eafc5ad2e57a8faa6f99d07eb16",
+      "reason": "Closest all-entrance theorem and stream models"
+    },
+    {
+      "target": "sci:sha256:606faa069615898c9fef60d8a2eee12548195d360e725326d924b62884ce04b2",
+      "reason": "Earlier exact blank-prefix masks"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.22603v2",
+      "reason": "Exact machine reductions and formal proof sources"
+    },
+    {
+      "target": "https://doi.org/10.4064/aa-30-3-241-252",
+      "reason": "Classical parity coding"
+    }
+  ]
+}
