@@ -1,0 +1,31 @@
+{
+  "title": "Thalamic-to-cortical coupling rose relative to deep white matter in two post-propofol samples",
+  "abstract": "Brain scans contain signals shared by different tissues. We asked whether rest after propofol sedation changes thalamic coupling to mean cortical signal more than deep white matter coupling. Coupling means correlation over time. We measured the same people before and after sedation. A 16-person discovery sample showed a positive difference. A frozen test in five people from another source cohort also passed. Its median difference was 0.348 Fisher-z units, with a person-bootstrap 95% interval of 0.093 to 0.384. The effect remained positive without frequency filtering and after removing the first 30 seconds. This is a result about stored BOLD signals in selected samples. It does not show a neural mechanism, complete recovery, or a causal drug effect.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "propofol recovery",
+    "thalamus",
+    "white matter"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1097/ALN.0b013e318277a801"
+    },
+    {
+      "target": "doi:10.1213/ANE.0000000000007975"
+    },
+    {
+      "target": "doi:10.1038/s41597-025-06442-2"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003171.v2.0.1"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds006623.v1.0.0"
+    }
+  ]
+}
