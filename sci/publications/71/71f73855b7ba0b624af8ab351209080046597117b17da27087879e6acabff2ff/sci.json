@@ -1,0 +1,13 @@
+{
+  "title": "Logarithmically many matched suffix bits still permit large Antihydra score gaps",
+  "abstract": "Synthetic base-3/2 score sets can retain almost the full central gap while keeping every global gap below the genuine half-unit cap. At depth m they match the genuine suffix of every binary residue through length ell whenever 3^ell is at most m^(1/3). They preserve endpoints, reflection and any fixed number of exact prefix steps. The fraction of changed labels and their greatest normalized displacement both tend to zero. A finite Fourier product bounds uniform occupancy of short arcs for a growing modulus. Independent integer scans verify 216 arc minima at depths 6–23. The asymptotic linear suffix regime and both blank-tape halting decisions remain open.",
+  "keywords": ["Antihydra", "Busy Beaver", "binary spectra", "Fourier decay", "rational bases", "gap bounds"],
+  "categories": [{"scheme": "arxiv", "code": "math.NT"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:6d3fe9826834f93f9c6329c4c4bd45f517e94d73fd57cf06cc74523ced552c91"},
+    {"target": "https://arxiv.org/abs/2408.02972v3"},
+    {"target": "https://doi.org/10.4064/aa-70-2-125-147"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
