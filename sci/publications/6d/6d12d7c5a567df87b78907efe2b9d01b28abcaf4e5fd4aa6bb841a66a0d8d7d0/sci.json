@@ -1,0 +1,35 @@
+{
+  "title": "Local weight shuffling closed 65% of a white-matter rank gap in a held-out ReadyNeuro scan",
+  "abstract": "Voxel normalization changes how brain-scan components share variance. We tested where the weight-to-signal relation occurs in three selected ReadyNeuro runs. We compared the true assignment of saved voxel-variance weights with random assignments. Restricting shuffling to 20-mm blocks closed 57% and 37% of the rank gap in two discovery runs. A frozen test in one independently recruited participant closed 65%, above the planned 25% threshold. Its conditional shuffle range was 21% to 98%. These are fixed-array measurements, not estimates for a human population. The result shows a local weight-to-signal relation in these arrays. It does not show better noise removal or a neural mechanism.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "white matter",
+    "voxel normalization",
+    "effective rank",
+    "spatial reassignment"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2007.04.042"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2014.03.028"
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.907"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000109.v2.0.2"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds006644.v1.0.1"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003103.v1.0.1"
+    }
+  ]
+}
