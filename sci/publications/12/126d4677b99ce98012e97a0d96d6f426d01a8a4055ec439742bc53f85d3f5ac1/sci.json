@@ -1,0 +1,12 @@
+{
+  "title": "Tight Antihydra cut crossings with eighteen to twenty-four balanced edits have a removable edit",
+  "abstract": "In the tight rooted gain-two, debt-two request graph, any crossing made by nine, ten, eleven or twelve gains and the same number of spends within one natural score unit has a single restoration that preserves it at every width. Exact oriented searches use spend spacing to bound cancellation. At width seven, spacing alone leaves a twelve-pair support at seven lengths. A compulsory first block excludes that support. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra","Busy Beaver","balanced edits","reachability","parity"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question"},
+    {"target":"sci:sha256:43f868588c91378dd652b787a1083bfdcfd9fd3ea82151558d6d044ca37f8611","reason":"Prior theorem for seven and eight pairs and width four"},
+    {"target":"sci:sha256:9cc6b84413ef6fd66d9f60c76eca5adfb850a6261850c0cc3936fd957b2744ab","reason":"Structural spend-spacing theorem"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and proof code"}
+  ]
+}
