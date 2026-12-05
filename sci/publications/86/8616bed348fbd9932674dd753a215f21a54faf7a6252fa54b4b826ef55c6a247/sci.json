@@ -1,0 +1,14 @@
+{
+  "title": "Six balanced changes cannot minimally open a rooted Antihydra cut with seven final tests fixed",
+  "abstract": "In the single-root Antihydra request graph with gain two and debt two, take a tight cut at clock r and measure the endpoint score through r plus the width W. Three gain and three spend changes at score error at most one unit and with seven final tests fixed cannot open the cut while every proper subset stays closed. Exact arithmetic lists 28 support shapes up to sign reversal. Two cut rules and two finite-state closures cover every width and finite approach. A width-three seeded example fixes the maximum of twelve final tests when only admissible proper subsets count. The one-gain-after-cut rule holds exactly when gain is at least the allowed debt in the larger integer request family. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "reachability", "affine score"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Exact campaign target"},
+    {"target":"sci:sha256:e821add66f2c1f1dba02eca3b0b842a5e62d965f4c1ef47037fc91cd9dacc37b","reason":"Closest mixed-change graph and score result"},
+    {"target":"sci:sha256:11b707c5b07ea65f5749c02171c62abf2520fc18ba8c89cfb90eadfa1bad3d54","reason":"Prior arbitrary-order gain-only rooted blocks"},
+    {"target":"sci:sha256:6848f40f9b929d9a0eb92e86aafdbc1b83e506d70fc17a1079d30c69bbcbf033","reason":"Endpoint score observations"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Published machine reductions and verification code"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Parity residue method"}
+  ]
+}
