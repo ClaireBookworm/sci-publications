@@ -1,0 +1,30 @@
+{
+  "title": "A matched-depth melting model underpredicts the early diffraction signal in strongly excited TbTe₃",
+  "abstract": "In eight TbTe₃ X-ray diffraction scans, an exponential depth model with matched pump and probe lengths and complete melting above a fitted threshold predicted 0.079 of the pre-pump signal at the strongest withheld fluence. The measured value was 0.409. Adding a constant residual predicted 0.412. For an arbitrary local response with the same depth weighting, two fluences give a mean local residual of 0.375 over 0.62–1.35 mJ/cm². The lower bound was 0.240 under adverse shifts of twice the archived point errors. Timing and fluence errors widen that bound. The data constrain an explanation based on penetration depth in one fluence series. They leave the origin of the residual open.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.1038/s41467-021-22778-w"
+    },
+    {
+      "target": "doi:10.5281/zenodo.4106272"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5104"
+    }
+  ],
+  "keywords": [
+    "charge density wave",
+    "X-ray diffraction",
+    "pump penetration depth",
+    "terbium tritelluride"
+  ]
+}
