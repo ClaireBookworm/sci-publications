@@ -1,0 +1,13 @@
+{
+  "title": "Only three Antihydra paths cross two fixed cuts with two payments per side",
+  "abstract": "At fixed Antihydra clocks 18,005,571 and 18,041,752, at most three disjoint paths use a strict translated root at the seam and spend at most two payments on each side per path. Three literal paths attain the bound. Four earlier paths can reach distinct seam roots. A fourth joined path needs one third payment after the seam, and a literal four-path witness attains this bound. A four-phase first-crossing cut and a shared successor prove the upper bound. The exact signed blank prefix survives 18,041,881 tests. The blank-tape decision remains open.",
+  "keywords": ["Antihydra", "Busy Beaver", "vertex-disjoint paths", "inductive invariant", "finite certificate"],
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490"},
+    {"target": "sci:sha256:763ee4b0332246b9691315c316571aa5694087b3fe2a4184f450cc23899a28de"},
+    {"target": "sci:sha256:0474b6a0594c7b84726abb3302c128e556d0d5747be434cc2379c95d4232393b"},
+    {"target": "https://doi.org/10.1145/1868237.1868241"},
+    {"target": "https://arxiv.org/abs/2610.22603v2"}
+  ]
+}
