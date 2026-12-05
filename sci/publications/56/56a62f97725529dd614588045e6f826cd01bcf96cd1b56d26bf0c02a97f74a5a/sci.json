@@ -1,0 +1,67 @@
+{
+  "title": "A stretched-exponential denominator ceiling fixes the power of the excess length in an Egyptian fraction",
+  "abstract": "For every fixed 0<alpha<1 and every sufficiently large cutoff N, the minimum length below the ceiling exp(N^alpha) exceeds the consecutive harmonic crossing by N^(1-alpha+o(1)). Our block construction costs O(N^(1-alpha) log N) extra terms, matching the power in Tienxion’s lower bound. Requiring the largest denominator to equal bq, with b comparable to N, q prime and log q comparable to N^alpha, changes this power to max(alpha,1-alpha). Above alpha=1/2 both powers occur at attainable maxima within relative distance N^(-A) for every fixed A. We also show that every proper fraction a/b has O_eta(log log b) distinct terms below b^(1+eta) for fixed eta>0 and all large b. At cutoff 22 a known 41-term maximum has an attainable neighbor requiring at least 45 terms. The unrestricted divergence question remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "490401"
+    }
+  ],
+  "keywords": [
+    "Egyptian fractions",
+    "height and length",
+    "harmonic sums",
+    "prime factors",
+    "residue bases"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:274c45666c86c0b8c15e77143c906ebb3501c878b8a7c190029b8dd9124ace7b",
+      "reason": "Campaign on short sums of unit fractions."
+    },
+    {
+      "target": "https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf",
+      "reason": "Corollary 1.2 supplies the lower exponent at every subexponential ceiling."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.33241v1",
+      "reason": "Polynomial preliminary height extracted from Lemmas 6 and 7."
+    },
+    {
+      "target": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "reason": "Uniform short rational expansions and second proof route."
+    },
+    {
+      "target": "https://doi.org/10.1016/0022-314X(90)90109-5",
+      "reason": "Earlier simultaneous height and length theorem."
+    },
+    {
+      "target": "https://doi.org/10.1007/s11006-006-0040-8",
+      "reason": "Bounded bases of distinct small reciprocals."
+    },
+    {
+      "target": "sci:sha256:753ad2004d9ad404011f955ab1a8ae09eaba0fb6e6f57dc775fd1de504ec21d6",
+      "reason": "Failed local row at fixed length on the 33119 head."
+    },
+    {
+      "target": "sci:sha256:500a8554a82165b30f67ab2993598c8a6f56a588af1c670efca564bff0ab8c73",
+      "reason": "Actual earliest prime heads and the explicit 21839 head and starting tail."
+    },
+    {
+      "target": "sci:sha256:6956dd9a761c074470d82b4396b081d2316b7e59ac2b3ea2199afc5e66da68a1",
+      "reason": "Earlier local-height study with free ordinary length."
+    },
+    {
+      "target": "sci:sha256:6934e1ab1a16b56cd8ed283b6067aaba1e7336f08fa72b9d2dfe19ad435948d8",
+      "reason": "Independent full minimum at cutoff 22."
+    },
+    {
+      "target": "sci:sha256:43b63c697ed2e7ade3cae5ef543322992f431ec6f4b03abc9a30b6bb233d4e0b",
+      "reason": "A fixed-ratio version of the modular basis."
+    },
+    {
+      "target": "https://doi.org/10.2307/2317539",
+      "reason": "Historical Erdős–Straus result."
+    }
+  ]
+}
