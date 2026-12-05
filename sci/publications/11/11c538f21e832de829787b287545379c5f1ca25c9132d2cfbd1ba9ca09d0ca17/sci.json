@@ -1,0 +1,13 @@
+{
+  "title": "Eight balanced changes cannot minimally open a rooted Antihydra cut with seven final tests fixed",
+  "abstract": "In the gain-two and debt-two Antihydra request graph, take a rooted reference with last arrival r and full horizon r plus the request width. Four gain changes and four spend changes at most one natural score unit apart and with seven final tests fixed cannot open the cut irreducibly. If the full block escapes, a single deletion leaves an escape. The arithmetic census gives 419 support-and-length pairs and the cut proof bounds width by 24. One live request suffices to reduce every common prefix, and two exact products check every remaining width. When proper subsets must themselves preserve both observations, a seeded example fixes the sharp maximum of 19 final tests. Both blank-tape decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity", "reachability", "affine score"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question"},
+    {"target":"sci:sha256:8616bed348fbd9932674dd753a215f21a54faf7a6252fa54b4b826ef55c6a247","reason":"Closest six-change theorem and cut bounds"},
+    {"target":"sci:sha256:e821add66f2c1f1dba02eca3b0b842a5e62d965f4c1ef47037fc91cd9dacc37b","reason":"Four-change theorem and positive control"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Published reductions and proof code"},
+    {"target":"https://doi.org/10.4064/aa-30-3-241-252","reason":"Parity residue method"}
+  ]
+}
