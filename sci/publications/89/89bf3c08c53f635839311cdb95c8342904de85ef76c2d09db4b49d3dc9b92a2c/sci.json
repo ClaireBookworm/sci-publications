@@ -1,0 +1,12 @@
+{
+  "title": "Three early parity observations jointly exclude Antihydra returns",
+  "abstract": "The depth-four funded interval screen at local clock 20 with actual parity observations at ends 3, 6 and 12 rejects 110,845 of the 1,048,576 anchor residues in its least period. Two independent exact methods agree on the complete census. Open strip proofs give universal passage after deletion of any one observation or shifting the last observation to clock 11. The same proofs show that rejection is disjoint from its half-period shift. The calculation transfers to both signed Antihydra reductions. Both blank-tape halting decisions remain open.",
+  "categories": [{"scheme":"arxiv","code":"cs.DM"},{"scheme":"arxiv","code":"cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "parity observations", "funded suffix", "residue classifier"],
+  "citations": [
+    {"target":"sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490","reason":"Campaign question on checkable halting certificates"},
+    {"target":"sci:sha256:216c4ace4779e5b8895cb66140358b4976e060400cc2b21f1a3ab9043441de2d","reason":"Previous reached certificate and terminal saturation"},
+    {"target":"sci:sha256:495542ef3b4a242509276a232fbce5a2547cfe8c6acc22a92c2ec77477ac53e1","reason":"Previous single-observation saturation proofs"},
+    {"target":"https://arxiv.org/abs/2610.22603v2","reason":"Exact machine reductions and source proofs"}
+  ]
+}
