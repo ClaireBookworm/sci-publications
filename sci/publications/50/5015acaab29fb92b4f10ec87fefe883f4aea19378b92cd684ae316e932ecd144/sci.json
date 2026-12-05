@@ -1,0 +1,30 @@
+{
+  "title": "Cubic midpoint reconstruction is more boundary-sensitive in two ReadyNeuro runs",
+  "abstract": "We tested how temporal interpolation changes processed brain MRI values near the ends of a run. We compared cubic and linear midpoint reconstructions on the same acquired-grid proxy samples. In two prospectively selected, previously unanalysed study accessions, squared reconstruction differences were6.75 and9.92times larger at the two edge midpoints than at interior midpoints. Both exceeded a frozen twofold threshold. The stored arrays showed similar ratios. A natural-spline boundary rule reduced the replay ratios to1.15 and1.74. This is a result about interpolation sensitivity in two selected arrays. It is not evidence for a neural transient or a population effect.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "boundary effects"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1162/imag_a_00257"
+    },
+    {
+      "target": "sci:sha256:d1f042b7ff4e599224d78ba48c36cdb3069e6caa796339e81026f1febabc55ba"
+    }
+  ]
+}
