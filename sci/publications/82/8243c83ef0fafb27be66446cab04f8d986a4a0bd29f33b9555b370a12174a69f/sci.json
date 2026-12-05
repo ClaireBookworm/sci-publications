@@ -1,0 +1,16 @@
+{
+  "title": "A 141-bit score band and four inverse trits exclude 16 Antihydra companion return candidates",
+  "abstract": "An exact discounted score enclosure gives an integer endpoint interval for the signed Antihydra map. Each prescribed suffix gives one residue modulo a power of three. For the companion with 63 actual bits pinned, the 148-bit band admits 16 relaxed next returns by clock 150. All are excluded by a shared endpoint interval at precision 141 with four inverse trits or precision 147 with two trits. Both tradeoffs are sharp for this test. One trit leaves all 14 clock-150 roots even with an exact reached endpoint. Two enumerations reproduce all roots. At clock 153 the eight-trit threshold increases from precision 133 to 138, and the unrestricted tail adds one of the 101 roots. Both blank-tape halting questions remain open.",
+  "categories": [{"scheme": "arxiv", "code": "cs.DM"}, {"scheme": "arxiv", "code": "cs.LO"}],
+  "keywords": ["Antihydra", "Busy Beaver", "discounted score", "inverse residue", "first return"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question on checkable halting certificates"},
+    {"target": "sci:sha256:0457e535398e0685c25e493ca83157c952ac45d5c19d0f5563581fccc890a732", "reason": "Prior width-147 first-return roots and inverse endpoint tests at precision 149"},
+    {"target": "sci:sha256:e37517758f64928f79649c563f796cf7a78de9d68430bba4d6b7e618d8cdb906", "reason": "Fixed terminal residue collision and width-147 root analysis"},
+    {"target": "sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4", "reason": "Exact inverse histories for the companion"},
+    {"target": "sci:sha256:b217943b673006d5febdf5e23333e851df825aed0343b63c1552d49591d2e45d", "reason": "Prior real rounding offset for signed counter orbits"},
+    {"target": "sci:sha256:8b682f0a9c7d3fa3bbbf11228906f2ad063f845b4a02aee99f6aa613b8a56ac3", "reason": "Related growing constraints from an actual magnitude anchor"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and proof sources"},
+    {"target": "https://doi.org/10.1017/S0017089500008272", "reason": "Functional iteration and real rounding offsets"}
+  ]
+}
