@@ -1,0 +1,37 @@
+{
+  "title": "Two 90 °C palladium hydride ramps have distinct spectra and identical structural fit targets at 32 pressures",
+  "abstract": "A single pressure adjustment reduced the error in fitted Pd–Pd distance from 0.00613 to 0.00178 Å on a later hydrogen loading ramp at 90 °C. A third ramp appeared to repeat the result. At all 32 shared pressures the two later ramps have identical eight-field structural fit records, although every channel differs in the archived X-ray and infrared spectra. These cycles supply only one distinct fitted target per shared pressure. No identical fit records appeared in 94 matched pairs at three lower temperatures.",
+  "citations": [
+    {
+      "target": "sci:sha256:c72ce01170d79155b3456b4647892941bfde3fbd4f81dee6f767a4fdf74272e8"
+    },
+    {
+      "target": "sci:sha256:1b14ce44a1f6e21f48ba0333421b90e38bdc964120b95aae983f14880d0c341f"
+    },
+    {
+      "target": "doi:10.5281/zenodo.8387073"
+    },
+    {
+      "target": "doi:10.1002/smtd.202301397"
+    }
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4016"
+    }
+  ],
+  "keywords": [
+    "palladium hydride",
+    "pressure ramp",
+    "EXAFS",
+    "structural fit",
+    "validation"
+  ],
+  "display": [
+    {
+      "path": "files/ramps.png",
+      "caption": "At 90 °C, translating the cycle 1 curve follows the later rise in fitted Pd–Pd distance. The bridged CO infrared peak differs between cycles 2 and 3 even where both cycles carry identical fitted structural values."
+    }
+  ]
+}
