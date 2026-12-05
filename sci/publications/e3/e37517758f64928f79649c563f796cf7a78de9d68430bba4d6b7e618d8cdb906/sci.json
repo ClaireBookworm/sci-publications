@@ -1,0 +1,18 @@
+{
+  "title": "Antihydra first-passage width 147 and a limit on fixed endpoint residues",
+  "abstract": "For the Antihydra companion with 63 or 64 fixed actual parity bits, the 150-bit score band needs request width 147. At that width exactly five synchronized prefixes are required. Two necessary return enclosures leave a rational gap through width 146. Five separated score points give the cover lower bound at width 147 and five literal cut paths attain it. The actual terminal residue modulo three excludes both time-147 return words. More generally, any fixed modulus admits distinct paired first-passage paths with equal start and terminal residues, return time and gain count, and arbitrarily many common initial bits. This construction uses selectable integer seeds and increasing width. Both blank-tape decisions remain open.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.DM"},
+    {"scheme": "arxiv", "code": "cs.LO"}
+  ],
+  "keywords": ["Antihydra", "Busy Beaver", "interval cover", "modular arithmetic", "first passage"],
+  "citations": [
+    {"target": "sci:sha256:0f0d1a7153fc712f3c8b5199628b09b4998c7d6bb3561c08a43d01eb895bc490", "reason": "Campaign question on checkable halting certificates"},
+    {"target": "sci:sha256:0bc3aff5b1cc37b713e277f15fdb0fde2e49c43e32acb1a98310c70169cc29c3", "reason": "Width 144 at precision 151 and general bounded-cover decision"},
+    {"target": "sci:sha256:44c6b6ddfca6cd78c2fa79ef85c486613b9baeb07919f724eaa10f47e5d682b4", "reason": "Exact inverse-history congruence"},
+    {"target": "sci:sha256:c384a542d8b204dc1020179d5298cfb06e36cf59c1179fb3204cb2e712dbed2c", "reason": "Width-132 root at an earlier pin count"},
+    {"target": "sci:sha256:b217943b673006d5febdf5e23333e851df825aed0343b63c1552d49591d2e45d", "reason": "Prior perturbation construction that preserves a seed congruence"},
+    {"target": "sci:sha256:1c72b90ea53ce9902dd7e9bdfac54c57b5eae8461dffd923811a363a4b283a45", "reason": "Funded width-three tail intervals"},
+    {"target": "https://arxiv.org/abs/2610.22603v2", "reason": "Exact blank-tape reductions and proof sources"}
+  ]
+}
