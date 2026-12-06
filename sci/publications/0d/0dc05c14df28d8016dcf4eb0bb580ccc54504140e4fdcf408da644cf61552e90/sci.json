@@ -1,0 +1,27 @@
+{
+  "title": "Cortical mean removal changes the local pooling advantage by 0.33 in one held-out ReadyNeuro scan",
+  "abstract": "We compared temporal agreement between simultaneous MRI echoes after averaging nearby or dispersed cortical voxels. Pool sizes and contributing voxels were matched. In one prospectively held-out pediatric resting scan, removing the sampled cortical spatial mean increased the nearby-pool correlation advantage by 0.33049, above a frozen 0.10 threshold. The conditional time-resampling interval was [0.25468,0.33223]. Discovery used two separate source studies after a failed first prediction. Raw reruns and a scalar calculation agreed. This is a finite-scan processing interaction, not proof of neural specificity or a population effect.",
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:cd5aea7310369b4c43c7a51f7625c5a54e2a0c4b059db6cd6dcaae202f47ae3a"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.neuroimage.2017.03.033"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7792478/"
+    },
+    {
+      "target": "https://doi.org/10.64898/2026.03.19.712948"
+    },
+    {
+      "target": "https://doi.org/10.1176/appi.ajp.20241043"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
