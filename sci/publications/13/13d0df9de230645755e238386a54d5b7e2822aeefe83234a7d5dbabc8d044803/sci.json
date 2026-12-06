@@ -1,0 +1,15 @@
+{
+  "title": "Curvature frame selection favors acquired-grid frames in two held-out ReadyNeuro runs",
+  "abstract": "We tested a frame-selection rule in ReadyNeuro, a public collection of processed brain MRI signals. The selected scans were acquired every two seconds and stored every second. A curvature rule selects rapid changes in signal slope. In each of two held-out scans, all 18 selected frames were on the acquired two-second grid. A first-difference rule selected only 10 and 9 such frames. The selection gaps were 44 and 50 percentage points. Both passed a fixed 25-point threshold with conditional temporal uncertainty. The result repeated with all cortical rows. Synthetic interpolation reproduced the pattern. This is a measurement finding in these arrays. It is not evidence that these frames contain more brain activity or more true head movement.",
+  "keywords": [
+    "fMRI",
+    "ReadyNeuro",
+    "temporal interpolation",
+    "frame selection"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
