@@ -1,0 +1,37 @@
+{
+  "title": "Full-lag circular references reduce grid sensitivity in two ReadyNeuro runs",
+  "abstract": "ReadyNeuro stores many brain scans every second although images were acquired every two seconds. We compared correlation-reference variance on the stored grid and on acquisition-aligned samples. A formula using every circular autocorrelation lag was less sensitive to this grid change than a neighboring-sample approximation. After discovery in two studies, two new source studies met a frozen 75% reduction rule. Reductions were 85.38% and 80.34%. Full-lag variance still changed by about 10% and 13%, so it was not invariant. Exact reruns and direct-shift arithmetic reproduced the result. This finite-array benchmark does not establish valid brain-connectivity tests or a population effect.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "correlation variance",
+    "autocorrelation",
+    "temporal resampling"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:10a31165bdab6039952cc4524acd01a4be67d90c470420a3b54dfccccfaa1b21"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.05.011"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.pneurobio.2023.102423"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
