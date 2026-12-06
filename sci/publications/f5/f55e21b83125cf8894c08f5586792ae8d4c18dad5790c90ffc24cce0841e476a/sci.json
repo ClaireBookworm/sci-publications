@@ -1,0 +1,25 @@
+{
+  "title": "Midpoint variance attenuation is weaker in cortex than white matter in two held-out ReadyNeuro runs",
+  "abstract": "ReadyNeuro inserts one-second images between images acquired every two seconds. We tested whether these inserted times have the same relative signal variance in cortex and white matter. In two untouched runs from separate studies, the typical midpoint-to-acquired variance ratio was 13.7% and 9.5% higher in cortex than in eroded white matter. Both exceeded a frozen 5% threshold. Raw-input reruns and a separate variance formula agreed. A cubic replay from stored acquired-aligned values missed its strict accuracy target in one confirmation run. Thus the finding describes these released signals, not an exact account of their processing or a difference in nerve-cell activity.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD variance",
+    "temporal interpolation",
+    "cortex",
+    "white matter"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:933d95f79d0518dba6050e284daa324825474050546989f1e7a1e3e1e3f44cfa"
+    }
+  ]
+}
