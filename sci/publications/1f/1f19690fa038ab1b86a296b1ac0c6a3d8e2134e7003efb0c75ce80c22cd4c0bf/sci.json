@@ -1,0 +1,37 @@
+{
+  "title": "AP\u2013PA increases in archived cortical tSNR accompany lower persistence in three selected ReadyNeuro people",
+  "abstract": "Temporal signal-to-noise ratio (tSNR) is an archived MRI mean divided by its standard deviation. Persistence is correlation with the signal four seconds later. We compared AP-minus-PA changes in these measures at 2,048 cortical locations per person. A discovery resting-state person had spatial rank correlation -0.533. A frozen test in two new people from an independent visual-task study gave -0.316 and -0.270, passing the practical -0.20 mean threshold and repeat controls. Raw-input reruns agreed. Same-direction repeats also showed inverse associations, so this is not specific to phase encoding. These selected processed scans do not establish a neural mechanism or population prevalence.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "tSNR",
+    "autocorrelation",
+    "phase encoding",
+    "BOLD measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:5cff5cf8b527c360ae2d6a2b25c63ae6d5d2345735708590ed9f25053fc29c5f"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2023.120238"
+    },
+    {
+      "target": "doi:10.3389/fnins.2016.00180"
+    },
+    {
+      "target": "doi:10.1111/pcn.12677"
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02664-4"
+    }
+  ]
+}
