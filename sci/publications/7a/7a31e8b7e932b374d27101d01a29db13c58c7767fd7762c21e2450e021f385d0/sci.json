@@ -1,0 +1,23 @@
+{
+  "title": "Normal scoring restores above-filter rapid-change energy in two held-out ReadyNeuro runs",
+  "abstract": "We tested a rank-to-normal transform after a 0.1 Hz low-pass filter in cortical BOLD signals. In two held-out ReadyNeuro runs, 34.47% and 47.63% of second-difference energy then lay above the filter boundary. Both passed a prospectively fixed 10% rule and delete-block sensitivities. Exact reruns, affine baselines and independent arithmetic implementations passed. Filtered Gaussian noise also showed the effect. This is a processing result for selected arrays, not rapid neural activity, a population estimate, or a test of Gaussian-copula estimator validity.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "normal scores",
+    "rank transform",
+    "temporal filtering",
+    "second differences"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
