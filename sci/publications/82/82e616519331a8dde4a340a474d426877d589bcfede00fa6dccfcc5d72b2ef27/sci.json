@@ -1,0 +1,31 @@
+{
+  "title": "Five spatial white-matter components predict held-time cortical BOLD better than a delayed leading mode in three child scans",
+  "abstract": "White-matter brain signals are often used to model shared changes in MRI data. We compared two five-variable models: five simultaneous spatial components, or five delayed copies of the strongest component. We first expected the delayed model to win. It lost in two adult discovery scans. We froze the opposite prediction before examining three children from an independent digit-adaptation study. The spatial model then gained 0.082, 0.110 and 0.082 in held-time prediction score. All three passed the fixed test. Equal training dimension and regularization, timing controls and raw-data reruns supported this finite-sample result. It does not show which signal is neural, or that removing it improves brain measurements.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "white matter",
+    "principal components",
+    "held-time prediction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2007.04.042"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.12.027"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000109.v2.0.2"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003103.v1.0.1"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002116.v1.0.0"
+    }
+  ]
+}
