@@ -1,0 +1,21 @@
+{
+  "title": "Within-bin perturbations raise high-band cortical power over 32-fold in two held-out ReadyNeuro runs",
+  "abstract": "ReadyNeuro stores brain scans as scaled integers. We tested sensitivity to changes smaller than half an integer step. In two held-out runs, a fixed rule raised median cortical power at 0.45\u20130.50 Hz by 34.66 and 32.87 times. Median absolute power changes at 0.01\u20130.10 Hz were 0.165% and 0.057%. Every changed value rounded back to its original code. These are fixed-scale sensitivity bounds, not estimates of actual compression error. The high band is above the source acquisition limits and does not measure new brain frequencies. The result supports checking code-bin sensitivity before using small spectral tails.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "quantization",
+    "spectral sensitivity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
