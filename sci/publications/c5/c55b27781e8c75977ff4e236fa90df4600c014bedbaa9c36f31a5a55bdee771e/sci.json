@@ -1,0 +1,37 @@
+{
+  "title": "Four sampled ReadyNeuro cortical matrices have full temporal rank but under 0.004% energy outside acquisition-grid cubic subspaces",
+  "abstract": "ReadyNeuro adds one-second frames by cubic interpolation and stores standardized BOLD as eight-bit integers. We tested 2,048 selected nonsaturated cortical rows in each of four runs. Two discovery runs and two outcome-unopened confirmation projects met a frozen rank-versus-energy rule. Rank counts linearly independent numerical patterns. After time centering, observed ranks were 300, 446, 1458 and 495, versus acquisition-grid cubic ranks of 150, 223, 729 and 236. Only 0.00263\u20130.00382% of squared signal lay outside the cubic subspaces. Floating projection removed the excess rank; quantized replay restored it. All central results reran exactly. An alternate algorithm agreed. This finite-panel measurement finding does not count independent brain processes. It shows that tiny, rounding-compatible directions can make exact matrix rank overstate acquired information. Population effects, model accuracy and covariance-inverse bias were not tested.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "quantization",
+    "matrix rank"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:4bc15ded3a6cbd09e4f9fb0b37942b7e572f7871b009574881c715b6911fce03"
+    },
+    {
+      "target": "doi:10.1002/mrm.25395"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.2178-11.2011"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
