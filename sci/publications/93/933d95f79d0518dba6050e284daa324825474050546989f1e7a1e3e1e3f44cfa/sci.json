@@ -1,0 +1,25 @@
+{
+  "title": "Midpoint frames need fewer white-matter components in two held-out ReadyNeuro scans",
+  "abstract": "Brain-image cleaning often selects enough white-matter time patterns to explain half the signal variance. We tested whether that count changes between stored frames aligned with acquired volumes and frames inserted between them. The two sets had equal numbers of frames and used the same 512 white-matter locations. After an initial full-grid test failed, a phase-specific test passed discovery and was frozen. In two untouched source studies, acquired-aligned frames required 30 and 32 components. Midpoint frames required 24 and 26, reductions of 20% and 18.75%. Raw-input reruns and a separate singular-value calculation agreed. The result concerns two selected processed scans, not a population or better noise removal.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "white matter",
+    "principal components",
+    "temporal interpolation",
+    "variance threshold"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:6de76c78301fac5906ed23644df922ca6f56f1a45fc4a6e0b180e8aef068078b"
+    }
+  ]
+}
