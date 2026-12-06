@@ -1,0 +1,22 @@
+{
+  "title": "Phase-labeled channels have stronger distant cortical coupling in three selected ReadyNeuro scans",
+  "abstract": "MRI stores signal magnitude and phase as different image components. We compared their released ReadyNeuro time series in three selected human scans. In a fixed 108-frame window, phase-labeled channels had larger median absolute correlations between distant cortical locations. Two exposed discovery scans gave phase-minus-magnitude differences of 0.300 and 0.117. A frozen test in an independently sourced Brno scan gave 0.300, above the 0.10 threshold. Its conditional spatial interval was 0.224 to 0.418. These are finite derivative-array measurements, not population estimates or evidence of stronger neural coupling. Source component identity must be kept separate from task identity.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "MRI phase",
+    "magnitude",
+    "functional connectivity",
+    "measurement provenance"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
