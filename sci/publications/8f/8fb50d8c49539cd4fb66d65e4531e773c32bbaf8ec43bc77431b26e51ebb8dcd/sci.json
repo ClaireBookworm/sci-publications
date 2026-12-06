@@ -1,0 +1,50 @@
+{
+  "title": "Masking after cubic upsampling lowers reconstruction error by 86% in two held-out ReadyNeuro runs",
+  "abstract": "A hidden MRI sample can remain in visible neighbors if interpolation used it before masking. We tested this with cortical BOLD, an MRI signal sensitive to blood oxygen, in two discovery runs and two prospectively held-out runs. We used the even seconds of stored one-second data as a two-second-grid proxy. For each target, we predicted its value from adjacent inserted frames. Deleting the target after, rather than before, cubic interpolation lowered median per-voxel mean squared error by 86.50% and 85.97% in confirmation. Conditional time-resampling intervals were 86.30\u201386.70% and 85.59\u201386.24%. Actual shipped neighbors gave similar results. Exact reruns and controls passed. White noise showed a similar reduction, which identifies target propagation through the spline rather than brain dynamics. This is a selected-run warning for temporal reconstruction tests. It does not evaluate any trained model or establish recovery of missing native MRI samples.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "temporal interpolation",
+    "masking",
+    "reconstruction leakage",
+    "cubic spline"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1101/2023.06.09.544383"
+    },
+    {
+      "target": "doi:10.1038/s41467-021-22202-3"
+    },
+    {
+      "target": "doi:10.2139/ssrn.5599439"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8934405/"
+    },
+    {
+      "target": "https://sophont.med/blog/native-fmri/"
+    },
+    {
+      "target": "https://huggingface.co/medarc/CortexMAE-ReadyNeuro"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000149.v1.0.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000158.v1.0.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003233.v1.2.1"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds006844.v1.0.0"
+    }
+  ]
+}
