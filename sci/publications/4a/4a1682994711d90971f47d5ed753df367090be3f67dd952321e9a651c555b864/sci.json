@@ -1,0 +1,46 @@
+{
+  "title": "Fitted echo components share local white-matter correlation directions in two held-out ReadyNeuro scans",
+  "abstract": "Nearby fMRI measurements can correlate more strongly along one image axis than another. We fitted echo-time-independent and echo-time-dependent signal components. We asked whether their local directional maps agree at the same white-matter locations in different scan halves. After two discovery scans, a fixed resting scan showed 0.253 more cosine agreement than a shuffled-location reference. A prospectively added narrative scan showed 0.262. Both exceeded the frozen 0.10 threshold. Each used 512 locations. Raw-data reruns, alternative correlation calculations, deeper masks and a temporal split guard retained positive agreement. This is a shared pattern in processed signal mixtures. It does not show nerve-fiber activity or separate anatomy from acquisition and reconstruction effects.",
+  "keywords": [
+    "ReadyNeuro",
+    "white matter",
+    "multi-echo fMRI",
+    "correlation direction",
+    "measurement geometry"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:e72c7b8b6d652201578f8c16ac7de2b0ec33cd25a41b02a5b82192d9c3908392"
+    },
+    {
+      "target": "sci:sha256:56325ff61eeef201843424b66392795454c9b639905dc22aadc96e54add55716"
+    },
+    {
+      "target": "sci:sha256:78a0cc472ef43fa846d25dbe3713c0ebdad9c093653cb02a42aeb4872df7a7f2"
+    },
+    {
+      "target": "https://doi.org/10.1371/journal.pone.0082107"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4714593/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3350785/"
+    },
+    {
+      "target": "https://doi.org/10.18112/openneuro.ds006693.v1.2.0"
+    },
+    {
+      "target": "https://doi.org/10.18112/openneuro.ds007407.v1.0.0"
+    }
+  ]
+}
