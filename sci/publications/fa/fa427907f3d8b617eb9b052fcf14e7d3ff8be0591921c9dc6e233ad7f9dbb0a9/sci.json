@@ -1,0 +1,24 @@
+{
+  "title": "White-matter PCA echo transfer exceeds a voxel-sampling baseline in one held-out ReadyNeuro scan",
+  "abstract": "We held a cortical MRI signal fixed and changed which simultaneous echo supplied five white-matter nuisance components. In one prospectively held-out reward-task acquisition, the median fitted-signal discrepancy was 0.30758 voxel standard deviations for first-to-third echo transfer, versus 0.27642 for changing equal-size third-echo voxel samples. The excess of 0.03116 passed a frozen 0.03 point threshold. A conditional time-block interval was [0.01866, 0.04407]. Two separate discovery acquisitions had positive excesses. Exact reruns and a direct SVD check agreed. Swapping the white-matter samples reduced the held-out excess to 0.00967, so useful-size robustness is not established. This is a fixed-sample processing result, not evidence that either echo removes noise better.",
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.neuroimage.2007.04.042"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3791700/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5312601/"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.dib.2024.110810"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
