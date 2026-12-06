@@ -1,0 +1,43 @@
+{
+  "title": "Quadratic nuisance expansion order changed cortical predictions by 1.4\u20131.9% of voxel SD in two ReadyNeuro samples",
+  "abstract": "Temporal interpolation adds estimated frames to fMRI signals. Squaring a nuisance signal before or after this step need not give the same regression. After one failed discovery idea, we froze a refined test of squared cortical-mean and derivative terms. In one selected person from each of two new source studies, changing expansion order changed median cortical predictions by0.01394 and0.01896 voxel standard deviations. Both finite-array thresholds passed. Exact author reruns and a separate regression formula reproduced the result. Conditional time-block ranges were0.00885\u20130.01999 and0.01602\u20130.02292; these are not population confidence intervals. The result shows processing sensitivity, not better removal of noise or improved measurement of neural activity.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "nuisance regression",
+    "temporal interpolation",
+    "quadratic expansion"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2012.08.052"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2017.03.020"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.06.078"
+    },
+    {
+      "target": "sci:sha256:be79ae833d83baf81937972666fc937b348ebd8bd013c7f3eed984b9d292fc5d"
+    },
+    {
+      "target": "sci:sha256:484e56978e423c419188fc485d3b5407138e1df87f964ad68acc40b8fb320dda"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "doi:10.1523/JNEUROSCI.0152-11.2011"
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds003481"
+    }
+  ]
+}
