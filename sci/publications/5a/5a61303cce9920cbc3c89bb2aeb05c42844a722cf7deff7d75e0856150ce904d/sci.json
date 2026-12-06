@@ -1,0 +1,34 @@
+{
+  "title": "Cortex retains a larger low-frequency local-correlation advantage than white matter in two held-out ReadyNeuro runs",
+  "abstract": "We compared correlations between BOLD MRI signals at locations 6 mm apart. After removal of a separate tissue-wide mean, the low-minus-high-frequency correlation difference was larger in cortex than eroded white matter. Two prospectively held-out ReadyNeuro runs gave tissue contrasts of 0.15301 and 0.12245 correlation units. Both exceeded a frozen 0.05 threshold. Conditional time-resampling intervals stayed positive. An equal-bandwidth check and fresh raw-input reruns supported the result. The scans came from pediatric Inscapes and adult EmpaToM source cohorts after discovery in separate rest and movie studies. This is a finite-array measurement result. It does not isolate nerve-cell activity, estimate a population effect, or remove all acquisition and vascular explanations.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "local correlation",
+    "frequency",
+    "tissue mean regression"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:0dc05c14df28d8016dcf4eb0bb580ccc54504140e4fdcf408da644cf61552e90"
+    },
+    {
+      "target": "sci:sha256:cd5aea7310369b4c43c7a51f7625c5a54e2a0c4b059db6cd6dcaae202f47ae3a"
+    },
+    {
+      "target": "https://doi.org/10.1371/journal.pone.0086818"
+    },
+    {
+      "target": "https://doi.org/10.1002/hbm.20482"
+    }
+  ]
+}
