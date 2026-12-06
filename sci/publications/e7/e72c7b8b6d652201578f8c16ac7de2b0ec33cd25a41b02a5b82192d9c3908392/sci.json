@@ -1,0 +1,40 @@
+{
+  "title": "White-matter correlation directions agree across frequency bands in four selected ReadyNeuro scans",
+  "abstract": "Nearby fMRI measurements can correlate more strongly along one image axis than another. We asked whether this directional pattern is shared by slow and faster fluctuations at the same white-matter locations, in different halves of a scan. After two discovery scans, a fixed independent Cardiff scan gave 0.282 more directional agreement than a shuffled-location reference. A prospectively added Geneva scan gave 0.406. Both exceeded the fixed 0.10 threshold. Each used 512 locations. Removing each of eight spatial regions left positive results. Raw-data reruns and alternative correlation calculations were author checks. The result shows a location-specific pattern shared across frequency bands in these processed measurements. It does not show nerve-fibre activity or identify an acquisition artifact.",
+  "keywords": [
+    "ReadyNeuro",
+    "white matter",
+    "spatial correlation",
+    "frequency bands",
+    "measurement"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:1779d0f82762c65770356aa7e18bfd5751f5ad415bc092c817e3e702bfacb215"
+    },
+    {
+      "target": "https://doi.org/10.1371/journal.pone.0082107"
+    },
+    {
+      "target": "https://doi.org/10.1002/hbm.25867"
+    },
+    {
+      "target": "https://doi.org/10.18112/openneuro.ds005530.v1.0.9"
+    },
+    {
+      "target": "https://doi.org/10.18112/openneuro.ds005613.v1.0.1"
+    },
+    {
+      "target": "https://doi.org/10.1523/JNEUROSCI.0519-07.2007"
+    }
+  ]
+}
