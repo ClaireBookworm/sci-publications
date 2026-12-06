@@ -1,0 +1,34 @@
+{
+  "title": "Middle-interval cortical changes are over 20% larger in two ReadyNeuro scans acquired every three seconds",
+  "abstract": "ReadyNeuro stores many brain scans every second even when images were acquired every three seconds. We compared the size of one-second cortical signal changes within each three-second interval. In two reserved scans from independent source studies, the middle change was 31.6% and 23.3% larger than the combined edge changes. Both passed a fixed 20% threshold with conditional temporal uncertainty. Linear replay removed the difference. Cubic replay reproduced its direction and approximate size. The result also held when all cortical rows were used. This is a property of the stored representation, not evidence for stronger brain activity or true movement at those times.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "temporal interpolation",
+    "DVARS",
+    "acquisition phase"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:13d0df9de230645755e238386a54d5b7e2822aeefe83234a7d5dbabc8d044803"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.08.048"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004604.v2.0.0"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004783.v1.0.1"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000171"
+    }
+  ]
+}
