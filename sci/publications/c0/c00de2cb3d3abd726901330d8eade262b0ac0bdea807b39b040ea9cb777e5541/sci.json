@@ -1,0 +1,15 @@
+{
+  "title": "Acquired-time shrinkage improved later cortical covariance scores in three ReadyNeuro task scans",
+  "abstract": "Inserted one-second frames are not new observations. In two discovery scans and one independent ReadyNeuro confirmation scan, estimating Ledoit\u2013Wolf regularization strength from acquired-time samples improved a later-window Gaussian covariance score while holding the covariance matrix fixed. Confirmation gain was 0.725 nats per spatial bin (conditional 95% interval 0.668\u20130.794). A fixed strength of 0.1 scored better still. Mean drift explained much of the gain. This is a finite-scan measurement-method result, not an optimal estimator or a physiological finding.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
