@@ -1,0 +1,25 @@
+{
+  "title": "Two selected ReadyNeuro 3D runs compress physical BOLD time by more than twentyfold",
+  "abstract": "A scanner excitation interval need not equal the interval between complete brain images. Two selected ReadyNeuro runs have source headers and release manifests with intervals of 44 or 55 milliseconds, but their primary papers report volume intervals of 1.056 or about 1.2 seconds. The released runs contain 22 and 14 frames. These counts match the excitation-clock resampling rule. Their median cortical adjacent-frame correlations are 0.478 and 0.293. Those values cannot be read as physical one-second correlations: nominal physical delays are about 24 and 22 seconds. The second accession passed a frozen fivefold timing-mismatch and positive-correlation rule. Exact reruns and an alternative author calculation passed. This finite measurement audit does not estimate release-wide prevalence or a neural mechanism. Correct timing requires source reprocessing, not just relabeling.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "3D EPI",
+    "volume timing",
+    "data provenance"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0259592"
+    },
+    {
+      "target": "doi:10.1101/2025.02.10.636597"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.02.008"
+    }
+  ]
+}
