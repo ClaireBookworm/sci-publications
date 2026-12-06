@@ -1,0 +1,16 @@
+{
+  "title": "Inserted seconds add over 5% cortical total variation in two held-out ReadyNeuro runs",
+  "abstract": "ReadyNeuro stores BOLD MRI signals every second, including points between volumes acquired two seconds apart. We measured total variation, the sum of absolute signal changes. After discovery, we froze a test on two previously unopened source studies. Keeping the inserted seconds increased median voxelwise cortical total variation by 5.300% and 5.430% relative to acquisition-aligned endpoints. Both passed the fixed 2% threshold. Cubic replay gave similar increases; linear filling gave none. Exact reruns and edge, detrending and clipping checks retained the effect. The added travel comes from inserted values outside local endpoint intervals. This is a finite-scan measurement finding in 512 selected cortical voxels per scan. It does not prove that the extra turns are false in continuous brain activity.",
+  "keywords": ["ReadyNeuro", "BOLD", "temporal interpolation", "total variation", "local overshoot"],
+  "categories": [{"scheme": "anzsrc-for", "code": "3209"}],
+  "citations": [
+    {"target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"},
+    {"target": "sci:sha256:bd71a01c52aedeb2cd108113e750da33937ab017cadd7592994f73f4823f87d1"},
+    {"target": "doi:10.1109/ISBI.2015.7164131"},
+    {"target": "doi:10.1371/journal.pone.0182939"},
+    {"target": "doi:10.1523/JNEUROSCI.5511-11.2012"},
+    {"target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2699183/"},
+    {"target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4576365/"},
+    {"target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"}
+  ]
+}
