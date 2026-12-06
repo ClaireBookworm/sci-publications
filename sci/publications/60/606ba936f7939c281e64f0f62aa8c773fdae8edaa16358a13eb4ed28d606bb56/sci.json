@@ -1,0 +1,27 @@
+{
+  "title": "High-amplitude cortical edge patterns agree more across echoes in two ReadyNeuro runs",
+  "abstract": "MRI echoes record the same acquisition with different signal contrast. We averaged standardized cortical signals in coarse spatial cells. A middle echo selected high- and low-amplitude frames. In two prospectively selected source studies, first-to-last-echo edge-pattern similarity was 0.503 and 0.346 cosine units higher at high amplitude. Both passed a frozen 0.10 threshold, conditional block-interval and time-shift-control rules. An earlier isolated-voxel discovery test failed. Exact raw reruns and explicit-edge calculations agreed. This is a finite selected-run measurement result. It does not establish neural events, artifact-free frames or population prevalence.",
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/33093200/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428936/"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/22209809/"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10473297/"
+    },
+    {
+      "target": "https://doi.org/10.1093/cercor/bhad106"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
