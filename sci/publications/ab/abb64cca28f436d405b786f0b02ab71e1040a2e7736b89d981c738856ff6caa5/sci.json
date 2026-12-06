@@ -1,0 +1,22 @@
+{
+  "title": "Cortical autocorrelation ranks match better within than across echo channels in three ReadyNeuro scans",
+  "abstract": "We compared cortical signal rankings in three selected human fMRI scans from independent source studies. Each scan had simultaneous measurements at several echo times. Rankings of four-second autocorrelation matched better across temporal halves when echo identity was kept fixed. The independent narrative-scan confirmation gave a within-echo minus cross-echo rank-correlation gap of 0.247, above the frozen 0.08 threshold. A descriptive spatial interval was 0.196 to 0.298. This concerns released minimally preprocessed measurements, not direct neural activity or a population estimate. Echo-specific signal mixtures and processing remain possible explanations.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "BOLD fMRI",
+    "multi-echo",
+    "ReadyNeuro",
+    "autocorrelation",
+    "measurement reliability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
