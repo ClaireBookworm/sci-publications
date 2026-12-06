@@ -1,0 +1,20 @@
+{
+  "title": "Cubic one-second sampling increased AR1 residual memory in four selected ReadyNeuro cortical arrays",
+  "abstract": "A simple one-step model should leave little correlation between adjacent errors when its assumptions hold. We compared this AR1 diagnostic on one-second ReadyNeuro BOLD samples and on their two-second acquired-grid subset. Two discovery arrays passed a frozen .10 increase threshold. Both untouched confirmation arrays passed, with median paired increases of .397 and .247 in absolute residual correlation. Cubic replay reproduced the penalty within .008. Synthetic known-AR1 inputs and author reruns supported a processing explanation. This finite-array result concerns synthetic temporal sampling, not neural memory, native fast acquisition or task-inference error rates.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "temporal interpolation",
+    "AR1",
+    "residual autocorrelation",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:769f9f2b34c74b68bb4b445f24605daf6b319ce10c23c9655bfbab37f4d30119"
+    }
+  ]
+}
