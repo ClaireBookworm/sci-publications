@@ -1,0 +1,22 @@
+{
+  "title": "Median regression restored out-of-band energy in two centered ReadyNeuro cortical samples",
+  "abstract": "BOLD fMRI tracks changes in blood oxygen, not nerve-cell activity directly. We filtered each sampled cortical signal to 0.01\u20130.10 Hz and subtracted the spatial mean at each time. We then used the spatial median as a regression signal. In two untouched, separately sourced study samples, this step reintroduced energy outside the filter band equal to 1.38% and 2.38% of input energy. Filtering the median before regression prevented this effect. This is a processing result for selected arrays, not evidence for new brain frequencies or better denoising.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "BOLD fMRI",
+    "ReadyNeuro",
+    "nonlinear spatial summary",
+    "temporal filtering",
+    "nuisance regression"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
