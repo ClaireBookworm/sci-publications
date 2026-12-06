@@ -1,0 +1,25 @@
+{
+  "title": "Echo-wise mean removal leaves slope-reference correlation in two held-out ReadyNeuro scans",
+  "abstract": "An fMRI scanner can record several echoes of the same brain activity. Researchers can use their difference to estimate an echo-time-dependent signal. We tested whether removing a separate cortical mean from each echo also removes temporal correlation with the original difference-signal mean. We excluded all target voxels from each reference mean. After a discovery refinement, the root-mean-square remaining correlation was 0.073 in a previously unopened NIH resting scan and 0.098 in an additional untouched Brno task scan. Both passed the fixed 0.05 threshold. Removing the mean after echo differencing gave correlations below numerical tolerance. A previously analyzed Temple scan was mistakenly opened and then excluded from confirmation. Raw reruns and alternative calculations were author checks. The result concerns selected processed arrays, not neural origin or better noise removal.",
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "global signal regression",
+    "projection order",
+    "spatial holdout"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/22209809/"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/23747457/"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/30666750/"
+    }
+  ]
+}
