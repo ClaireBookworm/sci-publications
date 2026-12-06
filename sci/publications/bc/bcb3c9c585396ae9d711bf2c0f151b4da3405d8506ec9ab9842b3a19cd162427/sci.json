@@ -1,0 +1,22 @@
+{
+  "title": "One-second ReadyNeuro grids enlarge an eight-bin information-reference gap in two selected scans",
+  "abstract": "We compared two ways to rearrange cortical fMRI signals before estimating mutual information. Random permutations remove time structure; circular shifts preserve it. In two prospectively selected scans from independent source cohorts, the gap between these reference estimates was 0.01888 and 0.03510 bit larger on the stored one-second grid than on its retained two-second grid. Both met a fixed 0.01-bit target. Exact reruns and fixed-bin checks retained the result. Four-bin estimates were smaller. This is a measurement of selected processed arrays, not extra neural information or an estimate of false-positive rates.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "mutual information",
+    "temporal interpolation",
+    "surrogate reference",
+    "finite sample bias"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    }
+  ]
+}
