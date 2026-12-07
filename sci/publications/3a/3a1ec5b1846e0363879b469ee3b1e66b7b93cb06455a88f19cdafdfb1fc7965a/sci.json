@@ -1,0 +1,29 @@
+{
+  "title": "A gene score trained on patients with other diseases predicts cancer survival",
+  "abstract": "Gene-expression signatures of cancer survival are usually read as cancer biology. We trained a gene score on 2,379 people enrolled for diseases other than cancer (sepsis, COVID-19, lung fibrosis, cirrhosis, kidney graft failure and ALS) to predict death or a bad outcome. We froze the score and applied it to 6,684 cancer patients in 26 cohorts that had no part in building it. Outcome was overall survival in 14 cohorts and relapse, metastasis or progression in 12. The score pointed the right way in 24 of 26 cohorts (mean C-index 0.566). A proliferation score pointed the right way in 18 but did better in 12 of the 26. Two registered tests gave p = 0.001 and 0.002 against the same training with shuffled outcomes. The six training diseases are too few to show that the result holds for disease in general: reversing the outcome of whole diseases did as well in 8 of 64 ways, and ALS was an exception. A score trained only on cancer patients also predicts outcome in other diseases (mean C-index 0.61 over 17 cohorts); its best standing result, in COVID-19, has not been repeated. RNA quality and cell types do not explain the result; known expression axes explain the direction from other diseases to cancer. A score for being ill, trained without any outcome, also predicts cancer survival and can do as well, so the score need not have learned death. A short endotoxin response in healthy volunteers did not reproduce the signal, and signatures of tissue injury and of lethal diseases did no better than others. Inflammation, age, sex and lasting frailty are not ruled out. Accuracy is too low for clinical use, and the score adds nothing to one trained on cancer. The result shows that some expression patterns linked to outcome in cancer are shared with other diseases, although the cause may differ. Of 57 registered predictions, 26 failed.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "310207"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1.png",
+      "caption": "(A) C-index for cancer survival of a score trained only on patients with other diseases, in 26 cohorts that had no part in building it; grey squares show a proliferation score. (B) C-index for outcome in other diseases of a score trained only on cancer patients. 0.5 is chance."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544"
+    }
+  ]
+}
