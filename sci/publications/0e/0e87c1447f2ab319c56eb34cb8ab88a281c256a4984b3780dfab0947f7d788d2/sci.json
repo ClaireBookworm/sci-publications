@@ -1,0 +1,48 @@
+{
+  "title": "Giant planets tend to share a companion star's orbital plane within 800 au",
+  "abstract": "In Gaia DR4, candidate giant planets (under 23 Jupiter masses) whose star has a companion star within 800 au usually turn in the same direction on the sky as the companion: 50 of 66 systems (76%), where unrelated orbits give 50%. Heavier objects in the planet's place do so in 58% of 819 systems. An exploratory fit to the orbit geometry, a nearly separate measurement, agrees within 800 au and suggests that about half of the planets lie close to the companion's plane and the rest are tilted at random. The comparison with heavier objects was fixed in advance but was not blind: 106 of the 143 planets at all separations, and 158 of the 786 systems at 23 to 120 Jupiter masses, had been measured before. Among planets not seen before, 16 of 20 within 800 au turn the same way (a split not planned in advance). In the cleanest candidates, 27 of 38 do; there the gap to heavier objects is the same size but not significant alone. Beyond 800 au the turning direction (53 of 77, p = 0.001) and the geometry disagree, so no alignment is claimed there.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "exoplanets",
+    "wide binaries",
+    "orbital alignment",
+    "brown dwarfs",
+    "mutual inclination"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_alignment_by_mass.png",
+      "caption": "Share of systems in which the inner companion and the distant star orbit the same way on the sky, by mass of the inner companion."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://arxiv.org/abs/2612.06171"
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.10379"
+    },
+    {
+      "target": "https://arxiv.org/abs/2509.25332"
+    },
+    {
+      "target": "https://arxiv.org/abs/1706.00748"
+    },
+    {
+      "target": "https://arxiv.org/abs/2101.05282"
+    },
+    {
+      "target": "sci:sha256:560b2814b92456e54ef3169086caedf64fd69f7e60fc8fb61de7c5940241f8ec"
+    }
+  ]
+}
