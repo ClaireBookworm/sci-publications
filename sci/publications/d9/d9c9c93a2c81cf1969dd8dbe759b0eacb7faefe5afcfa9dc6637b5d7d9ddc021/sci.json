@@ -1,0 +1,29 @@
+{
+  "title": "Gene expression predicts cancer outcome better than treatment benefit, even at equal precision",
+  "abstract": "Gene-expression scores that predict which cancer patients will do badly are common. Scores that predict whom a treatment will help are rare. Benefit is a difference between treatment arms, so a trial measures it with about a quarter of the information, and this alone could explain the gap. We compared the two at equal precision in 18 randomised trials with public data (5,286 patients), in a registered test. Scores were learned in one half of each trial and tested in the other. Scores for outcome, restricted to the precision of benefit, worked in the other half (sum of z 10.5; 95% interval 6.5 to 15.7). On average, scores for benefit did not (-0.6; -6.9 to 6.0; difference 11.1, 3.4 to 19.7). Benefit planted at the strength of the outcome effect was recovered (11.2), so on average benefit that strong is excluded. Benefit half as strong is not, and benefit that rests on a single gene could be missed. Sorted after the fact, nearly all of the gap came from trials that added a treatment rather than exchanged one; two registered tests of that difference failed. Other evidence favours benefit. A registered test between six pairs of trials found that scores for benefit carry over (p = 0.003), much of it in kidney cancer; five new pairs did not confirm it (p = 0.32), and an exploratory comparison between trials at equal precision showed no gap. Drug-sensitivity scores from cancer cell lines predicted outcome in patients given the drug and, about half as strongly, in patients not given it. With general drug sensitivity removed, they predicted benefit in randomised trials (p = 0.026) and in mice, but did not find the right drug in treated patients without a comparison arm. Small samples do not fully explain the shortage of benefit scores. Such scores need confirmation in a second randomised trial. Of 43 registered predictions, 22 failed.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "stat.AP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "321102"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1.png",
+      "caption": "Scores were learned in one half of each randomised trial and tested in the other. Blue: outcome, using as little information as benefit has. Orange: benefit. Grey: a check, with benefit planted as strong as the effect on outcome. (A) All 18 trials, with 95% intervals from resampling trials. (B) Each trial. Zero is chance."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544"
+    }
+  ]
+}
