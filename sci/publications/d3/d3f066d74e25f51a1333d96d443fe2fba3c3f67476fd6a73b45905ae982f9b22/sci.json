@@ -1,0 +1,72 @@
+{
+ "title": "Outlier coordinates in Gemma-3-1B nearly halved its calibrated CKA with Qwen fact keys; with Gröger et al.'s preprocessing, its relation-centred CKA is 85% of the within-Qwen value (post hoc)",
+ "abstract": "Our replication of the Plato's Key swap applied the permutation calibration of Gröger, Wen and Brbić (2026) to raw keys (the hidden state at the last subject token of templated fact prompts) and reported calibrated linear CKA of 0.88 and 0.90 between Qwen2.5-0.5B and Qwen3-0.6B-Base and 0.41 between Gemma-3-1B and Qwen3. Registered here (PREREG 15, raw keys): with keys centred within each relation and a null permuting facts only within relations, relation-centred CKA is 0.67 and 0.72 for the Qwen pair (BEYOND-RELATION) and 0.15 for Gemma-3 vs Qwen3 (INTERMEDIATE, p = 0.005), below its within-relation 10-nearest-neighbour agreement (0.36; Qwen pair 0.51): the outcome the registration called the Aristotelian reading. A registered follow-up (PREREG 15b: layer search, second cross-family pair) failed as specified. Post hoc, prompted by independent reviews: at blocks 4-12 one Gemma-3 coordinate carries a median 48-98% of each key's squared norm and 29-51% of the keys' within-relation variance (no Qwen coordinate exceeds 2.7%). With the preprocessing of Gröger et al.'s experiments (values clamped at the 95th percentile of absolute values, then unit length), the published 0.41 becomes 0.85 (0.83 with the threshold pooled over our cached layers) against 0.92 and 0.91 for Qwen; dropping the coordinate alone gives 0.74. This supersedes the replication's 0.41. With that preprocessing, cross-family relation-centred CKA at the registered layers is 0.62 and neighbourhood agreement 0.42: about 85% and 81% of the Qwen pair's values, against 21% and 70% on raw keys. Relative to the within-family baseline, neither global nor local similarity is selectively lost. (CKA also exceeds neighbourhood agreement within Qwen, 0.72 vs 0.51 as means of both directions, so that ordering says little by itself.) Across depth, cross-family CKA rises from 0.44 to 0.62-0.68, reaching 0.65-0.68 at Gemma blocks 8-12 against 0.72-0.73 for the Qwen pair. On raw keys it falls with depth as the large Gemma-3 coordinates grow, which mimics the Aristotelian pattern and is consistent with PREREG 15b's early-layer maxima. The replication's swap maps, fitted on raw keys, were not re-examined. A 7-8B test in five models from four families is pre-registered. Limitations: three 0.5-1B models, one Gemma, one token position, the first half of each model, no intervals for cross-pair comparisons.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "representational similarity",
+  "CKA",
+  "mutual nearest neighbours",
+  "permutation calibration",
+  "outlier dimensions",
+  "Platonic representation hypothesis",
+  "Aristotelian representation hypothesis",
+  "factual recall",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/rogue_profile.png",
+   "caption": "(a) Share of the keys' within-relation variance held by the single largest coordinate, by depth: one Gemma-3 coordinate takes 29-51% at blocks 4-12; Qwen models stay under 3%. (b) Calibrated relation-centred linear CKA between two models' fact keys by depth, on raw keys (dashed) and with the reference preprocessing of Gröger et al. (values clamped at the 95th percentile, then unit length; solid). (c) Calibrated within-relation mutual 10-NN, same two preprocessings. Each point is calibrated against its own within-relation permutation null (200 permutations); 0 means not above the null's 95th percentile. Across families (orange, green) raw-key CKA falls with depth, but with the reference preprocessing it rises, to 0.65-0.68 at Gemma blocks 8-12 against 0.72-0.73 within Qwen. Descriptive, post hoc."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses",
+    "supersedes"
+   ],
+   "reason": "Our replication of the Plato's Key swap. We reuse its keys, layers and calibration code. This paper supersedes only its calibrated CKA for Gemma-3 vs Qwen3 (0.41, raw keys), which is 0.85 with the reference preprocessing (0.74-0.76 with simpler fixes), and the reading that this pair is far less similar on that measure. Its swap results were not re-examined."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View (Gröger, Wen, Brbić 2026). We reuse its permutation calibration, adding our own within-relation null, and its feature preprocessing. In our setting (language models, identical text inputs), cross-family relation-centred CKA keeps about 85% of the within-family value once that preprocessing is applied, as neighbourhood agreement keeps about 81%; we do not test their settings."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap whose keys and layers we analyse."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): mutual nearest-neighbour alignment as evidence for convergence."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1905.00414",
+   "reason": "Similarity of Neural Network Representations Revisited (Kornblith et al. 2019): linear CKA."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.16156",
+   "reason": "Reliability of CKA as a Similarity Measure in Deep Learning (Davari et al. 2022): CKA can be driven by a few directions."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2109.04404",
+   "reason": "All Bark and No Bite (Timkey and van Schijndel 2021): rogue dimensions dominate similarity in transformer language models."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2402.17762",
+   "reason": "Massive Activations in Large Language Models (Sun et al. 2024): very large, nearly constant coordinates in LLM residual streams."
+  }
+ ]
+}
