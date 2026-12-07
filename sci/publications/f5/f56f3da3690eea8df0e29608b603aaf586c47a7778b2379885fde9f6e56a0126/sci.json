@@ -1,0 +1,28 @@
+{
+  "title": "An intercept-only baseline has 85\u201399% of the temporal validation gap in two ReadyNeuro rest scans",
+  "abstract": "We compared two ways to divide a BOLD fMRI scan for prediction. One alternates nearby frames. The other separates the first and second halves. A cortical mean signal predicted other cortical rows. Two task scans guided discovery. In two independent rest scans, the alternating split scored 0.92 and 0.39 R-squared units higher. An intercept-only model had a gap 99% and 85% as large. Thus a large score gap did not require a large gap in the added value of the cortical predictor. Exact reruns agreed. Linear detrending greatly reduced the gap in a later diagnostic. This is a result for four selected scans, not for patient groups, neural mechanisms or population prediction.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "temporal validation",
+    "intercept baseline",
+    "nonstationarity"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.10.038"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.12.027"
+    },
+    {
+      "target": "doi:10.1038/s41467-019-13785-z"
+    },
+    {
+      "target": "doi:10.1016/j.nicl.2019.101850"
+    }
+  ]
+}
