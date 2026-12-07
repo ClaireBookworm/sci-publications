@@ -1,0 +1,29 @@
+{
+  "title": "A proliferation-free programme predicts death in cancers it never saw",
+  "abstract": "We built a gene score from tumour survival data, removed the cell cycle from it, and tested it only in cancers left out of its training. It marked worse outcome in 20 of 21 groups of cancers (hazard ratio 1.21 per standard deviation, 95% CI 1.17-1.24; 129 cohorts outside TCGA), and in 18 of 19 on overall survival alone (1.19, 1.15-1.23). None of 60 scores trained on shuffled survival data did as well (p = 0.016). It held after adjustment for stage, grade and similar variables (1.19, 1.16-1.23; 93 cohorts) and in 13 of 13 solid-tumour cohorts scored later, although two of these showed no effect. The score sets wound-healing, scar and low-oxygen genes against lymphocyte genes. These are known markers, and the sum of three textbook gene sets does nearly as well (17 of 21 groups); the new part is the test in unseen cancers, at this scale, without the cell cycle. In breast cancer (METABRIC) the score marked death from cancer (1.25, 1.15-1.35), also beside grade, size, nodes and receptors. Whether it also marks death from other causes is open: on average not in METABRIC (1.03, 0.93-1.13), but this differs between patient groups and rests on the largest one, and in 16 other cohorts it did (1.15, 1.05-1.27). A new score for one cancer should beat this shared one.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc2020",
+      "code": "321102"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "A: the score in 21 groups of cancers, each left out of training; grey shows the range of scores trained on shuffled survival data. B: hazard ratios in solid-tumour cohorts scored later. C: hazard ratios for death from cancer (blue) and from other causes (orange) in METABRIC, its five patient groups and 16 other cohorts, and for three other markers."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544"
+    }
+  ]
+}
