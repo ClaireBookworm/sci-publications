@@ -1,0 +1,96 @@
+{
+ "title": "A rotated key sometimes makes a second small Qwen model state a newly edited answer, and a push toward real subjects with that answer does so at least as well",
+ "abstract": "Plato's Key (Hazy Research, 2026; no code linked) rotates the hidden state at a subject's last token from one language model into another, and the recipient then states the donor's fact. Our earlier replication on Qwen2.5-0.5B and Qwen3-0.6B-Base could not tell whether the rotated key carries the answer or only names the subject, so that the recipient looks the answer up; its direct test, a donor finetuned on new facts, failed its own gate. Here MEMIT writes 48 facts about fictional subjects into each donor and passes the same pre-registered gate in both directions. The rotated edited key makes the recipient state the new answer, which it never learned for that subject, for 8 of 96 fact-directions (6 of 48 facts). Seven controls, including the rotated pre-edit key, never do (0 of 672); the unpatched recipient does once (registered decision CARRY). Exact McNemar: 8 to 0, p = 0.008, or 6 to 0, p = 0.031, counting facts. The new answer's log-probability rises by 2.66 nats [2.31, 3.01]. A pre-registered decomposition finds that the map transmits mainly the part of the edit inside the top 64 principal components of natural keys, which gives 80% of the graded push. Rescaled to the edit's norm, that part transfers the answer 18 times in 96 against 8 for the whole edit (p = 0.013). A push with no edit in it, from the fictional subject's key toward real subjects whose true answer is the new answer, does as well as that rescaled part at equal norm (19 of 96; ratio of graded pushes 1.03 [0.91, 1.14]; registered verdict POINTER) and better than the rotated edited key itself (exploratory: 19 vs 8, p = 0.019). Built only from subjects the map was not fit on, the push gives 0.87 [0.73, 0.98] of the edit part's effect, 0.69 [0.51, 0.87] on the 29 fact-directions where that restriction changed it. Removing its direction from the edit's part costs 36% of the graded push, which the registered rule leaves undecided. So carrying the edit is not needed to get the answer across, but because every new answer is one the recipient knows for real subjects, this test does not settle whether keys carry answers or name subjects to look up. This supersedes our earlier paper's account of the direct test; the content-or-lookup question stays open. Limitations: two small models of one family, one map type, few hits, and no edit to an answer that no real subject has (registered and queued). A second registered fact set will follow as an update.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "knowledge editing",
+  "MEMIT",
+  "model stitching",
+  "Procrustes alignment",
+  "activation patching",
+  "factual recall",
+  "Platonic representation hypothesis",
+  "representation transfer",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/parts_pointer.png",
+   "caption": "Gain in the log-probability of the edited (new) answer over the rotated pre-edit key, for each vector added to the recipient's key, both Qwen directions pooled (96 fact-directions), with the number of times the new answer was stated. The edit's part inside the natural-key principal components carries most of the push; rescaled to the edit's norm it beats the whole edit. A push toward real subjects whose answer is the new answer, with no edit in it, at the edit's norm, does as well as that rescaled part and (exploratory) better than the full mapped edit. Without its component along that push, the edit's part keeps about two thirds of its graded effect. Fact-clustered bootstrap 95% CIs."
+  },
+  {
+   "path": "files/hits_m1.png",
+   "caption": "Rate at which each model states the edited answer of a fictional subject (48 TEST facts per direction). The edited key gives the answer in the donor (100%) but only 8% of the time when rotated into the other model; every control gives 0%, and the unpatched recipient gives it once. Wilson 95% CIs."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap we test, with facts only the donor knows, to ask whether it carries answer content."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses",
+    "supersedes"
+   ],
+   "reason": "Our earlier replication: we reuse its models, facts, key layers, maps and code. This paper supersedes its account of the direct test: its finetuned donor failed the gate (that stands), and it called open whether a rotated key delivers an answer the recipient never learned. With MEMIT the test passes its gate and the rotated edited key does so for that subject (8 of 96 fact-directions, controls 0 of 672). The question behind the test, whether keys carry answers or name subjects whose answers the recipient looks up, stays open: a push toward real subjects with the same answer does at least as well."
+  },
+  {
+   "target": "sci:sha256:a24f7d0412792cc08d83509d2445cd1f352604ea64177c67077347e53a2936de",
+   "reason": "Our dark-memory paper on the same swap: there a random push of the swap's norm did most of the work on natural misses; here the edit's direction matters and a random direction does nothing."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2202.05262",
+   "reason": "Locating and editing factual associations (ROME; Meng et al. 2022)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.07229",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mass-editing memory in a transformer (MEMIT; Meng et al. 2023); our reimplementation writes the facts."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2301.04213",
+   "reason": "Does localization inform editing? (Hase et al. 2023): where a fact is localized does not predict where editing it works best."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2307.12976",
+   "reason": "Ripple effects of knowledge editing (Cohen et al. 2024): edits differ from natural knowledge."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2503.04429",
+   "reason": "Transfer of safety steering vectors between models through learned maps (Oozeer et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2501.02009",
+   "reason": "Transfer of concept steering vectors from smaller to larger models with linear maps (Huang et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2506.00653",
+   "reason": "Linear representation transferability between models (Bello et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2506.06609",
+   "reason": "Transfer of SAE features, probes and steering vectors by model stitching (Chen et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.07682",
+   "reason": "Model stitching (Bansal et al. 2021)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2209.15430",
+   "reason": "Relative representations (Moschella et al. 2023)."
+  }
+ ]
+}
