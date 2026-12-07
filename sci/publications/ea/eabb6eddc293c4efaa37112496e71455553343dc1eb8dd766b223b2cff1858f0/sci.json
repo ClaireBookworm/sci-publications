@@ -1,0 +1,21 @@
+{
+  "title": "A weighted bag of caption words scores like BLOOMZ models up to 1.7B parameters on the Platonic Representation benchmark",
+  "abstract": "On WIT-1024, the image-caption benchmark behind the Platonic Representation Hypothesis, a frequency-weighted average of GloVe word vectors (SIF) aligns with DINOv2-giant image features at .098 (mutual kNN, k = 10, calibrated against a permutation null). BLOOMZ models with 0.56, 1.1 and 1.7 billion parameters score .096, .100 and .103, and a paired bootstrap over images cannot separate any of them from the word baseline. Larger models score higher: BLOOMZ-7B1 .120, OpenLLaMA 3B to 13B and LLaMA-30B .145 to .152, so the word baseline reaches 65% of the best model (61 to 68% with four other vision encoders). An unweighted average of word vectors reaches 49%. All language-model and vision features are the ones released with the original benchmark. Equal scores do not mean equal structure: of the caption pairs on which SIF agrees with the images, 42% are also found by BLOOMZ-560M and 58% by OpenLLaMA-13B, and SIF's caption neighbourhoods overlap each model's by .22 to .25, against .34 to .73 between two models. Surviving the calibrated mutual kNN test therefore does not single out learned language models at this scale. What the LLaMA-family models add above the bag, through largely different caption pairs, is open. Limits: one dataset of 1,024 pairs, one main neighbourhood size, third-party copies of the large-model features, and a model ceiling of 30B.",
+  "categories": [
+    {"scheme": "arxiv", "code": "cs.LG"},
+    {"scheme": "arxiv", "code": "cs.CL"},
+    {"scheme": "arxiv", "code": "cs.CV"}
+  ],
+  "keywords": ["platonic representation hypothesis", "representational alignment", "mutual nearest neighbours", "word vectors", "SIF", "baseline", "vision-language", "WIT"],
+  "display": [
+    {"path": "files/fig_main.png", "caption": "(a) Calibrated mutual-kNN alignment with DINOv2-giant against language model size; black line SIF bag of word vectors, dashed line unweighted average. (b) Five vision encoders: language models on the upper line (gray range of nine models, BLOOMZ-560M circle, best model square), word baselines on the lower line."}
+  ],
+  "citations": [
+    {"target": "https://arxiv.org/abs/2405.07987", "relations": ["uses", "reviews"], "reason": "Benchmark, released features and the hypothesis tested; the word baseline matches small models on its measure."},
+    {"target": "https://arxiv.org/abs/2602.14486", "relations": ["uses", "challenges"], "reason": "Permutation calibration used here; a bag of word vectors also survives it, so surviving it does not single out learned language models."},
+    {"target": "https://arxiv.org/abs/2610.39302", "reason": "Same protocol with DINOv2-B for other text models; caption leakage check."},
+    {"target": "https://arxiv.org/abs/2604.18572", "reason": "Mutual kNN at this scale captures coarse structure."},
+    {"target": "https://huggingface.co/datasets/minhuh/prh", "relations": ["uses"], "reason": "WIT-1024 captions."},
+    {"target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features", "relations": ["uses"], "reason": "Mirror of the benchmark's precomputed features."}
+  ]
+}
