@@ -1,0 +1,88 @@
+{
+ "title": "In 0.5-1B models the Plato's Key swap replicates, but control maps recover \"dark memories\" at a third of its rate",
+ "abstract": "Plato's Key (Hazy Research, 2026; no code linked) maps the hidden state at a subject's last token from one language model into another with an orthogonal Procrustes rotation, and finds that the recipient then states the donor's fact. It also reports that such swaps recover 18% of 'dark memories' (facts the recipient misses but knows by indirect checks), with no control above 1.1%. We rebuilt the method on three pairs of 0.5-1B open base models with pre-registered tests, a scaled-down replication. The swap reproduces: median transfer is 44.9%, against 4.4% for the best control map; the gate passes on medians, though two pairs fall below 10x their own control and count as underpowered. On misses that stay misses at batch size 1, the rotation recovers 20.4% of dark misses, but a random rotation and a shuffled-pair map recover 7.6% and 6.7%, about a third of the rotation's rate (ratio 0.37 [0.26, 0.62]; 0.29 [0.17, 0.58] on the registered validation and test facts). The blog does not name its dark-memory controls, so that comparison assumes they are comparable. Above the best control, the rotation may add more on dark misses than on misses that fail every check: +16.1 vs +1.7 points on the registered facts (difference +14.4 [2.6, 24.3]), but no other cut (all stable misses, train-split misses alone, without high-prior relations, either pair alone) excludes zero. A registered carry-vs-lookup test on natural disagreements is mixed and its depth curve leans toward lookup; a fact given in context does not enter the key at the last subject token in either Qwen model; and a weight-edit test of answer transfer failed its own specificity gate. Limitations: small models, the same two Qwen models in both directions for most analyses, and the control-subtracted dark-memory comparison is exploratory.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "representation similarity",
+  "model stitching",
+  "activation patching",
+  "Procrustes alignment",
+  "factual recall",
+  "dark memories",
+  "Platonic representation hypothesis",
+  "replication",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/dark_recovery.png",
+   "caption": "Recipient misses (stable at batch size 1) that each map recovers, dark vs non-dark, both Qwen pairs pooled; left: registered validation and test facts, right: all stable misses. Control maps recover dark misses at about a third of the rotation's rate. Wilson 95% CIs."
+  },
+  {
+   "path": "files/f6.png",
+   "caption": "Recovery above the best control map, dark vs non-dark misses: per pair on batched and on batch-size-1 labels, and pooled (all stable misses; registered facts). Bootstrap 95% CIs."
+  },
+  {
+   "path": "files/answer_key.png",
+   "caption": "Reference: on swaps whose answer recurs among training facts, an answer-only key (the recipient's mean key over facts with that answer, an oracle built from the label) beats both self-swap and the rotated donor key. Wilson 95% CIs."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "relations": [
+    "supports",
+    "challenges"
+   ],
+   "reason": "We rebuild its key swap (replicated) and test its dark-memory reading with controls it lacks."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Permutation calibration of CKA and mKNN."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2212.10511",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PopQA facts."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.14767"
+  },
+  {
+   "target": "doi:10.48550/arXiv.2202.05262"
+  },
+  {
+   "target": "doi:10.48550/arXiv.2401.06102"
+  },
+  {
+   "target": "doi:10.48550/arXiv.2310.17191",
+   "relations": [
+    "supports"
+   ],
+   "reason": "In-context binding at the query position fits our Section 4."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2312.02073"
+  },
+  {
+   "target": "doi:10.48550/arXiv.2305.12740"
+  },
+  {
+   "target": "doi:10.48550/arXiv.2308.09124"
+  }
+ ]
+}
