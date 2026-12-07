@@ -1,0 +1,67 @@
+{
+ "title": "In two small Qwen models, random noise of about the same norm as the Plato's Key swap recovers about three quarters as many \"dark memories\"",
+ "abstract": "Plato's Key (Hazy Research, 2026; no code linked) rotates the hidden state at a subject's last token from one language model into another and reports that this lets the recipient state 18% of 'dark memories', facts it misses when asked directly but passes by indirect checks, read as the donor unlocking stored knowledge. Our earlier replication on Qwen2.5-0.5B and Qwen3-0.6B-Base found 20.4% for the swap and about 7% for maps with no donor alignment. Here we test baselines with no donor at all on the same 378 stable misses (225 dark). Pre-registered: (1) writing the recipient's own mean key into that position recovers 9.3% of dark misses, as many as the control maps (ratio 1.34 [0.89, 1.90]; verdict KNOCKOUT); read as registered, the swap minus this knockout is +11.1 points [5.1, 17.2], about half the swap's rate. (2) Dark misses are nearer misses, but by the registered test the dark label carries more than margin (coefficient ratio 0.95 [0.67, 1.12]); in the non-circular cut named by our logged deviation the test does not decide (0.87 [0.23, 1.13]). (3) Reversing the swap's displacement keeps 0.74 [0.48, 1.13] of its dark-miss rate (UNDECIDED) and 0.29 [0.06, 0.79] on non-dark misses. Exploratory: the swap moves the key by 1.05-1.09 times the median key-to-mean distance, and random noise of 1.0 times that distance added to the recipient's own key recovers 14.9% of dark misses (mean of 5 draws; single draws 11.1-19.1%), against 20.4% for the swap: ratio 0.73 [0.55, 0.99], difference +5.5 points [-0.1, 11.0], borderline. We find no evidence that the swap's lead over noise is larger for dark misses (+4.3 on non-dark; difference +1.2 [-6.2, 8.4]). Neither of the two cuts where our earlier paper saw a dark-specific excess over the best control map (+14.4, +12.4) excludes zero against noise (+7.3 [-4.0, 18.4], +4.4 [-5.5, 14.5]) or against the mean key. Sampling the unpatched recipient at temperature 1 states the truth for 11.0% of dark misses per draw and 41% over five draws. Answer frequency drives control-map recovery, not the swap's. This supersedes the evidence for our earlier paper's Point 3 and the implied reading that two thirds of the swap's dark-memory rate may be donor-specific. A first draft reported that noise matched the swap; that rested on one noise draw, the highest of five. Limitations: two small models of one family, one key position, norm matching only.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "dark memories",
+  "hidden knowledge",
+  "activation patching",
+  "model stitching",
+  "Procrustes alignment",
+  "factual recall",
+  "random baseline",
+  "Platonic representation hypothesis",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/knockout.png",
+   "caption": "Stable misses each replacement makes the recipient answer correctly, dark vs non-dark, both Qwen pairs pooled. Donor-free replacements above the dotted line: the recipient's own key, sampling with no patch, the recipient's own key for another subject, its mean key, and its own key plus random noise. Random noise of about the swap's norm recovers 14.9% of dark misses per draw, averaged over five draws, against 20.4% for the swap. Wilson 95% CIs; for the two rows that average five draws, bootstrap over misses."
+  },
+  {
+   "path": "files/noise_dose.png",
+   "caption": "Recovery against the norm of random noise added to the recipient's own key, in units of the median key-to-mean distance. The 1.0 point is the mean of five draws with a bootstrap 95% CI; the other points are single draws with Wilson 95% CIs. Recovery levels off near the norm of the swap's own perturbation (dotted lines: the two pairs' medians), below the swap's rates (dashed)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "We test its dark-memory reading with donor-free baselines of the same norm as the swap."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses",
+    "supersedes"
+   ],
+   "reason": "Our earlier replication: we reuse its models, facts, stable misses, dark labels and code. This paper supersedes the evidence for its Point 3 ('the donor may add more on dark misses; only one cut shows it'): neither of the two cuts in that paper that excluded zero survives a donor-free baseline, though a smaller dark-specific donor effect is not ruled out. It supersedes the implied reading of its Point 2 and title that the two thirds of the swap's dark-memory rate not reached by control maps may be donor-specific, since noise of about the same norm reaches about three quarters. It extends that paper's advice to report the excess over control maps to donor-free baselines of the same norm."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2503.15299",
+   "reason": "Hidden factual knowledge in LLMs (Gekhman et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2412.01784",
+   "reason": "Noise injection into weights reveals hidden capabilities (Tice et al. 2024)."
+  },
+  {
+   "target": "doi:10.18653/v1/2026.trustnlp-main.38",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Activation edits that seem to repair factual errors do no better than random directions at matched norm (Bugaud 2026)."
+  }
+ ]
+}
