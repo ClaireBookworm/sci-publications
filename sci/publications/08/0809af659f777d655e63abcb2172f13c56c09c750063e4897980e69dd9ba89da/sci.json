@@ -1,0 +1,84 @@
+{
+  "title": "Extreme clock ages after 50 often come with blood clones that lost methylation",
+  "abstract": "Epigenetic clocks read age from blood methylation, and a reading far above a person's age is called accelerated aging. We asked who the most accelerated people over 50 are. When one stem cell makes a large share of the blood, its methylation state is amplified and leaves a three-level pattern in bulk arrays. We built a detector of this pattern without any CpG of the Horvath and Hannum clocks. First, in three studies (3,067 people) with the ranking fixed in advance, a clone was called in 42% of the Horvath top 1% (13 of 31) and 39% of the Hannum top 1%, 3.6 times [2.1-5.2] the rate in comparable people. These studies publish no ages, so a third clock (skin+blood) stood in for age. In 24 earlier cohorts (7,994 people; post hoc) it was 37% and 48%. Nearly all the clones in the Horvath top 1% are on arrays that also look noisy, and against equally noisy arrays the excess is 1.7 times. In 93 women whose DNA was run twice, the pattern repeated, so there it is in the DNA, not the array; but a second repeat test met our own rule for withdrawing the paper, on a single called array. Second, on average, carriers read old where age removes methylation. With age, the clock CpGs that lose methylation and those that gain it both move the Horvath clock up, by 3.4 and 3.6 years per decade. In 340 carriers, the loss half reads 7.1 years too old [6.1-8.1] and the gain half 2.6 years too young [1.5-3.6], as predicted in advance. This split rests on our calls: it was absent in sequenced DNMT3A carriers, and not significant in twins. No large cohort had sequencing, and 15 of 26 bold predictions failed. If one person's clock reads very high, look for a clone before calling it faster aging.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "310505"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "epigenetic clock",
+    "clonal hematopoiesis",
+    "DNA methylation",
+    "age acceleration",
+    "loss of Y",
+    "quality control",
+    "pre-registration",
+    "twins"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Share of people over 50 with a clone called or a noisy array, by Horvath acceleration. (B) Horvath clock CpGs that lose or gain methylation with age: ten years of age against clone carriers, on average. (C) Clone calls by age. (D) Clone calls against loss of the Y chromosome, in the discovery set."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1101/2025.11.18.689122",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Independent discovery that clones push bulk methylation to discrete levels (read in abstract only)."
+    },
+    {
+      "target": "doi:10.1111/acel.13366",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Mutation carriers read older on average, and DNMT3A and TET2 mutations mostly lower methylation at clock CpGs: the closest earlier result to our finding 2."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2019.07.011",
+      "relations": [
+        "supports"
+      ],
+      "reason": "First link of clonal hematopoiesis to epigenetic age."
+    },
+    {
+      "target": "doi:10.1038/s41586-025-09041-8",
+      "reason": "Methylation barcodes of stem-cell clones."
+    },
+    {
+      "target": "doi:10.18632/aging.100792",
+      "reason": "Epimutations rise with age and track X-inactivation skew."
+    },
+    {
+      "target": "doi:10.1038/s41467-026-69430-z",
+      "reason": "Nearest rival: methylation instability rises with age and follows leukemia burden; source of our sequencing check."
+    },
+    {
+      "target": "doi:10.1097/HS9.0000000000000768",
+      "reason": "Twins discordant for sequenced mutations: Hannum higher, Horvath not."
+    },
+    {
+      "target": "doi:10.1038/s41467-022-33093-3",
+      "reason": "DNMT3A and TET2 clones differ in genome-wide methylation, a possible but untested explanation."
+    },
+    {
+      "target": "doi:10.3324/haematol.2021.280021",
+      "reason": "Age acceleration grows with clone size in sequenced patients; our size estimate does not show this."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
