@@ -1,0 +1,28 @@
+{
+  "title": "Late-echo phase channels have more constant cortical rows than magnitude channels in three selected ReadyNeuro scans",
+  "abstract": "MRI stores signal magnitude and phase as different image components. We counted cortical locations whose ReadyNeuro time series never changed. At the last acquired echo, phase channels had 14.02 and 12.61 percentage points more constant locations than simultaneous magnitude channels in two exposed discovery scans. A frozen test in an independent DIVA scan gave 24.52 points, above the 5 point threshold. Its conditional spatial interval was 19.58 to 29.96 points. All constant rows held zero codes and had zero stored standard deviation. These are selected derivative-array results, not estimates of brain inactivity or corpus prevalence.",
+  "keywords": [
+    "ReadyNeuro",
+    "MRI phase",
+    "magnitude MRI",
+    "temporal support",
+    "quality control"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:ec5ec38980a7396e081110eea20466c069c2584f581d06367fb47dcdd7b75070"
+    },
+    {
+      "target": "sci:sha256:1272f7fa7d1df0270b1b7cd8b0af32ad70d9fbb375cd9fe414da95af7c2e6856"
+    },
+    {
+      "target": "doi:10.3389/fnins.2019.00204"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.12.028"
+    }
+  ]
+}
