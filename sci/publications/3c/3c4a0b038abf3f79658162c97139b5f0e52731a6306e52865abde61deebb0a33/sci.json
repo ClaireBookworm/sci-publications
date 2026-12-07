@@ -1,0 +1,27 @@
+{
+  "title": "Keeping linearly filled 20-second gaps raised null correlation tails in two held-out ReadyNeuro runs",
+  "abstract": "We tested whether keeping linearly filled gaps changes the upper tail of correlations in spectrum-preserving null versions of cortical BOLD. We hid about 20% of one-second samples in fixed 20-second gaps. Against correlations using the same surviving points only, the mean 95th percentile of absolute null correlations rose by 20.99% and 17.00% in two held-out ReadyNeuro runs. Both passed a frozen 10% rule after two-study discovery. This is a conditional measurement benchmark on selected people, not a finding of brain coupling or population prevalence.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.08.048"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.12.018"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2009.03.014"
+    }
+  ]
+}
