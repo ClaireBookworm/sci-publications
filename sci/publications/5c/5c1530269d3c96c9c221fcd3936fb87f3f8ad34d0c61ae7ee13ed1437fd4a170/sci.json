@@ -1,0 +1,87 @@
+{
+  "title": "The strongest genetic variants for epigenetic clocks do not move a protein clock",
+  "abstract": "Epigenetic clocks estimate age from DNA methylation. Genetic variants that make a clock read older are used to find genes that cause aging and drug targets against it. If they change aging in general, they should also change age measured in another way. We took 36 loci of four epigenetic clocks, sorted in advance into two groups, to a clock made of blood proteins in 44,351 other people. For each year that a variant adds to its epigenetic clock, protein age changes by -0.009 years [-0.046, 0.027] in one group and -0.006 [-0.043, 0.031] in the other. The strongest variant, at NHLRC1 and TPMT, adds 1.1 years to the Horvath clock and 0.01 +/- 0.04 years to protein age. What do the variants change? Of 46 loci, 17 bend the ruler: they set methylation at one of the clock's own sites. With nothing fitted, the clock's weight times the published effect on the site predicts their effect on average (19 genome-wide loci: slope 0.99, all signs correct; variants not chosen by the study: slopes 0.65-0.85, and two of four clocks missed the registered bar), and they hardly move other epigenetic clocks. Five of seven genes named in a recent drug-target study sit at such variants. Most of the other loci are also blood-count loci, but a third are not. In African Americans, a European reference misses such variants, but their alleles do not explain the GrimAge gap between groups. The protein test had no positive control at a single locus. Protein age and epigenetic age agree little in people, so a variant that speeds one kind of aging, such as aging of the blood, would give the same result. A weak genetic correlation over the whole genome is known, so weaker variants may also act on aging. We give a tool that checks clock variants in Europeans, and report a units error in one public source file.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "310505"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "epigenetic clock",
+    "proteomic clock",
+    "Mendelian randomization",
+    "mQTL",
+    "GWAS",
+    "aging",
+    "drug targets",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Effects of 37 loci on their epigenetic clock and on protein age. (B) Predicted and observed effects of 46 clock loci. (C) Effects on other epigenetic clocks."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1186/s13059-021-02398-9",
+      "reason": "Source of the clock loci; reports partial overlap with clock CpGs."
+    },
+    {
+      "target": "doi:10.1038/s41467-023-37729-w",
+      "reason": "Names TPMT and NHLRC1 as epigenetic-aging genes; we find a ruler effect there."
+    },
+    {
+      "target": "doi:10.1186/s13148-026-02184-z",
+      "reason": "Names seven aging genes; five, at four loci, sit at variants that act through the clock's own CpGs."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.17801",
+      "reason": "Shows that clock CpGs often have genetic effects; we measure what these do to the clock."
+    },
+    {
+      "target": "doi:10.7554/eLife.39856",
+      "reason": "Parental lifespan data."
+    },
+    {
+      "target": "doi:10.1016/j.cell.2020.08.008",
+      "reason": "Blood count data."
+    },
+    {
+      "target": "doi:10.7554/eLife.75374",
+      "reason": "Causal claim for GrimAge from four variants; our three GrimAge loci all change blood counts."
+    },
+    {
+      "target": "doi:10.1038/s41467-023-37961-4",
+      "reason": "African-American reference for variant effects on CpGs."
+    },
+    {
+      "target": "doi:10.17863/CAM.116389",
+      "reason": "Protein-age GWAS: the independent test of clock variants."
+    },
+    {
+      "target": "doi:10.1038/s41514-025-00205-4",
+      "reason": "The protein clock and its GWAS; closest earlier test, in the other direction."
+    },
+    {
+      "target": "doi:10.1038/s41588-021-00923-x",
+      "reason": "GoDMC: European reference for variant effects on CpGs."
+    },
+    {
+      "target": "doi:10.1038/s41588-022-01121-z",
+      "reason": "Clonal-haematopoiesis GWAS used in a failed test."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
