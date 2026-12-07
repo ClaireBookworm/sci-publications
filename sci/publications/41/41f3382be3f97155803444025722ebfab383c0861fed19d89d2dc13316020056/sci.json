@@ -1,0 +1,37 @@
+{
+  "title": "Published gene knockdowns follow tumour expression more than knockout screens do",
+  "abstract": "Cancer papers often show that a gene is raised in tumours and then that silencing it slows cell growth. Is the second finding independent of the first? We read 23,625 knockdown results from PubMed abstracts by rule and compared about half, where data allowed, with the gene's expression in tumours against normal tissue (TCGA) and with knockout screens in 1,086 cell lines (DepMap). First, in genes kept aside, the reported direction agreed with tumour expression at an AUC of 0.75 (0.5 is chance); real knockouts of the same genes in the same cancers agreed at 0.59 (gap 0.16, 95% interval 0.13 to 0.20). Screens almost never show faster growth, so the size depends on the cut-off; it is 0.07 under a stricter, exploratory one. Second, we took 374 genes reported to slow growth when silenced in one cancer and to speed it in another, so that choice of gene cannot explain a gap. Tumours raised the gene more in the 'slows' cancer 62% of the time; knockouts followed tumours 52% of the time (difference 0.10, 0.04 to 0.16). Both tests were registered. In an exploratory split the gap grew from about 0.09 up to 2019 to 0.16 since, but no rise was detected within the same gene and cancer. In kinase genes papers followed tumours no more than CRISPR did. Two explanations remain open: results that contradict tumour data may be published less often, or small knockdown assays may really follow tumours better than pooled screens. Unless the second holds, a knockdown that confirms tumour data may not be a fully independent piece of evidence. The pattern does not show misconduct. Of 27 registered predictions, 4 failed and 1 was undecided.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "321102"
+    }
+  ],
+  "keywords": [
+    "cancer",
+    "gene knockdown",
+    "CRISPR screens",
+    "reproducibility",
+    "publication bias",
+    "TCGA"
+  ],
+  "display": [
+    {
+      "path": "files/fig1.png",
+      "caption": "(A) Agreement with tumour-versus-normal expression in genes kept aside for the test (AUC; 0.5 is chance). Blue: what knockdown papers report. Orange: what screens measure for the same genes and cancers. (B) Genes reported in opposite directions in two cancers. Blue: how often tumours raise the gene more in the cancer where silencing is said to slow growth. Orange: how often the knockout is worse in the cancer that raises the gene more. Bars are 95% intervals from resampling genes."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544"
+    }
+  ]
+}
