@@ -1,0 +1,29 @@
+{
+  "title": "Beyond cell division, dogs and people share gene patterns of poor cancer outcome",
+  "abstract": "Gene-expression scores of cancer outcome mostly read how fast cells divide. We asked what else is shared wherever cancer arises. We trained a score on 447 pet dogs with cancer, largely osteosarcoma, using only which dogs relapsed or died early, and applied it unchanged to people. With cell division (a proliferation score) removed, the score went with a worse outcome: the mean log hazard ratio per standard deviation was 0.135 over 23 human cancer groups (one-sided p = 0.003 against training on shuffled dogs; 21 groups in this direction) and 0.139 over 33 types in 52 further cohorts (p = 0.004; 29 types). Both tests use the same dogs. Each of two osteosarcoma studies gave this result alone (exploratory); 202 dogs with other cancers showed too little to be sure. With cell division left in, the dog score tied with an untrained proliferation score in the first set. Beyond cell division, the dogs beat 64% of scores trained on as many patients with other cancers, or 43% when matched on events; this comparison is imprecise and depends on the ridge penalty. Scores trained on laboratory measurements in human cell lines taught less (exploratory); because lines supply a measurement and not an outcome, culture or the measurement could be the reason, and a registered test to separate them was inconclusive. A score trained on people predicted outcome in these dogs (p = 0.001), but not in 15 others. Effects are small (C-index 0.55 beyond cell division). Of 48 registered predictions, 16 failed.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "321102"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1.png",
+      "caption": "All effects are beyond cell division (a proliferation score is removed). (A) How well a score predicts human outcome, by what it was trained on. Dots: the score, with 95% intervals from resampling. Blue: scores from as many patients with cancers other than the one tested (line, median; bar, 90%). All but the dogs' row is exploratory. (B) The dog score in each of 23 human cancer groups; right of zero means a worse outcome."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544"
+    }
+  ]
+}
