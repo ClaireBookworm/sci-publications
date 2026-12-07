@@ -1,0 +1,29 @@
+{
+  "title": "Published cancer signatures validate no better than a search of 150 random genes",
+  "abstract": "Hundreds of papers each year pick genes from a biological theme, fit a survival model in The Cancer Genome Atlas (TCGA), and publish a prognostic signature. We ran the same recipe on genes picked at random. We tested 559 published signatures from 20 cancer types, each only in patient cohorts that its paper does not name. On average, a published signature did as well as a model that chose from about 150 random genes (95% CI 66-668). Against 200 random genes it won 48.3% of comparisons (42.5-55.0%), the registered 'no better'. The number depends on the design: about 350 in the 12 cancers where a positive control works, about 400 or 5,000 if the random models may choose genes in only 70% or 50% of the TCGA patients, and about 40 (18-126, a post hoc test) if random genes must be as well measured as published ones. A model that chose from all genes beat 69% of the signatures (60-78%). Biological gene lists changed little: against matched random lists, the themes that papers use won 52.8% of the time, hallmark sets 51.9% and random pathways 48.0%. Survival data from other cohorts helped more: when these helped to choose the genes, the published signature's wins fell from 33% to 18%. We give a ranked list of the signatures and a tool to test a new one, which needs the public data to be rebuilt.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc2020",
+      "code": "321102"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "A: how often a published signature validates better than the same recipe run on random genes (50% = equal), by the number of random genes searched, for three designs of the random models. B: gene lists that signature papers use, against matched random lists. C: how often a published signature beats a model whose genes were chosen with survival data from more cohorts."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544"
+    }
+  ]
+}
