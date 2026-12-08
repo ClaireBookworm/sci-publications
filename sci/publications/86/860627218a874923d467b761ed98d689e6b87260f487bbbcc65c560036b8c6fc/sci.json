@@ -1,0 +1,73 @@
+{
+ "title": "Pre-registered at 7-8B: linear CKA between subject-token fact representations of different language-model families survives permutation calibration in all nine pairs, from 32 to 4,096 facts",
+ "abstract": "Gröger, Wen and Brbić (2026) report that 'the apparent convergence reported by global spectral measures largely disappears after calibration' against a permutation null, while local neighbourhood similarity retains agreement, and propose that representations converge to shared local neighbourhood relationships. In 0.5-1B language models we had first seen that pattern across families, then traced most of it post hoc to outlier coordinates in Gemma-3-1B. We ran three pre-registered tests on five held-out 7-8B base models from four families (Qwen2.5-7B, Qwen3-8B-Base, Llama-3.1-8B, OLMo-2-7B, gemma-7b). Keys: the residual stream at the last subject token of 9,233 templated fact prompts; a pair uses the 3,067-4,096 facts both models recall. PREREG 16: with keys centred within each relation, a null permuting facts within relations and Gröger et al.'s preprocessing, at 40% depth all nine cross-family pairs are beyond relation structure (calibrated CKA 0.68-0.78, each p = 0.005; the one same-family pair 0.76), so GLOBAL SURVIVES. CKA exceeds within-relation neighbourhood agreement in every pair, within family too (a scale effect). No model has an outlier coordinate (largest share 1.8% of variance), so the coordinate explanation was not testable. PREREG 18: subsampling to 32-2,048 facts, calibrated pooled CKA keeps a median 99% of its all-facts value at 128 facts and 95% at 32 (STABLE), while raw CKA inflates and the null rises to match (95th percentile 0.82 at 32 facts, 0.04 with all). PREREG 19: removing the 256 strongest directions of the subjects' spelling (character n-grams) from both models' keys keeps a median 94% of cross-family CKA relative to 256 random ones, 94% within family too (LEXICAL-MINOR). Descriptively, at 40% depth the cross-family pairs keep a median 92% of the same-family CKA and 89% of its neighbourhood agreement; from 40% to 60% depth CKA is the better kept of the two in every pair, at 10% depth the reverse in 8 of 9. In this setting, language models of different families reading identical text, global similarity does not largely disappear after calibration: relation-centred CKA at every depth tested, pooled CKA at 40% depth down to 32 facts; their setting differs in modality, input, pooling and layers. Limitations: one same-family pair, which Llama-3.1-8B vs OLMo-2-7B exceeds; identical inputs, with spelling removed only linearly and at 40% depth; one token position; facts both models know; base models; no intervals across pairs.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "representational similarity",
+  "CKA",
+  "mutual nearest neighbours",
+  "permutation calibration",
+  "Platonic representation hypothesis",
+  "Aristotelian representation hypothesis",
+  "factual recall",
+  "pre-registration",
+  "outlier dimensions"
+ ],
+ "display": [
+  {
+   "path": "files/scale_profile.png",
+   "caption": "Pre-registered 7-8B test. (a) Calibrated relation-centred linear CKA of fact keys by relative depth: the same-family Qwen pair (blue), the median of nine cross-family pairs (orange) and each cross-family pair (grey); the registered depth is 0.4. (b) The same for within-relation mutual 10-nearest-neighbour agreement. Each point is calibrated against its own within-relation permutation null (200 permutations); 0 means not above the null's 95th percentile. (c) The largest single coordinate's share of relation-centred key variance, each 7-8B model's median over its pairs: at most 0.02 in all five, against up to 0.51 for Gemma-3-1B in our earlier 0.5-1B study."
+  }
+ ],
+ "citations": [
+  {
+   "target": "doi:10.48550/arXiv.2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View (Gröger, Wen, Brbić 2026). We reuse its permutation calibration and preprocessing. Its abstract states that 'the apparent convergence reported by global spectral measures largely disappears after calibration' and proposes that representations converge to shared local neighbourhood relationships. In our setting (7-8B language models of different families, templated fact prompts, the last subject token, a fixed depth) calibrated global similarity survives in every cross-family pair. Our setting differs from theirs in modality, input, token pooling and layer choice at once; which difference matters is not tested here."
+  },
+  {
+   "target": "sci:sha256:d3f066d74e25f51a1333d96d443fe2fba3c3f67476fd6a73b45905ae982f9b22",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "Our 0.5-1B study. Its post-hoc findings that cross-family global similarity survives calibration beyond relation structure, not far below the within-family level, replicate here pre-registered on five held-out 7-8B models. Its explanation (an outlier coordinate in Gemma-3-1B) could not be tested: no 7-8B model has one. We reuse its measures and code."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap. We reuse its fact prompts and key definition."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): mutual nearest-neighbour alignment, which we use."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Similarity of Neural Network Representations Revisited (Kornblith et al. 2019): linear CKA, which we use."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2109.04404",
+   "reason": "All Bark and No Bite (Timkey and van Schijndel 2021): rogue dimensions in transformer language models; none are found here at 7-8B in this measure."
+  }
+ ]
+}
