@@ -1,0 +1,72 @@
+{
+ "title": "A capital edit swapped between two small models moves a made-up place's language, continent and currency toward the real place with that capital, as do, in part, most pushes that raise the capital",
+ "abstract": "A fact edited into a made-up subject of one small model can be moved into a second model by rotating the subject's key into the second model and patching it in (the Plato's Key swap). We asked whether the recipient reads such a key only as the new answer or as a real place it knows. We gave 34 made-up places X a real capital A with MEMIT in the donor (Qwen2.5-0.5B and Qwen3-0.6B-Base, both directions, 68 items) and asked the recipient about X's official language, continent and currency. C is the real place with capital A (A = Dublin, C = Ireland; 13 of the 34 C are states, provinces, territories or historical states); targets are the recipient's own answers for C. In a pre-registered test (PREREG 23) the swapped edit raised C's values by 2.21 nats [1.91, 2.54] (difference in differences against other items' answers) while raising A by 4.06; relative to C's own key the ratio of the two shifts is 1.13 [0.99, 1.31] (RIPPLES; we had predicted otherwise). A follow-up registered after that result (PREREG 23b) compared the swap with partial moves from X's own key toward C's key at the same capital shift: 2.27 nats against the swap's 2.21, E_m 0.97 [0.85, 1.11] (LIKE-C; 0.86 and 1.05 by direction). Post hoc checks support the effect (permuting items: 0.20 vs 2.21; each fact set) and limit it: the match is an average over relations (continent 1.30, currency 0.87), and the swap spreads more to C's neighbours than the matched partial move (0.54 vs 0.36 of C's own shift). On average, the recipient answers questions the edit never touched from what it knows about C, in proportion to how far the capital moved, landing near C rather than on it. A third registered test (PREREG 23c) asked whether other pushes at the same site that raise the capital do the same. A's own key carries C's attributes 0.86 as far, the capital stated in the prompt 0.65 per nat of capital, and the raw capital gradient 0.47 or 0.87 depending on how capital shifts are matched. Only a push built to cancel the three measured readouts avoids it (0.06 [0.02, 0.10], ANSWER-ONLY-EXISTS as registered), partly by construction; it raises A partly by lowering every other answer. So inferring C's attributes from 'the capital is A', however the capital moved, remains a live account, and 'X is like C' vs 'X is near A' remains open (swap minus A's key +0.11 [-0.04, 0.27], post hoc). Capitals only; made-up places with no prior attributes; two small models of one family.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "representation transfer",
+  "knowledge editing",
+  "MEMIT",
+  "ripple effects",
+  "entity representations",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:91224df67bfacf9369cb16d574788099ef09fcaa1064c4ca98fc6b808ea7ab73",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our held-out replication (P10): the pointer finding and its open question (lookup through real subjects vs an answer feature), which this paper tests for capitals."
+  },
+  {
+   "target": "sci:sha256:4fe2cc59fd39884814e0810408771a846df21565bedf2a00e050e01fd363fbb0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our MEMIT paper (P2): models, maps, edits, and the in-subspace part and centroid push (PREREG 08)."
+  },
+  {
+   "target": "sci:sha256:9c80e8ed9517190a85196a8214433fefb9949183bf0de03fcf8591ff6cff58df",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our outside-answers paper (P4): the second fact set's edits and the limits of same-relation lookup."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap: fact prompts, key layers and the swap procedure."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap whose transferred content this paper characterises."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.07229",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MEMIT (Meng et al. 2023); our reimplementation makes the edits."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2307.12976",
+   "reason": "Ripple effects of knowledge editing (Cohen et al. 2024): testing facts an edit should imply, here applied to edits swapped across models."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.14767",
+   "reason": "Subject enrichment and attribute extraction at the last subject token (Geva et al. 2023), the mechanism our reading appeals to."
+  }
+ ]
+}
