@@ -1,0 +1,85 @@
+{
+ "title": "A short cancer signature is worth 40 patients",
+ "abstract": "Hundreds of papers publish short lists of genes that predict survival in a cancer. We measured how much such a list knows, counted in patients. We tested 722 recent signatures (median 5 genes) in 15 cancers, each only in cohorts that we could not find named in its paper (79 public cohorts, 18,739 patients), for what they add to proliferation and to age, stage and grade where recorded. On average a signature predicted as well as a plain model on all genes trained on 40 patients from other studies (95% interval 23-59). The first registered test, in five cancers, gave 33; the second, in ten others, gave 43 (18-70). Cancers differed widely. The authors' own weights, where printed, did no better. About one signature in five (18.8%) beat 95% of random gene lists of its length. All the signatures of a cancer, averaged, with the direction of each gene taken from TCGA, a shared data set, were worth about 200 patients (81 to more than 400); this did not differ clearly from computer-made lists of equally well-measured genes or from a model on all of TCGA's genes. With the authors' own directions it was about 90. Why one signature knows so little is only partly settled. A new signature should be compared with a model trained on the public data, not only with chance. We supply such a model for each cancer; in cohorts that it had not seen, its accuracy was 0.18 on average, against 0.06 for one signature (not registered).",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  },
+  {
+   "scheme": "anzsrc2020",
+   "code": "310204"
+  }
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1.png",
+   "caption": "A: accuracy of an all-gene survival model by number of training patients (blue), of published signatures in the same cohorts (orange), and of all signatures of a cancer averaged (dashed). B: each of 15 cancers."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544",
+   "reason": "Campaign charter: what do prognostic signatures capture?"
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "Uses its signatures, cohorts and cohort builder; supports its finding that published signatures do little better than a search of random genes."
+  },
+  {
+   "target": "sci:sha256:74cd299444e4837e1b1500c97502abed672653837fc076c2cbfbdd7bb5603a70",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pooling studies of one cancer raises accuracy; the supplied models follow this."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1002240",
+   "reason": "Random gene sets and proliferation in breast cancer: the starting point."
+  },
+  {
+   "target": "doi:10.1073/pnas.0601231103",
+   "reason": "Thousands of patients for a stable gene list."
+  },
+  {
+   "target": "doi:10.1186/1471-2164-9-375",
+   "reason": "Pooling breast cancer data sets."
+  },
+  {
+   "target": "doi:10.1186/1471-2105-10-147",
+   "reason": "Sample size and prediction in breast cancer."
+  },
+  {
+   "target": "doi:10.1158/0008-5472.can-21-3074",
+   "reason": "30 prostate cancer signatures compared."
+  },
+  {
+   "target": "doi:10.21037/tlcr-2026-1451",
+   "reason": "Counter-evidence: selected lung signatures beat a penalised model."
+  },
+  {
+   "target": "doi:10.1093/jnci/dju049",
+   "reason": "Counter-evidence: eight of 14 ovarian models beat random lists."
+  },
+  {
+   "target": "doi:10.1093/bioinformatics/btm305",
+   "reason": "Ridge regression beats gene selection."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1006026",
+   "reason": "Random gene sets predict survival in many cancers."
+  },
+  {
+   "target": "doi:10.1111/j.1541-0420.2007.00888.x",
+   "reason": "Prior knowledge valued in patients."
+  }
+ ]
+}
