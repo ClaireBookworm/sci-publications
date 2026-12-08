@@ -1,0 +1,110 @@
+{
+  "title": "Human cells make more RNA polymerase II mRNA when transcription struggles to start",
+  "abstract": "Every human mRNA is made by RNA polymerase II. When the polymerase itself is severely depleted, human cells raise the mRNA of its largest part, POLR2A. We find that hindering the start of transcription is enough. In silencing screens of six cell types, loss of the parts needed to start transcription (TFIID, TFIIH, Mediator, the polymerase) raised POLR2A mRNA, typically by 20 to 130%. Of 7,680 genes, none rose more consistently. We then tested experiments that we had not opened. Six start factors were destroyed one at a time, in eight experiments from one leukaemia lineage; POLR2A was each time among the eight genes whose transcription rose most, out of 3,000 to 4,500, within one or two hours. We had predicted a strong rise for five of the six factors, and no clear rise for TBP. The start is not the only trigger: loss of the PAF1 complex raised POLR2A as strongly, loss of SPT5 and (relative to other genes) NELF raised it too, while loss of CDK9, splicing or cleavage factors did not, and loss of Integrator did so little or not at all. A dose of triptolide that shuts transcription down lowers POLR2A; that lower doses raise it is a reading made after seeing the data. What cells sense is undecided. The response may explain why trials of CDK7 inhibitors can use POLR2A as a marker.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.MN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    }
+  ],
+  "keywords": [
+    "RNA polymerase II",
+    "POLR2A",
+    "transcription",
+    "homeostasis",
+    "CDK7 inhibitor",
+    "TFIID",
+    "Mediator"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig2.png",
+      "caption": "Within two hours of destroying a factor that starts transcription, POLR2A is among the genes whose transcription rises most. Loss of the PAF1 complex, a later factor, does the same."
+    },
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "POLR2A mRNA rises when parts needed to start transcription are lost or blocked (blue), and not when most later parts are (orange)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://doi.org/10.1016/j.molcel.2026.10.025"
+    },
+    {
+      "target": "https://doi.org/10.1101/2025.09.18.677100"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.molcel.2021.08.006"
+    },
+    {
+      "target": "https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1012&context=medoncposters"
+    },
+    {
+      "target": "https://doi.org/10.1200/JCO.2024.42.16_suppl.3078"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.cell.2022.05.013"
+    },
+    {
+      "target": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion"
+    },
+    {
+      "target": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667"
+    },
+    {
+      "target": "https://doi.org/10.64898/2025.12.22.695869"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.molcel.2026.10.020"
+    },
+    {
+      "target": "https://doi.org/10.1038/s41588-020-0635-0"
+    },
+    {
+      "target": "https://doi.org/10.1093/nar/gkac678"
+    },
+    {
+      "target": "https://doi.org/10.1093/nar/gkad1253"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.celrep.2025.115904"
+    },
+    {
+      "target": "https://doi.org/10.1158/1535-7163.MCT-24-1091"
+    },
+    {
+      "target": "https://doi.org/10.1038/s41467-019-12735-z"
+    },
+    {
+      "target": "https://doi.org/10.1126/sciadv.aef0902"
+    },
+    {
+      "target": "https://doi.org/10.7554/eLife.85862"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.cell.2025.07.034"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.jbc.2025.110862"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.molcel.2024.10.012"
+    },
+    {
+      "target": "https://doi.org/10.1126/sciadv.adt5885"
+    },
+    {
+      "target": "https://doi.org/10.1038/s41588-025-02169-3"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.cell.2026.08.002"
+    },
+    {
+      "target": "sci:sha256:ae41bfe389a83576f004a0208cc07a3f972aeb308222e677dadeaaa3e58e771f"
+    }
+  ]
+}
