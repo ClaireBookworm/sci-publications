@@ -1,0 +1,103 @@
+{
+ "title": "Whether vision models share local scale with language models beyond the neighbour graph changes between their last layers and mid depth",
+ "abstract": "Whether a vision model shares local scale with a language model beyond what their shared neighbour graph implies changes between the model's last layers and its mid depth. The Aristotelian Representation Hypothesis (ARH) says such models share neighbours but not local distances. We test 96 pairs (16 PRH vision models, six PRH language models, WIT-1024 without look-alike items, ARH's preprocessing) against a space built only from the language model's neighbour graph, matched on neighbour and hub agreement, with three statistics. At the late layers that mutual nearest-neighbour agreement selects, our previous note found CLIP and MAE above this graph-only level, and label-trained models and DINOv2 ViT-S, L and g below it. With the vision layer fixed at mid depth, DINOv2 ViT-S, L and g are above it (17 to 18 of 18 pairs on each statistic), MAE stays above (18 of 18), CLIP ViT-B is no longer above its label-fine-tuned version, and the label-trained models are mixed: above every graph-only draw in 10 to 26 of 42 pairs and below every draw in 8 to 19, depending on the statistic. So for every family except MAE, whether it fits ARH depends on the layer compared. Neighbour agreement is low at mid depth, where a graph-only reference is easy to exceed, so the contrast between families carries more weight than any single verdict. This corrects our previous note, which read positive mid-depth values in label-trained models against zero rather than against the graph-only level. Preregistered predictions that they exceed that level failed (26 and 16 of 42 pairs; 30 and 25 predicted); three of six predictions failed in all. Limits: one mid depth; the language layer is still chosen by mutual kNN; one benchmark.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "aristotelian representation hypothesis",
+  "platonic representation hypothesis",
+  "representational similarity",
+  "layer selection",
+  "local scale",
+  "mutual nearest neighbours",
+  "neighbour graph",
+  "DINOv2",
+  "masked autoencoders",
+  "CLIP",
+  "correction"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "Each row is a vision model; ARH's preprocessing, WIT-1024 without look-alike items (n = 1015). Filled markers: mean over six language models at the layers mutual kNN selects (from our previous note); open markers: the vision layer at mid depth; arrows run from late to mid; dots are single pairs. Zero is the mean level of a graph-only space (built only from the language model's 10-NN graph, matched on neighbour and hub agreement; three noise draws). (a) Residual local-scale correlation, linear graph model, minus the graph-only space's. (b) Distance-agreement score M minus the graph-only space's. (c) As (a) with a nonlinear graph model."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:5b27b3e430b22a70eae349a075fc29d8a5ff7f015aaa0b6ff66ca20935c1f942",
+   "relations": [
+    "challenges",
+    "uses"
+   ],
+   "reason": "Our previous note: its statistics and graph-only space are reused; its exploratory depth reading (in its abstract, Finding and result 5) is corrected here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "The claim tested: which model families share neighbours without local distances changes with the layer compared."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "WIT-1024 benchmark, released features, mutual kNN layer selection."
+  },
+  {
+   "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mirror of the PRH features."
+  },
+  {
+   "target": "https://arxiv.org/abs/1411.5720",
+   "relations": [
+    "uses"
+   ],
+   "reason": "kNN graphs carry density, which is why the graph-predicted part of local scale is removed."
+  },
+  {
+   "target": "https://arxiv.org/abs/2111.06377",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MAE."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.07193",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINOv2."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.07143",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenCLIP models trained on LAION-2B."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.10270",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The ImageNet-21K ViTs (augreg)."
+  }
+ ]
+}
