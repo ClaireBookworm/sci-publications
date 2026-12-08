@@ -1,0 +1,88 @@
+{
+ "title": "A few look-alike items decide the Aristotelian test of shared local distances",
+ "abstract": "The Aristotelian Representation Hypothesis concludes that vision and language models share neighbours but not local distances, because RBF-CKA with a fixed bandwidth of 0.1 is not significant for most model pairs after permutation calibration. On their benchmark (the PRH image-caption set WIT-1024) and with their preprocessing, that test is decided by a few look-alike items, whose captions and images are both very close. For 12 pairs (four PRH language models against DINOv2-giant, CLIP ViT-L and ImageNet-21K ViT-L), more than 99.99% of the part of the statistic that permutations change comes from pairs among nine items at the layers the test selects: two maps sharing the caption \"Solar eclipse map of path on earth\" and seven \"Gene expression pattern of the X gene.\" figures. With one eclipse map, the gene figures and one item dropped by an earlier rule removed (1015 items), the statistic equals 1 to within 6.3e-10 and is not significant in float64 in any of the 12 pairs, while mutual kNN is significant in all 12. Computed directly at single layer pairs, the permutation-dependent part then singles out the next look-alike pair (two building photos with templated captions, two portraits, two population pyramids, two cyclone images), mostly at sizes of 1e-29 to 1e-12. With the nine items, the verdict depends on whether the selected layers keep them close (every CLIP pair is significant, as in their figure) and on arithmetic: pairs they report as not significant have margins below one float32 step. A copy of a language layer that keeps every neighbour rank and changes all squared distances by one affine map also scores near zero after calibration. The test therefore says nothing about whether the other items share local distances; that question is open. Six preregistered predictions failed and are reported; the item-level analyses are exploratory. Limits: one benchmark, 12 of their 204 pairs, released features, CPU arithmetic.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "aristotelian representation hypothesis",
+  "platonic representation hypothesis",
+  "representational similarity",
+  "CKA",
+  "RBF kernel",
+  "near-duplicates",
+  "floating-point precision",
+  "permutation calibration",
+  "mutual nearest neighbours",
+  "vision-language"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "In their preprocessing (outlier clipping at q = 0.95, unit norm). (a) Caption distance against image distance for all 523,776 item pairs at the layers the bandwidth-0.1 test selects (bloomz-560m layer 23, DINOv2-giant layer 33); only 12 pairs fall where both kernels exceed 0.001 (dashed box), all of them gene-expression figures; the two eclipse maps share a caption. (b) For 12 pairs, float64 margin of the observed maximum over the permutation threshold with all items (filled: significant in their Figure 28a; open: not) and with the look-alike items removed (crosses; negative or at float64 rounding, drawn at a fixed height); dashed line: one float32 step near 1. (c) Median distance to the 10th neighbour by layer depth for the three vision and four language models; dots: layer chosen by mutual kNN; squares: layer chosen by the 0.1 test."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "challenges",
+    "uses"
+   ],
+   "reason": "The claim tested: RBF-CKA at bandwidth 0.1 is not significant for most pairs, read as shared neighbours but not shared distances. Its preprocessing and calibration are reproduced."
+  },
+  {
+   "target": "https://github.com/mlbio-epfl/aristotelian",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Reference code for the calibration, the RBF Gram matrices and the feature pipeline."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The WIT-1024 benchmark and released features."
+  },
+  {
+   "target": "https://huggingface.co/datasets/minhuh/prh",
+   "relations": [
+    "uses"
+   ],
+   "reason": "WIT-1024 images and captions."
+  },
+  {
+   "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mirror of the PRH precomputed features: four language models, DINOv2-giant, CLIP ViT-L (laion2b) and ImageNet-21K ViT-L."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "CKA, and the convention of setting the RBF bandwidth per representation."
+  },
+  {
+   "target": "sci:sha256:eabb6eddc293c4efaa37112496e71455553343dc1eb8dd766b223b2cff1858f0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our earlier note, for which the WIT-1024 features of the six small language models and DINOv2 small to large were computed."
+  }
+ ]
+}
