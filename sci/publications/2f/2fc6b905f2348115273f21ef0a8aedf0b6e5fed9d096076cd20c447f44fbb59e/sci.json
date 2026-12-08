@@ -1,0 +1,92 @@
+{
+  "title": "Correction: in BLOOMZ, the alignment loss from moving a caption's closing phrase to the front is not mainly a start-of-input effect",
+  "abstract": "In both BLOOMZ models, the alignment with DINOv2-giant lost when a caption's closing phrase is moved to the front does not come mainly from the caption standing at the start of the input, contrary to the suggestion in our earlier note on the image-caption benchmark of the Platonic Representation Hypothesis. On the same 236 rated captions, with the same text placed before both versions and only the caption's states averaged, neutral filler or the moved phrase in front leaves most of the loss (with filler BLOOMZ keeps 72 and 80% of the original score, against 76 and 77% with nothing in front), while a copy of the caption's opening phrase in front leaves no detectable loss (98 and 100%). The same holds in 10 other causal models with rotary, ALiBi or learned positions, from 0.5B to 7B parameters: with the opening phrase in front they keep 98 to 104% and every 95% interval includes 100%, although the raw-cost intervals still allow 9 to 43% of the loss to remain; with the moved phrase in front they keep 64 to 72%, with neutral filler 67 to 86%. Averaging each part of the caption separately places the loss in the closing phrase's states computed before the opening phrase: they keep 26 to 37%, while the opening phrase's states gain after the closing phrase (138 to 183%). An exploratory per-caption check does not show the expected dose relation. Read alone, the opening phrase gives the models 53 to 66% of the whole caption's score, about the level of a GloVe bag of its words, while for the bag it keeps 97%; this comparison may be mixed with a first-position effect in models without a start token. The main predictions were preregistered; the idea that the positional scheme decides the mechanism failed, as did the prediction that the opening phrase alone keeps most of the models' alignment. Limits: one benchmark, one vision encoder, decoder-only models up to 7B, and ALiBi represented by one model family.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.CL"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CV"
+    }
+  ],
+  "keywords": [
+    "correction",
+    "platonic representation hypothesis",
+    "representational alignment",
+    "mutual nearest neighbours",
+    "mean pooling",
+    "causal language models",
+    "positional encoding",
+    "word order",
+    "vision-language"
+  ],
+  "display": [
+    {
+      "path": "files/fig_main.png",
+      "caption": "Alignment with DINOv2-giant kept after a caption's closing phrase is moved to the front, in % of the original, for 12 causal language models grouped by positional scheme, on 236 rated captions, with 95% bootstrap intervals. Blue: PRH mean pooling. Orange: the moved phrase placed before the caption. Green: neutral filler placed before it. Amber: a copy of the caption's opening phrase placed before it, which leaves no detectable loss in any model."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:465585555a9d5f7b304df78a7ec0be9e365e5973410882612cc65839daa43147",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Our earlier note, corrected here: its suggestion that in BLOOMZ the loss from moving the closing phrase is about the caption standing at the start of the input is wrong. Its captions, ratings and metric are reused; its main result stands."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.07987",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Benchmark, released features and mean pooling."
+    },
+    {
+      "target": "https://arxiv.org/abs/2602.14486",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Permutation calibration of the mutual kNN score."
+    },
+    {
+      "target": "https://arxiv.org/abs/2402.15449",
+      "reason": "Echo pooling and the observation that early states of a causal model cannot see later tokens."
+    },
+    {
+      "target": "https://arxiv.org/abs/2108.12409",
+      "reason": "ALiBi positions (BLOOM, BLOOMZ)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2104.09864",
+      "reason": "Rotary positions (LLaMA, OpenLLaMA, Qwen2.5, Pythia, Falcon)."
+    },
+    {
+      "target": "https://huggingface.co/datasets/minhuh/prh",
+      "relations": [
+        "uses"
+      ],
+      "reason": "WIT-1024 captions."
+    },
+    {
+      "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mirror of the benchmark's precomputed DINOv2-giant features."
+    },
+    {
+      "target": "sci:sha256:eabb6eddc293c4efaa37112496e71455553343dc1eb8dd766b223b2cff1858f0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Our first note; the GloVe SIF bag of words used as the order-free baseline."
+    }
+  ]
+}
