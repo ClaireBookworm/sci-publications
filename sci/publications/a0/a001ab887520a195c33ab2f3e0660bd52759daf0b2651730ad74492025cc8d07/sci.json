@@ -1,0 +1,168 @@
+{
+ "title": "Reading CLIP ViT-B by its patch-token mean instead of its CLS token raises its local-scale agreement with language models",
+ "abstract": "Read by the mean of its patch tokens instead of its CLS token, CLIP ViT-B agrees more with language models on local scale: each image's log distance to its 10th neighbour, correlated with its caption's, after removing what the vision model's own neighbour graph predicts and partialling typicality or 300-neighbour density. Averaged over six PRH language models on WIT-1024 (ARH's setting, without look-alike items), this residual correlation is +.132 for the patch mean and +.071 for the CLS token, the readout of the Aristotelian and Platonic Representation Hypotheses. A null built only from the language model's neighbour graph, matched to each pair, gives +.048 and +.067, so the CLS token sits at its null and the patch mean above it. The rise is positive with all six language models, in the real statistic (+.061) and over the null (+.080), and holds with last-token captions (+.078 and +.092). Its standard error over items, from half-samples, is about .036. A quarter of the gain over the null is the null falling, because the patch mean shares fewer neighbours with the language models; by mutual kNN the CLS token is the better-aligned readout. This is not a rule for ViTs. Among six other ViTs trained with a CLS loss and without registers, the real statistic rises clearly in DINOv2 ViT-L and two label-trained models and barely moves in CLIP ViT-L, DINOv2 ViT-B and DINO. It drops in DINOv2 ViT-B trained with registers and in MAE. We do not know why, and cannot separate a learned effect from averaging. CLIP ViT-B was singled out after scoring, from five candidates. The note also supersedes our earlier account, whose claim that MAE is the one vision family with this agreement was not supported by its own table. Limits: one local-scale measure, one benchmark, two language-model families, linear partials.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "aristotelian representation hypothesis",
+  "platonic representation hypothesis",
+  "representational similarity",
+  "local scale",
+  "CLS token",
+  "patch tokens",
+  "readout",
+  "pooling",
+  "registers",
+  "hubness",
+  "null model",
+  "CLIP",
+  "DINOv2",
+  "correction"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "Each row is a vision model at the layer pair mutual kNN selects for each readout; ARH's preprocessing, WIT-1024 without nine look-alike items (n = 1015). x: residual local-scale correlation with the language model, averaged over three density partials and six language models. Circles: the real pair (open: CLS token; filled: mean of patch tokens; the arrow runs from CLS to mean). Diamonds: the null built only from the language model's neighbour graph for each readout, averaged over three seed sets. Right columns: real minus null for each readout and their difference (mean minus CLS); a dagger marks a value whose planted positive control is not recovered in more than one pair."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:98a2b7c0e42ff30122ee56b02f9ecddf80257ab7594be9939107fb8985514340",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Our earlier account: its claim that MAE is the one vision family with this agreement was not supported by its own table and is withdrawn; its statistic, partials and label-trained result stand."
+  },
+  {
+   "target": "sci:sha256:5b27b3e430b22a70eae349a075fc29d8a5ff7f015aaa0b6ff66ca20935c1f942",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our earlier note: the residual local-scale statistic and the hub-matched null."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ARH: the setting (preprocessing, WIT-1024, layer choice by mutual kNN) and the question; ARH reads images by the CLS token, and for CLIP ViT-B the patch mean agrees more on our local-scale measure."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "WIT-1024 benchmark, released features, mutual kNN layer selection; PRH also reads images by the CLS token."
+  },
+  {
+   "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mirror of the PRH features."
+  },
+  {
+   "target": "https://arxiv.org/abs/2309.16588",
+   "relations": [
+    "uses"
+   ],
+   "reason": "High-norm patch tokens and the register-trained DINOv2 models."
+  },
+  {
+   "target": "https://proceedings.neurips.cc/paper/2004/hash/40173ea48d9567f1f393b20c855bb40b-Abstract.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Self-tuning spectral clustering: distance to the k-th neighbour as local scale."
+  },
+  {
+   "target": "https://jmlr.org/papers/v11/radovanovic10a.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hubness, matched by the null."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.00020",
+   "relations": [
+    "uses"
+   ],
+   "reason": "CLIP."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.07143",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenCLIP LAION-2B checkpoints."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.14294",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINO."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.07193",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINOv2; its linear evaluation already combines CLS and pooled patch tokens."
+  },
+  {
+   "target": "https://arxiv.org/abs/2111.06377",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MAE."
+  },
+  {
+   "target": "https://arxiv.org/abs/2202.03555",
+   "relations": [
+    "uses"
+   ],
+   "reason": "data2vec."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.08254",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BEiT."
+  },
+  {
+   "target": "https://arxiv.org/abs/2301.08243",
+   "relations": [
+    "uses"
+   ],
+   "reason": "I-JEPA."
+  },
+  {
+   "target": "https://arxiv.org/abs/2211.01786",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BLOOMZ language models."
+  },
+  {
+   "target": "https://github.com/openlm-research/open_llama",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenLLaMA language models."
+  }
+ ]
+}
