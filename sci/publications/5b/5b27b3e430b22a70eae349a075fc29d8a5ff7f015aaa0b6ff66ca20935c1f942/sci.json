@@ -1,0 +1,151 @@
+{
+ "title": "In the Aristotelian paper's own setting, label-trained vision models share only neighbourhoods with language models, while CLIP and MAE also share local scale",
+ "abstract": "The Aristotelian Representation Hypothesis (ARH) concludes that vision and language models agree on which items are neighbours but not on local distances. In ARH's own setting (the PRH image-caption benchmark, outlier clipping at q = 0.95, and the layer pair with the highest mutual nearest-neighbour agreement) this holds for vision models trained on image labels and fails for CLIP and MAE. We predict each item's local scale (its distance to its 10th nearest neighbour) in the vision model from the vision model's own neighbour graph, and correlate the remainder with the language model's local scale. A space built only from the language model's neighbour graph, matched on neighbour and hub agreement, scores +.01 to +.13 on this. With six language models, all 5 CLIP and MAE models are above every noise draw of that space (30 of 30 pairs, +.16 to +.29), and all 7 label-trained models are below every draw (42 of 42, -.19 to +.01). Fine-tuning the same CLIP on ImageNet labels moves it from above to below at ViT-B and ViT-L with every language model. A distance-agreement score gives the same split against the same graph-only space (30 of 30 above, 42 of 42 below), and the split holds when layers are chosen on half the items and scored on the other half. DINOv2, trained without labels, falls on the label-trained side in 3 of 4 models. The split belongs to the late layers mutual kNN selects: in six models profiled at every layer, all six are positive up to about half depth, so ARH's conclusion depends on which models and layers are compared. Limits: models within a family are not independent; without outlier clipping the fine-tuned CLIPs turn positive; data and objective are confounded except in the two fine-tuning contrasts; one benchmark. Of 44 preregistered predictions across seven tests, 17 failed and are reported.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "aristotelian representation hypothesis",
+  "platonic representation hypothesis",
+  "representational similarity",
+  "local scale",
+  "mutual nearest neighbours",
+  "neighbour graph",
+  "hubness",
+  "label supervision",
+  "CLIP",
+  "masked autoencoders",
+  "layer selection"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "ARH's preprocessing (outlier clipping at q = 0.95, unit norm), WIT-1024 without nine look-alike items (n = 1015), at the layer pair mutual kNN selects; 16 vision models and 6 language models. Open markers: the 32 confirmation pairs (bloomz-7b1, open_llama_13b). (a) Spearman correlation of the language model's local scale (10th-neighbour distance) with the part of the vision model's local scale that its own 10-NN graph does not predict (linear graph model), one point per language model; grey bar: the same statistic for a space built only from the language model's neighbour graph and matched on neighbour and hub agreement (model mean). (b) Distance agreement M of each real vision model against M of that graph-only space; bars: range over three noise draws. (c) Exploratory: the residual correlation at every vision layer, language layer fixed, mean over bloomz-1b7 and open_llama_7b; grey band: the layers mutual kNN selects."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "The claim tested: vision and language models share neighbours but not local distances. In its own setting it holds for label-trained vision models and not for CLIP or MAE, and only at the late layers mutual kNN selects."
+  },
+  {
+   "target": "sci:sha256:d4d053764850b5004d305a1a87ae322a43f78614deaf4451e132da90938b4e54",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our earlier note: the bandwidth-0.1 RBF-CKA evidence for the claim is decided by a few look-alike items. Its item removal (n = 1015) is used here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The WIT-1024 benchmark, the released features and the max-over-layer-pairs mutual kNN."
+  },
+  {
+   "target": "https://arxiv.org/abs/1411.5720",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Unweighted kNN graphs carry metric and density information, which is why we remove the graph-predicted part of local scale before correlating."
+  },
+  {
+   "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mirror of the PRH precomputed features, from which we use six language models and all 16 vision models."
+  },
+  {
+   "target": "https://huggingface.co/datasets/minhuh/prh",
+   "relations": [
+    "uses"
+   ],
+   "reason": "WIT-1024 images, for the pixel check."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.07143",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenCLIP models trained on LAION-2B, the CLIP models used here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.00020",
+   "relations": [
+    "uses"
+   ],
+   "reason": "CLIP."
+  },
+  {
+   "target": "https://arxiv.org/abs/2111.06377",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MAE."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.07193",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINOv2."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.10270",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The ImageNet-21K ViTs (augreg)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2008.08186",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Neural collapse: late layers of label-trained networks discard within-class structure; a candidate, untested, for the late-layer loss."
+  },
+  {
+   "target": "https://arxiv.org/abs/2305.19753",
+   "relations": [
+    "supports"
+   ],
+   "reason": "The tunnel effect: late layers of supervised networks compress representations."
+  },
+  {
+   "target": "https://arxiv.org/abs/2010.16402",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Better classification losses give less transferable penultimate features."
+  },
+  {
+   "target": "https://doi.org/10.1038/s41587-020-00801-7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "densMAP: neighbour graphs lose local density, which is added back for visualisation."
+  },
+  {
+   "target": "https://jmlr.org/papers/v11/radovanovic10a.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hubness of nearest-neighbour graphs in high dimensions; we match the graph-only space on hub agreement."
+  }
+ ]
+}
