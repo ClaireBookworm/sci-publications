@@ -1,0 +1,98 @@
+{
+ "title": "A MEMIT edit to an answer that no same-relation subject in our fact table has still crosses a learned key map between two small Qwen models, with about half the fact-specific gain of real answers",
+ "abstract": "Our earlier paper MEMIT-edited a fictional subject in one model so that it had a new answer X, then rotated the donor's edited key into a second model through an orthogonal map fitted on natural facts. The recipient's log-probability of X rose by 2.65 nats over the rotated pre-edit key (Qwen2.5-0.5B and Qwen3-0.6B-Base, both directions). There, X was always a real answer of real subjects of the same relation, so two readings stayed open: the recipient looks up a same-relation subject with that answer, or the key carries something about X itself. PREREG 13 makes X a famous entity that no subject of that relation in our fact table has as its answer (athletes as authors; scientists, rulers, composers and painters as directors; large cities as capitals). Both donors pass the registered gate. The rotated edited key raises log p(X) by 2.40 nats [1.95, 2.84] over the rotated pre-edit key, and by 1.61 [1.24, 2.01] over another fact's edited key: TRANSFER as registered. The registered ratio to the real-answer gain is 0.90 [0.70, 1.16] (FEATURE-LIKE), but post hoc the fact-specific ratio is 0.52 [0.38, 0.72]: another fact's edited key also raises these answers (+0.78), while for real answers it lowers them. Reviews found that one selection check saw only part of the table (57%, 17% and 3% of its capital, author and director facts) and that some capital answers have other roles in it. Without the 10 flagged answers the registered ratio is 0.70 [0.54, 0.92] (PARTIAL) and the fact-specific gain stays 1.52 [1.08, 1.98]; without the capital relation the ratios are 0.80 and 0.50. The effect is graded: the recipient states X in 3 of 96 fact-directions (real answers 8, controls 0), all flagged answers. PREREG 12, on the real-answer edits, finds that the direction toward same-relation subjects with the answer carries a disproportionate share of what crosses: removing it costs 36% of the push, against 10% for a random direction with the same overlap (SPECIFIC). So lookup through same-relation subjects in our table cannot be the whole mechanism, though real answers, which have such subjects, cross better on the fact-specific measure. Lookup through other relations, or through knowledge outside our table, is not excluded. A test with made-up answer names (PREREG 11) is incomplete. Limitations: two small models of one family, 48 facts in three relations, large edits, graded rather than stated transfer, and comparison sets that differ in baseline and answer length.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "knowledge editing",
+  "MEMIT",
+  "model stitching",
+  "Procrustes alignment",
+  "activation patching",
+  "factual recall",
+  "representation transfer",
+  "shared representations",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/outside_answers.png",
+   "caption": "Gain in the recipient's log-probability of the edited answer over the rotated pre-edit key, both Qwen directions pooled, with fact-clustered bootstrap 95% CIs and the number of fact-directions in which the answer was stated. Blue: real answers that real subjects of the relation have (m1, from our MEMIT paper). Orange: famous answers that no subject of the relation in our fact table has (PREREG 13), overall and split post hoc by whether the answer occurs elsewhere in our fact table. Grey: another PREREG 13 fact's edited key, the specificity control."
+  },
+  {
+   "path": "files/matched_removal.png",
+   "caption": "PREREG 12, real-answer edits: the edit's part inside the natural-key principal components, rescaled to the edit's norm; the same minus a random direction with the same overlap; and the same minus the direction toward real subjects with the new answer. Both directions pooled (96 fact-directions), fact-clustered bootstrap 95% CIs."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:4fe2cc59fd39884814e0810408771a846df21565bedf2a00e050e01fd363fbb0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our MEMIT paper. We reuse its models, maps, MEMIT implementation, gate, conditions and the m1 reference (G1 = 2.655). It left open whether what crosses is lookup through same-relation subjects with the answer or something about the answer itself; PREREG 13 here shows that same-relation lookup in our fact table is not the whole mechanism."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap: fact prompts, key layers and the swap pipeline."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap that this line of work tests."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.07229",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mass-editing memory in a transformer (MEMIT; Meng et al. 2023); our reimplementation writes the facts."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2202.05262",
+   "reason": "Locating and editing factual associations (ROME; Meng et al. 2022)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.14767",
+   "reason": "Dissecting recall of factual associations (Geva et al. 2023): subject enrichment at the subject token, attribute extraction later."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2308.09124",
+   "reason": "Linearity of relation decoding in transformer language models (Hernandez et al. 2023)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2503.04429",
+   "reason": "Transfer of safety steering vectors between models through learned maps (Oozeer et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2501.02009",
+   "reason": "Transfer of concept steering vectors from smaller to larger models with linear maps (Huang et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2506.00653",
+   "reason": "Linear representation transferability between models (Bello et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2506.06609",
+   "reason": "Transfer of SAE features, probes and steering vectors by model stitching (Chen et al. 2025)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.07682",
+   "reason": "Model stitching (Bansal et al. 2021)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2209.15430",
+   "reason": "Relative representations (Moschella et al. 2023)."
+  }
+ ]
+}
