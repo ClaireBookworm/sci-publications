@@ -1,0 +1,66 @@
+{
+ "title": "A consensus of other language models connects two models fit on disjoint facts at 93% of an equal-data direct map, while hubs fit on shared facts pass with no model in them",
+ "abstract": "How should one test whether separately trained language models share a representation space? A proposed test fits a common hub: if a hub fit on other models connects any pair about as well as a direct map, each model needs only one map into a shared space. We run this test with six base models of 0.36-1.2B parameters and five tokenizer families (Qwen2.5-0.5B, Qwen3-0.6B, Gemma-3-1B, SmolLM2-360M, Llama-3.2-1B, Pythia-410M). Keys are hidden states at a third of the depth at the last subject token. The readout is functional: a held-out fact's mapped key is patched into the recipient, which should then produce that fact's answer (30 directed pairs, 6376 partner rows). Five registrations ran in sequence. A generalised-Procrustes hub of the four other models keeps a median 0.989 [0.960, 1.010] of the direct map's success. But when both models are fit to the hub on the same training facts, every hub map equals a weighted, whitened cross-covariance of the pair itself. The identity over the 5550 training facts, a reference with no model in it, keeps 0.948 [0.918, 0.966]. Hub or chain retention computed on shared facts therefore shows pairwise alignability, not a shared space. We then split the facts by subject and fit each model of a pair to the hub on a different half, so the two never meet on a fact. We compare against a direct map fit on one half. The consensus of the four other models keeps 0.927 [0.909, 0.960] (0.854 of a direct map fit on all facts). The identity and a Gaussian reference fall to random-rotation level (0.07). A structured reference with no model in it, built from each subject's spelling and the fact's relation, keeps 0.227 [0.198, 0.245]. A chain through one other model keeps 0.947 on shared facts but 0.80 on disjoint halves (0.69-0.88 by intermediate, larger ones doing better). So these six models share a geometry over facts that carries most of the swap and goes well beyond what a spelling-and-relation reference captures. A consensus of several models is a better common space than any single model we tried, and chain retention on shared facts overstates what one intermediate model carries. Side result: maps fit on all training facts beat maps fit only on facts both models recall by 0.058 in accuracy.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "shared representation",
+  "generalized Procrustes analysis",
+  "representation alignment",
+  "hub space",
+  "null model",
+  "model stitching",
+  "activation patching",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap; its readout, fact universe and splits are used here."
+  },
+  {
+   "target": "sci:sha256:793d48a77df42158929f9271352152a84de31e4df8dc5bcd5b6b0dde7cf001c8",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our synthesis (P12) of what a swapped key carries (mostly a pointer the recipient looks up); its setting and readout are used here."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap, the 99% chain retention read as consistent with one shared space, and the hub proposed as a direction; we show that retention on shared facts is met with no model in the hub and run the hub with the pair on disjoint facts."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): the shared-representation question."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1809.00064",
+   "reason": "Kementchedjhieva et al. (2018): projecting two languages onto a latent third space by generalised Procrustes analysis, with supporting languages; the hub construction tested here."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2505.12540",
+   "reason": "Jha et al. (2025): translating embeddings between models through a universal latent space with no paired data; our split test removes pairing between the two models but not with the hub models."
+  },
+  {
+   "target": "doi:10.1007/BF02291478",
+   "reason": "Generalized Procrustes analysis (Gower 1975), the consensus construction."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2209.15430",
+   "reason": "Relative representations (Moschella et al. 2023): representing models relative to shared anchor samples, related to why a reference indexed by the same facts connects any pair."
+  }
+ ]
+}
