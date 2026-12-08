@@ -1,0 +1,134 @@
+{
+ "title": "Subject keys swapped between small language models move the recipient toward subjects it already knows; an edited real place shifts toward the place with its new capital, with no clear overwrite",
+ "abstract": "The Plato's Key swap rotates a subject's hidden state from one language model into another and patches it in. We ask what such a swap moves, bringing together pre-registered tests between Qwen2.5-0.5B, Qwen3-0.6B-Base and Gemma-3-1B and reporting three new registrations. A rotation fit on paired facts transfers 44.9% of facts (median of three directed pairs; best control map 4.4%; own key 67%). Most recovery of 'dark memories' also comes from keys carrying no donor information. Of a fact written into the donor with MEMIT, what crosses behaves like a push toward the recipient's real subjects that have the new answer (gain ratios 1.03 and 1.13 in two fact sets, 0.87 with held-out subjects). No map we fit carries more, though the recipient's own edit moves further. For made-up places given a real capital, the swap shifts the place's language, continent and currency toward those of the real place C with that capital, as most pushes that raise the capital do. New: for 47 real places given a new capital in the donor (94 items, both directions between the Qwen models), the swap raises C's answers 0.90 [0.72, 1.09] as far as a partial move toward C's key at the same capital shift. Pushes of the swap's norm do not raise them. The place's own answers fall by 0.62 of the matched move, but isotropic pushes of the same norm lower them as much (0.73 vs 0.57 nats), so pooled there is no evidence of overwriting beyond the push's size. With the Qwen2.5 donor alone (less collateral damage from its edits), the registered ratio reads as overwrite (0.89), and after the isotropic control an overwrite of up to about two thirds of the matched move is not excluded. The shifts are partial: C's answer outranks the place's own in 14% of cases. Also new: five similarity measures (CKA raw, debiased and calibrated; mutual kNN raw and calibrated) rank donor layers for the swap almost identically and moderately (within-layer Spearman 0.44-0.46 with swap success; mutual kNN minus debiased CKA +0.01 [-0.02, 0.02]), better than relative depth (0.26). Our reading: these models share something like an index, coordinates for where subjects are in each model's knowledge, good enough for one model to move the other toward its own entries; we found no donor-specific content crossing beyond that, under the maps we tried. Limits: 0.5-1B models, one site, capitals only for real places, and the noise control was registered after the result it tests.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representation similarity",
+  "representation transfer",
+  "knowledge editing",
+  "MEMIT",
+  "CKA",
+  "mutual nearest neighbours",
+  "model stitching",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap and the setting every later paper uses (Section 1)."
+  },
+  {
+   "target": "sci:sha256:a24f7d0412792cc08d83509d2445cd1f352604ea64177c67077347e53a2936de",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our dark-memory paper (P3): most recovery of misses is perturbation (Section 2)."
+  },
+  {
+   "target": "sci:sha256:4fe2cc59fd39884814e0810408771a846df21565bedf2a00e050e01fd363fbb0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our MEMIT paper (P2): what crosses from an edit, the in-subspace part and the pointer test (Section 3)."
+  },
+  {
+   "target": "sci:sha256:9c80e8ed9517190a85196a8214433fefb9949183bf0de03fcf8591ff6cff58df",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our outside-answers paper (P4): edits to answers no same-relation subject has (Section 3)."
+  },
+  {
+   "target": "sci:sha256:91224df67bfacf9369cb16d574788099ef09fcaa1064c4ca98fc6b808ea7ab73",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our held-out replication and the edit-trained map (P10) (Section 3)."
+  },
+  {
+   "target": "sci:sha256:c0d99712bca1e38ab426d1a5a2010db394c9a53ea24c25a77eb3eda97d3f4905",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our cross-relation readout for made-up places (P11), which PREREG 25 extends to real places (Sections 4 and 5)."
+  },
+  {
+   "target": "sci:sha256:d3f066d74e25f51a1333d96d443fe2fba3c3f67476fd6a73b45905ae982f9b22",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our outlier-coordinate paper (P5) (Section 6)."
+  },
+  {
+   "target": "sci:sha256:860627218a874923d467b761ed98d689e6b87260f487bbbcc65c560036b8c6fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our 7-8B similarity paper (P6), read as corrected by C56 (Section 6)."
+  },
+  {
+   "target": "sci:sha256:74705976f64c74d8d8b49adce205f1e53854e89254c1c2089c753f2548a16d4e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our correction C56 of P5 and P6 (Section 6)."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap this campaign characterises."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): the question of shared representations and the mKNN measure."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2602.14486",
+   "reason": "Groeger, Wen, Brbic (2026): calibrated similarity and the global vs local debate tested in Section 6."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.07229",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MEMIT (Meng et al. 2023); our reimplementation makes the edits."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2307.12976",
+   "reason": "Ripple effects of knowledge editing (Cohen et al. 2024); PREREG 25 tests ripples of swapped edits."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.07682",
+   "reason": "Model stitching as a functional comparison of representations (Bansal, Nakkiran, Barak 2021)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2110.14633",
+   "reason": "Similarity indices compared with stitching performance (Csiszarik et al. 2021)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2401.06102",
+   "reason": "Patchscopes (Ghandeharioun et al. 2024): decoding one model's hidden state with another model's own knowledge, the prior art for Section 7's reading."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.14767",
+   "reason": "Attribute extraction from enriched subject representations (Geva et al. 2023), the mechanism our reading appeals to."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2402.16837",
+   "reason": "Latent multi-hop reasoning (Yang et al. 2024): the add outcome resembles latent two-hop recall."
+  }
+ ]
+}
