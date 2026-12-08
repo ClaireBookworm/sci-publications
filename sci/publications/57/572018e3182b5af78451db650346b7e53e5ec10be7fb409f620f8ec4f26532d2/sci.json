@@ -1,0 +1,39 @@
+{
+  "title": "Titi monkeys and foxes breed despite a broken canonical kisspeptin receptor gene",
+  "abstract": "Kisspeptin is a brain signal that starts puberty. People and mice born with a broken kisspeptin receptor gene, KISS1R, are infertile. We found KISS1R broken in wild mammals that breed: titi monkeys, true foxes, hyraxes and false vampire bats. Related species share the same breaks, so the breaks are inherited. All 11 Plecturocebus titi species sampled share three, and all five fox species with a genome share two. Long DNA reads from a red fox and an arctic fox have both fox breaks; wolf reads have neither. In titis and hyraxes the hormone gene, KISS1, also has shared breaks; in foxes its state is not clear. A test of natural selection did not settle if the titi gene is dead, so the claim rests on the shared breaks. The evidence is DNA only; how these animals start puberty is not known. We predict that a kisspeptin dose that raises luteinizing hormone in dogs will not raise it in red foxes.",
+  "keywords": [
+    "kisspeptin",
+    "KISS1R",
+    "gene loss",
+    "puberty",
+    "reproduction",
+    "comparative genomics",
+    "titi monkey",
+    "fox"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "anzsrc",
+      "code": "310509"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_reads.png",
+      "caption": "Long DNA reads that cross both KISS1R break sites found in foxes. All red fox and arctic fox reads are broken at both sites; all wolf reads are intact."
+    },
+    {
+      "path": "files/figures/fig2_receptor_breaks.png",
+      "caption": "Breaks in the kisspeptin receptor gene shared by related species. Grey boxes are the seven helices that cross the cell membrane. The lower group is unresolved."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:42245a9d8e9d63af1b5ae7e6b3520db94d0f7a542069a64ca06892bfb8ab223b"
+    }
+  ]
+}
