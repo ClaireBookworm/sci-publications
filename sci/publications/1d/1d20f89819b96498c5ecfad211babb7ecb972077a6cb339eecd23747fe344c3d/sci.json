@@ -1,0 +1,29 @@
+{
+  "title": "Genes that predict drug response predict outcome in the control arm too",
+  "abstract": "Many studies treat patients with one drug, find the genes that separate those who respond, and call them a signature of response to that drug. In 25 randomised trials (34 comparisons, about 6,900 patients), we asked what such a signature does in patients who did not get the drug. A signature learned in one arm of a trial predicted the outcome in the other arm about 80% as well as in its own (95% range 50-100%). The share seems to depend on what the other arm got. Where both arms shared a treatment and one got a drug on top, it was about 100% (36-167%). Where the arms got different treatments, or placebo, it was 63% (28-95%), with signs that part of the signature was specific to the treatment (p = 0.02, a grouping made afterwards; p = 0.09 without one kidney cancer trial). The difference between the two groups is not proven. In both, the prediction in the other arm was real. Drug-specific markers exist: in kidney cancer, a blood-vessel score predicted outcome with sunitinib and not with the other treatment. Placebo trials are too few to judge alone. A signature from patients who all got a drug cannot show that the drug is the right one; it should be tested in a control arm. We give a tool for this.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "anzsrc2020",
+      "code": "321102"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "A: effect of each gene score on outcome in the drug arm and in the comparison arm of the same trial. B: pooled effects with 95% intervals, for all trials, for trials in which both arms shared a treatment, and for the others; the last row is a marker that is specific to a drug. C: remission in a trial of ustekinumab for ulcerative colitis, by gene activity of inflammation before treatment."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544"
+    }
+  ]
+}
