@@ -1,0 +1,124 @@
+{
+ "title": "Cancer prognosis repeats well between studies, but only partly between cancers",
+ "abstract": "To predict survival from tumour gene expression in the patients of one study, beyond what proliferation and the recorded age, stage and grade explain, whose data help? Adding patients with the same cancer from other studies raised accuracy (the correlation of prediction and outcome) by 30% (from 0.17 to 0.22; 1.30 times, 95% CI 1.19-1.42; better in 79 of 95 cohorts). Adding as many patients with other cancers, with equal weight, did not (1.01, 0.95-1.08). Other cancers are not worthless: with shuffled outcomes the same patients lowered accuracy (0.86), and a model that learned how much weight to give them gained a little (1.08, 1.04-1.12; same cancer 1.26, 1.16-1.37). These pooling tests were not pre-registered. A model from one study keeps about 0.75 to 0.95 of the accuracy that an identical rule would give in the next study (95% intervals from 0.55 to 1.41). Between cancers, agreement was 0.27 (0.14-0.46), where 1 is the agreement between studies of one cancer; eight planted rules, each identical in all cancers, read 0.56 to 0.99. Carcinomas agreed with each other by about half (0.58, 0.37-0.78), or more where clinical data were more complete (0.84, 0.60-1.34). Adding other carcinomas helped to predict a carcinoma (1.09, 1.03-1.16), but not clearly more than adding any other cancers (1.06). Carcinomas hardly agreed with blood or brain cancers; these groups were chosen afterwards. The tests cannot cleanly separate shared genes from genes that move together. Before a new signature is built, pool the studies of that cancer.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  },
+  {
+   "scheme": "anzsrc2020",
+   "code": "310204"
+  }
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1.png",
+   "caption": "A: accuracy of survival prediction in a study's own patients when patients from elsewhere are added. Shuffled: outcomes shuffled, the cost of adding patients. Weighted: the model learns how much to trust them. B: agreement between cancers (blue) and eight planted rules, each identical in all cancers (ticks)."
+  },
+  {
+   "path": "files/figures/fig2.png",
+   "caption": "Accuracy of a survival model learned from 250 patients with one cancer (rows) and tested in another (columns)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544",
+   "reason": "Campaign charter: what do prognostic signatures capture?"
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "Uses its cohorts and cohort builder; supports its finding that patients limit a signature more than the choice of genes."
+  },
+  {
+   "target": "sci:sha256:1dca81dabc00674aeb22255ee454b2e94bd897c1251ccf490920991d9ee5e7a8",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Carry-over between cancers, set beside carry-over between studies; also holds part of the cohort builder."
+  },
+  {
+   "target": "sci:sha256:1a4bb275522044c1519bb15eee132c8a104cbc3558f8525667462af7c32afcaa",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Carry-over from dogs."
+  },
+  {
+   "target": "sci:sha256:3a1ec5b1846e0363879b469ee3b1e66b7b93cb06455a88f19cdafdfb1fc7965a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Carry-over from other diseases."
+  },
+  {
+   "target": "sci:sha256:d9c9c93a2c81cf1969dd8dbe759b0eacb7faefe5afcfa9dc6637b5d7d9ddc021",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Outcome against treatment benefit."
+  },
+  {
+   "target": "sci:sha256:1d20f89819b96498c5ecfad211babb7ecb972077a6cb339eecd23747fe344c3d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Response scores also predict outcome in the control arm."
+  },
+  {
+   "target": "sci:sha256:41f3382be3f97155803444025722ebfab383c0861fed19d89d2dc13316020056",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Knockdowns and tumour expression."
+  },
+  {
+   "target": "doi:10.1093/biostatistics/kxy044",
+   "reason": "Earlier use of an identical rule as a yardstick between studies; its conclusion pulls against ours."
+  },
+  {
+   "target": "doi:10.1038/nbt.2940",
+   "reason": "Earlier test of survival models across cancer types."
+  },
+  {
+   "target": "doi:10.1016/j.isci.2021.103617",
+   "reason": "Counter-evidence: pan-cancer training improved prognosis."
+  },
+  {
+   "target": "doi:10.1038/s41467-020-20167-3",
+   "reason": "Gains from other cancers by meta-learning."
+  },
+  {
+   "target": "doi:10.1093/bioinformatics/btaa462",
+   "reason": "Gains from other cancers by pre-training."
+  },
+  {
+   "target": "doi:10.1038/nm.3909",
+   "reason": "PRECOG: prognostic genes across cancers."
+  },
+  {
+   "target": "doi:10.7717/peerj.1499",
+   "reason": "Prognostic genes across 16 cancers."
+  },
+  {
+   "target": "doi:10.1186/1471-2164-9-375",
+   "reason": "Pooling breast cancer data sets."
+  },
+  {
+   "target": "doi:10.1093/bioinformatics/btu279",
+   "reason": "Cross-study validation."
+  },
+  {
+   "target": "doi:10.1038/s41467-020-17719-y",
+   "reason": "The same question for polygenic scores."
+  }
+ ]
+}
