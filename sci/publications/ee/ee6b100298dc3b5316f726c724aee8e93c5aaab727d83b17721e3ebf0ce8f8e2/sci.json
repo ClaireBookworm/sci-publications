@@ -1,0 +1,77 @@
+{
+ "title": "Debiased CKA keeps the within-reference scale trend of language-vision similarity that Gröger et al.'s calibrated CKA weakens, but pooled over pairs the two do not differ",
+ "abstract": "Gröger, Wen and Brbić (2026) calibrate representational similarity against a permutation null and report that the scale trend of global measures between language and vision models weakens after calibration (their Table 2, one Pearson r with capability over all pairs: linear CKA 0.86 to 0.45, unbiased CKA 0.65 to -0.01), reading global convergence as largely a width and depth confound. Their score is (T - tau)/(1 - tau), with T the maximum of raw CKA over layer pairs and tau the 95th percentile of that maximum under permutation. In our reimplementation (1,024 WIT captions and images, 10 of their language models, their 17 vision models, 5 other language models as a second reference set) we pre-registered a comparison with debiased CKA (Murphy et al. 2024) maximised the same way. Registered statistic: mean over references of Pearson r between score and size rank, a within-reference trend; bootstrap over models. Against vision models raw CKA gives 0.844, calibrated 0.559, debiased 0.806: debiased minus calibrated 0.247 [0.039, 0.485] (ESTIMATOR-SHARE). Among language models all agree (0.760, 0.715, 0.713). My main prediction, that debiased CKA would match the calibrated score, was wrong. The result is from a rerun after a bug found by a planned check; both runs give the same decisions. Post hoc, after independent review: the gap holds with reference means removed (0.228 [0.054, 0.428]), with scores averaged over references first (0.209), and leaving out any one reference or model (0.17 to 0.29); debiased CKA's trend is unchanged with X models thinned to 13 layers. It vanishes in one r pooled over all pairs, as in their Table 2 (raw 0.444, calibrated 0.340, debiased 0.348; 0.008 [-0.137, 0.128]), because 80% of debiased CKA's variance lies between references. Calibration does not change debiased CKA here (no pair moves by more than 0.0045), so their unbiased-CKA row does not reproduce, although their released code uses the same estimator and calibration. The permutation mean of linear CKA (the RV coefficient) is exactly sqrt(beta_x beta_y)/(n - 1) (Kazi-Aoual et al. 1995), so tau is fixed by each model's most spread-out layer; how the gap splits between threshold and layer selection depends on the order of steps. Limitations: 10 models in three families, size ranking, one input set.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "stat.ML"
+  }
+ ],
+ "keywords": [
+  "representational similarity",
+  "CKA",
+  "debiased CKA",
+  "RV coefficient",
+  "permutation calibration",
+  "Platonic representation hypothesis",
+  "Aristotelian representation hypothesis",
+  "pre-registered"
+ ],
+ "citations": [
+  {
+   "target": "doi:10.48550/arXiv.2602.14486",
+   "relations": [
+    "uses",
+    "challenges"
+   ],
+   "reason": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View (Gröger, Wen, Brbić 2026). We use their pipeline and calibrated score. Challenges, for linear CKA in our reimplementation: within references, debiased CKA keeps the scale trend of language-vision CKA that their calibrated score weakens (mean r 0.806 vs 0.559, raw 0.844), so there the weakening is not evidence of a width confound; and their Table 2 unbiased-CKA row (0.65 to -0.01) does not reproduce, since calibration moves debiased CKA by at most 0.0045. Under their pooled statistic calibrated and debiased CKA agree (0.340, 0.348). Scope: 10 of their 12 language models, size and bits-per-byte rankings."
+  },
+  {
+   "target": "sci:sha256:0ce856cb128a562dc6a1399418cc14c750b53e34bd2334ff82ac39f50229289f",
+   "relations": [
+    "uses",
+    "supersedes"
+   ],
+   "reason": "Our P8 (PREREG 21), whose registered results this paper uses and whose PREREG 22 hash it reports on. Supersedes only P8's post-hoc reading that calibration correctly removes width inflation that matters most against vision models (contradicted here under P8's own within-reference statistic), and adds the attribution P8 lacked for the permutation-mean identity (Kazi-Aoual et al. 1995). P8's registered results stand."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.01012",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Correcting Biased Centered Kernel Alignment Measures (Murphy, Zylberberg, Fyshe 2024): the debiased CKA estimator tested here."
+  },
+  {
+   "target": "doi:10.1016/j.csda.2008.06.012",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Testing the significance of the RV coefficient (Josse, Pagès, Husson 2008): RV tests built on the exact permutation moments (Kazi-Aoual et al. 1995) that give the null mean used in section 5.1."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.00639",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Exact first moments of the RV coefficient by invariant orthogonal integration (Bavaud 2023): exact moments of the RV coefficient under a different (Haar) null; background for section 5.2."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): the caption dataset and model lists."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Similarity of Neural Network Representations Revisited (Kornblith et al. 2019): linear CKA."
+  }
+ ]
+}
