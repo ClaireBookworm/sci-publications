@@ -1,0 +1,66 @@
+{
+  "title": "A study's age list can create \"waves\" of methylation aging",
+  "abstract": "Studies report that the body ages in bursts, near 44 and 60 or at other ages. Many count the molecules that change in a window that slides along age. Carbonneau et al. showed that such waves depend on the ages of the sample, because the count has more power where there are more people. We turned this into a prediction with nothing fitted and tested it in public cohorts of blood DNA methylation. In 9 cohorts predicted in advance, the age of the biggest wave was missed by 2 years (median; three by 13 to 15). Choosing 300 people around a target age moved a cohort's wave to within 2 years of it (median). This is a tendency: with one list of ages, chance spreads the peak over about 23 years, and after correction for blood cells the median miss was 5.5 years. We do not explain any published wave: reruns of one study depended on how blood cells were handled. Is a true burst left? An age clock trained only on people near 44 should tick faster there than ten years before or after, in cohorts that it has not seen. It ticks 0% faster [-7%, +8%]; near 60, 1% [-8%, +12%] (21 cohorts). This bound holds for bursts spread over many of 77,829 CpGs that include most age-clock CpGs; bursts in 10% of CpGs or fewer, or that look like blood cells, could hide, and a weaker test on other CpGs missed its limit at 60. The same test finds menopause, a known burst, in routine blood tests of 45,551 people, and not at 51 in women whose last period came by 43. In men, these tests show a 40% rise at 60 [14%, 72%], against our prediction; two smaller surveys could not decide. RNA could not be decided and proteins were not tested. We give a tool that predicts a study's wave from its ages.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "310504"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "aging",
+    "epigenetic clock",
+    "DNA methylation",
+    "waves of aging",
+    "DE-SWAN",
+    "pre-registration",
+    "menopause"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) The list of ages predicts, loosely, where the usual count finds its wave. (B) Choosing other people from one cohort moves the wave. (C) Methylation shows no burst; fake bursts in all CpGs are seen. (D) Blood tests: women with an early last period show no burst at 51."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s43587-024-00692-2",
+      "reason": "The claim of two aging bursts, near 44 and 60."
+    },
+    {
+      "target": "doi:10.64898/2026.06.24.734079",
+      "reason": "Showed that waves depend on the age distribution of the sample, through the power of the count. We turn this into a prediction, test it ahead in methylation cohorts, and move waves by resampling."
+    },
+    {
+      "target": "doi:10.1186/s13059-026-03952-z",
+      "reason": "Reports methylation waves in two cohorts that we also use; our reruns depend on how blood cells are handled and do not settle what its waves are."
+    },
+    {
+      "target": "doi:10.1038/s41514-026-00358-w",
+      "reason": "Reports wave-like methylation aging by another method, which we did not test."
+    },
+    {
+      "target": "doi:10.1080/15592294.2019.1623634",
+      "reason": "Earlier evidence that methylation aging slows with age."
+    },
+    {
+      "target": "doi:10.1111/acel.13492",
+      "reason": "Reports that clocks trained at one age predict others poorly; we find that their tick rate carries over."
+    },
+    {
+      "target": "doi:10.1038/s41591-026-04614-0",
+      "reason": "Showed the jump of blood tests at the last period, partly in the same survey; we use it as a known burst."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
