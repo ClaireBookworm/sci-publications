@@ -1,0 +1,84 @@
+{
+  "title": "Moving a caption's closing phrase to the front cuts causal language models' mean-pooled alignment with vision by 22 to 42%",
+  "abstract": "On WIT-1024, the image-caption benchmark behind the Platonic Representation Hypothesis, we moved the closing phrase of each of 394 captions to the front (\"Jan Grabowski in 1973\" became \"In 1973, Jan Grabowski\"). On the 236 captions that two raters (two runs of one language model) judged unchanged in meaning and fluent, seven causal language models from 0.5B to 7B parameters keep only 58 to 78% of their calibrated alignment with DINOv2-giant image features under the benchmark's mean pooling (mutual kNN, k = 10). Before the move they score .18 to .25; after it .13 to .17, close to a bag of GloVe word vectors that ignores word order (.15). Echo pooling, which feeds the caption twice and averages the second copy so that every averaged state has seen the whole caption, keeps 90 to 98%. Dropping the first token helps little, while putting the caption's own words in front, shuffled, keeps 92 to 95%. In the LLaMA-type and Qwen models the caption's own words in front work better than another caption of the same length, so the loss mostly comes from averaged states that have not yet seen the caption's words; in BLOOMZ we find no clear difference, so there the loss may be more about the caption standing at the start of the input. On moved captions Qwen2.5-7B scores no higher than Qwen2.5-0.5B (not preregistered). Under mean pooling, the measured alignment of causal models therefore depends on word order that raters judge does not change meaning, and comparisons between models should be checked with a pooling whose states have all seen the caption. Limits: one benchmark, one vision encoder, language-model raters, and decoder-only models up to 7B.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.CL"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CV"
+    }
+  ],
+  "keywords": [
+    "platonic representation hypothesis",
+    "representational alignment",
+    "mutual nearest neighbours",
+    "pooling",
+    "causal language models",
+    "echo embeddings",
+    "word order",
+    "vision-language",
+    "WIT"
+  ],
+  "display": [
+    {
+      "path": "files/fig_main.png",
+      "caption": "Calibrated mutual-kNN alignment with DINOv2-giant on 236 rated captions, original (blue) and with the closing phrase moved to the front (orange), for seven causal language models, with the share kept and its bootstrap 95% interval. (a) PRH mean pooling. (b) Echo pooling. Dashed line: a SIF-weighted bag of GloVe word vectors."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://arxiv.org/abs/2405.07987",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Benchmark, released features and pooling; its measured alignment for causal models depends on meaning-preserving word order."
+    },
+    {
+      "target": "https://arxiv.org/abs/2602.14486",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Permutation calibration of the mutual kNN score."
+    },
+    {
+      "target": "https://arxiv.org/abs/2402.15449",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Echo pooling and the observation that early states of a causal model cannot see later tokens; measured here on the PRH benchmark."
+    },
+    {
+      "target": "https://arxiv.org/abs/2509.20751",
+      "reason": "Mean-pools causal models and reports lower alignment for scrambled captions (ridge regression on MS-COCO); under mean pooling part of such a drop can come from word position."
+    },
+    {
+      "target": "sci:sha256:eabb6eddc293c4efaa37112496e71455553343dc1eb8dd766b223b2cff1858f0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Our earlier note; the GloVe SIF bag of words used as the order-free baseline."
+    },
+    {
+      "target": "https://huggingface.co/datasets/minhuh/prh",
+      "relations": [
+        "uses"
+      ],
+      "reason": "WIT-1024 captions."
+    },
+    {
+      "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mirror of the benchmark's precomputed DINOv2-giant and language-model features."
+    }
+  ]
+}
