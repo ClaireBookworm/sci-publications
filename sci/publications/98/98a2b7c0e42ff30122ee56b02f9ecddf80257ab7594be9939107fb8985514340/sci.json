@@ -1,0 +1,105 @@
+{
+ "title": "Once coarse density is controlled, MAE is the one vision family whose late layers share local scale with language models beyond the neighbour graph",
+ "abstract": "Once coarse density is controlled, MAE is the one vision family whose late layers agree with language models on local scale beyond what their shared neighbour graph implies. The Aristotelian Representation Hypothesis (ARH) says that vision and language models share neighbours but not local distances. In its setting (16 PRH vision models, six PRH language models, WIT-1024 without look-alike items) we correlate the two models' distances to the 10th neighbour after removing what the vision space's own neighbour graph predicts, and compare the result with a hub-matched space built only from the language model's neighbour graph. A pair counts as robust if it is above every graph-only draw with no partial and after removing from both local scales typicality, 300-neighbour density in both spaces, or each space's own 300-neighbour density. At the late layers MAE is robust in 14 of 18 pairs, CLIP in 3 of 12 (ViT-B in none, down from 6 of 6), DINOv2 in 4 of 24 (all ViT-B) and label-trained models in 0 of 42. A planted shared local scale passes the same rule in 96 of 96 late pairs, and the partials keep the label-trained models below the graph-only level; a first-principal-component partial, which lifts them above it, is not used. Two raw-pixel spaces fall below the graph-only level with every language model. At mid depth, where neighbour agreement is lower, the partials remove about half of the planted control, so mid depth is not judged. The robust rule was fixed after the results, and four of seven preregistered predictions failed. Limits: one local-scale measure, one benchmark, linear partials, and model families that confound data and objective.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "aristotelian representation hypothesis",
+  "platonic representation hypothesis",
+  "representational similarity",
+  "local scale",
+  "density",
+  "typicality",
+  "neighbour graph",
+  "positive control",
+  "negative control",
+  "masked autoencoders",
+  "CLIP",
+  "DINOv2"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "Late layers (the layer pair mutual kNN selects). Each row is a vision model; ARH's preprocessing, WIT-1024 without look-alike items (n = 1015). x: residual local-scale correlation with the language model minus that of a graph-only space (zero; built only from the language model's 10-NN graph, matched on neighbour and hub agreement; mean of three draws), averaged over six language models. Filled markers: no partial; open markers joined by a line: after the three coarse-density partials (typicality; 300-neighbour density in both spaces or own space), applied identically to the graph-only space; black crosses: first-principal-component partial, which fails the negative control and is not used; gray squares: a planted shared local scale (filled: no partial; open: the three partials). Right column: pairs (of 6) above every graph-only draw with no partial and under all three partials."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "supports",
+    "challenges"
+   ],
+   "reason": "Once coarse density is controlled, most vision models do not agree with language models on local scale beyond the neighbour graph (supports); MAE's late layers do (challenges)."
+  },
+  {
+   "target": "sci:sha256:5b27b3e430b22a70eae349a075fc29d8a5ff7f015aaa0b6ff66ca20935c1f942",
+   "relations": [
+    "challenges",
+    "uses"
+   ],
+   "reason": "Our earlier note: its statistic and graph-only space are reused; its CLIP ViT-B result does not survive coarse density; its MAE result and its label-trained deficit survive it."
+  },
+  {
+   "target": "sci:sha256:ef8118d67c2b2b386dc0f6bb9c8c1dac24a366391f15849971f26ef0dbf8ba56",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our earlier note: its mid-depth layers are reused; there the partials remove about half of a planted shared local scale, so its DINOv2 result is neither confirmed nor removed."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "WIT-1024 benchmark, released features, mutual kNN layer selection."
+  },
+  {
+   "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mirror of the PRH features."
+  },
+  {
+   "target": "https://arxiv.org/abs/2111.06377",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MAE, the family whose late-layer agreement survives."
+  },
+  {
+   "target": "https://jmlr.org/papers/v11/radovanovic10a.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hubness ties neighbour occurrence to distance from the data mean; the graph-only space matches the first but not the second."
+  },
+  {
+   "target": "https://arxiv.org/abs/1411.5720",
+   "relations": [
+    "uses"
+   ],
+   "reason": "kNN graphs carry density, which is why the graph-predicted part of local scale is removed."
+  },
+  {
+   "target": "https://arxiv.org/abs/1609.07843",
+   "relations": [
+    "uses"
+   ],
+   "reason": "WikiText-103 word frequencies for the caption properties."
+  }
+ ]
+}
