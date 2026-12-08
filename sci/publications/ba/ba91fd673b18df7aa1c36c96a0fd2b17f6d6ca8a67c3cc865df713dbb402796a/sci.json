@@ -1,0 +1,233 @@
+{
+  "title": "When outcome-trained epigenetic clocks change together, it is mostly white cells",
+  "abstract": "Blood epigenetic clocks are used to say that surgery ages people, that exercise makes them younger, or that a treatment turned back the clock. These claims compare two blood samples from one person, but blood is a mixture of white cells that each read a different age, and the mixture changes. For each person we estimated the change in white cells and computed, with nothing fitted, how far it should move the clocks. The white cells are estimated from the same methylation arrays as the clocks, not counted; where counts exist in other people they predict the clocks less well (r = 0.35 against 0.58), so the estimates may include some change inside cells. In 16 before-and-after cohorts (893 people), predicted and observed changes in the average of ten clocks trained on health outcomes correlate at 0.65 to 0.92. When the same blood is run twice (128 pairs) there is no such relation. Over months of exercise or weight loss, white cells explain 64% of the variance in change, or 81% [68-100] after correction for noise measured in one set of duplicates; over two years on placebo the corrected figure is 58% [19-85]. For PhenoAge, DunedinPACE or GrimAge alone it is about 30%: white cells are most of what these clocks agree on. What is left is usually under 0.15 SD but differs between cohorts. It is largest early after childbirth, which failed to replicate, in COVID-19 intensive care, and after the start of HIV treatment, where the average falls 0.43 SD in 96 weeks (181 people) and about half or more lies beyond the white cells that we can model after correction for ageing (about a third or more without it). Which cells carry it is not known; a registered test did not find it in CD8 memory cells. Eleven of our fourteen bold pre-registered predictions failed, among them that the white-cell part of a clock says little about death (2,519 adults, 1,351 deaths). Studies that report a change in biological age should report both parts: white cells, and what is left without them.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "310505"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "epigenetic clock",
+    "DNA methylation",
+    "biological age",
+    "rejuvenation",
+    "white blood cells",
+    "cell composition",
+    "within-person change",
+    "exercise",
+    "HIV",
+    "surgery",
+    "technical replicates",
+    "NHANES",
+    "mortality",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Predicted and observed change in 289 people during exercise, weight loss or mild infection. (B) The same in 181 people who start HIV treatment. (C) Correlation across people in 16 cohorts and in technical duplicates. (D) Change expected with no white-cell shift."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1016/j.cmet.2023.03.015",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Reads the rise of clocks after surgery and COVID-19 as reversible biological age; white cells explain most of it for the ten-clock average, about half for PhenoAge, and little for DunedinPACE."
+    },
+    {
+      "target": "doi:10.1007/s11357-024-01287-w",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Within-cell-type clock-age correlations; we add slopes and compare with bulk."
+    },
+    {
+      "target": "doi:10.3389/fgene.2022.819749",
+      "reason": "Prior link of post-COVID PC-clock rises to composition."
+    },
+    {
+      "target": "doi:10.1038/s42003-024-06609-4",
+      "reason": "IntrinClock, built to ignore immune composition; it stays still under acute stress, as predicted."
+    },
+    {
+      "target": "doi:10.1186/s13073-022-01137-4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sorted monocytes from severe COVID-19 (GSE188573); we compute clocks inside them."
+    },
+    {
+      "target": "doi:10.3389/fbinf.2024.1356509",
+      "reason": "After HIV treatment, the change in clocks is no longer significant once flow-cytometry T-cell counts are adjusted for. This supports the white-cell account and is in tension with our HIV exception. Its data are the best existing test of this paper.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13059-015-0828-5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Dexamethasone challenge data (GSE74414); we add composition-sensitive clocks and the leukocyte-shift prediction."
+    },
+    {
+      "target": "doi:10.18632/aging.101414",
+      "relations": [
+        "uses"
+      ],
+      "reason": "PhenoAge; its training target includes CRP, lymphocyte % and white-cell count."
+    },
+    {
+      "target": "doi:10.7554/eLife.73420",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DunedinPACE; its 19 training biomarkers include hsCRP and white-cell count."
+    },
+    {
+      "target": "doi:10.1186/s13073-026-01751-6",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Neutrophils raise some clocks between people and in simulated mixtures, and composition changes the link with outcomes and death only slightly; we add within-person change."
+    },
+    {
+      "target": "doi:10.1111/acel.14170",
+      "reason": "Clocks oscillate within a day, for some even inside purified neutrophils, which white-cell composition cannot explain."
+    },
+    {
+      "target": "doi:10.1016/s2352-3018(21)00006-0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "First report of raised epigenetic age in untreated HIV and its partial reversal in NEAT001, with the viral-load link and T-cell shift; we ask what is left without white cells."
+    },
+    {
+      "target": "doi:10.1016/j.ebiom.2022.104434",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Deposited the NEAT001 methylation data (GSE217633)."
+    },
+    {
+      "target": "doi:10.1111/acel.14071",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Maps 12 estimated cell types to six clocks in over 10,000 blood samples; closest prior use of the same cell panel."
+    },
+    {
+      "target": "doi:10.1038/s41598-020-62262-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE142536."
+    },
+    {
+      "target": "doi:10.1016/j.trsl.2022.04.004",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE184047."
+    },
+    {
+      "target": "doi:10.1038/s41398-026-04067-6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE330869."
+    },
+    {
+      "target": "doi:10.2217/epi-2023-0145",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE234190."
+    },
+    {
+      "target": "doi:10.1186/s13148-024-01751-6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE182608."
+    },
+    {
+      "target": "doi:10.15252/msb.202211361",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE219037."
+    },
+    {
+      "target": "doi:10.3389/fendo.2022.895489",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE199700."
+    },
+    {
+      "target": "doi:10.1152/physiolgenomics.00059.2024",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE193730."
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0176757",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE76503."
+    },
+    {
+      "target": "doi:10.3390/nu15163588",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE240184."
+    },
+    {
+      "target": "doi:10.1186/s13148-015-0154-5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE74548."
+    },
+    {
+      "target": "doi:10.1186/s13148-021-01207-1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE174422, technical duplicates."
+    },
+    {
+      "target": "doi:10.1038/s41523-020-0161-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE140038."
+    },
+    {
+      "target": "doi:10.1038/s43856-021-00042-y",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data: GSE167202."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
