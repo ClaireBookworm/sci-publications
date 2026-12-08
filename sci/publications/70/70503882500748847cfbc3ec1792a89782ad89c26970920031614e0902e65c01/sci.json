@@ -1,0 +1,70 @@
+{
+  "title": "Cell mix explains much of the rise in T-cell variability across adulthood",
+  "abstract": "Some theories say that aging is noise: the cells of one person drift apart as gene control decays. A study of 981 people reported that gene expression noise rises with age in T cells. In the same cohort (OneK1K; single-cell RNA of resting blood cells, counting noise removed), the variation among one person's T cells does grow with age (19 to 97 years), by 12% in CD4 cells (973 people) and 15% in CD8 cells (727) per 60 years. But old people have fewer naive and more memory cells. When the same number of each kind is taken from everybody, 3% [-1, 7] and 3% [-2, 8] are left. However, in people of 40 and over the fixed mix removes less than half of the rise, and a significant 10% is left in both (not planned); two other cohorts do not show this 10%. In CD8 cells of Asian donors, 26% becomes 1% [-9, 11], a contrast of young adults with the rest. With the mix fixed and one straight line for all ages, no significant rise is seen in seven tests in four cohorts, but a small one is not excluded: two other fixed mixes, not planned, leave a significant 3% and 5% in OneK1K's CD4 cells. In three tests variation falls, two of them in a cohort of mostly lupus patients. The average variation inside kinds of cell does not rise significantly in any of the seven, but naive CD8 cells alone rise in OneK1K (8% [1, 16]), and the distance between kinds shrinks in two tests where we predicted at most one. The mix does not always add variation: against our prediction, it lowered it in one cohort, and the cause is open. B cells grow more variable in a fixed mix (15%, and 8% in a second cohort). CD8 tests leave out many of the oldest people, who have too few naive cells. A claim that cells become noisier with age should first fix the mix of cells, and look at several age ranges; a tool is included.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.CB"
+    }
+  ],
+  "keywords": [
+    "aging",
+    "transcriptional noise",
+    "single-cell RNA",
+    "T cells",
+    "cell composition",
+    "OneK1K",
+    "AIDA"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Change over 60 years of age (people in brackets). (A) Variation among one person's cells, in their own mix (orange) and in the same mix for everybody (blue); all ages, and OneK1K people of 40 and over. (B) T cells in the fixed mix, all ages: variation inside kinds of cell, averaged over kinds, and the squared distance between kinds. Perez: mostly lupus patients."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1016/j.celrep.2025.116612",
+      "reason": "Reports expression noise that depends on age in broad immune cell types of OneK1K. We show that in T cells most of such a rise is a changing mix of naive and memory cells."
+    },
+    {
+      "target": "doi:10.7554/eLife.80380",
+      "reason": "Found no consistent rise of transcriptional noise in aged tissues, and changes in composition instead."
+    },
+    {
+      "target": "doi:10.1111/acel.14306",
+      "reason": "Found more dispersion with age in most of 19 narrow cell types of OneK1K, pooling cells over people, and little convergence of types. We compare cells within one person, with counting noise removed."
+    },
+    {
+      "target": "doi:10.1126/science.aah4115",
+      "reason": "Found that aging raises cell-to-cell variability of mouse CD4 T cells on stimulation, within naive and memory cells. Our claim is limited to resting cells."
+    },
+    {
+      "target": "doi:10.1126/science.abf3041",
+      "reason": "OneK1K data."
+    },
+    {
+      "target": "doi:10.1016/j.cell.2025.02.017",
+      "reason": "AIDA data."
+    },
+    {
+      "target": "doi:10.1126/science.abf1970",
+      "reason": "Lupus and healthy blood data."
+    },
+    {
+      "target": "doi:10.1038/s41586-025-09686-5",
+      "reason": "Allen Immunobiology of Aging data."
+    },
+    {
+      "target": "doi:10.1038/s41586-025-09573-z",
+      "reason": "PsychAD brain data."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
