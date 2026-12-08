@@ -1,0 +1,63 @@
+{
+  "title": "Hits for weakly expressed genes are mostly guide-specific in a T-cell CRISPRi screen",
+  "abstract": "A CRISPRi screen turns one gene down per cell, with a short guide RNA, and reads all the others. An effect that repeats in other people looks real. We tested this in a genome-scale screen of human T cells that has two guides per gene and four donors. We multiply effects that were measured in different people, so that noise averages to zero. If the targeted gene is below 10 counts per million (a quarter of the targets), a guide's effect repeats between people, but the second guide for the gene shows no detectable part of it (3%, at most about 14%). This also holds where counts prove that both guides remove more than half of the target's mRNA. Above 10 counts per million a shared effect appears; it is half of the total at 30-100. The screen's published hits agree: for weakly expressed targets the median correlation is 0.62 between people and 0.05 between guides, against 0.75 and 0.53 for other targets. Guides without a target also have a small repeatable effect, clearest in resting cells. The cause of the guide-specific part is not known. So repetition between people does not show that a weak hit acts through its gene. A second guide that disagrees is a reason for doubt, but one that agrees is not proof: guides agree for 36% of weak hits and for 32% of hits on silent genes, which cannot be true. Seven of eight predictions made beforehand passed. Only one screen could be tested in this way.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc2020",
+      "code": "310207"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_main.png",
+      "caption": "A: below 10 counts per million, a guide's effect repeats in other people (orange) but the two guides for a gene share no detectable effect (blue). B: in published hits for such genes, people agree and guides do not. C: guides agree almost as often for weakly expressed genes as for silent genes, where agreement must be false."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1016/j.cell.2026.08.002",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We analyse this screen's guide-level counts and its published table of effects, guide and donor correlations, and flags."
+    },
+    {
+      "target": "doi:10.1101/2025.06.11.659105",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We use its two cell lines as weak support: constructs for silent genes have partly the same effect in both. It has one construct per gene, so it cannot test whether two guides agree."
+    },
+    {
+      "target": "doi:10.1101/2024.04.10.588881",
+      "reason": "Earlier work on seed-driven CRISPRi off-target effects. Our own seed test failed its registered threshold, so we do not claim support."
+    },
+    {
+      "target": "doi:10.64898/2026.03.27.714658",
+      "reason": "Earlier work that finds single off-target guides in Perturb-seq screens. We measure the guide-specific part of a whole screen and do not identify its cause."
+    },
+    {
+      "target": "doi:10.1038/s41467-019-11955-7",
+      "reason": "Earlier evidence that CRISPR screens, CRISPRi included, have off-target effects."
+    },
+    {
+      "target": "doi:10.1038/nmeth1006-777",
+      "reason": "Early advice, for RNAi screens, to require more than one reagent per gene."
+    },
+    {
+      "target": "sci:sha256:664c3bee776d0388a6d881ae48e3200b7e12a2818759d43252654f8fba1669b5",
+      "reason": "A related analysis that reads knockdown effects in a Perturb-seq screen as effects of the targeted gene. Our result is a caution for such use when the target is weakly expressed. We did not test its result."
+    },
+    {
+      "target": "sci:sha256:ae41bfe389a83576f004a0208cc07a3f972aeb308222e677dadeaaa3e58e771f"
+    }
+  ]
+}
