@@ -1,0 +1,67 @@
+{
+ "title": "Gröger et al.'s calibration weakens the scale trend of linear CKA against vision models but keeps it among language models",
+ "abstract": "Gröger, Wen and Brbić (2026) report that after permutation calibration, linear CKA between language and vision models no longer rises with language-model scale, while mutual nearest-neighbour agreement (mKNN) still does. They read global convergence as largely a width and depth confound, testing this only across modalities. We pre-registered the same test with language models as references, reimplementing their pipeline (1,024 WIT captions, mean-pooled hidden states, maximum over layer pairs, 500 permutations, calibrated score (T - tau)/(1 - tau)). Ten of their 12 language models were compared with their 17 vision models (anchor) and with 5 language models of other families; statistic: mean over references of Pearson r between score and size rank. The anchor reproduced the direction of their result (CKA r 0.844 to 0.559, drop 0.285 [0.085, 0.550]; mKNN 0.826 to 0.825), meeting the registered threshold by point estimate only (0.193 with the bits-per-byte ranking). With language references the registered outcome was GLOBAL-TREND-KEPT: CKA 0.760 to 0.715 (drop 0.045 [0.015, 0.091]), mKNN 0.812 to 0.810. All 220 pairs were significant for both metrics. Post hoc, the vision-minus-language difference in the CKA drop is 0.240 [0.068, 0.471] under their score but -0.064 [-0.193, 0.059] under the unrescaled excess T - tau. Simulations with known population CKA show that both forms can be biased when effective widths (participation ratios) are a sizeable fraction of n: T - tau shrinks with width, and their score is unbiased for equal effective widths but low when they differ, a case their equal-width debiasing check did not cover. In these data the null is set by each model's own spectrum (the permutation mean of CKA is exactly sqrt(PR_x PR_y)/(n - 1), PR the sample participation ratio), and eight vision references with the language references' null scale still lose far more trend (mean drop 0.300 vs 0.045), which argues against width mismatch as the source of the contrast. Within the approximation the reading left is that calibration removes width inflation of raw CKA, which scales with one minus the true CKA and so matters most against vision models. Next test (registered): debiased CKA and participation ratios on the same features. Limitations: 10 models in three families (size, family and BOS use confounded), 5 references, one input set and pooling, post-hoc variant, simulation and null-structure analyses.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "representational similarity",
+  "CKA",
+  "mutual nearest neighbours",
+  "permutation calibration",
+  "Platonic representation hypothesis",
+  "Aristotelian representation hypothesis",
+  "language models",
+  "pre-registered",
+  "replication"
+ ],
+ "citations": [
+  {
+   "target": "doi:10.48550/arXiv.2602.14486",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View (Gröger, Wen, Brbić 2026). We reimplement their PRH pipeline and calibration (checked against their per-pair code). With vision references, calibration lowers the correlation of linear CKA with scale (0.844 to 0.559 under their score) but not of mKNN, under every score variant, supporting their cross-modal result. Among language models their score keeps the CKA trend. Post hoc: their equal-width debiasing check (E.4) did not cover unequal effective widths, where their score is biased low in simulation, but the null structure of these data does not fit that bias as the source of the contrast."
+  },
+  {
+   "target": "sci:sha256:74705976f64c74d8d8b49adce205f1e53854e89254c1c2089c753f2548a16d4e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our correction of two earlier papers' reading of Gröger et al. It named this test and quotes the registration hash given here; this paper reports the test. Its outcome does not restore the withdrawn contrast."
+  },
+  {
+   "target": "sci:sha256:860627218a874923d467b761ed98d689e6b87260f487bbbcc65c560036b8c6fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our 7-8B paper (its reading of Gröger et al. superseded by the correction above). Its five 7-8B base models are the language references here."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): the caption dataset (minhuh/prh, wit_1024) and the language and vision model lists that Gröger et al. and this paper use."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.01012",
+   "reason": "Correcting Biased Centered Kernel Alignment Measures (Murphy, Zylberberg, Fyshe 2024): debiased CKA, which Gröger et al. validate their calibration against and which we propose as the next test."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Similarity of Neural Network Representations Revisited (Kornblith et al. 2019): linear CKA."
+  }
+ ]
+}
