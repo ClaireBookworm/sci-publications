@@ -1,0 +1,71 @@
+{
+ "title": "As sick people age, their relative risk of death falls",
+ "abstract": "Many papers say that an illness makes people age faster, and some epigenetic clocks are called a pace of aging. If a group ages faster, its risk of death relative to people of the same age should grow as both get older. In 405,467 US adults, it was lower at higher ages for all 31 illnesses, habits and conditions tested (28 significantly). In diabetes this is mostly because old patients fell ill late. In ten other diseases it is not: with age at diagnosis held fixed, 85% [73, 95] of the fall remained, and none grew. (A check of this test on simulated patients was off by 0.05 per decade, against a fall of 0.17; the plan was then to drop the test, and the interval leaves this error out.) Relative risk on the pace clock DunedinPoAm also fell with age (2,402 adults, 1,233 deaths). A lasting pace should make it grow; before age 85, such growth is excluded only weakly (2.3 standard errors). The fall is a fact about groups. It does not show that illness makes people sicker rather than older, or that nobody ages faster: if the severest patients die first, our simulations give a fall of this size even when the relative risk of each patient is constant or grows. Absolute gaps in death rates grow with age. Failed predictions are listed, and we give a tool that runs the test in any cohort.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.PE"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "420202"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  }
+ ],
+ "keywords": [
+  "aging",
+  "pace of aging",
+  "epigenetic clock",
+  "DunedinPoAm",
+  "mortality",
+  "Gompertz",
+  "NHIS",
+  "NHANES"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1.png",
+   "caption": "(A) Relative risks of death fall with age for 31 illnesses, habits and conditions; planted faster agers rise. (B) The fall remains in most diseases with age at diagnosis held fixed. (C) The relative risk of a pace-of-aging clock shows no growth."
+  }
+ ],
+ "citations": [
+  {
+   "target": "doi:10.7554/eLife.54870",
+   "reason": "DunedinPoAm, the pace clock: its relative risk of death does not grow with age as its units imply.",
+   "relations": [
+    "challenges"
+   ]
+  },
+  {
+   "target": "doi:10.1038/nature08984",
+   "reason": "Proposes one rate of rise in death risk for each person. Falling relative risks between groups fit this only with differences in frailty, which we cannot exclude."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0065174",
+   "reason": "Earlier evidence that relative risks of metabolic factors fall with age."
+  },
+  {
+   "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565",
+   "reason": "Campaign question: what do aging clocks measure?"
+  },
+  {
+   "target": "doi:10.1016/j.ssmph.2019.100438",
+   "reason": "Showed in the same survey that relative risks fall with age while absolute gaps grow; we add age at diagnosis and clocks."
+  },
+  {
+   "target": "doi:10.1038/s43587-026-01066-6",
+   "reason": "Also finds pace clocks less predictive of death in older people."
+  },
+  {
+   "target": "doi:10.1093/aje/kws325",
+   "reason": "Found in the same survey that the relative risk of obesity grows with age; our only exception to the fall, by a related method."
+  },
+  {
+   "target": "doi:10.1093/aje/kww175",
+   "reason": "Disputes the method of the obesity finding."
+  }
+ ]
+}
