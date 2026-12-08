@@ -1,0 +1,78 @@
+{
+  "title": "Genes that vary most between people influence others half as much when silenced",
+  "abstract": "Some genes are far more active in one person than in another. Among the genes tested here, one fifth hold 84% of the variation in blood that comes from inherited DNA next to a gene. In screens that silenced every human protein-coding gene, one at a time, silencing these genes had about half the influence on other genes that silencing the rest had, where influence is the mean squared change: 0.49 (95% interval 0.33 to 0.68) in colon cells and 0.39 (0.19 to 0.61) in kidney cells. As the size of a typical change this is about a third less. The tests were fixed before any result was computed; a second planned measure of variation, from cell lines, was too imprecise to use. The fall remains among genes matched for activity and intolerance to damage (0.67, 0.40 to 0.96; and 0.48, 0.23 to 0.78). Variation that nearby DNA does not explain shows the same fall in these two lines (not planned), but not clearly in T cells (0.71, 0.42 to 1.12). Whether the pattern decides which genes send inherited effects to distant genes is not shown.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.PE"
+    }
+  ],
+  "keywords": [
+    "eQTL",
+    "Perturb-seq",
+    "gene regulation",
+    "trans heritability",
+    "natural selection",
+    "omnigenic model"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "The genes that hold most inherited variation in activity have the least influence (mean squared effect on other genes when silenced), in three cell types."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://doi.org/10.1101/2025.06.11.659105"
+    },
+    {
+      "target": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion"
+    },
+    {
+      "target": "https://doi.org/10.64898/2026.02.04.26343575"
+    },
+    {
+      "target": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.cell.2026.08.002"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.cell.2022.05.013"
+    },
+    {
+      "target": "https://doi.org/10.1038/s41586-024-07708-2"
+    },
+    {
+      "target": "https://doi.org/10.1101/2023.11.25.23299014"
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.32962"
+    },
+    {
+      "target": "https://doi.org/10.1371/journal.pgen.1010833"
+    },
+    {
+      "target": "https://doi.org/10.1371/journal.pgen.1006402"
+    },
+    {
+      "target": "https://doi.org/10.1038/s41588-023-01529-1"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.xgen.2024.100671"
+    },
+    {
+      "target": "https://doi.org/10.1038/s41588-025-02169-3"
+    },
+    {
+      "target": "https://doi.org/10.1016/j.xgen.2026.101219"
+    },
+    {
+      "target": "sci:sha256:ae41bfe389a83576f004a0208cc07a3f972aeb308222e677dadeaaa3e58e771f"
+    }
+  ]
+}
