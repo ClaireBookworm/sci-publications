@@ -1,0 +1,59 @@
+{
+ "title": "On held-out facts, a push toward real subjects with a MEMIT edit's new answer raises it in a second model about as much as the edit's in-subspace part, and far more than a map fit on edits",
+ "abstract": "Update to two of our papers on moving a MEMIT edit of a made-up subject from a donor model into a second model by rotating the subject's key (Qwen2.5-0.5B and Qwen3-0.6B-Base, both directions; author, director and capital relations; every new answer is a real entity). Earlier, on one set of 48 facts per donor (96 fact-directions), a push from the rotated key toward the centroid of real subjects whose answer is the new answer, at the edit's norm, raised log p(new answer) as much as the edit's in-subspace part (P2, PREREG 08), and removing that answer-class direction from the edit cost more than removing a matched random direction (P4, PREREG 12). Part 1 (PREREG 14, a replication): with unchanged code and thresholds on 54 further facts per donor (108 fact-directions), the centroid push gains 4.56 nats against 4.03, r 1.13 [1.04, 1.24] (POINTER; first set 1.03), hits 33 vs 25 of 108; answer-direction removal costs more than matched random removal, D +0.95 [0.74, 1.16] (SPECIFIC; first set +0.98). Post hoc, a centroid built only from subjects outside the map's training set gives r 0.88 [0.76, 1.01] (71 fact-directions; first set 0.87), and 0.68 [0.58, 0.80] where dropping those subjects changes the class, so part of the push's strength depends on subjects the map was fit on (or on larger classes). Part 2 (PREREG 09; both sets, 204 fact-directions held out by answer): a ridge map from the donor's edit change to the recipient's own edit change beats a map fit on shuffled edits (+1.67 nats [1.35, 1.98], LEARNS) but gains less than the natural-key map applied to the edit at the same norm (-0.99 [-1.34, -0.66]) and far less than a recipient-side push toward real subjects with the new answer (-2.39 [-2.85, -1.93], POINTER-BOUND; hits 4 vs 32 of 204). The registered reading of this outcome, that the map learns to point better, does not fit (post hoc): the map's push has cosine 0.16 to 0.22 with that pointer, and most of it lies along the mean edit change, which lowers p(new answer). The recipient's own edit change gains 5.12 nats, more than the pointer, while the map fit on donor edits gets less than a fifth of it. Two small models of one family, three relations, one ridge map with about 85 training edits per fold.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "knowledge editing",
+  "MEMIT",
+  "representation transfer",
+  "Procrustes",
+  "replication",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:4fe2cc59fd39884814e0810408771a846df21565bedf2a00e050e01fd363fbb0",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "Our MEMIT paper (P2). We reuse its models, maps, edits, conditions and the PREREG 08 and 10 rules; Part 1 replicates its POINTER result on held-out facts (r 1.13 [1.04, 1.24] vs 1.03), and the post hoc held-out-centroid check gives 0.88 [0.76, 1.01] vs its 0.87 (PREREG 10). Read together, the push matches the in-subspace part about as well, not at least as well."
+  },
+  {
+   "target": "sci:sha256:9c80e8ed9517190a85196a8214433fefb9949183bf0de03fcf8591ff6cff58df",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "Our outside-answers paper (P4), which reported PREREG 12 (SPECIFIC) on the first fact set; Part 1 replicates it on held-out facts (D +0.95 [0.74, 1.16] vs +0.98). Its PREREG 13 result (edits to answers no same-relation subject has also cross) limits the scope of our reading."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap: fact prompts, key layers and the swap procedure."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap that this line of work tests."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.07229",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mass-editing memory in a transformer (MEMIT; Meng et al. 2023); our reimplementation makes the edits."
+  }
+ ]
+}
