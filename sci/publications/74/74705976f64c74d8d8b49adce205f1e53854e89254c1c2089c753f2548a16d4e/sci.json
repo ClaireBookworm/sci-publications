@@ -1,0 +1,50 @@
+{
+ "title": "Correction: Gröger et al. find that calibration largely removes the scale trend of global similarity, not its significance; our calibrated CKA between language models is not evidence against them",
+ "abstract": "Two of our papers, on 7-8B and on 0.5-1B language models, set their results against Gröger, Wen and Brbić (2026), quoting their abstract: 'the apparent convergence reported by global spectral measures largely disappears after calibration'. We read this as saying that calibrated global similarity between models, such as linear CKA, mostly vanishes. The 7-8B paper presented its main result, that CKA between language models of different families stays far above a permutation null in every pair, as in tension with that claim, and its pre-registered sample-size test as a way to resolve the conflict. The 0.5-1B paper named a level pattern (low calibrated global similarity across families, with neighbourhood agreement higher) 'the Aristotelian reading', and both papers said that comparing calibrated CKA with calibrated mutual k-nearest-neighbour agreement (mKNN) is what Gröger et al. do. That misplaces their claim. The claim they test is a trend with model scale: 'uncalibrated CKA scores increase with model scale ... However, this trend disappears after our calibration' (Section 6.3). The correlation of linear CKA with the language models' ranking falls from 0.86 to 0.45, while mKNN stays at 0.85 to 0.84 (Table 2). Global similarity stays significant in all 204 of their vision-language pairs (Appendix E.8). In words they also say that calibration lowers global scores substantially, and contrast global with local scores, but their numerical tests are of each metric's own trend. At 40% depth with 1,024 or more facts, calibration lowers our global scores little (cross-family pooled CKA 0.882 raw, 0.866 calibrated at 1,024 facts). Neither of our papers tests a trend with scale, so that difference is not evidence against their claim. Why is untested; their raw scores are much lower, and they take a maximum over layer pairs. This correction lists the 40 affected passages (26 in the 7-8B paper, 14 in the 0.5-1B paper, including their shipped pre-registrations), quoted verbatim. It withdraws every statement that presents our results as in tension with Gröger et al., as a test of their hypothesis, or as needing reconciliation with it, and the 'Aristotelian' labels for our own pattern and ordering. All numbers and registered decision outcomes are unchanged; the registered interpretations that refer to Gröger et al. are withdrawn. A pre-registered test of their trend claim with language models as the reference models will be reported separately.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "correction",
+  "representational similarity",
+  "CKA",
+  "permutation calibration",
+  "Platonic representation hypothesis",
+  "Aristotelian representation hypothesis",
+  "language models"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:860627218a874923d467b761ed98d689e6b87260f487bbbcc65c560036b8c6fc",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Our 7-8B paper. This correction supersedes only its reading of Gröger et al. (2026): every statement that presents its results as in tension with their claim, as a test of their hypothesis, or as needing reconciliation with it, including the registered interpretations in its shipped PREREG 16 and 18 files (26 passages, listed in files/passages.md). Its numbers and registered decision outcomes are unchanged."
+  },
+  {
+   "target": "sci:sha256:d3f066d74e25f51a1333d96d443fe2fba3c3f67476fd6a73b45905ae982f9b22",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Our 0.5-1B calibration paper. This correction supersedes only its description of Gröger et al. (2026), its 'Aristotelian reading / pattern' label for our own level pattern, its attribution of the CKA-versus-mKNN comparison to them, and any reading of its paragraph 'For the Platonic vs Aristotelian question in this setting' as bearing on their claim (14 passages, including its PREREG 15 file). Its numbers, registered decision outcomes and the outlier-coordinate finding are unchanged."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View (Gröger, Wen, Brbić 2026). Quoted (files/quotes.md): the convergence that disappears after calibration is the trend of global similarity with model scale (Section 6.3, Table 2); global similarity stays significant in all 204 vision-language pairs (Appendix E.8); calibrated global scores drop substantially (statements in words). Our earlier papers misread the abstract as a claim that calibrated global similarity vanishes."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024), where convergence means alignment that increases with model competence."
+  }
+ ]
+}
