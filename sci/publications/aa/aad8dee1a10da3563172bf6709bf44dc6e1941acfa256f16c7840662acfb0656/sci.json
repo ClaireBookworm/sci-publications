@@ -1,0 +1,114 @@
+{
+ "title": "Most of GrimAge's rise with age is the age typed in",
+ "abstract": "GrimAge (from DNA methylation) and PhenoAge (the version from nine blood tests) are widely used measures of biological age. Both take the person's real age as an input. We asked how much of their rise with age is that input. From the published formulas and public data it is 82% for GrimAge and 78% for GrimAge2 (medians of 22 cohorts, 9,781 adult samples) and 84% for PhenoAge (35,785 adults). In 86 people measured twice, ten years apart, it is 77% [73, 81] for GrimAge and 70% [65, 75] for GrimAge2. In both GrimAge versions, most of it enters indirectly, inside methylation stand-ins for proteins and other risk factors. So one year of aging moves GrimAge2's measured part by only 0.17 to 0.25 clock-years. This is a distance in methylation. In risk of death, one GrimAge2-year at a given age goes with about one calendar year (1.2 for the next ten years, 0.7 for the ten after), so lowering the clock by one year does not undo several years of aging. Differences between people of the same age are not affected by the input. We also computed the share of the rise in death risk with age that runs through the measured parts, in 2,129 people. For deaths in the first ten years it is 16% [10, 23] for GrimAge2's methylation, 16% for PhenoAge's blood tests and 37% [31, 45] for three heart proteins. DNAm PhenoAge, which is given no age, seems to carry 36%, but in those ten years it has no link with death left once GrimAge2's parts are in the model. All values are lower for later deaths. Several predictions failed and are reported. We give a tool that computes both shares.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "310504"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  }
+ ],
+ "keywords": [
+  "aging",
+  "epigenetic clock",
+  "GrimAge",
+  "PhenoAge",
+  "mortality",
+  "proteomics",
+  "NHANES"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1.png",
+   "caption": "(A) Most of the rise of three clocks with age is the age typed in. (B) Share of the rise in death risk with age that each measurement carries, in the same people."
+  }
+ ],
+ "citations": [
+  {
+   "target": "doi:10.18632/aging.101414",
+   "reason": "PhenoAge, whose formula we take apart.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.18632/aging.101684",
+   "reason": "GrimAge, whose age input we measure.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.18632/aging.204434",
+   "reason": "GrimAge2, whose age input we measure.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1111/acel.14195",
+   "reason": "Protein clock; its Table S5 gives the weight of age with and without proteins.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1038/s43587-024-00655-7",
+   "reason": "Links of 1,468 proteins to death in UK Biobank.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1038/s41586-023-06592-6",
+   "reason": "Age slopes of plasma proteins in UK Biobank.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1093/gerona/glab069",
+   "reason": "Reports that biomarkers explain over 65% (healthy people) or 84% (all) of the effect of age; a blurred birth certificate passes its test.",
+   "relations": [
+    "challenges"
+   ]
+  },
+  {
+   "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565",
+   "reason": "Campaign question: what do aging clocks measure? Branch 4: signal that transfers to outcomes and to proteins."
+  },
+  {
+   "target": "sci:sha256:5c1530269d3c96c9c221fcd3936fb87f3f8ad34d0c61ae7ee13ed1437fd4a170",
+   "reason": "A related result of the same campaign, by genetics: variants that move methylation clocks do not move a protein clock."
+  },
+  {
+   "target": "doi:10.1111/acel.14112",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Transplanted blood: its GrimAge2 effect suggests a test, for which we make a prediction."
+  },
+  {
+   "target": "doi:10.1038/s41514-025-00205-4",
+   "reason": "A protein clock that takes over the effect of age on disease."
+  },
+  {
+   "target": "doi:10.1111/acel.12897",
+   "reason": "Age-trained clocks follow the age of transplanted cells."
+  },
+  {
+   "target": "doi:10.1097/EDE.0b013e31821db37e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mediation with survival data; our measure is the proportion mediated."
+  }
+ ]
+}
