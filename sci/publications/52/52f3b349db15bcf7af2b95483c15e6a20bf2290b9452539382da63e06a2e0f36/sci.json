@@ -1,0 +1,75 @@
+{
+  "title": "The further off a death, the better its predictors match the genes of long life",
+  "abstract": "Clocks of biological age are often trained to predict death from blood tests, and then used to judge treatments. For 37 routine tests and body measures, we compared how well each predicts death at a fixed age with whether gene variants that raise it shorten life (UK Biobank variants, parents' lifespan). In 22,519 white participants of three US surveys, the two agree poorly for deaths in years 0-5 (match 0.33 [0.12, 0.48]; 1 is perfect) and better for deaths after year 15 (0.69 [0.55, 0.73]; rise 0.37 [0.19, 0.54]). It is near deaths that stand out: a list that says 'higher is worse' for every test, with no deaths in it, scores 0.64 and has the sign of the genes for 81% of tests, as distant deaths do; near deaths have it for 54%. With body fat and blood pressure held, the rise is 0.26 ([0.05, 0.40] resampling people; [0.00, 0.55] resampling tests), and in white participants it then comes from the seven red-cell tests: without them it is 0.00. Without them but with fat not held, it is 0.20 [0.01, 0.40]. With genes from a second study, of long-lived people, it is also 0.20. Each test's correlation with BMI, which uses no deaths, matches the genes at least as well as distant deaths do. So the match does not show causes. A pre-registered test in drug trials failed: a better match with genes did not make better forecasts of drug effects on death. Gene effects are lifelong and indirect. The headline test was pre-registered after a red-team agent found that our first result depended on ancestry. All predictions are scored, failures included.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "420202"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.PE"
+    }
+  ],
+  "keywords": [
+    "aging clock",
+    "biological age",
+    "PhenoAge",
+    "mortality",
+    "Mendelian randomization",
+    "surrogate endpoint",
+    "NHANES",
+    "UK Biobank"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A, B) Each dot is a test: how well it predicts death, against whether genes for it shorten life. (C) The match grows with the years from test to death. (D) The same by cause of death."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1111/acel.13376",
+      "reason": "Found small but above-zero effects of a PhenoAge genetic score on mortality, and larger ones for BioAge, a clock with blood pressure. We add how small the first is against what PhenoAge promises, and the dependence on time to death.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.18632/aging.101414",
+      "reason": "PhenoAge: its nine blood tests keep little of their predicted risk by genes.",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.7554/eLife.39856",
+      "reason": "Parental lifespan data used as the outcome of gene effects.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41467-019-11558-2",
+      "reason": "Longevity data used to repeat the gene effects.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1101/624270",
+      "reason": "Argued that cross-sectional markers of aging tend not to be causes, and proposed correlates of mortality as the remedy. We support the first, and limit the second: correlates of near mortality match gene effects poorly.",
+      "relations": [
+        "supports",
+        "challenges"
+      ]
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
