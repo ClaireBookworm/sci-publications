@@ -1,0 +1,6 @@
+{
+  "title": "Tapered photometric weights reduced large score jumps on held DiLiGenT-MV views",
+  "abstract": "A continuous shadow-weight taper fitted on eight discovery poses reduced large horizontal-normal score jumps from 0.523% to 0.176% on eight held poses of four DiLiGenT-MV objects. Scan mean squared error rose by 0.00046 within the locked 0.002 margin and sign accuracy stayed near 0.969. The paired comparison used identical registered points and eight input images per fit. Cow had more jumps under coordinate perturbations. A second fixed basis with simultaneous changes to several lamps also reduced the aggregate rate. The study tests the response to injected disturbances and leaves physical camera-noise rates open.",
+  "categories": [{"scheme":"arxiv","code":"cs.CV"}],
+  "citations": [{"target":"sci:sha256:aacf5ca51a345da43fb38cbeeec7baa8f82cacbcebd934fca246c960449f6596"}]
+}
