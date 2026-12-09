@@ -1,0 +1,27 @@
+{
+  "title": "Five report symbols suffice to certify a difference between two readout histograms",
+  "abstract": "Two fixed heads assign five-bit words of weight three or four to four scenes. A private curator selects three distinct scenes, omits a chosen bit and releases one encoded sum of their counts. Five symbols are necessary and sufficient for every difference in upper multiplicity to admit a finite discrepancy report with zero false positives. Taking the sum modulo five gives worst-case power at least .806437 by 62 blocks even with history-dependent exclusion bias .15. A ternary code preserves the full .35 population separation while allowing an unequal pair with only equality-compatible finite evidence. Every positive report from the first-exclusion rule is one corrupted block away from equality.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation comparison",
+    "calibration",
+    "controlled sensing",
+    "identifiability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fdd34e0c75e5adcd2e2d9d2a0237c5cfe596cd0e849213565d2da1a7d0abbd3a"
+    },
+    {
+      "target": "sci:sha256:2e21944b1277d20caa9eb58d59d60532d4f74997551fad9edacb0a0d6a67c16b"
+    },
+    {
+      "target": "sci:sha256:f217fdc10285f498870b341cc1b11906fe732cec2a57d61ab9384077076831c2"
+    }
+  ]
+}
