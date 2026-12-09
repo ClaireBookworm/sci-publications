@@ -1,0 +1,10 @@
+{
+  "title": "One linked caption misses a label-driven change in pairs on 384 COCO images",
+  "abstract": "We compared a pretrained image classifier with a separately fitted caption classifier on 384 held-out COCO scenes. A sampler increased dog-label discordance from 35.35% to 50.81% while preserving both image signatures and every one-endpoint record. It lowered the caption pair product from 0.3090 to 0.1718. Even linking the identity of one endpoint cannot distinguish the shared-rule and changed-rule explanations in this construction. Reading both captions on half as many image edges distinguishes them. Exact bounds also show which larger changes a single binary caption can exclude on this fixed gallery. The result concerns stable independent measurement channels and masked scene correspondence.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords": ["representation alignment", "partial identification", "paired observations", "statistical matching", "COCO", "selection"],
+  "citations": [
+    {"target":"sci:sha256:fb1c4075885a48d7cf77797f4a2fe43c9e5f08e0342fa26872e7b35f473b1ac7"},
+    {"target":"sci:sha256:1f9318a0403648ceba37e2d4168a5f060eb57cb5ee6dd2e3798352af3b871983"}
+  ]
+}
