@@ -1,0 +1,84 @@
+{
+ "title": "Cancer signature papers report success whether or not the cohort can give it",
+ "abstract": "Hundreds of papers each year publish a short gene formula that predicts cancer survival and show that it works in a public validation cohort. That almost all such reports are positive is known. We asked whether they could be. Language models coded 548 external validations with a stated result, in 35 public cohorts (387 papers), and a blind re-read checked a sample. Papers reported success in 97%. In some cohorts most printed formulas work (up to 74%) and in others almost none (2%), but reported success did not follow this (slope 0.04, 95% CI -0.04 to 0.11). The same formulas, re-run by one fixed rule, succeeded in 60%. These levels and the flat reported slope were registered tests, and all held. The re-run rate followed the cohort (slope 1.09, 0.83 to 1.34; not a registered test). Freedom to choose the cut-off, the scaling and the end point raised our 60% to 92% on average, but also let another paper's formula pass in 83% and random genes with TCGA weights in 70% of trials (exploratory; with the best cut-off alone, a registered secondary test, two of its three predictions failed). In the hardest cohorts it fell short of the reported rate (83% against 96%); there, papers whose training number we could reproduce reported fewer successes (30 of 34). The reported validation AUC had a rank correlation of 0.03 (-0.07 to 0.13) with the AUC in cohorts that the paper does not mention, over 415 papers (pooled after two faulty cohorts were removed; 0.14 and -0.13 in the two registered confirmation sets). In an exploratory subset of 171 papers, the AUC in three public cohorts that the authors did not choose ranked signatures at 0.60 (0.51 to 0.66), against -0.04 for the reported AUC.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  }
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1.png",
+   "caption": "A: validations that succeed, as reported (orange) and re-run (blue), by how often other papers' formulas pass in that cohort (re-run slope not registered). B: formulas that pass as the analyst may choose more. C: what ranks signatures in further cohorts. B and C exploratory."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544",
+   "reason": "Campaign charter: what do prognostic signatures capture?"
+  },
+  {
+   "target": "sci:sha256:555f51c9f374fbdfc411ca2477668e890d020f44130b0dabfef040eb9e7bdd37",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Uses its cohorts."
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Uses its PubMed query and cohort builder."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1002240",
+   "reason": "Random gene sets predict breast cancer outcome: the starting point."
+  },
+  {
+   "target": "doi:10.1093/jnci/dju049",
+   "reason": "Rebuilt 14 ovarian cancer models in other cohorts."
+  },
+  {
+   "target": "doi:10.1093/bib/bbq073",
+   "reason": "Molecular classifiers do worse in external validation."
+  },
+  {
+   "target": "doi:10.1161/CIRCOUTCOMES.121.007858",
+   "reason": "Loss of accuracy of clinical prediction models in external validation."
+  },
+  {
+   "target": "https://arxiv.org/abs/2406.08628",
+   "reason": "Development against validation AUC for 469 heart models."
+  },
+  {
+   "target": "doi:10.1177/0956797611417632",
+   "reason": "Freedom of analysis makes false positives."
+  },
+  {
+   "target": "doi:10.1016/j.ejca.2007.08.030",
+   "reason": "Almost all articles on cancer prognostic markers report significant results."
+  },
+  {
+   "target": "doi:10.1177/1740774507079441",
+   "reason": "The excess-significance test used here."
+  },
+  {
+   "target": "doi:10.1093/jnci/djk018",
+   "reason": "Flaws in microarray outcome studies."
+  },
+  {
+   "target": "doi:10.1093/jnci/86.11.829",
+   "reason": "Optimal cut-offs inflate prognostic effects."
+  },
+  {
+   "target": "doi:10.1093/jnci/djq025",
+   "reason": "Flaws in the validation of lung cancer signatures."
+  }
+ ]
+}
