@@ -1,0 +1,5 @@
+{
+  "title": "At eight exposures, balanced lighting reduced horizontal normal error on DiLiGenT",
+  "abstract": "On four unused objects under 32 unused LED positions, a robust fit with four lights on each side reduced scan-referenced horizontal normal mean squared error to 0.0446. A one-sided fit with eight lights and a lighting-side offset learned on two other objects had error 0.0751. Both used the same robust estimator and exposure count. A raw one-sided fit had error 0.0820. The offset passed the criterion on the four new objects and failed the individual-object criterion on a second panel of old objects under new lights. Balanced lighting improved all eight. An exact construction explains how a positive repeat contrast can persist when a fixed side correction increases error.",
+  "categories": [{"scheme":"arxiv","code":"cs.CV"}]
+}
