@@ -1,0 +1,7 @@
+{
+  "title": "One linked endpoint improves a test for a shared pair law",
+  "abstract": "Two encoders can score pairs differently because the views retain different features or because their positive pairs follow different rules. We construct two finite binary worlds with equal repeat and matched-view calibration. Detecting a calibrated score deficit δ from separately sampled pair tables can require order δ⁻⁴ held-out X edges. With one observation of the other modality at a randomly chosen endpoint of an X edge, order δ⁻² independent clusters per arm suffice in the same local family. A stronger direct comparison is available if both endpoints can be read. Exact probability tables and a separate dependent-repeat witness specify what the comparison can identify.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4611"}],
+  "keywords": ["representation alignment", "measurement error", "repeat calibration", "multiview learning", "hypothesis testing"],
+  "citations": [{"target": "sci:sha256:eabb6eddc293c4efaa37112496e71455553343dc1eb8dd766b223b2cff1858f0"}]
+}
