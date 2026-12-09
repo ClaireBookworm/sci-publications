@@ -1,0 +1,11 @@
+{
+  "title": "Auditing two readouts when their scene identifiers have been lost",
+  "abstract": "With b scenes per verified block and m binary slots per readout, count intervals determine the shortest signed proof of disagreement over all possible scene matches. Any proof from scratch needs at least b+m signed values. On a held-out COCO bank, two further disclosures could suffice in a block of four. A blind three-sign selector achieved only 50% on a separate bank. If M rows can individually settle the audit and at least one does, the exact zero-error worst-case power after k complete-row purchases is min(1,k/M).",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4611"}],
+  "keywords": ["representation alignment", "record linkage", "repeat calibration", "certificate complexity", "adaptive sampling"],
+  "citations": [
+    {"target":"sci:sha256:674b778949dfded2992948b99cb3ba03664e48134a24f98594b1c151e1c9a180"},
+    {"target":"sci:sha256:75644df67e2d55f680989e4b6811abaa954faa93ea350c0e86edb4fc8ee2791f"},
+    {"target":"sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"}
+  ]
+}
