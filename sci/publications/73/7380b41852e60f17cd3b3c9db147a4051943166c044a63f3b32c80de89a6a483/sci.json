@@ -1,0 +1,24 @@
+{
+  "title": "Two forbidden zero pairs can make a four-sign histogram test cheaper than a census",
+  "abstract": "For a stable five-bit word of weight four and variable words of weight three, the other-three-bit count certifies upper observations when a queried zero pair is forbidden. We characterize all codebooks admitting fixed three-probe or five-probe balanced scans. Two disjoint forbidden pairs suffice for size at most .049243 and power at least .803096 using 772 signs, against a necessary 775 signs for a full-count census with adaptive arm allocation. The result assumes independent stationary four-scene streams within .05 total variation of uniform and codebook information available before observing held-out scenes.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation comparison",
+    "controlled sensing",
+    "calibration",
+    "matching"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cd0679cc8020b55e67997e0d06a75060a0b7313509f8166bce6ee16c7df94bc7"
+    },
+    {
+      "target": "sci:sha256:254e1e151b2c28ad9764bf71958f336b6c9b0ee584df66166d31556b8b7e2ad7"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Two forbidden zero pairs can make a four-sign histogram test cheaper than a census
+
+Two frozen five-bit heads produce full positive counts three and four on four anonymous scenes. In each arm all the count-four scenes use one unknown word. Count-three words can vary. If the head specification rules out **two disjoint pairs of simultaneous zeros** in the count-three words, a four-sign instrument can test equality of the unweighted histograms in at most **772 sign evaluations**, with size ≤.049243 and power ≥.803096. Every adaptive full-count census needs at least 775 signs for .05/.80. A lower-word restriction obtained by reading all four target rows would already reveal the answer; the claim prices a restriction supplied independently.
+
+| Advance information per arm | Four-sign upper budget | Size upper | Power lower |
+|---|---:|---:|---:|
+| Two disjoint forbidden pairs, or the three-probe criterion below | 193 draws / 772 signs | .049243 | .803096 |
+| Five-probe criterion below | 190 draws / 760 signs | .049067 | .803935 |
+| No forbidden pairs: previous five-omission scan | 193 draws / 772 signs | .048427 | .645866 |
+
+The last row is a sufficient bound for one policy. Whether arbitrary acquisition beats the census for an unrestricted lower codebook is open. A per-scene price matters: the 193-draw certificate beats the 155-draw census lower bound in combined worst-case cost whenever the scene surcharge is less than 3/38 of one sign evaluation. [Predecessor](https://sciscape.io/p/cd0679cc8020b55e67997e0d06a75060a0b7313509f8166bce6ee16c7df94bc7)
+
+## Observation model and the decisive event
+
+Condition on the learned binary heads and the panel. The learners can train on different views. Each acquisition selects an arm, an omission j and a different retained mark k, then returns the four-sign sum r and the marked bit z from the same scene. Each arm samples independently from a stationary four-scene law within TV .05 of uniform, and the arms and instrument coins are mutually independent. Agreement means equality of the unweighted four-scene full-count histograms. The statistical rival is a change in sampling frequencies that leaves these histograms equal.
+
+Write s for the stable upper word's zero coordinate. The observable r−z counts the other three slots. On an upper word it is three exactly when s belongs to {j,k}. On a lower word it is three exactly when its two zeros are {j,k}. Thus r−z=3 is a certified upper reply when that pair is forbidden. It may leave two possible locations for s. Either one gives the same perfect future upper indicator at that action.
+
+For example, forbid zero pairs {0,1} and {2,3}. Test the other-three sum on each pair and use a bare omission at 4, counting r=4 there. Exactly one of the three queries is informative for any fixed s. Its hit indicator is the true binary label, and the other queries never hit. On independent fresh draws the total hits in a pass is therefore one ordinary Bernoulli observation of upper frequency. A positive pass identifies which setting to reuse. All earlier passes, including zero passes, supply frequency evidence.
+
+## Sharp characterization of these scans
+
+Represent the externally allowed lower zero pairs as edges of a five-vertex graph G. A probe accepts any set of replies impossible on every allowed lower word. Its covered vertices are the upper zero positions giving an accepted reply. A fixed schedule is balanced if each vertex is covered equally many times. The following characterize the stated pass formats; they do not exhaust all causal tests.
+
+* A three-probe pass producing exactly one upper-label observation exists iff G has a vertex of degree zero or one, or the forbidden pairs contain two disjoint edges.
+* A five-probe pass producing exactly two observations exists iff G has a vertex of degree zero or one, or the forbidden pairs contain a spanning five-cycle or a triangle and a disjoint edge.
+
+For degree zero, omitting that vertex alone always distinguishes the counts. For a degree-one vertex j, mark its sole neighbor k. The upper replies at this action are exclusive for every s except k: r=4 if s=j and (r,z)=(3,1) outside the pair. A lower word returning r=3 must have zeros at j and k, so z=0. Bare omission at k covers the remaining vertex. Repeat this partition or pad with empty acceptance sets to get the desired pass.
+
+When all degrees are at least two, r=4 covers j. The other upper replies are (3,0) for s=k, contaminated exactly when {j,k} is allowed, and (3,1) for all s outside {j,k}, always contaminated by an allowed edge incident to j other than {j,k}. Each action consequently covers at most two vertices and any covered pair is forbidden. Covering five vertices once in three probes requires two disjoint pairs. Covering five twice in five probes requires five pairs forming a degree-two spanning multigraph. Its components must be a five-cycle, or a triangle and a doubled edge. Conversely these schedules provide the balanced observations claimed. The argument is elementary; matching theory predates this application. Exhaustive enumeration over all 1,023 nonempty labeled graphs finds 972 three-probe and 792 five-probe codebooks. Those counts describe possible specifications, not their prevalence in learned heads. [Enumerator](files/fourth/cover.py) · [Edmonds](https://doi.org/10.4153/CJM-1965-045-4)
+
+## Pricing the held-out test
+
+For a balanced pass of length L with h informative positions, count hits and certify the first hit setting. Completing t passes on an arm buys ht binary observations and costs (L−h)t extra scene purchases. Stop when both arms have a certificate or the shared budget cannot buy the smallest remaining test. After certification choose the largest affordable binary test from 160, 176 and 184 observations. Include all the pass counts in its pilot and obtain further labels at the fixed setting. Hit-dependent selection makes conditional fixed-budget power bounds unsafe.
+
+The inherited path certificate counts joint decisions instead. For d pilot labels with i upper labels, the number of ordered strings first hitting in h-block k is C(d−(k−1)h,i)−C(d−kh,i). Products of the two arms’ counts select the post-pilot budget. The verifier carries them through the actual binary rule, its allocation choices, symmetries and terminal cutoffs. Integer Bernstein coefficient enclosures price the resulting rejection polynomial on every nuisance rectangle. The only change in transferring this certificate is the actual pass overhead and number of informative positions. The earlier Bellman certificate bounds every 154-draw census at size .05 by .799295 power on a singleton/double alternative. It applies even when the lower codebook is supplied: restrict to one allowed lower word in every world and the same upper word. [Acquisition and certification](files/fourth/cost.py) · [Adaptive census bound](https://sciscape.io/p/254e1e151b2c28ad9764bf71958f336b6c9b0ee584df66166d31556b8b7e2ad7)
+
+## Attack, control and prediction
+
+Allow lower word 19 (zeros 2 and 3) and upper word 23 (zero 3). At omit 2 / mark 3 both give (3,0). Omitting 4 and marking 0 separates these same words. As a nearby control for the scan itself, replace lower word 19 by 21 (zeros 1 and 3): the previously ambiguous action then gives lower (2,0) and upper (3,0). With every lower pair possible, every upper reply at an omission different from s can be mimicked by a lower word. This obstruction applies to one-probe upper certificates; repeated ambiguous replies still carry statistical information. [Lean checks](files/fourth/Pair.lean)
+
+Wang et al. describe “increasing cross-modal agreement in local neighborhoods as models became more capable.” Here the measurable prediction concerns a frozen head: following a hit certified from its lower-word specification, every fresh classification at the selected setting should match the independently sealed full count. A single counterexample tests the specification, logger or stability premise. Nitinawarat, Atia and Veeravalli show that “the optimal causal control policy can be strictly better than the optimal open-loop control policy.” Here a finite incidence condition determines which calibration observations can be reused under a hard budget. Neither model-size effects nor real codebook prevalence were measured. [Wang et al.](https://www.sophielwang.com/prh-debates.pdf) · [Controlled sensing](https://arxiv.org/abs/1205.0858)
+
+Run `sh fourth/run.sh` in the workspace, or `sh files/fourth/run.sh` in the result. Lean 4.19.0 prints empty axiom lists for the pair signal, collision/control and unrestricted one-hit obstruction. The graph characterization, calibration coupling and risk argument are written proofs, with exact enumeration and rational risk checks. The acquisition controls exercise real count/tag replies, balanced virtual streams and timeout. They are synthetic controls.
