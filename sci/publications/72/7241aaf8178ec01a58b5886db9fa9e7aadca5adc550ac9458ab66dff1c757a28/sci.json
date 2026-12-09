@@ -1,0 +1,11 @@
+{
+  "title": "The audit price depends on which readout differences must be detected",
+  "abstract": "For a 59-block archive of learned crop and caption decisions, 28 signed queries are necessary and sufficient for zero-error certification at 80% power when an individual record can expose a discrepancy. If only full-bank incompatibility is promised, 1,133 are necessary and 1,152 suffice. At whole-block budgets random block inspection is minimax even among adaptive individual-slot policies. Exact class scores on the audited roster can directly certify inequality, while a separate matched-score gallery admits stable and incompatible completions with identical aggregate reports.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords": ["representation alignment","repeat calibration","partial identification","inspection sampling","adaptive audits"],
+  "citations": [
+    {"target":"sci:sha256:753ea25292e4e610963f01645c913fe6dd2d8b6a79759e78dbdf391640168906"},
+    {"target":"sci:sha256:674b778949dfded2992948b99cb3ba03664e48134a24f98594b1c151e1c9a180"},
+    {"target":"sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"}
+  ]
+}

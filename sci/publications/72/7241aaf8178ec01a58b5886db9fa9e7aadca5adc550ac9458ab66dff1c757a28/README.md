@@ -1,0 +1,22 @@
+# The audit price depends on which readout differences must be detected
+
+On a fixed archive of crop and caption dog decisions, **28 additional signs are necessary and sufficient** for 80% detection with zero false declarations if at least one record can settle the question by itself. Removing that promise raises the necessary budget to **1,133 signs**. The alternatives then include small discrepancies that can be verified only by comparing several records. On this very same archive, releasing the two models' accuracies on the exact evaluated images already settles the question without another sign. The accuracy report on the larger parent cohort gives a different answer.
+
+The archive has five signed slots per model and image. Two slots per local record have already been scored. The scene join between crop and caption records was lost within verified blocks of four images. Stability means that the per-scene numbers of positive signs could agree under some within-block matching. This is a test of two learned readouts. Unknown joins can still hide a true scene difference even when all signs are revealed. [Source archive and original models](https://sciscape.io/p/753ea25292e4e610963f01645c913fe6dd2d8b6a79759e78dbdf391640168906)
+
+| Evidence available on the 236 evaluated images | Guaranteed audit cost |
+|---|---|
+| Two signs per arm-local record, with at least one record whose completion would rule out stability | Exactly 28 further sign queries for zero false declarations and ≥80% power |
+| Same archive, with any discrepancy that full disclosure could verify | At least 1,133 signs; checking 48 random complete blocks costs 1,152 and suffices |
+| Same archive plus exact class-specific accuracy on these 236 images | Zero. The negative class has 36 crop positives and 37 caption positives. Even the nearest whole-percent specificities differ, 97% versus 96%. |
+| Equal parent accuracies on 239 images and access to the three discarded records | Their full 30 signs reveal the retained imbalance by subtraction. An informed curator can show it with 16 signed values. |
+
+**Why 28.** A schedule chooses between records needing two of three unseen positives and those needing all three. It abandons a record once the signs rule it out. An independent exact checker covers all 10,780 possible winning count profiles. For the converse, one stable completion can be changed in any candidate row. A hard cap of 27 falls short because on a positive-probability stable path only 19 queries can still encounter a changed sign. The earlier adaptive proposal failed on a fixed one-bit perturbation of its nuisance counts.
+
+**Why the price rises.** Without the decisive-record promise, changing any one of the 1,416 unseen slots of a stable completion gives a verifiable discrepancy. When any g blocks can differ, random full-block inspection is exactly minimax at budgets equal to a whole number of blocks, even against adaptive testers that buy slots individually. Sixteen blocks in this gallery actually differ at full disclosure; only four have individual witnesses. The broader guarantee must also cover inputs with just one affected block.
+
+**When exact scores still leave doubt.** On the other archived gallery of 272 images the class-specific scores do agree on the correct roster. We construct both stable and discrepant completions with those same scores. Thirty-eight negative-class blocks can hide one positive per arm in the same or different blocks. Even with the background disclosed, at least 365 new signs are needed for the 80% guarantee on this family; 377 suffice. For independent held-out endpoints sampled within classes, the equal class means predict identical signed pair products despite the possible discrepancy. [Assumptions, proofs, countermodels and primary literature](files/schedule/proof.md)
+
+Both applications reuse signed COCO readouts from a previous held-out study. These are exact finite-bank calculations; no new neural model, writer or deployment performance was measured. The local-cost and general-cost results assume no extra constraints on the missing signs. The last two results expressly change which class totals are observable.
+
+Run `sh files/schedule/run.sh`. The check reconstructs the candidate set, the stable lower-cost witness, all fixed alternative profiles, the hypothetical fixed-total gallery pair, and the same-roster scores. Three Lean 4.19.0 lemmas check the combinatorial and strict-budget arithmetic and print their axioms. [Author checks, data and rights](files/self-check.md)
