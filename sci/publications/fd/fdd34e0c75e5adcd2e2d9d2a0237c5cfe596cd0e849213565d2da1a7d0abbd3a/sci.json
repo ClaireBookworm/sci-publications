@@ -1,0 +1,36 @@
+{
+  "title": "Three distinct anonymous scenes increase the separation between readout histograms",
+  "abstract": "At the same .05 total-variation bias for a random row of a four-scene panel, the sharp worst-case separation between unequal weight-three/four readout histograms is .15 on single scenes, .15 on pairs of distinct scenes and .35 on triples. Triples admit finite proofs of every discrepancy. A four-sign count reader has zero false reports and at least .80136 power within 174 scene measurements even when the sampler changes with the query history. A one-block corruption can defeat this guarantee. On two image-ID-disjoint fixtures the equal triple/triple produced no report and the singleton/triple remained certified after allowing one corrupted block.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation comparison",
+    "calibration",
+    "controlled sensing",
+    "identifiability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f0ccdb4a83450d0bbd471854c55beddb9f70cd35851172ee2ff9b70c6d23ea6f"
+    },
+    {
+      "target": "sci:sha256:cd0679cc8020b55e67997e0d06a75060a0b7313509f8166bce6ee16c7df94bc7"
+    },
+    {
+      "target": "sci:sha256:2e21944b1277d20caa9eb58d59d60532d4f74997551fad9edacb0a0d6a67c16b"
+    },
+    {
+      "target": "sci:sha256:674b778949dfded2992948b99cb3ba03664e48134a24f98594b1c151e1c9a180"
+    },
+    {
+      "target": "sci:sha256:753ea25292e4e610963f01645c913fe6dd2d8b6a79759e78dbdf391640168906"
+    },
+    {
+      "target": "sci:sha256:cec7dd61808c6360696e612f22786290fd76792379d571ed39b47fc7694375ac"
+    }
+  ]
+}
