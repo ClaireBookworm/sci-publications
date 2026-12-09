@@ -1,0 +1,25 @@
+{
+  "title": "A one-position audit can recover a caption-count verdict that a correct-registration audit misses",
+  "abstract": "On a held image\u2013caption decision-count pair, knowing the exact correct-frame frequency leaves the complete tagged acquisition laws indistinguishable up to 75.270% correct registration. An independent audit of a one-step forward shift lowers the threshold to 73.788%, near the complete-histogram cutoff of 73.760%. At a three-quarter registration floor the forward audit tolerates frequency bias strictly below 111/2120. At five percentage points of bias an exact equal-log witness needs 24,124 independent directional reads for two 5% errors. Even independent full-frame snapshots can require at least 12,353, while one synchronized bit on each of 3,034 purchases suffices. Exact physical mixtures, dual certificates, a runnable reader and a Lean-checked endpoint are included.",
+  "keywords": [
+    "registration",
+    "representation agreement",
+    "repeat calibration",
+    "robust testing",
+    "audit design"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d23c581b1c426d24ce3c0d5f23fe8dfe81c8147a3842b97d6b80b4956399e72e"
+    },
+    {
+      "target": "sci:sha256:5f6147d163effbf061c3d6089d8bf5b300b4b4668e2ea27602d70591d2ef36f7"
+    }
+  ]
+}
