@@ -1,0 +1,7 @@
+{
+  "title": "Two human endpoint links reduced error on classifier-selected bird–frog pairs",
+  "abstract": "At the same budget of 1,500 human-covered images in 750 held-out CIFAR-10N blocks, complete-endpoint sampling estimated an independent human category co-occurrence contrast with root mean squared error 0.067. Spreading one human link across all blocks and using the classifier at the other endpoint gave error 0.530. The difference had a prespecified bootstrap interval of 0.182 to 0.902. The advantage was unresolved for a secondary cosine selector and reversed in the exact-label control. An exact binary witness also shows that an independently acquired readout at one endpoint can leave a pair-law change unidentified when model errors depend on the selected partner.",
+  "citations": [
+    {"target": "sci:sha256:fb1c4075885a48d7cf77797f4a2fe43c9e5f08e0342fa26872e7b35f473b1ac7"}
+  ]
+}
