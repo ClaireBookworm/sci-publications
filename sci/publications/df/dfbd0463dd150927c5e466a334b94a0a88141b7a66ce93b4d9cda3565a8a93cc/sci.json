@@ -1,0 +1,409 @@
+{
+ "title": "Average-pooled ResNets share local image density with language models beyond shared neighbours on WIT-1024 but not on Flickr30k",
+ "abstract": "On the benchmark of the Platonic Representation Hypothesis paper (PRH), whether vision models share local image density with language models beyond their shared nearest neighbours appears to depend on architecture and readout; on a second image set it does not. On WIT-1024 (1,015 of its 1,024 Wikipedia image-caption pairs), all 22 average-pooled residual convnets (ResNet family, RegNetY) trained on ImageNet-1k labels or by self-supervision are above a null built only from each of six language models' neighbour graphs, while 24 of 27 vision-transformer (ViT) class tokens trained the same way are below. A registered test on Flickr30k (1,000 test images) failed three of its five predictions: 2 of 11 ResNets are above (predicted at least 9), the ResNet-50 minus ViT-B class-token gap is positive in 2 of 3 matched pairs (predicted 3), and the cross-set rank correlation of readouts is .43 (predicted at least .5). Class tokens are again below (9 of 10, as predicted), but so are 24 of all 34 Flickr30k readouts, including a ViT-B trained without a class token. Re-extracting WIT's language features with our own code keeps 10 of 11 ResNets above (registered reading 'partial'; rank correlation .98), so feature extraction is an unlikely cause. Within WIT's 734 photographs a registered test read 'image-type mixture' (2 of 3 matched gaps more than halved and 2 of 3 ResNet-50s fell), but the ResNet-50s stayed at +.06 to +.12, far above their Flickr30k values, so image type explains part of the ResNet level, not most of the drop. The note also supersedes our labels note's reading: on WIT-1024, class tokens fall below the null without large label sets. Limits: two image sets, one statistic, six language models; untrained networks also fall below the null.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "aristotelian representation hypothesis",
+  "platonic representation hypothesis",
+  "representational similarity",
+  "local density",
+  "ResNet",
+  "vision transformers",
+  "class token",
+  "readout",
+  "self-supervised learning",
+  "AugReg",
+  "null model",
+  "preregistration",
+  "Flickr30k",
+  "WIT",
+  "benchmark dependence",
+  "image type"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "(a) WIT-1024: 73 readouts of checkpoints trained on ImageNet-1k labels or by self-supervision on its images, in rows by block type and readout: excess of local-density agreement with six language models over a null built only from the language model's neighbour graph; counts use a two-null-standard-error rule; hollow triangles are the AugReg grid. (b) The 33 readouts scored on both image sets: excess on WIT-1024 (x) against Flickr30k (y); hollow markers are ImageNet-21k-pretrained checkpoints; the dashed line marks equal values. The ResNets (blue) fall from above the null on WIT-1024 to mostly at or below zero on Flickr30k (2 of 11 above); ViT class tokens (orange) are mostly below on both, as are most other Flickr30k readouts."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ARH: the question (neighbourhoods shared, local distances not) and the layer choice by mutual kNN."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PRH: WIT-1024 benchmark, released language-model features and their pooling, mutual kNN."
+  },
+  {
+   "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mirror of the PRH features."
+  },
+  {
+   "target": "https://aclanthology.org/Q14-1006/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Flickr30k (Young et al. 2014): the second image set."
+  },
+  {
+   "target": "https://arxiv.org/abs/1412.2306",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Karpathy and Fei-Fei: the 1,000-image Flickr30k test split."
+  },
+  {
+   "target": "https://huggingface.co/datasets/nlphuji/flickr_1k_test_image_text_retrieval",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Copy of the Flickr30k 1k test split used here (revision c4a4cdc6)."
+  },
+  {
+   "target": "sci:sha256:5fedfb9b3940ad1b86710c408fcbf4613416e77594d77f86c704dc681c7bbd61",
+   "relations": [
+    "uses",
+    "challenges"
+   ],
+   "reason": "Our labels note: its numbers stand; its label-set reading is superseded here (on WIT-1024, class tokens are below without large label sets)."
+  },
+  {
+   "target": "sci:sha256:5b27b3e430b22a70eae349a075fc29d8a5ff7f015aaa0b6ff66ca20935c1f942",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note introducing the residual local-density statistic and the graph-only null."
+  },
+  {
+   "target": "sci:sha256:d4d053764850b5004d305a1a87ae322a43f78614deaf4451e132da90938b4e54",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note on nine look-alike items; they are removed here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2211.01201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Muttenthaler et al.: architecture matters little for human alignment; our WIT-only result would have contrasted, the second image set removes most of the contrast."
+  },
+  {
+   "target": "https://doi.org/10.1038/s41467-024-53147-y",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Conwell et al.: architecture matters little for brain predictivity; as above."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.10270",
+   "relations": [
+    "uses"
+   ],
+   "reason": "AugReg grid of ViTs trained on ImageNet-1k and 21k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.10972",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MIIL semantic-softmax ImageNet-21K-P ViT."
+  },
+  {
+   "target": "https://arxiv.org/abs/2201.08371",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SWAG hashtag-trained ViTs (earlier-pipeline exceptions)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.07193",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINOv2 (earlier-pipeline exception)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1512.03385",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ResNet."
+  },
+  {
+   "target": "https://arxiv.org/abs/1611.05431",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ResNeXt (held-out)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1605.07146",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Wide ResNet (held-out)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.07579",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ResNet-RS (held-out)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1812.01187",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ResNet-D (held-out)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1709.01507",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Squeeze-and-excitation (SE-ResNeXt, held-out)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2010.11929",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Vision transformer."
+  },
+  {
+   "target": "https://arxiv.org/abs/2012.12877",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DeiT, including distilled DeiT."
+  },
+  {
+   "target": "https://arxiv.org/abs/2204.07118",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DeiT III."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.14294",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINO ResNet-50 and ViTs."
+  },
+  {
+   "target": "https://arxiv.org/abs/2006.09882",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SwAV ResNet-50."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.02057",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MoCo v3 ResNet-50 and ViTs."
+  },
+  {
+   "target": "https://arxiv.org/abs/2003.04297",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MoCo v2 ResNet-50."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.03230",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Barlow Twins ResNet-50."
+  },
+  {
+   "target": "https://arxiv.org/abs/2105.04906",
+   "relations": [
+    "uses"
+   ],
+   "reason": "VICReg ResNet-50."
+  },
+  {
+   "target": "https://arxiv.org/abs/2204.07141",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MSN ViT-B."
+  },
+  {
+   "target": "https://arxiv.org/abs/2301.08243",
+   "relations": [
+    "uses"
+   ],
+   "reason": "I-JEPA ViT-H."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.00020",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenAI CLIP ResNets; CLIP ViT-B/32 as the zero-shot image-type classifier."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.07143",
+   "relations": [
+    "uses"
+   ],
+   "reason": "LAION-2B OpenCLIP ViT-B and ConvNeXt-B."
+  },
+  {
+   "target": "https://arxiv.org/abs/1912.11370",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BiT ResNets trained on ImageNet-21k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2201.03545",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ConvNeXt."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.14030",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swin Transformer."
+  },
+  {
+   "target": "https://arxiv.org/abs/2201.09792",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ConvMixer."
+  },
+  {
+   "target": "https://arxiv.org/abs/2105.03404",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ResMLP, including its DINO-trained checkpoint."
+  },
+  {
+   "target": "https://arxiv.org/abs/2105.01601",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MLP-Mixer."
+  },
+  {
+   "target": "https://arxiv.org/abs/2111.11418",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PoolFormer."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.01136",
+   "relations": [
+    "uses"
+   ],
+   "reason": "LeViT."
+  },
+  {
+   "target": "https://arxiv.org/abs/2110.00476",
+   "relations": [
+    "uses"
+   ],
+   "reason": "timm A1 ResNet recipes."
+  },
+  {
+   "target": "https://arxiv.org/abs/2101.08692",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Normaliser-free ResNet."
+  },
+  {
+   "target": "https://arxiv.org/abs/1803.08494",
+   "relations": [
+    "uses"
+   ],
+   "reason": "GroupNorm ResNets."
+  },
+  {
+   "target": "https://arxiv.org/abs/1409.1556",
+   "relations": [
+    "uses"
+   ],
+   "reason": "VGG-16."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.11946",
+   "relations": [
+    "uses"
+   ],
+   "reason": "EfficientNet."
+  },
+  {
+   "target": "https://arxiv.org/abs/2003.13678",
+   "relations": [
+    "uses"
+   ],
+   "reason": "RegNetY."
+  },
+  {
+   "target": "https://jmlr.org/papers/v11/radovanovic10a.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hubness, matched by the null."
+  },
+  {
+   "target": "https://arxiv.org/abs/2211.01786",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BLOOMZ language models (three of the six)."
+  },
+  {
+   "target": "https://github.com/openlm-research/open_llama",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenLLaMA language models (three of the six)."
+  },
+  {
+   "target": "https://github.com/huggingface/pytorch-image-models",
+   "relations": [
+    "uses"
+   ],
+   "reason": "timm checkpoints."
+  }
+ ]
+}
