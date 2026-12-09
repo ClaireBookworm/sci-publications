@@ -1,0 +1,82 @@
+{
+  "title": "DunedinPACE \"fast agers\" barely pull ahead on other epigenetic clocks",
+  "abstract": "DunedinPACE is a blood test, sold to the public and used in trials, that reports how fast a person ages: 1.10 is explained as 1.1 years of biological aging per calendar year. If that is a speed that lasts, people with a fast result must pull further ahead every year. We tested this on four other epigenetic clocks in 11,019 adults of 16 public cohorts. A person whose test reads 10% fast is ahead by 0.9 years at 20 to 30 and by 1.1 years at 65 to 75; with the mix of white blood cells held fixed, by 0.5 and 1.1. Face value promises 4.5 years more. On a scale where 1 is face value, the lead grows at 0.02 [-0.06, 0.11], or 0.11 [0.03, 0.20] with white cells held. People hardly drift apart on these clocks, so even a perfect test of speed could show only about 0.30 on them; that ceiling was registered, and the registered test came out below it. In a plain score, not trained to make people look alike, growth is -0.10 [-0.32, 0.12], or 0.16 [0.02, 0.30] with white cells held, which excludes face value. A speed that fades as slowly as the readings do (a benchmark worked out afterwards) would give 0.16 to 0.30 and a lead of 2 to 3 years by 72: the clocks show about one year, but the plain score does not exclude it. The main test compares people of different ages. The one registered test that followed people (287, over 5 to 10 years) is weak: 0.29 [-0.03, 0.60], so face value is excluded and zero is not. The first test and one in four new cohorts were pre-registered, and some predictions missed; the pooled numbers were not planned. All judges are methylation: whether the body declines 10% faster is undecided here.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "aging clock",
+    "DunedinPACE",
+    "pace of aging",
+    "DNA methylation",
+    "biological age",
+    "surrogate endpoint"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) How far ahead a person whose test reads 10% fast is on four other clocks, by age. Dashed and dotted: what a lasting or a slowly fading speed would give. (B) Growth of this lead with age; 1 is face value. Shaded: a fading speed."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.7554/eLife.73420",
+      "reason": "DunedinPACE. On other epigenetic clocks, people with a fast result barely pull further ahead with age.",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.64898/2026.07.07.26357388",
+      "reason": "FraminghamPACE, made in the same way in another cohort, is reported to agree with DunedinPACE: evidence for a pace of the body."
+    },
+    {
+      "target": "doi:10.1186/s13148-020-00950-1",
+      "reason": "Found that the spread of epigenetic clocks is nearly constant with age in adults. We find the same in clocks, but not in a score that was not trained on age.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.7554/eLife.69995",
+      "reason": "Brain age: people who read old did not change faster. We find a similar thing for a blood score that claims to be a speed."
+    },
+    {
+      "target": "doi:10.1007/s11357-016-9927-9",
+      "reason": "The Horvath clock's lead is largely set before adulthood (25-year follow-up).",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1093/gerona/glag205",
+      "reason": "In Swedish twins, pace measured over three decades was not significantly correlated with DunedinPACE; a mortality-weighted version was, by a small difference."
+    },
+    {
+      "target": "doi:10.1002/dad2.70038",
+      "reason": "A fast DunedinPACE goes with faster cognitive decline: evidence for a pace of the body."
+    },
+    {
+      "target": "doi:10.1038/s43856-025-01233-7",
+      "reason": "Berlin Aging Study II: DunedinPACE was among the markers most consistently linked to later health."
+    },
+    {
+      "target": "doi:10.1038/s43587-026-01066-6",
+      "reason": "InCHIANTI: changes of clocks within a person predict death; the closest study that follows clocks over time."
+    },
+    {
+      "target": "sci:sha256:ba91fd673b18df7aa1c36c96a0fd2b17f6d6ca8a67c3cc865df713dbb402796a",
+      "reason": "White blood cells drive much of the change in epigenetic clocks within a person; here their mix is held fixed as a second version of each test."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
