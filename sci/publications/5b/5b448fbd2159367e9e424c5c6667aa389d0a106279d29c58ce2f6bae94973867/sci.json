@@ -1,0 +1,68 @@
+{
+  "title": "The \"damage\" and \"adaptation\" aging clocks count methylation lost and gained",
+  "abstract": "Two epigenetic clocks promise to separate bad aging from good: DamAge is said to count harmful changes of DNA methylation with age, AdaptAge protective ones, and the two were reported as nearly independent. We find that they separate something simpler. In DamAge, 94% of the rise with age comes from DNA sites that lose methylation; in AdaptAge, 99.9% comes from sites that gain it. The cause is a training rule that kept weights of one sign small. Retrained with these caps, we get the published clocks back (correlations 0.94 and 0.97). Without them (or, post hoc, with a sign rule instead), the same sites give two clocks that agree (0.54 and 0.55), so the caps explain why the clocks do not agree (11,561 adults, 20 cohorts). Post hoc, and by adjustment only, the negative correlation of the published clocks (-0.29) goes with the overall methylation level of a sample, which one-sided clocks add up with opposite signs: with that level held, 0.05. Two pre-registered tests of this account failed. With the direction of change fixed, the labels \"damaging\" and \"adaptive\" matter much less than direction. In a progeria caused by excess methylation, most clocks read patients 4.5 to 11 SD old; what is specific is that AdaptAge reads far above DamAge (7.3 against 0.7 SD, 7 of 7 patients). Not predicted: in 3,292 adult survivors of childhood cancer, higher AdaptAge went with more deaths, not fewer, and about half of the association went with white cells and treatment; this atypical cohort does not refute the original ones, and in leukemia others found the reverse. A change in AdaptAge should be reported as methylation gained, not as adaptation. Our starting idea, that opposite mutations of the enzyme DNMT3A take the clock apart into a gain half and a loss half, met its own registered kill condition (in Tatton-Brown syndrome the gain score moved up, +6.0, under the registered reading), so we do not claim it. A tool checks any linear clock; every registered prediction is listed with its result.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "aging clock",
+    "DamAge",
+    "AdaptAge",
+    "DNA methylation",
+    "biological age",
+    "DNMT3A"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) In each clock, weights of one sign are capped. (B) Direction of change matters much more than the label; without the caps the two clocks agree. (C) A progeria on DamAge, AdaptAge and the Horvath clock. (D) AdaptAge and DamAge against deaths in cancer survivors."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s43587-023-00557-0",
+      "reason": "DamAge and AdaptAge. We show that they count methylation lost and gained, because of a cap on their weights.",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41588-026-02633-8",
+      "reason": "The progeria with excess methylation, and its data, used as a test."
+    },
+    {
+      "target": "doi:10.1002/adbi.202500710",
+      "reason": "AdaptAge and DamAge in leukemia: its mutation results fit \"lost and gained\"; its decitabine and survival results do not, or point the other way."
+    },
+    {
+      "target": "doi:10.1038/s41576-022-00477-6",
+      "reason": "Review of gains and losses of methylation with age."
+    },
+    {
+      "target": "doi:10.1186/s13059-016-1064-3",
+      "reason": "epiTOC, a clock of methylation gains built on purpose."
+    },
+    {
+      "target": "doi:10.1186/s13148-018-0556-2",
+      "reason": "Clocks depend on preprocessing."
+    },
+    {
+      "target": "doi:10.1038/s43587-022-00248-2",
+      "reason": "Reliability of clocks."
+    },
+    {
+      "target": "doi:10.1038/s43587-024-00700-5",
+      "reason": "Global methylation shift (\"bias\") distorts clocks; we show which clocks amplify it."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
