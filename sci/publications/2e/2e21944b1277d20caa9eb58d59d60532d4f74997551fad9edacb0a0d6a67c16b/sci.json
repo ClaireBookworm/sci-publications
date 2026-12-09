@@ -1,0 +1,11 @@
+{
+  "title": "Repeat counts bound the pair scores a shared scene law can produce",
+  "abstract": "With r captions per scene, the distribution of future caption probabilities can be unknown even with unlimited scenes. Independent count draws at two endpoints preserve the expected pair score and give an outer bound. Under conditional iid reporting, finite linear programs that require extension to more virtual reports converge to the sharp range. In an exact example the five-count ceiling is 0.49074 and the sharp iid ceiling is 0.375. On 2,048 previously unused COCO images a frozen one-link certificate missed its prespecified future-writer exclusion by 0.00594, while the direct complete-endpoint reference cleared its power floor. A separate 100-image PASCAL five/50 comparison checks transfer across caption collections.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords": ["representation alignment","exchangeability","binomial mixtures","partial identification","COCO","repeat calibration"],
+  "citations": [
+    {"target":"sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"},
+    {"target":"sci:sha256:fb1c4075885a48d7cf77797f4a2fe43c9e5f08e0342fa26872e7b35f473b1ac7"},
+    {"target":"sci:sha256:1f9318a0403648ceba37e2d4168a5f060eb57cb5ee6dd2e3798352af3b871983"}
+  ]
+}
