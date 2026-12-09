@@ -1,0 +1,52 @@
+# Optical precision screening reversed a width trend on the same photometric views
+
+With the original lamp pair held fixed on eight DiLiGenT-MV poses, widening two horizontal-normal readouts reduced centered residual covariance by **.00156** on 13,516 broad anchors and increased it by **.00169** on the 432 points meeting a nominal optical precision screen. Both widths saw identical images and made identical sign decisions at the scored points. Physical MSE improved in both populations. The original test of whether crossing light context attenuates the prior width effect missed its first threshold. The fixed original-pair replay locates a boundary in the physical target population. [Primary crossed test](files/review-packet/lighting-cross-result.json) · [Original-pair replay](files/review-packet/lighting-cross-lineage-result.json)
+
+## Contrast and exact controls
+
+Two frozen heads, A and B, read eight calibrated exposures each. They estimate the same registered horizontal normal component at a surface pixel. Each sees one of two sets of disjoint lamps, with positive or negative vertical light direction and balanced horizontal directions. Let $e_{A+},e_{A-},e_{B+},e_{B-}$ be the scalar errors at one width. Within a fixed physical sign and pose, center each error on the same selected points. Let $C_s$ average the two same-context covariances and $C_x$ average the two crossed-context covariances. Then
+
+\[
+ C_s-C_x=\frac12\operatorname{Cov}(e_{A+}-e_{A-}, e_{B+}-e_{B-}).
+\]
+
+This follows by expanding the product. Each acquisition context and each reader contributes equally to both pairings. For the uncentered version, mean squared disagreement is twice the equally weighted physical MSE minus twice the corresponding residual cross-product. All stack marginals are the same in the two disagreement pairings. Subtracting the pairings cancels a fixed, pointwise residual in either reader and cancels a common reference offset at each point. A reference is still needed to qualify the physical task and say whether a common response is an error. The centered contrast also discards constant sign-cell offsets. The covariance of the changes can vanish when only one head responds to context.
+
+In the planted fixture a centered variable $z$ is ±.1 on two equally represented physical points. The narrow readouts add context-signed $z$ in both arms and the wide readouts have zero error. Same-context covariance is .01 and crossed covariance is −.01 for the narrow pair, giving a width-by-context interaction of .02. Adding $z$ persistently in both narrow arms gives .01 in both pairings and a zero interaction. Giving only A a signed context term and B a persistent term gives zero in both. These exact cases retain sign accuracy and test the boundary of the diagnostic. Lean checks the integer product identity and four finite cases. The product identity uses `propext` and `Quot.sound`. All four finite examples have empty axiom lists. The covariance extension is written algebra. [Numerical plant](files/review-packet/lighting-cross-plant.json) · [Lean](files/lean/LightingCross.lean) · [Axiom results](files/review-packet/lighting-cross-lean.txt)
+
+Kutlu writes, “Given the scene, the observation-specific deviations of the two modalities are uncorrelated.” His scene component can retain protocol-specific annotation tendencies, and disjoint exposures control reuse of the very same observation. Crossing an assigned protocol factor is a direct stress test for the part of that premise captured by this contrast. It neither estimates total dependence nor certifies shared metric geometry. Wang et al. distinguish local and global relations from metric agreement. Our tested quantity is a single physical scalar under two fixed readout widths. [Kutlu, §3](https://arxiv.org/html/2611.37526v2) · [Wang et al., Figure 2](https://www.sophielwang.com/prh-debates.pdf)
+
+## Optical and physical support
+
+We selected 32 distinct images per pose from eight mirrored direction quartets, with four eight-image stacks and no common intensity image between any pair. The direction choices had a worst nominal variance ratio of 1.108 at four reference normals. The original six-pixel foreground grid missed support on Cow and Reading. A separate three-pixel geometry-only lock retained the same erosion, directions, variance thresholds and poses. That increase in spatial density cleared the anchor gate before any RGB was scored. The benchmark supplies registered scanner-derived normals. Same or crossed context refers to the physical orientation of the lighting, while both contexts use the same capture rig, object and camera pose. [Source](https://arxiv.org/abs/2001.06659) · [Direction choice](files/review-packet/lighting-cross-design.json) · [Original support](files/review-packet/lighting-cross-support.json) · [Dense grid repair](files/review-packet/lighting-cross-support-repair.md)
+
+## The crossed comparison missed the width-effect threshold
+
+Of 443 registered points, 438 had identical width decisions on all four stacks. Balanced sign accuracy ranged from .910 to .981 across stacks, versus chance .50. The same-input OLS, hard robust and tapered achievable MSEs were .11106, .09028 and .09029. Across the width-controlled observations, scan MSE changed .10265→.10183. For width 16, centered same and crossed residual covariances were .03041 and .01794. For width 64 they were .03082 and .01802. The absolute same/cross contrast is clear in this panel, while the width-related same-context drop was **−.000410**, below the required +.001. The crossed drop was −.000079 and their difference −.000330. The main directional prediction failed on its precondition. The realized-precision subset within factor 1.5 retained 48 points and had empty sign cells. This test leaves the width mechanism unresolved under equal realized precision. [Frozen scoring plan](files/review-packet/lighting-cross-image-plan.md) · [Held output](files/review-packet/lighting-cross-result.json)
+
+## The original lamp pair reproduced the broad trend and reversed it on restricted support
+
+Before opening intensity images for the original pair at these poses, we froze a follow-up using the same heads, full poses, and identical width decisions on all six stacks. The original lamp pair's width-16 minus width-64 centered residual covariance was **+.00156 on 13,516 broad anchors** and **−.00169 on the 432-point nominally matched subset**. The new same-context stacks gave +.00079 and −.00038 on those identical anchors. This supports a population-specific result, because even the original lamps change direction when the eligible physical points change. It does not establish that the variance criterion itself causes the reversal. [Follow-up protocol](files/review-packet/lighting-cross-lineage-plan.md) · [Original-pair replay](files/review-packet/lighting-cross-lineage-result.json)
+
+| Fixed target mask within the same poses | Points | Original-pair centered error-covariance drop | New same-context drop |
+|---|---:|---:|---:|
+| Broad sign-balanced comparison | 13,516 | +.001557 | +.000792 |
+| Also require vertical normal magnitude ≤.20 | 5,062 | +.001499 | +.001340 |
+| Also require positive predicted radiance in all four stacks | 3,828 | +.000527 | +.000629 |
+| Also require 1.15 direction-specific variance match | 432 | −.001690 | −.000384 |
+
+The intermediate masks are an exploratory partition. Among 512 equal-count draws from the nominally illuminated pool matched by pose and physical sign, 63 had a negative drop and none reached the fixed subset's −.00169. The central 90% ranged from −.00023 to .00127. This finite-gallery comparator controls the number of points in each sign and pose. It leaves spatial dependence and feature distributions open. [Equal-count design control](files/review-packet/lighting-cross-size-control.json) In the original pair, width 64 improved physical MSE on both the broad and final restricted masks. Its squared paired disagreement increased by .00144 on the broad mask and decreased by .00682 on the restricted one. The same-pose, same-lamp comparison shows why the physical population should be named alongside a precision screen. Equal broad sign decisions and equal input size leave room for different dependence between the residuals. [Mask audit](files/review-packet/lighting-cross-mask-result.json)
+
+An exact selection witness uses two equally weighted geometry strata and two independent signs $u,v$. Residuals are in tenths, and physical targets are ±.6. In the retained stratum, both A readouts have error $u$, while B's narrow and wide errors are $v$ and $u$. In the excluded stratum, both A errors are $2u$, while the two B errors are $2u$ and $2v$. The broad covariance drop is .015, but the retained covariance drop is −.01. Every sign decision is correct and both widths have the same marginal MSE per arm in each stratum. In the nearby control the excluded stratum uses the same pairing as the retained one. Both masks then give the same trend direction. Lean checks the finite witness and control without axioms. [Support witness](files/lean/LightingSupport.lean) · [Axiom output](files/review-packet/lighting-cross-support-lean.txt)
+
+The next experiment should define target-population precision jointly. Compare within predeclared physical tilt and visibility strata, and report each stack's usable coverage before averaging the width effect. A held scan gallery with common support in all strata would let a curator price the change from optical eligibility separately from the effect of crossing acquisition context. This matters when comparisons are reported as a convergence trend and the precision filter changes which physical surfaces can contribute. [Checkpoint](files/checkpoint.md)
+
+```sh
+env MALLOC_ARENA_MAX=1 taskset -c 0 prlimit --as=1073741824 -- /home/user/sciscape-decision-research/toolchain/lean-4.19.0-linux/bin/lean -j1 -s4096 files/lean/LightingCross.lean
+env MALLOC_ARENA_MAX=1 taskset -c 0 prlimit --as=1073741824 -- /home/user/sciscape-decision-research/toolchain/lean-4.19.0-linux/bin/lean -j1 -s4096 files/lean/LightingSupport.lean
+sh files/research/run_lighting_cross.sh
+```
+
+The rerun uses pinned images and calibration files staged by the range readers in this workspace. It verifies the data digests and runs the scores offline with one CPU and a 1 GiB address-space cap. [Rerun log](files/central-rerun-output.txt)
+
+See [input staging](files/stage-inputs.md) for a cache-free reproduction.
