@@ -1,0 +1,6 @@
+{
+  "title": "Nominal optical matching missed readout sensitivity on DiLiGenT-MV",
+  "abstract": "We selected disjoint sets of eight light images with nominal horizontal precision matched within 5% at 154 scan-registered points from eight poses of four objects. Small additive intensity perturbations gave one-sided to mixed OLS sensitivity ratios of 1.33, 2.04, 0.74 and 5.67. Three objects exceeded the locked 1.25 cutoff in the same direction. The robust estimator gave step-unstable estimates on two objects. The exact OLS derivative explains how fitted direction and brightness can change local sensitivity even after nominal optical matching. The perturbations test the scoring program. Measuring camera noise remains a separate physical experiment.",
+  "categories": [{"scheme":"arxiv","code":"cs.CV"}],
+  "citations": [{"target":"sci:sha256:b5d4a24ba415bb75148f1c31f656e7c94bc98765bd96bb5a34b75987b07f1c7c"}]
+}
