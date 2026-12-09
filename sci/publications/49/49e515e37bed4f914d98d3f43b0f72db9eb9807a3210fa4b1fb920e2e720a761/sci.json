@@ -1,0 +1,30 @@
+{
+  "title": "Ambiguous calibration counts can distinguish duplicated readout patterns",
+  "abstract": "A retained-count likelihood test distinguishes all equal and unequal four-scene histograms of weights three and four when each arm has a stable upper pattern. At 764 sign evaluations size is at most .049882 and power at least .800160. Adaptive full-row acquisition needs at least 775 signs; conditional same-record fifth-bit measurements can lower the sufficient cost to 729 or 719. An exact split-upper witness bounds the power of a single irreversible calibration below .219 despite unlimited post-calibration data. Five retrospectively selected image/caption panels check the physical prediction against sealed words.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation comparison",
+    "calibration",
+    "controlled sensing",
+    "identifiability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f217fdc10285f498870b341cc1b11906fe732cec2a57d61ab9384077076831c2"
+    },
+    {
+      "target": "sci:sha256:b7274f23ef1993a5e30383eedaa79852f7760f34e838a5ca51dc99ad5e8ee0f9"
+    },
+    {
+      "target": "sci:sha256:254e1e151b2c28ad9764bf71958f336b6c9b0ee584df66166d31556b8b7e2ad7"
+    },
+    {
+      "target": "sci:sha256:2e21944b1277d20caa9eb58d59d60532d4f74997551fad9edacb0a0d6a67c16b"
+    }
+  ]
+}
