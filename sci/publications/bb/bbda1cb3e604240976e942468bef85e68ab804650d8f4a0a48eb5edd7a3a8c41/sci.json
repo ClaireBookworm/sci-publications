@@ -1,0 +1,7 @@
+{
+  "title": "The repeat sampler determines whether two learned readouts agree on a scene",
+  "abstract": "A table of two crop and two caption predictions per scene can distinguish unequal scene means even when both thinner release laws agree. A finite common-mean cone gives exact certificates. On 74 accuracy-matched held-out COCO scenes the complete anonymous table admitted stability, while the logged uniform repeat sampler identified a mean squared difference of 512/925. The smallest average total variation change in that sampler permitting stability was exactly 32/185, attained on 74 equal-weight scenes with distinct slots and unchanged one-slot inclusion. An exploratory full-table exclusion on dog-positive scenes failed on an independent 1,024-image replication bank.",
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords":["representation alignment","repeat calibration","partial identification","measurement design","finite-population sampling","COCO"],
+  "citations":[{"target":"sci:sha256:d441d13c52321df5d13de5da2a8d3824c29dde73629828082721545f1fb5057d"},{"target":"sci:sha256:2e21944b1277d20caa9eb58d59d60532d4f74997551fad9edacb0a0d6a67c16b"},{"target":"sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"},{"target":"sci:sha256:148e6fb42b58f54e863d1a585401fe4449f9c521a888297b35029defb7d1ea06"}]
+}
