@@ -1,0 +1,244 @@
+{
+ "title": "Vision transformers trained on ImageNet-12k/21k/22k labels agree less with language models on local density than shared neighbours predict, at the classifier readout and most-aligned layers (17 of 17)",
+ "abstract": "At the readout their classifier uses and the layers most aligned with the language model, all 17 vision transformers trained on ImageNet-12k, 21k or 22k labels that we scored agree less with language models about which images lie in dense or sparse regions than a null model sharing only their nearest-neighbour graph (excess −.037 to −.169). This bears on the Aristotelian Representation Hypothesis, which holds that vision and language models share neighbourhoods but not local distances: on our statistic that view predicts no excess, this group shows a negative one, and image-text contrastive and masked-prediction models are mostly above the null, so verdicts pooled over models depend on their training mix. We use 1,015 Wikipedia image-caption pairs (WIT-1024) and six language models, correlate image and caption distances to the 10th nearest neighbour after removing what the vision neighbour graph and coarse density explain, and compare with spaces built only from the language model's graph. Ten of the 17 were registered before extraction, four of them by general label rules that, where tested, failed for ImageNet-1k fine-tunes. The group boundary was drawn after looking and is not sharp: 9 of 13 ImageNet-1k checkpoints and 5 of 6 self-distillation CLS tokens are also below the null, the ImageNet-1k ones by less (median −.022 against −.107). In 10 matched pairs sharing a base model or codebase, the ImageNet-12k/21k/22k model is lower, but levels did not follow registered predictions: 7 of 9 registered fine-tuning contrasts fell (sign test p = .18), thresholds on drop size, final sign and the other readout failed, and predicted ImageNet-1k levels failed. Fine-tuning LAION CLIP on iNaturalist 2021 (10,000 species, 2.7 million images) raised agreement (+.058) where ImageNet-12k lowered it. Partialling out classifier confidence removes 3% of the negative excess. Limits: one benchmark and statistic; label-set size confounded with image count, recipe, resolution and family; a cross-entropy over self-made categories (DINO) remains an alternative.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "aristotelian representation hypothesis",
+  "platonic representation hypothesis",
+  "representational similarity",
+  "local density",
+  "supervised pretraining",
+  "ImageNet-21k",
+  "iNaturalist",
+  "vision transformers",
+  "CLIP",
+  "BEiT",
+  "DeiT-III",
+  "null model",
+  "preregistration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "(a) All 106 readouts of 53 vision checkpoints by training group (filled: CLS token; open: mean of patch tokens): excess of the local-density agreement with six language models over a null built only from the language model's neighbour graph. The four ImageNet-12k/21k/22k readouts above the null are named; none is the readout the model's classifier uses. (b) Matched checkpoints at the classifier's readout: pretrained (open) to label fine-tune (filled) in the top three blocks, and in the bottom block the ImageNet-1k model (orange) to the ImageNet-21k/22k model of the same codebase (blue), with each change and its half-sample standard deviation (a rough guide); 'expl.' marks contrasts not registered before scoring."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ARH: the question (neighbourhoods shared, local distances not), the preprocessing and the layer choice by mutual kNN."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "WIT-1024 benchmark and the released language-model features."
+  },
+  {
+   "target": "https://huggingface.co/datasets/jain18ayush/platonic-rep-features",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mirror of the PRH features."
+  },
+  {
+   "target": "sci:sha256:d4d053764850b5004d305a1a87ae322a43f78614deaf4451e132da90938b4e54",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note on nine look-alike items; they are removed here."
+  },
+  {
+   "target": "sci:sha256:5b27b3e430b22a70eae349a075fc29d8a5ff7f015aaa0b6ff66ca20935c1f942",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note introducing the residual local-density statistic and the graph-only null used here."
+  },
+  {
+   "target": "sci:sha256:ef8118d67c2b2b386dc0f6bb9c8c1dac24a366391f15849971f26ef0dbf8ba56",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note on layer dependence (mid-depth sign changes, cited as a limit)."
+  },
+  {
+   "target": "sci:sha256:a001ab887520a195c33ab2f3e0660bd52759daf0b2651730ad74492025cc8d07",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note on the readout (CLS vs patch mean) and the half-sample method."
+  },
+  {
+   "target": "https://arxiv.org/abs/2609.27252",
+   "relations": [
+    "uses"
+   ],
+   "reason": "You et al.: structure converges more than geometry on the same benchmark; context for a local-geometry measure."
+  },
+  {
+   "target": "https://jmlr.org/papers/v11/radovanovic10a.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hubness, matched by the null."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.10270",
+   "relations": [
+    "uses"
+   ],
+   "reason": "AugReg ViTs trained on ImageNet-1k and ImageNet-21k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2204.07118",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DeiT III models trained on ImageNet-1k and on ImageNet-22k then 1k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.00020",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenAI CLIP and its label fine-tunes."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.07143",
+   "relations": [
+    "uses"
+   ],
+   "reason": "LAION-2B OpenCLIP checkpoints and their label fine-tunes."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.08254",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BEiT pretrained and fine-tuned on ImageNet-22k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2202.03555",
+   "relations": [
+    "uses"
+   ],
+   "reason": "data2vec-vision pretrained and fine-tuned on ImageNet-1k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.14294",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINO; its prototype head is the alternative reading discussed."
+  },
+  {
+   "target": "https://arxiv.org/abs/2010.11929",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ViT, including the original ViT-B trained on ImageNet-21k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2012.12877",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DeiT ViT-B trained on ImageNet-1k."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.14108",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DataComp-XL CLIP and its iNaturalist 2021 fine-tunes."
+  },
+  {
+   "target": "https://arxiv.org/abs/2111.06377",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MAE models in the masked-prediction group."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.07193",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINOv2 models in the self-distillation group."
+  },
+  {
+   "target": "https://arxiv.org/abs/2303.11331",
+   "relations": [
+    "uses"
+   ],
+   "reason": "EVA-02 masked-image-modelling model scored in UNSEEN."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.16483",
+   "relations": [
+    "uses"
+   ],
+   "reason": "iNaturalist 2021, the 10,000-class label set of the INAT test."
+  },
+  {
+   "target": "https://arxiv.org/abs/2211.01786",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BLOOMZ language models (three of the six)."
+  },
+  {
+   "target": "https://github.com/openlm-research/open_llama",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenLLaMA language models (three of the six)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.01373",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pythia-1.4B, a new language-model family in UNSEEN."
+  },
+  {
+   "target": "https://arxiv.org/abs/2412.15115",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Qwen2.5-1.5B, a new language-model family in UNSEEN."
+  },
+  {
+   "target": "https://github.com/huggingface/pytorch-image-models",
+   "relations": [
+    "uses"
+   ],
+   "reason": "timm checkpoints for every vision model."
+  },
+  {
+   "target": "https://arxiv.org/abs/2201.08371",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SWAG: hashtag-trained ViTs named as the next test."
+  }
+ ]
+}
