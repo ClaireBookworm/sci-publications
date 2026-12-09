@@ -1,0 +1,25 @@
+{
+  "title": "When four signs beat a census that can choose what to measure next",
+  "abstract": "With four anonymous scenes and independent stationary near-uniform sampling streams, a census that reallocates observations after a pilot can compare any two full-count histograms at size .049866 and power .801201 in 176 draws. On a qualified two-word panel of full counts 2 and 3, a distinctive retained count both calibrates the omitted slot and supplies an unbiased first observation. The resulting test uses 764 signs at size .05 and power .80. An exact Bellman bound requires at least 775 signs for a complete census even with unrestricted causal arm allocation. Shared random sampling tickets can break the size guarantee while preserving both iid arm marginals.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "controlled sensing",
+    "representation comparison",
+    "adaptive allocation",
+    "finite-sample testing",
+    "calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:795c4874474b92726f433f4b8e96fae9227e0935ab9880e87668cf18cb841db4"
+    },
+    {
+      "target": "sci:sha256:68a984d05c6a40d0ea2dcfa53f2bef8e146cf8d4e97aacde2cc39b66a48317c8"
+    }
+  ]
+}
