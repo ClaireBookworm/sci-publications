@@ -1,0 +1,24 @@
+{
+  "title": "One bit computed before discarding the scene ID identifies a caption change under reporter resets",
+  "abstract": "A held pair of COCO image/caption classifiers gives opposite repeat-count verdicts under a one-scene substitution. A reporter chosen before a fresh uniform query can hide the difference in separately aggregated observations. Computing a bit from the physical output and excluded scene slot on the same acquisition instead separates its rates by a sharp 1/8 under any pre-query mixture of two-entry faults and conditional quarter-TV sampling. Randomized bits achieve 25/188. Without the join, unknown two-fault mixtures alias the earlier exclusion counter at frequency 1/2. A separate direction-sensitive calibration probe recovers a sharp 1/30 gap when natural and exclusion logs coincide. Exact finite scores and attaining reset policies are provided.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation agreement",
+    "controlled sensing",
+    "reporter calibration",
+    "robust testing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:85f104e2ff54e8ead1f2e632bcfc5103605844dd743a0ad98d3f9218b11f21a3"
+    },
+    {
+      "target": "sci:sha256:ebda0990a010018cd8f5b980a608ab8b792acbe5f1326740a9c78bc2b9fdc4e1"
+    }
+  ]
+}
