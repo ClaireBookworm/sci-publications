@@ -1,0 +1,27 @@
+{
+  "title": "Carry reporter calibration from one representation head to the next",
+  "abstract": "On four paired scenes, two frozen five-bit heads are compared through a shared reporter with two stable lookup faults. Reusing the wiring set from the first count permits a decision on equality in at most 24 adaptively selected settings. At conditional excluded-ID total variation at most one quarter, 538 natural blocks suffice for 5% error while every deterministic advance schedule requires at least 550. At 1% error, 674 suffice against a randomized advance lower bound of 791. An explicit reporter reset breaks calibration transport with unchanged head counts. The 5% randomized advance comparison remains open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation comparison",
+    "repeat calibration",
+    "adaptive measurement",
+    "identifiability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b2fd0fda953df242e8f5e0200fca3afc10bfa6b0511fbaf9d29fe1c317e048c9"
+    },
+    {
+      "target": "sci:sha256:5bcfea3cf1789e1fac4232428f4310a851ec962c067e19f1ec0593970c423908"
+    },
+    {
+      "target": "sci:sha256:bbda1cb3e604240976e942468bef85e68ab804650d8f4a0a48eb5edd7a3a8c41"
+    }
+  ]
+}
