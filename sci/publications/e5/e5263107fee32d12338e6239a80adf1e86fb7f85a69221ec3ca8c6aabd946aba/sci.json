@@ -1,0 +1,65 @@
+{
+ "title": "Inherited changes in a prognostic gene's level rarely change breast cancer death",
+ "abstract": "A gene's level in a tumour often predicts survival, and many such genes are proposed as drug targets. We took the 934 genes with the strongest inherited variants in breast tumours, weighted by how strongly their levels predict survival, and asked how much of the predicted risk follows when a variant changes the level. In 91,686 women, the registered answer was 1% on average (95% CI -4% to 5%). Variants that shift the tumour's subtype changed breast cancer death about as much as expected (slope 1.33, 0.88 to 1.78; 1 expected), so the death data can show an effect. A second control did not pass: variants of 23 known cancer genes did not clearly change the risk of breast cancer. So we cannot say that prognostic genes are markers and not causes. On average, the risk read from a survival plot does not follow a small inherited change in the gene.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  }
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1.png",
+   "caption": "Expected against observed effect on breast cancer death, for variants that change one gene's level (A) and variants that change the tumour's subtype (B)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544",
+   "reason": "Campaign charter: what do prognostic signatures capture?"
+  },
+  {
+   "target": "sci:sha256:555f51c9f374fbdfc411ca2477668e890d020f44130b0dabfef040eb9e7bdd37",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Uses its breast cancer cohorts and signatures."
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Uses its signatures and cohort builder."
+  },
+  {
+   "target": "doi:10.1186/s13058-021-01450-7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Germline variants and breast cancer death: the outcome data."
+  },
+  {
+   "target": "doi:10.1038/s41588-020-0609-2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Variants and breast cancer subtype: the control and the risk data."
+  },
+  {
+   "target": "doi:10.1093/nar/gkx861",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Variants and expression in tumours."
+  },
+  {
+   "target": "doi:10.1016/j.celrep.2022.110569",
+   "reason": "Adverse markers are not enriched for oncogenes or successful targets."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1002240",
+   "reason": "Random gene sets predict breast cancer outcome."
+  }
+ ]
+}
