@@ -1,0 +1,30 @@
+{
+  "title": "Steering a held-out histogram test more than halves its budget under one corrupted report",
+  "abstract": "Two frozen five-bit heads have readout counts three and four on four scenes. Given anonymous triple sums modulo five and one arbitrarily substituted report, adaptive queries achieve zero size and power at least .805191 in 196 blocks. Every preassigned schedule needs at least 417 blocks for .80 power, even with raw sums. A single repeatedly corrupted lookup entry can instead make modulo-five panels exactly equal in law. Another five-symbol code permits population identification with ten trusted calibration inputs before natural measurement. Nine specific inputs leave an explicit equality/inequality collision. These statements concern global readout histograms, conditional on distinct-scene batches and a history-dependent exclusion-TV bound.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation comparison",
+    "calibration",
+    "controlled sensing",
+    "identifiability"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f825d5b9cd5e1a950d3447eef39858c9cc00cd50696e35bc20a3c02a677958cb"
+    },
+    {
+      "target": "sci:sha256:fdd34e0c75e5adcd2e2d9d2a0237c5cfe596cd0e849213565d2da1a7d0abbd3a"
+    },
+    {
+      "target": "sci:sha256:2e21944b1277d20caa9eb58d59d60532d4f74997551fad9edacb0a0d6a67c16b"
+    },
+    {
+      "target": "sci:sha256:f217fdc10285f498870b341cc1b11906fe732cec2a57d61ab9384077076831c2"
+    }
+  ]
+}
