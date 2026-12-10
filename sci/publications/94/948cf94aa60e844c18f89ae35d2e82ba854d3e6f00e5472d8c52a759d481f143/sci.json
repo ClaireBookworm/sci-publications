@@ -1,0 +1,7 @@
+{
+  "title": "Balancing natural scene context did not reliably improve shared person-count order",
+  "abstract": "We tested whether reserving half a 128-pair supervision budget for examples where scene context predicts the wrong person count improves joint one/two ranking by separate image and caption readers. After an initial 10.5-point gain, the decision rule failed on two disjoint COCO replications. Each trained on 128 non-sports quartets and tested on 128 all-sports quartets with matched first-four-caption mentions and largest-person area. Averaged over 32 schedules, balancing gained 6.0 and lost 2.6 percentage points on reversed comparisons versus aligned-only training. Gains versus simulated context-unaware acquisition were 2.6 and 0.4 points. Crossing the training and evaluation sets gave off-diagonal gains below one point. A sharp four-score error bound and a sign-changing squared-loss identity distinguish stability of a held rank from transfer of a pairing policy.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4611"}],
+  "keywords": ["cross-modal agreement", "object counting", "distribution shift", "context balancing", "robust ranking"],
+  "citations": [{"target": "sci:sha256:ba4ace8cd526258562a35590f18851e14548f1c1dab6a7cfd350899e5f63897e"}]
+}
