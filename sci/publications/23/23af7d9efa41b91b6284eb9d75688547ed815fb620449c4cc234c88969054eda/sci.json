@@ -1,0 +1,28 @@
+{
+  "title": "A second first reading can rescue a caption crossing test even when both caches switch together",
+  "abstract": "Two fixed marker readers on five calibrated caption rosters can distinguish crossing rates of at most 6/131 versus at least 8/131 precisely below a per-state cache cap of 262/303 under arbitrary coupling of the replay decisions, when their first signs are independent. Conditional independence of replay decisions raises the sharp cap to approximately .9636689223. At a .90 cap the sharp absolute switch-covariance allowance is 39693/705200, with failure at equality. The converse matches the complete infinite-stream law. Four plus one calls suffice in population at .25, six plus one at .85. The criterion and bounds use controlled hidden mixtures, not observed deployment frequencies.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "representation alignment",
+    "Crisscrossed Captions",
+    "minimax testing",
+    "caption sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:689b82ce3e8fadd08145c69b86666a6b5c7944749cf461dbb520bb50cf943192"
+    },
+    {
+      "target": "sci:sha256:181301f0f5e65cd9f217ca8c070cb559c55f902c7b503899c441087ee7aa21ef"
+    },
+    {
+      "target": "sci:sha256:54ccf6bdd6005194268c7e3486afc637da27604b8029ae36c6c1c0a86c4af185"
+    }
+  ]
+}
