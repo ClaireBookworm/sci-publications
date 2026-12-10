@@ -1,0 +1,139 @@
+{
+  "title": "A tissue's own silencing shifts which CpG islands gain methylation with age",
+  "abstract": "Epigenetic, mitotic (epiTOC, epiTOC2, stemTOC) and PRC2 clocks rest on CpG islands that gain methylation with age, chosen from stem-cell Polycomb targets and often read as division counts. That age gains fall on silent islands was known; Day et al. proposed that expression protects islands. We tested this at the same island across tissues, in three pre-registered rounds over 27 open 450K/EPIC data sets (19 tissues and sorted cell types) with Roadmap maps. For islands silent in one tissue and active in another, and the reverse, a difference-in-differences of age slopes standardised within each data set was positive in 252 of 289 pairs (87%): 99/102 and 42/48 met their bars, the seven-new-tissue round 111/139 (80%) missed its 90% bar (the third round's 85% bar was set afterwards). Pairs share data sets; leaving out any one set gives 86-92%. The effect is relative: silence raises an island's gain about 1.5-fold relative to its tissue's own rate (median, IQR 1.24-1.97; 208 pairs), but the faster tissue usually gains faster on both sets; a strict per-arm crossover holds in 60/289 (post hoc). Holding starting methylation lowers D by 9-39%; 76-84% of pairs stay positive, missing the registered 85% bar. Silence defined by GTEx expression gives 274/290 (registered after slopes were computed). Exploratory: gain is graded within tissues (H3K4me3 promoters 0.34 of the Polycomb rate, bivalent 0.79, unmarked 0.56, H3K9me3 1.46); active < bivalent < Polycomb then held in 21/24 registered sets. The own map beats stem-cell maps in 16/17 sets (15 meaningful) but is not the best of 57 adult maps (registered test failed; a weak-H3K27me3 pancreas map ranks first), so tissue specificity rests on the crossover, not on map ranking. Speed at 510 shared Polycomb islands spans ~17-fold and tracks division at Spearman 0.38 [0.10, 0.60] across data sets (0.54 across tissues). Silencing does not explain the slow cerebellum: in 404 donors almost no clock CpG switches state between cerebellum and cortex. Forecasts of clock ticks failed their registered precision. Islands of the kind clocks use therefore gain in a tissue-conditional way (inferred from all islands; clock-island switches were counted only for cerebellum vs cortex); whether silencing changes move mitotic clocks without division remains a hypothesis.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.CB"
+    }
+  ],
+  "keywords": [
+    "epigenetic clock",
+    "mitotic clock",
+    "CpG island",
+    "Polycomb",
+    "H3K4me3",
+    "chromatin state",
+    "DNA methylation",
+    "aging",
+    "tissue specificity"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Same donors (GSE59685; exploratory): islands Polycomb-repressed in blood and active in cortex gain 2.46 vs 0.38 x10^-3/decade (blood vs cortex); the reverse set 0.76 vs 1.11. (B) Standardised crossover D (relative gain) for every tissue pair in three pre-registered tests (252/289 positive). (C) Gain by own-map chromatin state relative to Polycomb islands, baseline held (39 data sets, mostly exploratory; ordering then registered). (D) Speed at 510 shared Polycomb islands vs literature division rate (42 sets, Spearman .38 [.10, .60])."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1101/gr.103101.109",
+      "reason": "Age-associated hypermethylation at (ESC) bivalent domains; we show bivalent islands are partly protected relative to Polycomb-only islands in the tissue's own map.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1101/gr.103606.109",
+      "reason": "Age-dependent methylation of stem-cell Polycomb targets."
+    },
+    {
+      "target": "doi:10.1186/gb-2013-14-9-r102",
+      "reason": "Common and tissue-specific age effects linked to chromatin states in four tissues."
+    },
+    {
+      "target": "doi:10.1186/s13072-018-0191-3",
+      "reason": "Tissue-specific age-DMPs in matched Roadmap states; did not test the same-island crossover; counts not explained by replication rate.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50098-2",
+      "reason": "PRC2-AgeIndex from ESC PRC2-bound regions, described as universal; we find the same island's relative age gain shifts with each tissue's silencing, and own maps beat ESC maps in 16/17 sets (but are not the best of 57).",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13059-016-1064-3",
+      "reason": "epiTOC, a Polycomb-island mitotic clock."
+    },
+    {
+      "target": "doi:10.1186/s13073-020-00752-3",
+      "reason": "epiTOC2 and its tissue division-rate estimates; across 42 data sets its slope ranks with literature division at .61 (data-set level; .49 across tissues), more than generic Polycomb islands (.38).",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41467-024-48649-8",
+      "reason": "stemTOC mitotic counter."
+    },
+    {
+      "target": "doi:10.1038/nature14248",
+      "reason": "Roadmap chromatin maps used as each tissue's own map."
+    },
+    {
+      "target": "doi:10.1038/nature05987",
+      "reason": "H3K4me3 blocks DNMT3L/DNMT3A binding: a mechanism for promoter protection."
+    },
+    {
+      "target": "doi:10.1126/science.1260825",
+      "reason": "Literature stem-cell division rates."
+    },
+    {
+      "target": "doi:10.1038/s41588-022-01248-z",
+      "reason": "GTEx multi-tissue methylation (GSE213478)."
+    },
+    {
+      "target": "doi:10.1038/s41467-026-74118-5",
+      "reason": "Single-cell Polycomb island gain as a hallmark of aging, faster in proliferating cells."
+    },
+    {
+      "target": "doi:10.1073/pnas.1013224108",
+      "reason": "Cancer CGI hypermethylation falls on genes already repressed in normal cells of the lineage; same logic, shown here for aging across tissues.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1186/gb-2012-13-10-r84",
+      "reason": "Tissue of origin determines cancer CGI hypermethylation patterns.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1093/hmg/ddt375",
+      "reason": "'Epigenetic thrift': age gain targets genes already silent.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13072-024-00546-6",
+      "reason": "Age-associated CpGs in GTEx tissues (same data GSE213478) enriched in similar chromatin states."
+    },
+    {
+      "target": "doi:10.1038/ncomms6366",
+      "reason": "Age gain at H3K27me3 islands of lowly expressed genes in MESA monocytes; protection by expression tested here across tissues.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.18632/aging.100742",
+      "reason": "The cerebellum ages slowly on the epigenetic clock; we test and reject silencing as its cause.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
