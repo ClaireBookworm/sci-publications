@@ -1,0 +1,7 @@
+{
+  "title": "When one location can change shared person-count order",
+  "abstract": "On 186 previously unused context-reversed one/two-person pairs, a human pointing cue changed one of eight image crops while a separate reader saw the fifth COCO caption. Among 116 pairs with timed person nouns at both endpoints, synchronized pointing improved person-box hit by 38.4 percentage points over a within-recording time shift but changed joint correct count order by −2.2 points. The second-highest score after replacing one crop is clipped between the top two retained scores. This fixes 145 of 186 pair decisions, and caps joint correctness at 59.4% versus 69.4% with all supplied regions. On 128 new ordinary pairs with equal supplied box counts, excluding fixed fillers raised joint correctness from 51.2% to 64.1% (paired 95% interval for the gain 7.4–18.4 points). Known crop coordinates exactly reproduced the source gate. The evidence distinguishes locating a person from changing a shared count ranking.",
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords":["representation agreement","object counting","localized narratives","order statistics","region proposals"],
+  "citations":[{"target":"sci:sha256:3e1299a9a76d9a9087f2853acfa1776052662d12a32243c6a54d783581a4a5fb"},{"target":"sci:sha256:3ae31d999511d0d2d9fdb3ea1e166fb9729684e40188de481e7440116f14199e"}]
+}
