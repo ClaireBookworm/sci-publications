@@ -1,0 +1,77 @@
+{
+  "title": "A gene's change in disease barely predicts whether its drug will work",
+  "abstract": "Scientists often argue that a gene that is more active in a disease is a good drug target. We tested this against drug trials. Drugs that act against a gene's change in the disease (that block a raised gene or activate a lowered one) reached phase 3 or approval 0.77 to 1.18 times as often as other drugs for the same disease, in six tests with two sources of expression data and two records of trial outcomes. All six 95% intervals include 1; their upper limits are 1.06 to 1.53. For approval alone, the ratios are 0.79 to 1.38 (upper limits 1.16 to 2.05). Human genetic support gave 1.55 to 2.07 in the same drugs. So a change in the disease is a weak reason to choose a target. We cannot rule out a modest benefit: expression data are noisy, and a true 1.5-fold benefit could read as 1.15. One test outside cancer gave 1.40 (1.08 to 1.76), but 0.78 (0.42 to 1.23) in new diseases. Using only studies of the diseased tissue did not raise the ratios. The tests share many drugs. We list 521 current pairs of target and disease with a prediction for 2030.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "anzsrc2020",
+      "code": "310204"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_main.png",
+      "caption": "Chance of reaching phase 3 or approval, relative to other drugs for the same disease. Blue: the target is among the 10% of genes with the strongest evidence of change in the disease, and the drug acts against the change. Orange: the target has human genetic support. Six tests; lines are 95% intervals."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41586-024-07316-0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We use its released pairs of drug target and disease as a second record of trial outcomes, and genetic support as the positive control."
+    },
+    {
+      "target": "doi:10.1093/nar/gkae1128",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Open Targets supplies the drugs, trials, genetic support and disease terms."
+    },
+    {
+      "target": "doi:10.1093/nar/gkad1021",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Expression Atlas is one of our two sources of expression changes in disease."
+    },
+    {
+      "target": "doi:10.1093/database/baab006",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gemma is the other source of expression changes in disease."
+    },
+    {
+      "target": "doi:10.64898/2026.11.25.26368975",
+      "reason": "It shows that the link between genetic support and drug success, our positive control, is not hindsight, and also that genetic support tells little about which programme will succeed."
+    },
+    {
+      "target": "doi:10.1038/s41467-021-25805-y",
+      "reason": "It argues that expression changes are mostly consequences of disease, a possible reason for our result. Our test does not show this."
+    },
+    {
+      "target": "doi:10.1101/2024.04.04.24305313",
+      "reason": "Single-cell study of a related question: raised targets more often enter trials; the link to approval is less clear."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1006142",
+      "reason": "It found that expression across tissues, as distinct from change in disease, helps a little to predict phase 3 success."
+    },
+    {
+      "target": "doi:10.1093/bib/bbac490",
+      "reason": "A close question: whether reversing a disease's whole expression pattern predicts drug effect. In cancer cell lines it predicted poorly."
+    },
+    {
+      "target": "sci:sha256:08a08ef7e69876056e76ddeefe02fd61577293f6129a7105a211bc993da9a549"
+    }
+  ]
+}
