@@ -1,0 +1,30 @@
+{
+  "title": "When four of five caption IDs suffice to audit a replacement model",
+  "abstract": "A four-member audit linked to an old five-caption count identifies a replacement binary head\u2019s weight-four rate for every panel sampler exactly when the best lookup from the old label to the new label errs on at most four bank slots. We give a sharp formula at the uniform-reference audit, a total-variation stability bound, and explicit indistinguishable samplers. On 500 held ABSTRACT scenes, linking the old count reduced mean sharp interval width from 1.896 to 0.881 percentage points. All 86 exact-accuracy-matched scenes had zero width. On a 100-scene PASCAL image/caption comparison, one named member joined to the old count excludes equality with the observed 3% image qualification rate, while the separate marginals admit equality. Two constructed target-blind samplers produced much smaller average changes than the worst-case bounds. These results condition on fixed caption archives.",
+  "keywords": [
+    "repeat calibration",
+    "caption evaluation",
+    "identifiability",
+    "panel sampling"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f924fa0200c9590dfa63036a8e3f8ae97ce79c0271d549a016515efca995d65f"
+    },
+    {
+      "target": "sci:sha256:2e21944b1277d20caa9eb58d59d60532d4f74997551fad9edacb0a0d6a67c16b"
+    },
+    {
+      "target": "sci:sha256:d441d13c52321df5d13de5da2a8d3824c29dde73629828082721545f1fb5057d"
+    },
+    {
+      "target": "sci:sha256:5f6147d163effbf061c3d6089d8bf5b300b4b4668e2ea27602d70591d2ef36f7"
+    }
+  ]
+}
