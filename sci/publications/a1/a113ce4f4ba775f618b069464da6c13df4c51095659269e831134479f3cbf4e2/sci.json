@@ -1,0 +1,145 @@
+{
+  "title": "\"Mitotic\" epigenetic clocks tick in neurons that never divide",
+  "abstract": "Mitotic epigenetic clocks (epiTOC, epiTOC2, stemTOC) read methylation gained at Polycomb-target CpG islands as a count of stem-cell divisions. Cortical neurons never divide after birth, so a division counter must stand still in them; the one published test (stemTOC, 102 control neurons) found age trends 'generally speaking not significant'. In pre-registered tests the clocks tick in 181 sorted prefrontal neurons (epiTOC1 z 5.9, stemTOC z 6.2, epiTOC2 z 6.8; post hoc, with array slide held, z 4.4, 3.0, 4.2). In the four sets used as the published negative control (276 neurons, diagnoses held), epiTOC1 and epiTOC2 rise in each (random-effects z 5.0 and 3.6); in controls only, epiTOC1 still rises (z 3.9), while stemTOC is significant (one-sided p < .05) in only one of four small sets, so the stemTOC tick rests on the primary set. Glial contamination and neuron maturation (pre-registered) and, in exploratory checks, subtype shifts and post-mortem interval do not explain it; whether the rise is 5-methylcytosine or 5-hydroxymethylcytosine is unresolved. In the same brains neurons tick as fast as oligodendrocyte-lineage nuclei; they reach 0.83 of purified monocytes' rate and 0.37 [0.25, 0.50] of whole blood's over 19 cohorts (0.26 with slide held on both sides; 0.15, imprecise, in the same people on one pipeline), against 0.52-0.76 for Horvath's clock. epiTOC2 credits neurons with about 7 apparent stem-cell divisions a year. Across GTEx tissues the tick follows division rates only loosely: lung, whose cancer cell of origin rarely divides, ticks at 0.63 [0.36, 1.5] of blood's rate, though bulk lung holds faster-renewing cells; skeletal muscle barely ticks. A third of the clock CpGs stay flat in neurons in four further sets and in 5-methylcytosine, but not in the bisulfite readout of a fifth set; removing the others is not shown to give a better division counter or better cancer-risk tracking. A mitotic-clock reading should not be converted into a number of divisions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.CB"
+    }
+  ],
+  "keywords": [
+    "epigenetic clock",
+    "mitotic clock",
+    "epiTOC2",
+    "stemTOC",
+    "neurons",
+    "DNA methylation",
+    "cell division",
+    "aging"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) epiTOC1 rises with age in post-mitotic neurons of five independent sets, as in glia of the same brains, and more slowly than in blood. (B) Across six GTEx tissues with literature division rates the rise follows division loosely; CpGs flat in neurons rank with it at .60 vs .43, not separable. (C) CpGs chosen as flat in one neuron set stay flat in four new ones but still tick in blood; in the bisulfite readout of a fifth set (GSE267937) the split reverses."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41467-024-48649-8",
+      "reason": "stemTOC; its negative control (102 control neurons, 'not significant'). With power, epiTOC1 and epiTOC2 tick in neurons; for stemTOC the small control sets reproduce their null and the tick rests on a larger set.",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13073-020-00752-3",
+      "reason": "epiTOC2 and HypoClock; epiTOC2 credits post-mitotic neurons with about 7 apparent stem-cell divisions a year.",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13059-016-1064-3",
+      "reason": "epiTOC; its authors noted it ignores post-mitotic changes. We measure that term in neurons."
+    },
+    {
+      "target": "doi:10.1101/2022.02.13.480245",
+      "reason": "Clock modules; a search excerpt says mitotic clocks do not rank bulk brain youngest. We read only the abstract and do not rely on it."
+    },
+    {
+      "target": "doi:10.1093/bib/bbaf427",
+      "reason": "Source of the primary sorted-nuclei data (GSE279509); published version of the 2024 preprint."
+    },
+    {
+      "target": "doi:10.1073/pnas.0605177103",
+      "reason": "Carbon-14 dating: neocortical neurons are not renewed after birth."
+    },
+    {
+      "target": "doi:10.1016/j.celrep.2017.07.004",
+      "reason": "Microglia turnover in the human brain."
+    },
+    {
+      "target": "doi:10.1038/s41588-018-0073-4",
+      "reason": "Methylation loss at solo-WCGW sites linked to division (HypoClock)."
+    },
+    {
+      "target": "doi:10.1038/s41467-022-34268-8",
+      "reason": "In culture, division drives loss in late-replicating domains; used to build stemTOC."
+    },
+    {
+      "target": "doi:10.1126/science.1260825",
+      "reason": "Literature stem-cell division rates per tissue."
+    },
+    {
+      "target": "doi:10.1038/s41588-022-01248-z",
+      "reason": "GTEx multi-tissue methylation data (GSE213478)."
+    },
+    {
+      "target": "doi:10.1186/s13072-018-0211-3",
+      "reason": "Sorted neuron and glia methylation with age (GSE66351)."
+    },
+    {
+      "target": "doi:10.1093/hmg/ddt356",
+      "reason": "MESA purified monocyte methylation."
+    },
+    {
+      "target": "doi:10.1186/gb-2013-14-10-r115",
+      "reason": "Horvath's clock, used as a ruler."
+    },
+    {
+      "target": "doi:10.1186/gb-2012-13-10-r97",
+      "reason": "Age-gain co-methylation module enriched for Polycomb targets, preserved across brain and blood."
+    },
+    {
+      "target": "doi:10.1126/science.1237905",
+      "reason": "DNMT3A-driven methylation gain in postnatal neurons: a non-division route."
+    },
+    {
+      "target": "doi:10.1038/s43587-022-00220-0",
+      "reason": "In primary cells, epigenetic aging is distinct from senescence, telomere loss and genomic instability."
+    },
+    {
+      "target": "doi:10.1038/s41467-019-09786-7",
+      "reason": "Sorted neuron data, GSE112179."
+    },
+    {
+      "target": "doi:10.3390/genes8060152",
+      "reason": "Sorted neuron data, GSE98203."
+    },
+    {
+      "target": "doi:10.4161/epi.23924",
+      "reason": "Sorted neuron and glia data, GSE41826."
+    },
+    {
+      "target": "doi:10.1038/nn.3782",
+      "reason": "Blood and brain regions of the same people, GSE59685."
+    },
+    {
+      "target": "doi:10.1111/acel.12180",
+      "reason": "Skeletal muscle data, GSE50498."
+    },
+    {
+      "target": "doi:10.1038/s41531-025-01209-3",
+      "reason": "Paired BS/oxBS neuron data, GSE267937."
+    },
+    {
+      "target": "doi:10.1016/j.molcel.2012.10.016",
+      "reason": "Blood data, GSE40279."
+    },
+    {
+      "target": "doi:10.1007/s11357-024-01450-3",
+      "reason": "Neuron and oligodendrocyte methylation change with age (WGBS)."
+    },
+    {
+      "target": "doi:10.1186/s12915-024-01827-y",
+      "reason": "Source of GSE234520 (post hoc sorted-nuclei check)."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
