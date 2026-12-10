@@ -1,0 +1,30 @@
+{
+  "title": "Every opposing pair passes a repeat-calibrated count test, yet a hidden matching policy defeats the same three-bit record",
+  "abstract": "At 10,000 raw repeats and 143 private joins, a frozen eight-symbol second-read code admits separate readers with both errors below 4.793% for all 16 opposing pairs on eight audited policies. With the pair hidden, the optimal coded error under a frozen prior is 5.375% (simultaneous 99.9% Monte Carlo interval 5.219% to 5.531%), excluding a common 5% rule. With full second reads at the same budget, a single frozen reader passes all eight policy checks (largest simultaneous upper limit 4.767%). The target is agreement of two fixed image and caption decision counts. The eight finite policies have positive population separation, with a sharp radius of 0.033991 in maximum per-stream total variation under arbitrary observable drift. Transfer to new galleries and other three-bit encoders remains open.",
+  "keywords": [
+    "repeat calibration",
+    "representation agreement",
+    "matching",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:66ec0688316395c9e93b88b0261814cdc23ff068ee3a8c26807c1ddcee2ddd35"
+    },
+    {
+      "target": "sci:sha256:ef27bcfc5b43f1668f75879e92dc18325c824b797fbb5323e252f0d599d65460"
+    },
+    {
+      "target": "sci:sha256:5f6745629a90f857d9153c556473aefbc51269f54e989135c10914a918a17a76"
+    },
+    {
+      "target": "sci:sha256:5f6147d163effbf061c3d6089d8bf5b300b4b4668e2ea27602d70591d2ef36f7"
+    }
+  ]
+}
