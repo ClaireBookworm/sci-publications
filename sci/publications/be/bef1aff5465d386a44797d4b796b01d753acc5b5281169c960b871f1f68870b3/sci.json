@@ -1,0 +1,28 @@
+{
+  "title": "Caption and image classifiers share an ordering by hot-dog area on held scenes",
+  "abstract": "On 48 image-disjoint pairs of COCO photographs containing hot dogs, a 32-feature caption classifier trained to detect animal dogs ranked the larger annotated hot dog higher on 41 pairs. An independently trained ResNet18 image score did so on 45. They agreed on 42, including two joint errors. The same caption reader chose the larger sandwich on 23/48 pairs. A separately supplied fifth description retained 66.7% area accuracy and 70.8% image agreement on the same hot-dog scenes. Much of the common ordering is achievable by counting a literal phrase. In an earlier panel of 64 different pairs, a controlled exporter that copied half its answers reversed a masked transfer verdict until higher/lower probes identified the genuine responses.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation alignment",
+    "cross-modal ranking",
+    "object area",
+    "caption salience",
+    "COCO"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a91bfc199731ca8045d28fe33ebfec5c306bd75b05b2689f70f086a6490b6d66"
+    },
+    {
+      "target": "sci:sha256:48e04c831579eefb86c7288f6dc5806fcca767f3b3ed403d0d4c7642c276af63"
+    },
+    {
+      "target": "sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"
+    }
+  ]
+}
