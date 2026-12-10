@@ -1,0 +1,42 @@
+{
+  "title": "Agreement across brain regions alone does not size a person-level microglia trait",
+  "abstract": "A 2026 atlas paper read agreement of single-nucleus RNA-seq (snRNA-seq) glial fractions across a donor's brain regions as a trait of the person. Disease, death and tissue handling also act on every region, so a second method in the same donors is needed. In 22 registered analyses of open post-mortem data (the quantitative tests concern microglia), I compared cross-region agreement with agreement between methods. In 84 donors, the snRNA-seq microglia share repeated across regions (median Spearman rho 0.34), as did Iba1 immunostaining (0.34), but the methods did not agree (-0.03; 95% interval -0.19 to 0.12). In the 27 of these donors who also have in-situ RNA (MERFISH; post hoc), other regions' snRNA-seq agreed with MERFISH (0.50) and with Iba1 (0.27); the difference, 0.22 [-0.26, 0.66], was not resolved, and at n = 27 the gap to the 84-donor result cannot be assigned to donor set or to method. In a second cohort, bulk RNA and Iba1 agreed at 0.41 against 0.58 and 0.47 within method (product of the two person shares 0.61 [0.32, 0.97]). Both registered positive controls of the first cohort's designs failed, and the decomposition assumes both methods measure the same thing; in one region, the two RNA methods agreed (0.74) while neither agreed with Iba1 (0.08, -0.02; difference 0.66 [0.24, 1.04], post hoc). Dividing one microglia RNA score by astrocytes or by neurons changed its agreement with Iba1 from 0.41 to -0.07 (registered). So cross-region agreement alone does not size a person-level microglia component, and these data cannot separate the effect of the second method from donor set and cohort. Composition claims should report a second method in the same donors, two reference cells, and links to RNA integrity and post-mortem interval; a script is included. All 75 predictions are scored: 30 true, 39 failed, 1 undecided, 5 void.",
+  "keywords": [
+    "single-nucleus RNA-seq",
+    "microglia",
+    "glia",
+    "cell type composition",
+    "immunohistochemistry",
+    "MERFISH",
+    "multitrait-multimethod",
+    "post-mortem brain",
+    "SEA-AD",
+    "GTEx",
+    "preregistered"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig3.png",
+      "caption": "(A) Agreement across a donor's regions within one method v between methods: snRNA-seq v Iba1 (registered; Sst-v-tau row is the failed positive control), snRNA-seq v MERFISH and v Iba1 in the same 27 donors (post hoc), and bulk RNA v Iba1. (B) snRNA-seq against cells counted in tissue for the same quantity (black rings: microglia; exploratory summary). (C) The reference cell type changes agreement of one microglia RNA score with Iba1 staining (registered)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5307aee268b3e14bea283e86fa3d49f1217fa3e4836a83c1a6410d00182892b8"
+    }
+  ]
+}
