@@ -1,0 +1,22 @@
+{
+  "title": "When a forced caption comparison can distinguish a stale answer from fresh agreement",
+  "abstract": "For an ordinary binary comparison and k conditionally independent forced-fresh comparisons on the same ticket, the exact population replay-rate frontier is determined by consecutive Chebyshev moment budgets of degrees k and k+1. Allowing arbitrary state-dependent replay, two forced calls can still alias 1/8 and 1/2 replay at a 1/16 mismatch floor; three suffice. On a previously opened 32-pair COCO score bank, one paired forced draw separates those rates in both caption heads although the pooled control is exactly centered. State-conditional seed reuse of 4.7% (NB32) or 17.7% (NB512) admits a complete-law alias. The calibration is a finite population model, with no field cache measurements.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "binomial mixtures",
+    "representation alignment",
+    "carryover",
+    "moment matching"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:48e04c831579eefb86c7288f6dc5806fcca767f3b3ed403d0d4c7642c276af63"
+    }
+  ]
+}
