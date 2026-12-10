@@ -1,0 +1,116 @@
+{
+ "title": "Failed gene-signature validations report roughly what a refit would reach, not the signature",
+ "abstract": "Gene-signature papers usually validate a signature by reporting its AUC in a public cohort. We re-ran 586 such validations from 209 open-access papers in seven fields of blood and brain transcriptomics (claims coded blind by language models; cohorts rebuilt from GEO and curatedTBData), each in the same samples and comparison. For each we computed F (published genes and stated directions under one fixed unit-weight rule), R (the same genes refitted in the validation samples) and N (a random-gene floor: random genes of the same number refitted the same way). When F beats N (397), the report equals the signature (report - F +0.007); R and F are then nearly the same, so these cases cannot tell a refit from an honest report. When F is below N (189), the report leaves the signature: reports average 0.77 against F 0.55, near the refit (R 0.745) or random-gene level (N 0.734). With 599 cancer validations from a published companion paper, 523 of 1,187 fall below the floor, where reports no longer track F (rho 0.04). The match to the refit holds on average only: below the floor the error against R is 0.107, reports are compressed toward about 0.75 (slope 0.45-0.50 on R or N), and papers that say they applied a fixed score show the same gap as those that say they refitted. Refitting, selective reporting and rebuild error are not separated; rebuild error resampled from above-floor residuals gives a gap of 0.02-0.09 against 0.12-0.35 observed. The refit comparison is exploratory; of two registered refit-level tests, one held (IBD) and one missed narrowly. Registered tests of the floor, four blind to the reports: psychiatric blood 5 of 5 predictions held, cancer 4 of 4 (blind to the floor only; a fixed 0.65 fits as well), sepsis 3 of 5, osteoporosis 2 of 7, rheumatoid arthritis 2 of 4. We report confounded or misannotated cohorts (GSE97760, GSE54514, GSE45291; curatedTBData GSE62525), a floor calculator, and a pure-noise floor table that, on our data, flags failed validations from their methods section but does not certify good ones.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  }
+ ],
+ "display": [
+  {
+   "path": "files/figures/figure1.png",
+   "caption": "A: reported against fixed-signature AUC above the random-gene floor (left), below it (middle), and below-floor reports against the floor (right). B: per field, signature (open), floor (grey bar), reported (filled), below and above the floor; * registered blind tests."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544",
+   "reason": "Campaign charter: what do prognostic signatures capture?"
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1002240",
+   "reason": "Random gene sets predict breast cancer outcome: the starting point."
+  },
+  {
+   "target": "doi:10.1073/pnas.102102699",
+   "reason": "Selection bias when genes are chosen on the test data."
+  },
+  {
+   "target": "doi:10.1093/jnci/95.1.14",
+   "reason": "Pitfalls of resubstitution in microarray classification."
+  },
+  {
+   "target": "doi:10.1016/j.ejca.2007.08.030",
+   "reason": "Almost all prognostic-marker articles are positive."
+  },
+  {
+   "target": "doi:10.1016/j.tube.2025.102649",
+   "relations": [
+    "uses"
+   ],
+   "reason": "curatedTBData: the TB cohorts, and a re-run of 72 signatures without reported values."
+  },
+  {
+   "target": "doi:10.1371/journal.pmed.1002786",
+   "reason": "Head-to-head comparison of 16 TB signatures."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0237574",
+   "reason": "Meta-analysis of reported TB signature accuracy."
+  },
+  {
+   "target": "doi:10.1186/1471-2105-12-77",
+   "reason": "pROC, whose default chooses the comparison direction from the data."
+  },
+  {
+   "target": "doi:10.1016/S2213-2600(16)00048-5",
+   "reason": "The three-gene TB score used as a worked example."
+  },
+  {
+   "target": "doi:10.2307/1412159",
+   "reason": "Attenuation of correlation by measurement error."
+  },
+  {
+   "target": "doi:10.1136/bmj.m441",
+   "reason": "Sample size and optimism in prediction models."
+  },
+  {
+   "target": "doi:10.1177/0962280218784726",
+   "reason": "Optimism as a function of parameters per event."
+  },
+  {
+   "target": "doi:10.1097/EDE.0b013e31818131e7",
+   "reason": "Inflation of discovered associations."
+  },
+  {
+   "target": "doi:10.1093/bioinformatics/btq323",
+   "reason": "Over-optimism in bioinformatics method comparison."
+  },
+  {
+   "target": "doi:10.1093/bioinformatics/btu279",
+   "reason": "Cross-study validation."
+  },
+  {
+   "target": "doi:10.1038/ng.295",
+   "reason": "Repeatability of microarray analyses."
+  },
+  {
+   "target": "sci:sha256:a978ca3ce30df0f1d86d8902f69a28b1cfdbbc261afc731a244e081f1ad5d18b",
+   "reason": "Its 629 cancer validation claims and re-runs are reused as the cancer set.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "reason": "Published cancer signatures validate no better than a search of random genes; the floor is its validation-side counterpart."
+  },
+  {
+   "target": "doi:10.1093/jnci/djk018",
+   "reason": "Common flaws in microarray outcome studies."
+  },
+  {
+   "target": "doi:10.1186/1471-2288-9-85",
+   "reason": "Optimism from analysts' freedom."
+  },
+  {
+   "target": "doi:10.1186/s12916-023-03048-6",
+   "reason": "Reported AUCs bunch above 0.7, 0.8 and 0.9."
+  }
+ ]
+}
