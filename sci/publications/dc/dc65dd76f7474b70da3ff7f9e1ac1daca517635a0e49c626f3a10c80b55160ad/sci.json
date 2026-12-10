@@ -1,0 +1,15 @@
+{
+  "title": "Disjoint green detector sites suppress shared-reference covariance",
+  "abstract": "On six held LRID scenes, disjoint green detector sites reduced the residual covariance increase from dark-reference reuse by more than 98%, from 2.805 and 2.713 to .0379 and .0431 discovery detail-variance units. A first-burst forecast sealed before the held dark frames were decoded predicted .0287 and .0283 on the disjoint sites, whereas a pixel-diagonal covariance model predicted zero. The remaining effect survived removal of frame, row and column means. A finite exact witness separates zero linear covariance from nonlinear independence. The same light inputs and conditional score margins were held fixed when reference identity was reassigned.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.CV"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fc7f2982aed3b2a848a1c63dfabc95f9185c0ba1a18737c710d46bd83155f84c"
+    }
+  ]
+}
