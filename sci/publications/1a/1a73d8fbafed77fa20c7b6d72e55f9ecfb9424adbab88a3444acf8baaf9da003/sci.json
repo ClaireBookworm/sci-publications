@@ -1,0 +1,28 @@
+{
+  "title": "Balancing context improves adverse chair-count rankings unevenly across pixels and captions",
+  "abstract": "Two independently trained COCO chair-count readers were refitted at fixed feature and supervision budgets after equalizing six count-by-context cells. On 80 fresh context-adverse blocks image accuracy improved from 32.5% to 48.8% and caption accuracy from 16.3% to 22.5%. The joint ten-point criterion failed. It narrowly passed on a 39-block reserve while both accuracies remained below chance. A calibrated compromise failed to recover count in both directions. A reader with human-supplied generic object boxes ranked the two-chair image correctly on 29/39 adverse pairs versus 20/39 for reflected boxes. In 72 separate question-selected scenes, four direct VQA answers recovered the annotated order on 91.8% of comparisons versus 76.2% for four generic descriptions. No complete adverse pair had direct reports for both images. The ranking result is conditional on what each acquisition makes available.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation alignment",
+    "object counting",
+    "group reweighting",
+    "contextual bias",
+    "visual question answering"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:85d72dea1f274efb1fbfa051ba1613b3668e9113773334fc4dd1d7bab5ea9c0d"
+    },
+    {
+      "target": "sci:sha256:26404bc670e8512ba3a959613cab5ff98ae958fcd0d09655c63ab977ac2927ce"
+    },
+    {
+      "target": "sci:sha256:a91bfc199731ca8045d28fe33ebfec5c306bd75b05b2689f70f086a6490b6d66"
+    }
+  ]
+}
