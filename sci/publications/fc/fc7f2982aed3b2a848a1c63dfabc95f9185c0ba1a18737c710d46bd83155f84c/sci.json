@@ -1,0 +1,15 @@
+{
+  "title": "Sensor-coordinate displacement changes the sign of dark-reference covariance",
+  "abstract": "On six held LRID scenes, one shared dark correction increased detail-error covariance by .375 and .357 of a discovery target variance unit for two learned readout widths. Averaging four frames reduced those increments to .093 and .088. A post-result two-green-site displacement of one arm\u2019s calibration field yields decreases of .252 and .187, with illuminated inputs held fixed. The raw difference follows the signed overlap predicted by its filter. Corrected light and dark images use the same raw scale, camera model, 16 ms exposure and ISO 6400. The finite correction comparison and method show why an evaluator should record both calibration identity and sensor coordinates before interpreting agreement.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.CV"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2856e638fd01853cadf9bb837b773ae42c3e503211d67b846ba6b0401dc0faa2"
+    }
+  ]
+}
