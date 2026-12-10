@@ -1,0 +1,139 @@
+{
+  "title": "Protein AI models know the family, not the member",
+  "abstract": "The same mutation, at the same place, can ruin one protein and spare its close relative. We asked whether protein AI models know which. We used 1,159 pairs of related human protein domains (304 domains, 38 families) in which nearly every mutation has been measured for its effect on abundance. We compared identical mutations at identical positions, so that a model which only knows what a family tolerates gives both relatives the same answer. Asked whether a position is more sensitive in one relative than in the other, 11 models based on language, structure, stability, alignments or lab data reach rank correlations of 0.05 to 0.19. Half of the lab measurements predict the other half at 0.64, and separate measurements in near-identical twin proteins predict the difference at 0.65. On the usual question, which positions of a protein are sensitive, the same models reach 0.31 to 0.73. Averaging by position and the twin comparison were added after our registered test, on single mutations, which showed the same gap (0.10 for a language model, 0.33 for twins). Models better at the usual question tend to be better here too, but none passes 0.2, and training on lab data improved only the usual score. In the ESM2 series the score rises up to 150 million parameters and no further. The data are mostly abundance of small domains; small sets on function are inconclusive.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.BM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_main.png",
+      "caption": "For 11 models, rank correlation with the measurements on two questions. Blue: which positions of a protein are sensitive to mutation. Orange: whether a position is more sensitive in one protein than at the same position of its relative (hollow: with model scores rank-scaled). Lines are 95% intervals. For the twins, small dots are the five comparisons behind the average."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41586-024-08370-4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "It provides the mutation measurements, and showed that effects are largely shared within domain families."
+    },
+    {
+      "target": "doi:10.1126/science.adg7492",
+      "relations": [
+        "uses"
+      ],
+      "reason": "AlphaMissense, one of the models tested."
+    },
+    {
+      "target": "doi:10.1126/science.ade2574",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESM2, the language models tested."
+    },
+    {
+      "target": "doi:10.1126/science.add2187",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ProteinMPNN, the structure-based model tested."
+    },
+    {
+      "target": "doi:10.64898/2026.02.17.706292",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Its abstract reports that such models fail on strongly interacting combinations of mutations; our result for single mutations in natural proteins fits that."
+    },
+    {
+      "target": "doi:10.1101/2025.09.14.676130",
+      "reason": "Its abstract reports that language models capture some interactions between mutations, which our low but positive correlations fit."
+    },
+    {
+      "target": "doi:10.1038/nbt.3769",
+      "reason": "EVmutation introduced the alignment-based Potts model as a way to capture context; we test that kind of model."
+    },
+    {
+      "target": "doi:10.1073/pnas.2314853121",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ThermoMPNN, the stability model tested."
+    },
+    {
+      "target": "doi:10.64898/2026.08.04.742685",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its kinase data test whether models know functional differences between relatives."
+    },
+    {
+      "target": "doi:10.1101/2025.06.20.660748",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its PDZ data test whether models know differences in binding between relatives."
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06328-6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its protease measurements check the differences between relatives by another method."
+    },
+    {
+      "target": "doi:10.1186/s13059-019-1845-6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MaveDB, from which we took the mutation measurements."
+    },
+    {
+      "target": "doi:10.1101/2021.07.09.450648",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESM-1v, one of the models tested."
+    },
+    {
+      "target": "doi:10.1093/nar/gkaa913",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pfam alignments, used to fit the Potts models."
+    },
+    {
+      "target": "doi:10.1093/nar/gkad1011",
+      "relations": [
+        "uses"
+      ],
+      "reason": "AlphaFold DB structures, used by ProteinMPNN and ThermoMPNN."
+    },
+    {
+      "target": "doi:10.1126/science.abn3107",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TOGA; alignments from its successor, TOGA2, were used to place the domains on human genes."
+    },
+    {
+      "target": "doi:10.1101/2025.04.25.650688",
+      "reason": "Its abstract reports that larger language models predict fitness less well beyond a certain size; we see the same on the difference between relatives."
+    },
+    {
+      "target": "sci:sha256:08a08ef7e69876056e76ddeefe02fd61577293f6129a7105a211bc993da9a549"
+    }
+  ]
+}
