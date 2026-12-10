@@ -1,0 +1,19 @@
+{
+  "title": "A registered dark template improves single-frame calibration on persistent detector detail",
+  "abstract": "In 13 held Hubble WFC3/UVIS maintenance pairs, a historical dark template reduced the normalized cost of choosing one reference exposure from two by 0.0331 on a 316-anchor persistent-detail mask and by 0.0901 on the 92 menus where it disagreed with raw detail energy. The mask and template were frozen using 2021 exposures before the disjoint 2025\u201326 holdout. The full-grid gain was 0.00016, and rotating template coordinates removed the persistent-detail advantage. When both candidate files could enter the correction, their average beat the attainable one-file reference on all 13 pairs.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CV"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:dc65dd76f7474b70da3ff7f9e1ac1daca517635a0e49c626f3a10c80b55160ad"
+    }
+  ]
+}
