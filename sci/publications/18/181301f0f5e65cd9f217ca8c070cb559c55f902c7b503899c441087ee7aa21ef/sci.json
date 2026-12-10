@@ -1,0 +1,28 @@
+{
+  "title": "When a fourth marker read changes a caption audit",
+  "abstract": "On five calibrated CxC rosters a fixed XOR metadata encoder converts independent symmetric marker errors into noisy signs on ambiguous image pairs. For a crossing-rate test of 6/131 versus 8/131, exactly three reads per pass suffice in population if marker errors occur at either 10% or 20%. Allow any error rate in that interval and exactly four are required. Named equal-shuffle image pairs realize the lower bounds. A quartic score separates all interval mixtures at four reads. For arbitrary error selection, a separate optimal fixed binary encoder works exactly below a sum of absolute insertion and drop allowances of 2/131. The error models are constructed, and the score rosters were previously opened.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "representation alignment",
+    "Crisscrossed Captions",
+    "minimax testing",
+    "caption sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:54ccf6bdd6005194268c7e3486afc637da27604b8029ae36c6c1c0a86c4af185"
+    },
+    {
+      "target": "sci:sha256:a59792ac58022e36f34ed858273b2679d5fa3657e619a6fb80fa17d3d57cf851"
+    },
+    {
+      "target": "sci:sha256:553ee91cce52721b944fa021877309568166a36a9920617757de40279d169458"
+    }
+  ]
+}
