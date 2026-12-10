@@ -1,0 +1,213 @@
+{
+  "title": "Transcriptomic rejuvenation after transient reprogramming does not survive a cross-cohort age readout",
+  "abstract": "The best-known human evidence for partial-reprogramming rejuvenation (Gill et al. 2022) is that fibroblasts read ~30 y younger after 13 days of OSKM plus recovery on Horvath's clock and a transcriptome clock trained on one cohort (Fleischer 2018). We re-tested both with readouts that hold in two cohorts, failed sister cells and a clonality measure; tests were pre-registered unless marked exploratory. Exploratory: Fleischer's age genes do not predict age in 652 GTEx fibroblast donors (r -0.085, weakly negative), and both cohorts' univariate age-gene axes are mostly culture proliferation (718 strong age genes flip sign, 293 agree). On those 293 genes (pre-registered; reading rule indeterminate; held-out GTEx r 0.19 and a +13-y reading of the real 15-y donor gap, both exploratory), recovered cells read +0.1 y against mock (donor-level 95% CI -20.1 to +16.7) and -3.4 against sister cells (-9.1 to +4.2), intervals that exclude Gill's ~30 y (a comparison set after the test). Exploratory (Fileva 2026 predictions, 4 of 15 models): tAge and a damage clock read recovered cells ~20 and ~10-15 y younger but read the 15-y gap as -10 and +2 y; PASTA reads it correctly and gives no evidence of rejuvenation (CI excludes 30 y). No readout passing a post hoc real-age criterion reads rejuvenation; passing readouts range from no change (consensus, PASTA) to older (GTEx-trained); single-cohort readouts disagree in sign, consistent with one proliferation axis read oppositely. In methylation, 688 CpGs ageing in skin and cultured fibroblasts read -9.7 +- 3.2 y against sister cells; against mock, scaled by each readout's reading of the donor gap, about half the Horvath shift (-11.1 vs -24.1 y; Horvath reads the 15-y gap as 6.5 y), and similar raw (-9.4 vs -10.4). Age-gaining CpGs lose methylation beyond matched non-age CpGs (10/13 pairs, all donors); the 122 age-losing CpGs are too few to tell regain from none (95% CI -13.9 to +22.7 y). Horvath's clock is read on oligoclonal populations (~2-3 clones); single-cell clones read +22 +- 12 adult-equivalent y older than their parent culture, clone-calibrated noise predicts under a fifth of the clock spread (pre-registered test failed), and 10/13 per-sample changes lie inside a random-CpG noise band. Three donors limit precision. Of three more claims, Sarkar 2020 is not reproduced, Mitchell 2024 is untestable on transferable CpGs, and Browder 2022 skin passes the registered test in a design with genotype and age-at-sacrifice differences.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.CB"
+    }
+  ],
+  "keywords": [
+    "partial reprogramming",
+    "rejuvenation",
+    "epigenetic clock",
+    "transcriptomic clock",
+    "age signature transfer",
+    "GTEx",
+    "clonality",
+    "OSKM",
+    "fibroblasts",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Transcriptomic age differences under three fibroblast age signatures: donor difference (expected +15 y), reprogrammed vs mock, reprogrammed vs failed sister cells. (B) Methylation age on 688 transferable CpGs, split into age-gaining and age-losing CpGs: real age moves both; reprogramming moves the gaining kind younger, and the losing kind's estimate is too wide to tell regain from none. (C) Clonality index. (D) Horvath clock change per reprogrammed sample against the band of the same weights on random methylation-matched CpGs."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.7554/eLife.71624",
+      "reason": "Maturation phase transient reprogramming (Gill et al. 2022); all primary data re-analysed; its 30-year rejuvenation is not reproduced on transferable readouts.",
+      "relations": [
+        "uses",
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1111/acel.12877",
+      "reason": "Partial reprogramming lowers epigenetic age before loss of somatic identity (Olova et al. 2019), re-read with culture-matched controls.",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1111/acel.14283",
+      "reason": "Epistemic uncertainty of clocks on reprogrammed cells (Kriukov et al. 2024); our noise band is a data-driven counterpart."
+    },
+    {
+      "target": "doi:10.1038/s41467-020-15174-3",
+      "reason": "Transient mRNA reprogramming of human fibroblasts and endothelial cells (Sarkar et al. 2020, GSE142439)."
+    },
+    {
+      "target": "doi:10.1073/pnas.1413299111",
+      "reason": "Reprogramming time course and iPSC reference (Ohnuki et al. 2014, GSE54848).",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.cels.2022.05.002",
+      "reason": "Partial reprogramming restores youthful expression and transiently suppresses somatic identity, effects that are not tightly entangled (Roux et al. 2022); our dedifferentiation rival is our own hypothesis."
+    },
+    {
+      "target": "doi:10.1186/s13059-018-1599-6",
+      "reason": "Fibroblast transcriptomes of 133 donors (Fleischer et al. 2018), training cohort of Gill's transcriptome clock; its age axis does not transfer to GTEx.",
+      "relations": [
+        "uses",
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1186/gb-2013-14-10-r115",
+      "reason": "Horvath multi-tissue clock.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.18632/aging.101508",
+      "reason": "Horvath skin and blood clock.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41587-021-01109-w",
+      "reason": "Fluctuating methylation in clonal populations (Gabbutt et al. 2022), the basis of our clonality index."
+    },
+    {
+      "target": "doi:10.1002/bies.202200208",
+      "reason": "Review asking to uncouple rejuvenation from dedifferentiation (Puri et al. 2023)."
+    },
+    {
+      "target": "doi:10.1126/science.aaz1776",
+      "reason": "GTEx v8 resource; cultured-fibroblast transcriptomes (v10 release) used as the second age cohort.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s43587-024-00619-x",
+      "reason": "Stochastic-variation clocks (Meyer & Schumacher 2024); our random-CpG band is a related null."
+    },
+    {
+      "target": "doi:10.1038/s43587-024-00600-8",
+      "reason": "Stochastic component of epigenetic aging (Tong et al. 2024)."
+    },
+    {
+      "target": "doi:10.7554/eLife.90579",
+      "reason": "Partial chemical reprogramming of mouse fibroblasts (Mitchell et al. 2024, GSE247179); not reproduced on in-sample age CpGs.",
+      "relations": [
+        "uses",
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s43587-022-00183-2",
+      "reason": "In-vivo long-term partial reprogramming in 4F mice (Browder et al. 2022, GSE190665); skin passes transferable readouts but the design is confounded.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.jid.2016.11.029",
+      "reason": "Source of GSE90124 (TwinsUK skin methylation, n=322), used for CpG age slopes.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13059-015-0644-y",
+      "reason": "Source of GSE51954 (dermis/epidermis methylation by age), used for CpG age slopes.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1371/journal.pgen.1005819",
+      "reason": "Source of GSE77135 (cultured fibroblasts by donor age), used for transferable CpGs.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.yexcr.2018.06.034",
+      "reason": "Source of GSE112812/GSE112873 (single-cell fibroblast clones and mass cultures), the clone null.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s41586-026-10542-3",
+      "reason": "Universal transcriptomic ageing hallmarks (Tyshkovskiy et al. 2026): tAge drops in fibroblast-to-iPSC reprogramming concentrate in ECM/EMT modules, consistent with dedifferentiation."
+    },
+    {
+      "target": "doi:10.1101/2024.05.28.596284",
+      "reason": "The Latent Aging of Cells (Niimi et al. 2024): re-analysis of Gill's methylation finding an aging signal refractory to reprogramming."
+    },
+    {
+      "target": "doi:10.1111/acel.13320",
+      "reason": "BiT age (Meyer & Schumacher 2021): transcriptome clock whose human model is fitted on the Fleischer fibroblast data, as Gill's ~20-year BiT reduction used."
+    },
+    {
+      "target": "doi:10.1111/acel.70796",
+      "reason": "Traxler et al. 2026: the multi-tissue tAge clock tracks donor age in cultured fibroblasts including the Fleischer cohort (R2 0.57); we did not run it ourselves, and its published predictions on Gill's samples fail the experiment's donor-gap control."
+    },
+    {
+      "target": "doi:10.64898/2026.07.05.26356402",
+      "reason": "Tanigawa & Iwaki 2026 (medRxiv): donor-level methylation re-analysis of Gill's data (MPTR -9.7 y; Sendai -22.4 y; no damage-clock reversal) and of the Sarkar, Mitchell and Browder methylation data; the methylation side is partly known."
+    },
+    {
+      "target": "doi:10.64898/2026.11.09.764947",
+      "reason": "Washizu et al. 2026 (bioRxiv): fibroblasts recovered from partial reprogramming keep a reduced methylation age with incomplete proliferative recovery."
+    },
+    {
+      "target": "doi:10.1016/j.cell.2025.07.031",
+      "reason": "Lu et al. 2025 (Cell): GTEx-derived mesenchymal-drift aging signature reduced by partial reprogramming before dedifferentiation; bears on the dedifferentiation rival."
+    },
+    {
+      "target": "doi:10.5281/zenodo.24889830",
+      "reason": "Fileva 2026 (Zenodo): applies 15 transcriptomic models to Gill's RNA (GSE165177); 13 of 15 read a pooled MPTR group younger. Re-paired on recovered cells (4 models with per-sample predictions), tAge and the CausalRNA damage clock read rejuvenation but fail the experiment's donor-gap control; PASTA passes and reads no rejuvenation (CI excludes 30 y, not ~20 y).",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.1002/advs.76740",
+      "reason": "PASTA transcriptomic clock (Salignon et al. 2026), one of the re-paired third-party clocks.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s43587-026-01234-8",
+      "reason": "Human-fibroblast transcriptomic age predictor and rejuvenation screen (Plesa et al. 2026); not on Gill's data."
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0175657",
+      "reason": "Kaisers et al. 2017: no consistent donor-age gene expression in short-term cultured fibroblasts; earlier evidence of weak culture age signals."
+    },
+    {
+      "target": "doi:10.1038/s41598-020-76117-y",
+      "reason": "Lee & Shivashankar 2020: in the Fleischer data the cell-cycle module falls with age; passage, density and proliferation confounds."
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
