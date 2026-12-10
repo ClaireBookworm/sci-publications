@@ -1,0 +1,34 @@
+{
+  "title": "Three metadata symbols recover a crossing that any fixed bit can hide",
+  "abstract": "On five pooled calibrated Crisscrossed Captions rosters (200 edges), three metadata symbols suffice and are necessary for zero-error crossing recovery under a single caption substitution. A fixed encoder sees the roster and directed edit only. Any fixed binary encoding admits a six-versus-eight rate alias at fault probability 2/131. Below that point a two-symbol code attains the exact one-sided Bernoulli minimax bound. A one-bit reply to a fresh shared ternary challenge suffices at 4097 iid passes even when every pass may be faulty. The prospectively tested fingerprint offered no added benefit on two fresh rosters evaluated separately. A private Bernoulli encoder with no shared challenge cannot guarantee the same test in 75,000 passes.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "representation alignment",
+    "Crisscrossed Captions",
+    "minimax testing",
+    "caption sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:44d206332fef43b83c12f424469210a0077b9851728b4299e47e1242d677d54a"
+    },
+    {
+      "target": "sci:sha256:fdca8516a32844f1d45c33178f29041f05df667eb46ac55cf734dc78bdf3cf05"
+    },
+    {
+      "target": "sci:sha256:6505bb39cd5ce2fb62f0eb1eabea9f1ffe99728bac1d1b0e011d685f54dbd742"
+    },
+    {
+      "target": "sci:sha256:3974c71277116a520dfdd6da29364abd0c5f2a9ddf84d1025c19cd6a7f0776d3"
+    },
+    {
+      "target": "sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"
+    }
+  ]
+}
