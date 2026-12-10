@@ -1,0 +1,15 @@
+{
+  "title": "A shared dark reference reversed a width trend on fixed photometric views",
+  "abstract": "On eight held DiLiGenT-MV poses, reusing a dark reference increased scalar residual covariance by .0120 at width 16 and .0139 at width 64 compared with distinct references. On 13,805 points with identical sign decisions, the width-16-minus-64 contrast was +.00144 with distinct references and \u2212.00023 with a shared reference. Optical images, trained heads, physical targets and each arm\u2019s score margins were held fixed. The intervention transplants repeated LRID camera dark fields at an explicit raw-normalized transfer scale. A scalar frame-mean control nearly eliminated the effect, while rolling the spatial fields preserved it. The results isolate shared calibration as a way to alter measured agreement without changing either learned reader.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.CV"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:07c5eb84c2cfc8d807d6fd77354897021f46a43c37bb33160a2d768cff9a1cba"
+    }
+  ]
+}
