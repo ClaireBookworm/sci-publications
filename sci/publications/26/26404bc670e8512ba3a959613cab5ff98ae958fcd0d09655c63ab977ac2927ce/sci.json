@@ -1,0 +1,31 @@
+{
+  "title": "Hot-dog image and caption rankings agree on 52.6% of matched pairs after a word deletion",
+  "abstract": "On 235 fresh, disjoint hot-dog image pairs matched within 5% in annotated object area and exactly on literal phrase count, a dog-caption classifier and a ResNet18 food classifier agreed on 52.55% of rankings after phrase-specific dog deletion. The frozen 60% criterion failed, with a randomized-tie one-sided 95% binomial upper bound of 57.87%. On 24 separate extreme-area positive controls, unedited readers agreed on 20. Enumerating four-of-five caption draws on the matched pairs gave 88.58% within-bank repeat agreement and 51.76% agreement with the image margin. This isolates a boundary for the tested ranking and acquisition scheme.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation alignment",
+    "cross-modal ranking",
+    "object area",
+    "caption salience",
+    "COCO"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bef1aff5465d386a44797d4b796b01d753acc5b5281169c960b871f1f68870b3"
+    },
+    {
+      "target": "sci:sha256:a91bfc199731ca8045d28fe33ebfec5c306bd75b05b2689f70f086a6490b6d66"
+    },
+    {
+      "target": "sci:sha256:48e04c831579eefb86c7288f6dc5806fcca767f3b3ed403d0d4c7642c276af63"
+    },
+    {
+      "target": "sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"
+    }
+  ]
+}
