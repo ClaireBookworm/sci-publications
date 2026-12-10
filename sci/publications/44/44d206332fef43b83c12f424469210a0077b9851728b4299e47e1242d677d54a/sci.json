@@ -1,0 +1,31 @@
+{
+  "title": "One copied caption can erase a crossing contrast",
+  "abstract": "On an image-disjoint 40-edge Crisscrossed Captions replication, five shuffled paired reads exhausting the caption banks recover each image-decision crossing at fixed caption heads. Four reads can coincide on opposite signs. One targeted substitution on a named crossing edge exactly mimics a noncrossing edge on the entire observed sequence. Under iid edge draws and at most one silent caption substitution per faulty pass, crossing rates at most 6/131 and at least 8/131 are identifiable exactly below a population fault probability of 2/131. At fault probability 1/131 the exact .05/.80 minimax budget is 4,956 passes. This finite-bank result conditions on a calibrated complete candidate catalog.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "representation alignment",
+    "Crisscrossed Captions",
+    "minimax testing",
+    "caption sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fdca8516a32844f1d45c33178f29041f05df667eb46ac55cf734dc78bdf3cf05"
+    },
+    {
+      "target": "sci:sha256:6505bb39cd5ce2fb62f0eb1eabea9f1ffe99728bac1d1b0e011d685f54dbd742"
+    },
+    {
+      "target": "sci:sha256:3974c71277116a520dfdd6da29364abd0c5f2a9ddf84d1025c19cd6a7f0776d3"
+    },
+    {
+      "target": "sci:sha256:a7efc72ad040e979487ab5dd744d08e93e4bf4113f90c3f1efda5b4442461fbc"
+    }
+  ]
+}
