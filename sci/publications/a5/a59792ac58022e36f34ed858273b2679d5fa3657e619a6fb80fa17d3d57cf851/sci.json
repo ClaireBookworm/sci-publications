@@ -1,0 +1,25 @@
+{
+  "title": "When must a caption collector commit before answering a random challenge?",
+  "abstract": "On five calibrated Crisscrossed Captions rosters, the population test of crossing rates 6/131 versus 8/131 survives a challenge-dependent minority of passes exactly below 3/262. If challenge and crossing label are independent, the sharp threshold is 2/131. The equal-law example at equality already commits the actual edge before the challenge. Committing both the edge and whether a substitution will occur restores a binary event with probability p/3 even when the substituted caption is chosen after seeing the challenge on every faulty pass. At 4097 iid passes the resulting count test achieves .05 size and .80 power. These finite-catalog proofs use frozen learned scores and do not estimate natural timing faults.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "representation alignment",
+    "Crisscrossed Captions",
+    "minimax testing",
+    "caption sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:553ee91cce52721b944fa021877309568166a36a9920617757de40279d169458"
+    },
+    {
+      "target": "sci:sha256:44d206332fef43b83c12f424469210a0077b9851728b4299e47e1242d677d54a"
+    }
+  ]
+}
