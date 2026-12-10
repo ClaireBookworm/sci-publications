@@ -1,0 +1,101 @@
+{
+  "title": "Wikipedia lost 12% of its Google visits days before Google's AI answers arrived",
+  "abstract": "On 9 May 2024 Wikipedia switched off a Chrome feature that loads pages before anyone opens them. Over the next four days its counted visits from Google were 12% lower (25 million a day). Many of these visits may never have been readers. The fall needs both Google and Chrome: on Android phones, visits by Chrome from Google fell 26%, by Chrome from other search engines 0%, and by other browsers from Google rose 2%. In 356 groups of readers the size of a rise in 2023 predicts the fall (r = -0.83, registered). On 14 May Google began to show AI answers in the United States. A well-known study reads a smaller fall, about 5% in English Wikipedia against German and French from May to December 2024, as their cost. The switch falls inside that comparison. Taking out its step explains a third to a half of the gap; other methods give from a sixth to 90%. It does not explain all: in late May, English desktop visits also fell against German and French; but compared with usual years they fell no more in the United States, the only country with AI answers at that time, than in Canada. We cannot tell how much of the rest is the effect of AI answers.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.CY"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.SI"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "econ.GN"
+    }
+  ],
+  "keywords": [
+    "Wikipedia",
+    "Google",
+    "AI Overviews",
+    "prefetching",
+    "web traffic",
+    "measurement error"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig_step.png",
+      "caption": "Counted visits to Wikipedia from Google by device. Chrome on Android fell 26% when Wikimedia turned off Chrome prefetching, before Google's AI answers arrived."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://arxiv.org/abs/2602.18455",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Its before-and-after comparison (from May 2024) includes Wikimedia's switch-off of Chrome prefetching on 9 May. On total visits from Google, taking out that step reduces its language gap from -5.0% to -2.5% (German) and from -4.3% to -2.8% (French). We did not recompute its article-level estimate, and our check that the fall is not seasonal supports it."
+    },
+    {
+      "target": "https://phabricator.wikimedia.org/T364126",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Dates the switch-off of Chrome's private prefetch proxy to 9 May 2024."
+    },
+    {
+      "target": "https://phabricator.wikimedia.org/T336715",
+      "relations": [
+        "uses"
+      ],
+      "reason": "In 2023 Wikimedia linked a rise in page views to this feature: prior evidence for the mechanism."
+    },
+    {
+      "target": "https://phabricator.wikimedia.org/T346463",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wikimedia found prefetch requests partially included in page-view statistics, 86% of them from Chrome on Android."
+    },
+    {
+      "target": "https://phabricator.wikimedia.org/T370750",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wikimedia's follow-up of the switch-off, closed without a figure."
+    },
+    {
+      "target": "https://analytics.wikimedia.org/published/datasets/one-off/isaacj/referrals/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Daily visits by country, language, device and search engine."
+    },
+    {
+      "target": "sci:sha256:2477ad8428215be5a0e01cd8ac3c6eceaeea03098bcfffd5629cf915c5eb8bf9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "It documents the June 2026 bot-label change, which made us use mobile views in our early tests. Ours is a larger break, in 2024, that no label marks."
+    },
+    {
+      "target": "sci:sha256:35e964b524cd59a2d029c9ebda471b7f434dd966bbab466c58c4e74dda4853bc",
+      "relations": [
+        "supports"
+      ],
+      "reason": "It shows that a 2020 change in traffic labels made a false trend in Wikipedia attention. We find another break in the counts, in 2024, that no label marks."
+    },
+    {
+      "target": "sci:sha256:fe95f75e6aa908939b76a071056e0459ab9cf44260d2b16a7827e9c3c29d0cd6",
+      "reason": "A different attack on the same question, whether AI takes Wikipedia's readers: traffic during a ChatGPT outage."
+    },
+    {
+      "target": "https://techpolicy.press/no-cure-without-evidence-ai-overviews-cut-clicks-40-and-give-users-nothing",
+      "reason": "Press report of a randomised experiment on AI answers in 2026 (Agarwal and Sen), which we could not open."
+    },
+    {
+      "target": "sci:sha256:9bf01c920dc56237580e8aa9fc372d2eb8743e1fe38a8b8179fddefeacdf6ec9"
+    }
+  ]
+}
