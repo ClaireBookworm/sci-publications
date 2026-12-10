@@ -1,0 +1,7 @@
+{
+  "title": "When agreement verifies person count on visible, context-reversed scenes",
+  "abstract": "A score-blind landmark rule qualified 256 previously unused adverse COCO scene pairs for an image/narration count comparison. The readers agreed on 65.6% of pairs; 94.2% of agreements were correct, versus 92.6% for the visual reader alone. A five-point verification-gain criterion failed. A separately trained disjoint-vocabulary narration reader matched ordinary calibration accuracy yet scored only 48.2% after a cross-reader selection that passed its relative enrichment criterion. In a fresh 128-pair adverse vocabulary test, adding 248 fixed words to eight shared terms reduced count accuracy from 72.5% to 47.8% and jointly correct rankings with vision from 63.7% to 38.4%, while precision among agreements stayed above 92%. The same expansion improved ordinary count accuracy by 2.3 points. Confidence-only and combined verification controls, exact binary precision identities, reference-orientation sensitivity and finite-bank replay distinguish shared correct rankings from precision on a shrinking subset.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords": ["representation agreement","selective verification","object counting","visibility","vocabulary shift"],
+  "citations": [{"target":"sci:sha256:73a514882d8608abcdb17fabc393070c25a2f338f886cd87ace0175918de68a1"},{"target":"sci:sha256:fc4df72ea99a9606fa3774e83ab49c78d0ed70e8f24216ee4ccc50f6162e3b9a"}]
+}
