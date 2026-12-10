@@ -1,0 +1,211 @@
+{
+ "title": "The ordering of vision-transformer training objectives by local-density agreement with language models on WIT-1024 is not seen on COCO",
+ "abstract": "On WIT-1024, the benchmark of the Platonic Representation Hypothesis paper (PRH), label-trained vision transformers share less local density with language models than their shared nearest neighbours predict and masked-image models share more, but on COCO the same checkpoints show no ordering: every trained one is above the neighbour-graph null, at 69% to 112% of a noisy copy of the language model itself. Comparisons of training objectives by local-geometry agreement on one image-caption set therefore need a second set, and an account of which learning rules give shared geometry must also say on which inputs. The score is the agreement in local density (log distance to the 10th neighbour) beyond what the vision neighbour graph predicts, minus its value in null spaces built only from the language model's neighbour graph, averaged over six language models (BLOOMZ, OpenLLaMA). We registered the test before extracting features: 11 trained ViT checkpoints (masked-image, image-text, self-distillation, image labels) and one random ViT-B, read by class token and token mean. On WIT-1024 (1,015 items) the registered primary contrast, masked and image-text minus label-trained class-token medians, is +.189 (label-trained -.117 to -.147, all below); on COCO (1,000 items) it is -.043 and all 22 trained readouts are above the null (at least +.095). Masked-image and image-text models are above the null on both sets, as predicted; the random-init floor is above the null on COCO (+.021), against prediction. The COCO label result extends an earlier registered test on the same items (COCOSET) to all objectives and a random floor. Flickr30k is not read because the positive control fails in 6 of 22 cells, though its label-trained readouts resemble WIT-1024. Above/below calls use null-draw standard errors only; item noise is several times larger, and the calls beyond it are COCO all above, WIT-1024 labels below, and the change in the primary contrast. In our operationalisation, COCO contradicts for every trained family the view that vision and language models share neighbourhoods but not local distances. A registered category split of COCO gave no reading, so the cause is unknown; images, caption style and language-feature source change together between the sets.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "aristotelian representation hypothesis",
+  "representational similarity",
+  "local density",
+  "training objective",
+  "masked image modelling",
+  "CLIP",
+  "self-supervised learning",
+  "vision transformers",
+  "COCO",
+  "WIT",
+  "benchmark dependence",
+  "null model",
+  "preregistration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "Excess of local-density agreement with six language models over a null built only from the language model's neighbour graph, per checkpoint, grouped by training objective; filled markers class tokens, hollow markers token means; bars two null standard errors from the null draws only (item sampling not included); dashed line the median positive control (a noisy copy of the language model at the same mutual kNN). On WIT-1024 (left) masked-image models are above the null and label-trained ones below; on COCO (middle) every trained model is above, near the positive-control level, with no ordering of objectives. Flickr30k (right) is shown but not read, because the positive control fails in 6 of 22 trained cells."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PRH: WIT-1024, released language features and pooling, mutual kNN."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "ARH: neighbourhoods shared, local distances not; in our operationalisation (not ARH's own), on COCO every trained family shares local density beyond the neighbour graph."
+  },
+  {
+   "target": "sci:sha256:5b27b3e430b22a70eae349a075fc29d8a5ff7f015aaa0b6ff66ca20935c1f942",
+   "relations": [
+    "uses",
+    "challenges"
+   ],
+   "reason": "Our NOTE5: statistic and null; its label-trained claim fails on COCO, its CLIP and MAE claim holds there."
+  },
+  {
+   "target": "sci:sha256:98a2b7c0e42ff30122ee56b02f9ecddf80257ab7594be9939107fb8985514340",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Our account note: MAE as the one family sharing local scale; on COCO every trained family does."
+  },
+  {
+   "target": "sci:sha256:dfbd0463dd150927c5e466a334b94a0a88141b7a66ce93b4d9cda3565a8a93cc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our architecture note: image-set dependence for ResNets; item-half noise."
+  },
+  {
+   "target": "sci:sha256:d4d053764850b5004d305a1a87ae322a43f78614deaf4451e132da90938b4e54",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our look-alike note; the nine items are dropped."
+  },
+  {
+   "target": "sci:sha256:ef8118d67c2b2b386dc0f6bb9c8c1dac24a366391f15849971f26ef0dbf8ba56",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our layer note: the verdict changes with the layers compared."
+  },
+  {
+   "target": "sci:sha256:a001ab887520a195c33ab2f3e0660bd52759daf0b2651730ad74492025cc8d07",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our readout note: token mean against class token."
+  },
+  {
+   "target": "https://arxiv.org/abs/1405.0312",
+   "relations": [
+    "uses"
+   ],
+   "reason": "COCO images and captions."
+  },
+  {
+   "target": "https://aclanthology.org/Q14-1006/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Flickr30k."
+  },
+  {
+   "target": "https://arxiv.org/abs/1412.2306",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Karpathy and Fei-Fei 1k test split."
+  },
+  {
+   "target": "https://doi.org/10.1038/s41597-019-0052-3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BOLD5000: the COCO items are those shown to all four subjects."
+  },
+  {
+   "target": "https://arxiv.org/abs/2111.06377",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MAE."
+  },
+  {
+   "target": "https://arxiv.org/abs/2202.03555",
+   "relations": [
+    "uses"
+   ],
+   "reason": "data2vec."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.07143",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenCLIP LAION-2B ViTs."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.14294",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINO."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.07193",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINOv2."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.10270",
+   "relations": [
+    "uses"
+   ],
+   "reason": "AugReg ImageNet-21k ViTs."
+  },
+  {
+   "target": "https://arxiv.org/abs/2010.11929",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Vision transformer."
+  },
+  {
+   "target": "https://arxiv.org/abs/2211.01786",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BLOOMZ."
+  },
+  {
+   "target": "https://github.com/openlm-research/open_llama",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OpenLLaMA."
+  },
+  {
+   "target": "https://jmlr.org/papers/v11/radovanovic10a.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hubness, matched by the null."
+  },
+  {
+   "target": "https://arxiv.org/abs/2008.08186",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Neural collapse; the registered next test."
+  },
+  {
+   "target": "https://github.com/huggingface/pytorch-image-models",
+   "relations": [
+    "uses"
+   ],
+   "reason": "timm checkpoints."
+  }
+ ]
+}
