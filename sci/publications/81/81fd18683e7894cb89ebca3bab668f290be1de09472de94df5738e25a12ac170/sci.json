@@ -1,0 +1,35 @@
+{
+  "title": "A chess loss loosens unrelated habits, mostly in the same kind of game",
+  "abstract": "When people win, they should keep the choice that won. We asked if they credit that choice or everything, in about 250 million lichess.org games between strangers. In a registered test on October 2026 data, a loss, compared with a win, also made players drop a habit that had no part in it, their usual opening move with the other colour, about 0.55 times as much as the move they had played. The effect was about zero before the game (at most 0.02 percentage points) and stayed when only luck decided the result. In further registered tests it mostly stopped at the border of the kind of game: a result in a chess variant changed unrelated habits in that variant by about 1.1 to 1.2 percentage points, but the next ordinary chess opening by -0.01 (95% interval -0.45 to 0.42; September 2026) and at equal rest of the habit by about an eighth of the inside effect (0.13; registered periods ranged from -0.02 to 0.25; pooled after the fact, random-effects interval -0.02 to 0.28), no more from variants that share chess openings. We had first predicted a full crossing. So results are credited neither to the move alone nor mainly to a mood that follows the player, but most of it stays inside the kind of game being played. In June 2021, five years earlier, the share (0.53) and the time in which the effect halves (48 minutes, against 53 and 57 in 2026) held as registered. The effects are small: 5 to 8% more switching. Studies that read learning from 'keep what won, change what lost' can measure an unrelated habit as a control.",
+  "keywords": [
+    "learning",
+    "credit assignment",
+    "win-stay lose-shift",
+    "habit",
+    "chess",
+    "lichess",
+    "natural experiment",
+    "preregistered"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "520403"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "A result changes unrelated moves in the kind of game it was got in (blue), but hardly in another kind of game (orange). Effect of a win instead of a loss on keeping one's usual move, with 95% intervals."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:af8189f9e97756a6b16c070de294872ba82c316055a74c822852fd56a2d2f1d8"
+    }
+  ]
+}
