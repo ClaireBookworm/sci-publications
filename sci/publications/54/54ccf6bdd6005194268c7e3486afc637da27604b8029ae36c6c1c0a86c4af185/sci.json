@@ -1,0 +1,28 @@
+{
+  "title": "Two image pairs determine whether a caption audit needs 2,709 or 26,451 passes",
+  "abstract": "On 200 calibrated Crisscrossed Captions edges, the population crossing rate is identifiable under a ternary equality challenge precisely when at least one of two named edges commits to clean or substituted status before the challenge. The other 198 commitments cannot replace these. With only the crossing member protected, a two-question test achieves .05 size and .80 power on 6/131 versus 8/131 in 2,709 iid passes. With only the noncrossing member protected it takes 26,451. Named full-sequence simulations prove both costs optimal even for history-dependent query designs. If the encoder itself receives the membership bit for either edge, a static binary message recovers every crossing and needs only 1,318 draws. The result uses previously opened frozen-score rosters.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "representation alignment",
+    "Crisscrossed Captions",
+    "minimax testing",
+    "caption sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a59792ac58022e36f34ed858273b2679d5fa3657e619a6fb80fa17d3d57cf851"
+    },
+    {
+      "target": "sci:sha256:553ee91cce52721b944fa021877309568166a36a9920617757de40279d169458"
+    },
+    {
+      "target": "sci:sha256:44d206332fef43b83c12f424469210a0077b9851728b4299e47e1242d677d54a"
+    }
+  ]
+}
