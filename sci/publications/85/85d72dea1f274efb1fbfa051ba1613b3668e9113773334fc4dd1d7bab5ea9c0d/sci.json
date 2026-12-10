@@ -1,0 +1,28 @@
+{
+  "title": "Chair-count readers agree on 43 of 60 adverse pairs and are jointly wrong on 39",
+  "abstract": "Readers trained on separate images and captions to recover one versus multiple annotated chairs achieved 72.9% and 67.7% correctness on 155 area- and naming-matched COCO validation pairs. On 80 new blocks crossing count and an independently fitted co-object score, both rankings reversed when context predicted the wrong count. A 60-block fresh replication restricted the count to one or exactly two and matched the second-chair area across double-chair scenes. On adverse pairs agreement was 71.7%, while visual and caption count accuracies were 30.0% and 11.7%. Of 43 agreements, four were correct. An exact diagonal comparison identifies blocks where the context contrast dominates the count contrast throughout a finite caption bank. A targeted smaller-chair masking test missed its preregistered effect threshold.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation alignment",
+    "object counting",
+    "contextual bias",
+    "caption repeats",
+    "COCO"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:26404bc670e8512ba3a959613cab5ff98ae958fcd0d09655c63ab977ac2927ce"
+    },
+    {
+      "target": "sci:sha256:bef1aff5465d386a44797d4b796b01d753acc5b5281169c960b871f1f68870b3"
+    },
+    {
+      "target": "sci:sha256:a91bfc199731ca8045d28fe33ebfec5c306bd75b05b2689f70f086a6490b6d66"
+    }
+  ]
+}
