@@ -1,0 +1,25 @@
+{
+  "title": "When longer caption-marker rereads beat collecting more image pairs",
+  "abstract": "For four rereads of a fixed caption marker with conditional error between 10% and 20%, a six/eight crossing-rate test is identifiable exactly below a state-dependent cache cap of 0.180097460444631 (certified to within 1e-12). An exact quartic and a seven-atom full-law witness certify this threshold on a calibrated CxC score bank. At an 18% cap, even 29,308,212 iid four-read passes can fail a .05-size, .80-power requirement. Forty reads on 40,000 iid passes suffice. At a 25% cap an explicit pair has identical infinite reply streams, while below 25% some finite pass length suffices. The cache schedule and edge populations are controlled constructions.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat calibration",
+    "representation alignment",
+    "Crisscrossed Captions",
+    "minimax testing",
+    "caption sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:181301f0f5e65cd9f217ca8c070cb559c55f902c7b503899c441087ee7aa21ef"
+    },
+    {
+      "target": "sci:sha256:54ccf6bdd6005194268c7e3486afc637da27604b8029ae36c6c1c0a86c4af185"
+    }
+  ]
+}
