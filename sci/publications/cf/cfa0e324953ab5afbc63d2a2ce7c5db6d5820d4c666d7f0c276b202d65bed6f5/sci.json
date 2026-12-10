@@ -1,0 +1,7 @@
+{
+  "title":"A pooled omission count suffices for a caption audit with dependent panel pairs",
+  "abstract":"On a fixed 100-scene PASCAL bank, 16,000 independent pairs of five-caption panels suffice to distinguish a qualifying rate of at most 3% from one of at least 7%, allowing arbitrary within-pair dependence. Both panels must be committed before independent 2:1 omissions. The reader uses the named quartets, archived old counts, 16 complete scenes and the sum of two missing-heavy tags. Exact finite certificates give size at most .04475 and power at least .8242544. Without the pooled tag, identical ordinary logs first become possible at high-side mixed-length mass .03554528. A persistent picker regime across batches can limit power to 25/196 with identical one-batch marginals.",
+  "keywords":["repeat calibration","hypothesis testing","partial identification","paired observations"],
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "citations":[{"target":"sci:sha256:c497d7a4199e815077630e791c88923d4faaf9f17da842fa3deb1a4101929ac7"},{"target":"sci:sha256:8f6ccfc0c6a72b3653649a22f2faaef7f1b2816e60e0d1d78e8cb9bbda9797b8"},{"target":"sci:sha256:2efa3e37813f8f686369ad296e803cbfb6b58f60b66c17fccb5f7b0e7a061bf9"},{"target":"sci:sha256:4955c224430a513210383fa09ebb5a6b0454575d4aa90e43f3d5d8d12dc0d448"},{"target":"sci:sha256:600b442965b7b5440f38990177df89f3205fe9767447a54b2bc16be03d34c5b3"}]
+}
