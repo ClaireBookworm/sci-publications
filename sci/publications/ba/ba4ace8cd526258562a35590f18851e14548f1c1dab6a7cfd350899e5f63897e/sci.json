@@ -1,0 +1,7 @@
+{
+  "title":"Crop ownership and shared person-count order under identical proposals",
+  "abstract":"Paired one- and two-person COCO scenes each received an identical set of pixel rectangles, with complementary labels indicating which scene nominated each rectangle. On 128 untouched pairs an independent appearance gate identified proposal ownership with 69.4% accuracy against an exact 50% coordinate-only baseline. Joint count correctness with a separately acquired caption was 51.6% versus 52.3% under the common geometry rule. On 181 adverse stress pairs, complementary assignment improved ownership by 8.8 points but reduced joint count correctness by 3.6 points. An exact finite bound gives possible and forced count decisions at a fixed gate error budget. Swapping pixels exterior to paired person masks changed joint accuracy for a count-trained pooled readout by −15.2 points on ordinary pairs and +6.1 on adverse pairs. Training on common backgrounds failed a frozen rescue on new unedited images, reaching 50.6% joint versus 53.0% for the unaugmented fit on 83 pairs with reversed relative context.",
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords":["representation agreement","object counting","proposal selection","background dependence","partial identification"],
+  "citations":[{"target":"sci:sha256:2662b2d29e9c4481a0d7d9a6dad7d5e8f092f7ef724d452e0579a29ea70ff8f1"},{"target":"sci:sha256:3e1299a9a76d9a9087f2853acfa1776052662d12a32243c6a54d783581a4a5fb"}]
+}
