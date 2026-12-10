@@ -1,0 +1,185 @@
+{
+  "title": "Most accelerated-aging calls of an epigenetic clock benchmark vanish under basic correction",
+  "abstract": "ComputAgeBench (KDD 2025) ranks epigenetic clocks by how often patients with 19 'aging-accelerating conditions' read older than controls. We reproduced its case-control task exactly (41 GEO data sets, 13 clocks, 84 detections) and re-tested it with age, sex and white-cell mix held, each person counted once and independent cohorts only (pre-registered; later corrections labelled post hoc). Of the 84 detections, 64 survive holding age and sex, 35 adding cell mix (47 to 52 with coarser cell models), 31 the full correction and 27 with smoking methylation also held; age-trained clocks detect almost nothing even unadjusted. Genotype-like CpGs show the data repeat people: the three Parkinson's blood sets are one cohort, an HIV set's controls are participants of that Parkinson's study, 176 HIV patients enter twice, and two 'monocyte' sets mix cell types. GrimAgeV2, which keeps most detections, only partly tracks the patients' smoking methylation (Spearman 0.45 on CpGs it does not use, below the registered 0.50 bar; 0.69 on unseen contrasts, bar 0.40 met), and a placebo 'clock' of chronological age plus a smoking score beats 9 of 13 published clocks. The cases-only task 'detects accelerated aging' in 30 of 40 healthy groups. Hiding five years of real age in half of the controls of seven cohorts, cell-adjusted models keep 94 to 100% (median) of this ordinary between-person aging; this does not test whether a disease's own shift in cell mix is aging, and Down syndrome replicates on age-trained clocks only without cell terms. Across 16 conditions, only HIV reads older on both age-trained (nominally; Horvath 1.3 y) and mortality-trained clocks, counting a replication only when no cohort reads significantly younger (post hoc); with chip fixed effects where GEO gives chip IDs (post hoc) its pooled Horvath effect stays positive (1.2 y [0.2, 2.2]) but only one age-trained clock replicates by our rule; rheumatoid arthritis, schizophrenia, psychosis, Crohn's disease and smoking read older only on mortality-trained clocks, and the largest RA cohort's effect halves with chip fixed effects. Smoking and CRP methylation explain a quarter of 18 unseen clocks' disease effects (registered bar failed). We ship the corrected benchmark and a tool that re-tests any clock both ways.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "epigenetic clock",
+    "benchmark",
+    "accelerated aging",
+    "replication",
+    "cell composition",
+    "smoking",
+    "GrimAge",
+    "PhenoAge",
+    "data provenance",
+    "DNA methylation"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Contrasts where cases read older per clock: benchmark statistic (open) vs corrected (filled; age, sex, cells held, one sample per person, independent cohorts). (B) Per corrected contrast, case-control methylation loss at 10 smoking CpGs not used by GrimAge against the adjusted case effect of GrimAgeV2 (rho .45) and HorvathV2 (rho .08). (C) Corrected pooled case effect per condition and clock; dots mark 95% CIs excluding 0."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1101/2024.06.06.597715",
+      "reason": "Preprint of the benchmark (methods, leaderboard Table 1).",
+      "relations": [
+        "challenges"
+      ]
+    },
+    {
+      "target": "doi:10.18632/aging.101684",
+      "reason": "GrimAge, whose DNAm pack-years component carries much of its condition signal here."
+    },
+    {
+      "target": "doi:10.18632/aging.204434",
+      "reason": "GrimAge version 2, top of the corrected leaderboard; its condition effects partly track smoking methylation.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.18632/aging.101414",
+      "reason": "PhenoAge; its benchmark lead depends on white-cell mix."
+    },
+    {
+      "target": "doi:10.1093/infdis/jiv277",
+      "reason": "HIV clock acceleration (GSE67751); its controls are participants of the PEG Parkinson's study."
+    },
+    {
+      "target": "doi:10.18632/aging.100859",
+      "reason": "Parkinson's clock acceleration in the PEG cohort, which supplies the three PD blood sets of the benchmark."
+    },
+    {
+      "target": "doi:10.1016/j.molcel.2016.03.019",
+      "reason": "HIV methylome and biological age (GSE67705); in our correction HIV reads older on mortality-trained clocks and, as a pooled effect, on Horvath's clock (rule-based age-clock replication does not survive chip adjustment).",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1016/S2352-3018(21)00006-0",
+      "reason": "Clock changes after ART in the NEAT001 trial, whose pre/post samples (GSE217633) the benchmark counts as separate cases."
+    },
+    {
+      "target": "doi:10.1038/ncomms13507",
+      "reason": "IBD methylation study whose multi-cell-type samples (GSE87640) the benchmark labels as monocytes."
+    },
+    {
+      "target": "doi:10.1038/nbt.2487",
+      "reason": "Largest RA cohort (GSE42861): Horvath and Hannum read patients younger, GrimAge older."
+    },
+    {
+      "target": "doi:10.1038/ncomms6366",
+      "reason": "MESA monocytes and CD4 cells of the same people (GSE56046, GSE56581)."
+    },
+    {
+      "target": "doi:10.1038/s41467-021-27864-7",
+      "reason": "12-cell blood reference used for deconvolution.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1186/gb-2013-14-10-r115",
+      "reason": "Horvath pan-tissue clock.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.molcel.2012.10.016",
+      "reason": "Hannum clock.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s43587-023-00557-0",
+      "reason": "Ying causality-enriched clocks, three of the 13 benchmark clocks.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13148-018-0504-1",
+      "reason": "ewastools: genotype-probe identity checks for mislabelled/duplicated GEO samples; our genotype-like-CpG check follows the same idea.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.biopsych.2020.01.025",
+      "reason": "Schizophrenia GrimAge excess related to smoking; replicated here in 4 cohorts with smoking methylation excess.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1038/s42003-024-06609-4",
+      "reason": "IntrinClock, cell-composition-resistant clock used as an independent check (HIV only).",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13059-016-1119-5",
+      "reason": "CRP-associated CpGs used for the inflammation score in v148.",
+      "relations": [
+        "uses"
+      ]
+    },
+    {
+      "target": "doi:10.1186/s13059-021-02585-8",
+      "reason": "T/NK activation drives clock progression: aging through cell mix, which cell terms remove by design."
+    },
+    {
+      "target": "doi:10.18632/aging.101020",
+      "reason": "IEAA/EEAA meta-analysis (intrinsic vs extrinsic acceleration)."
+    },
+    {
+      "target": "doi:10.1111/acel.12325",
+      "reason": "Down syndrome epigenetic acceleration (GSE52588); here halved by cell terms, toddler cohort positive on some clocks."
+    },
+    {
+      "target": "doi:10.1093/jnci/djw146",
+      "reason": "Hidden duplicates (doppelgangers) in public omics databases; found here inside a clock benchmark.",
+      "relations": [
+        "supports"
+      ]
+    },
+    {
+      "target": "doi:10.1016/j.isci.2022.104788",
+      "reason": "Doppelganger spotting in biomedical data."
+    },
+    {
+      "target": "doi:10.1038/s43587-022-00248-2",
+      "reason": "Technical reliability of epigenetic clocks (PC clocks)."
+    },
+    {
+      "target": "doi:10.1016/j.cell.2023.08.003",
+      "reason": "Biomarkers of aging validation framework."
+    },
+    {
+      "target": "doi:10.1145/3711896.3737382",
+      "reason": "The benchmark re-tested: its case-control task reproduced exactly, then corrected for age, sex, cells, repeated people and cohort overlap.",
+      "relations": [
+        "challenges",
+        "uses"
+      ]
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
