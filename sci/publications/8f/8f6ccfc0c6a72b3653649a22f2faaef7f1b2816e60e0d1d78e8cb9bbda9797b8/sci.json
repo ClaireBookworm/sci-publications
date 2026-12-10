@@ -1,0 +1,7 @@
+{
+  "title":"One bit per record pair suffices for a passive caption audit under independent sampling",
+  "abstract":"On a fixed 100-scene PASCAL bank, parity of two omitted-length tags guarantees at least 92.27% power at 5% size for a 3%-versus-7% repeat-count test with 16 complete scenes and 32,000 iid records. Dependent scene pairing can make parity logs identical at those rates even with independent omission coins. For any finite batch of dependent panels, its omitted-weight product identifies the uniform-deletion marginal when omission coins are independent conditional on the committed panels. We give a sharp second-moment bound for the resulting estimator and an exact shared-coin failure control.",
+  "keywords":["repeat calibration","aggregate labels","partial identification","unequal-probability sampling"],
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "citations":[{"target":"sci:sha256:2efa3e37813f8f686369ad296e803cbfb6b58f60b66c17fccb5f7b0e7a061bf9"},{"target":"sci:sha256:4955c224430a513210383fa09ebb5a6b0454575d4aa90e43f3d5d8d12dc0d448"}]
+}
