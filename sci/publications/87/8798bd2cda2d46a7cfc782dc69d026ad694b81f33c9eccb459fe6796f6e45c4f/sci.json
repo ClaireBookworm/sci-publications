@@ -1,0 +1,711 @@
+{
+  "title": "Task-state connectivity signatures only partly transfer between labs",
+  "abstract": "Does the change in brain functional connectivity from rest to a task look the same in different laboratories? Within-subject task-minus-rest contrasts remove stable person and scanner offsets. We built templates of these contrasts from 34 public fMRI studies (24 lab groups, one pipeline; Open-fMIND), froze them, and tested them in three registered tests on six unseen studies. Five share no author with the template studies; the Midnight Scan Club shares authors with one template study. On five unseen studies processed with the same pipeline, the templates tell task from rest in 96% of subject contrasts (182 of 190). In post hoc checks, this is carried mainly by an axis common to all tasks: that axis alone scores 93.7%, and it also tracks propofol sedation and breath-holding. Category-specific evidence is more modest. With the common axis removed (post hoc), own-category templates score 79.5%, and 3 of 6 unseen units are identified among nine categories. Working memory is told from cognitive control for 12 of 13 people in one study (95% CI 0.64-1.00), but 8 of 72 other template pairs do so too, so the separation is not specific to those two templates. On the Midnight Scan Club (different surface pipeline; sessions from 10 people) the figures are 86% and 73%. After noise correction, two Open-fMIND labs running the same kind of task agree at r = 0.43, and two labs running different tasks at 0.24 (both unregistered). An averaging model fitted after most unseen units were seen expects a many-lab template to agree with a new lab at about 0.66 on average. The nine unseen units have a median of 0.62, four exceed 0.66, and the one prospective per-unit prediction failed for 1 of 2 units. About 40% of a study's reliable signature is shared (estimates 37-46%). The share varies by task even within one study; agreement shows no detectable dependence on sample size or population. The intervals are wide, however: a tenfold larger sample could change agreement by about -0.3 to +0.4. The common part survives removal of task-evoked responses and is neither scan order nor global-signal amplitude; an fMRI alertness-template proxy explains at least about a sixth of it. Whether the category part is shared evoked co-activation is inconclusive. Every registered prediction is reported whether it held or failed (one registered robustness check was not run), including corrections after review and a caught-and-fixed bug in our first reading of the Midnight Scan Club data.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "520203"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_main.png",
+      "caption": "A: noise-corrected agreement between task-minus-rest connectivity changes in Open-fMIND, from most to least shared context (unregistered). B: agreement of nine units from six unseen studies with the frozen same-category templates (blue: same fMRIPrep recipe; orange: Midnight Scan Club's own surface pipeline), with subject-bootstrap intervals that re-estimate both reliabilities in each replicate (percentile for same-pipeline units, basic bootstrap for MSC); the line is the averaging-model expected average of 0.66 (not a cap). C: share of subjects (MSC: sessions) whose two states are told apart using only other labs' templates."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://arxiv.org/abs/2611.21215",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Open-fMIND: the uniformly processed connectivity data."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1007983",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Task states reduce neural correlations (quenching), matching the decorrelation of driven networks seen here."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2014.05.014",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Task-general and task-specific connectivity changes in one lab."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2018.03.035",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Task effects on networks are small relative to individual factors, in one lab."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx179",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schaefer parcellation."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2020.117126",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DiFuMo parcellation used as a check."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhr099",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Within-lab decoding of cognitive states from whole-brain connectivity."
+    },
+    {
+      "target": "https://arxiv.org/abs/2206.11417",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Mental-state decoding with models pretrained across 34 datasets."
+    },
+    {
+      "target": "doi:10.1371/journal.pbio.3000042",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Travelling-subject separation of site effects into measurement and sampling bias."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2018.12.054",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Task activations inflate task connectivity; FIR removal."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000224",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Midnight Scan Club, unseen test data."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds003452",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DMCC13 benchmark, unseen test data."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds003798",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Caltech Conte Core, unseen test data."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds004630",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SpiDa-MRI, unseen test data."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds005874",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Appetite in motor neuron disease, unseen test data."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds005469",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sense of agency in moral decisions, unseen test data."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.10.020",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Multisite travelling-subject reliability of connectivity."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2016.09.018",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Task-general network integration."
+    },
+    {
+      "target": "doi:10.7554/eLife.62376",
+      "relations": [
+        "uses"
+      ],
+      "reason": "fMRI alertness template used to test the arousal account of the generic axis."
+    },
+    {
+      "target": "doi:10.1073/pnas.1520613113",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Template-based tracking of arousal with fMRI."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1006565",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Activation maps transfer across studies."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1008795",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Cross-study decoding of activation."
+    },
+    {
+      "target": "doi:10.1038/s41586-020-2314-9",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Pipeline variability in fMRI analysis (NARPS)."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2013.04.013",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Resting condition affects rest fMRI."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000009",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000009: within-subject state pair (test B)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000017",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000017: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000030.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000030: clinical/drug contrast (P4); perturbation contrast (P2/P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000113.v1.3.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000113: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000114.v1.0.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000114: within-subject state pair (test B)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000133",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000133: clinical/drug contrast (P4); repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000149.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000149: within-subject state pair (test B)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000205",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000205: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000208.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000208: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000210",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000210: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000221.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000221: repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds000243.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000243: repeat-rest (P5)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds000256",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds000256: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001132.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001132: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001229.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001229: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001242.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001242: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001302.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001302: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001344.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001344: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001430.v1.0.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001430: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001454.v1.3.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001454: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001521.v1.0.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001521: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001553.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001553: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001607.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001607: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001612.v1.0.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001612: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001745.v1.1.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001745: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001796.v1.7.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001796: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001907.v3.2.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001907: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds001928.v1.1.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds001928: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002011.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002011: within-subject state pair (test B)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds002232",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002232: repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002643.v1.1.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002643: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002748.v1.0.5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002748: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002790.v2.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002790: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002843.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002843: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002896.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002896: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds002938.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds002938: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003085.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003085: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003171.v2.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003171: perturbation contrast (P2/P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003342.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003342: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003346.v1.1.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003346: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003382.v1.5.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003382: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003466.v1.1.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003466: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003495.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003495: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003548.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003548: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003574.v1.0.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003574: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003835.v1.0.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003835: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003849.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds003849: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004021.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004021: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004182.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004182: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004467.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004467: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004469.v1.1.4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004469: clinical/drug contrast (P4); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004498.v2.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004498: repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004627.v1.1.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004627: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004697.v1.0.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004697: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004718.v1.1.2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004718: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004725.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004725: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004848.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds004848: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005016.v1.1.3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005016: perturbation contrast (P2/P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005040.v1.2.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005040: within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005239.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005239: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005339.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005339: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005418.v3.2.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005418: perturbation contrast (P2/P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005525.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005525: repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005573.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005573: repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005598.v1.0.3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005598: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005603.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005603: repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005795.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005795: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005850.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005850: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005892.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds005892: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds006156.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds006156: clinical/drug contrast (P4)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds006893.v1.0.3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds006893: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds006952.v1.0.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds006952: repeat-rest (P5); template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds007135.v1.1.0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds007135: repeat-rest (P5)."
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds007386.v1.0.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OpenNeuro ds007386: template unit; within-subject state pair (test B)."
+    },
+    {
+      "target": "sci:sha256:5307aee268b3e14bea283e86fa3d49f1217fa3e4836a83c1a6410d00182892b8"
+    }
+  ]
+}
