@@ -1,0 +1,7 @@
+{
+  "title": "Direct count reports correct shared mistakes on context-reversed scenes",
+  "abstract": "On 42 prospectively selected pairs of COCO images where co-object context reversed the annotated one-versus-two person order, four direct answers raised reporting accuracy from 65.1% to 95.2% relative to four generic descriptions. A separately trained regional reader with supplied boxes ranked 31 of 42 pairs correctly, compared with 24 of 42 for mirrored boxes. Joint correctness rose from 53.4% to 72.5%, while both-wrong agreement fell from 14.5% to 3.5%. Raw agreement gained 8.1 points, missing the frozen ten-point criterion. Even a perfect count reporter would gain only 5.9 agreement points with the regional reader held fixed. A disjoint ordinary panel, exact finite-report draws, matched-accuracy vocabulary comparison, split-answer corroboration and executable error-budget checks delimit the finding.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords": ["representation alignment","object counting","visual question answering","shared errors","measurement"],
+  "citations": [{"target":"sci:sha256:1a73d8fbafed77fa20c7b6d72e55f9ecfb9424adbab88a3444acf8baaf9da003"},{"target":"sci:sha256:85d72dea1f274efb1fbfa051ba1613b3668e9113773334fc4dd1d7bab5ea9c0d"}]
+}
