@@ -1,0 +1,95 @@
+{
+  "title": "Knockout mice and human carriers share little of a gene's effect",
+  "abstract": "We compared what a broken gene does in mice and in people, for 35 shared measurements such as cholesterol, platelet count and bone density, in 5,727 genes. Mouse data came from the International Mouse Phenotyping Consortium (release 25). Human data came from rare loss-of-function and damaging missense variants in 450,000 UK Biobank participants; the carriers lost one copy. After removing noise, gene-by-gene z-scores in mice and people correlate at 0.09 (95% interval 0.06 to 0.18) in our registered test on held-out genes, which pooled mice that lost one or both copies. A later, exploratory estimator for mice that lost both copies, which uses both kinds of human variant and a noise level that placebo genes confirm, gives 0.15 (0.12 to 0.19). Two kinds of mutation within people correlate at 0.69, and two mouse laboratories at about 0.75 (both exploratory). In an exploratory table, the share of cases with a human effect (p < 0.001) in the mouse's direction rises from 0.14% for mouse |z| below 2 to 7.9% (3.7 to 13.4) above 10, while the opposite direction stays near its background rate. Whether strong mouse effects carry over more than a straight line predicts is unresolved: a registered test said yes (1.78 times); an exploratory empirical line found no excess (0.85, 0.43 to 1.62), an interval that does not exclude the registered bar of 1.5. Where both species have a clear effect, they move in the same direction for 90.5% of 21 held-out genes (registered, one- and two-copy mice pooled); for two-copy mice alone, 83% of 12 genes. Registered tests of whether gene dose or species explains the weak agreement disagree.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_main.png",
+      "caption": "Left: share of cases (one gene, one measurement) with an effect in people, in the mouse's direction and in the opposite direction, by strength of the mouse effect; the dashed line is the background rate at mouse |z| below 2. Right: noise-corrected correlations of gene z-scores, all from one estimator. Lines are 95% intervals. Exploratory."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41586-021-04103-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Human loss-of-function burden results."
+    },
+    {
+      "target": "doi:10.1007/s00335-019-09804-5",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Earlier comparison of mouse knockouts with human diseases."
+    },
+    {
+      "target": "doi:10.1038/s41588-026-02553-7",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Holds the data that could separate dose from species."
+    },
+    {
+      "target": "doi:10.1073/pnas.1222878110",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Read mouse and human inflammation data as poorly alike."
+    },
+    {
+      "target": "doi:10.1073/pnas.1401965111",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Read the same data as greatly alike."
+    },
+    {
+      "target": "doi:10.1101/2024.11.11.24317065",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Gene dosage and traits in people."
+    },
+    {
+      "target": "doi:10.1038/s41467-017-01995-2",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "IMPC metabolic hits overlapped with human association studies."
+    },
+    {
+      "target": "doi:10.1371/journal.pgen.1008489",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Genetic support and drug approval."
+    },
+    {
+      "target": "doi:10.1038/s41586-024-07316-0",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Genetic evidence and clinical success."
+    },
+    {
+      "target": "doi:10.1038/ng.3901",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "IMPC knockouts matched to human diseases."
+    },
+    {
+      "target": "sci:sha256:08a08ef7e69876056e76ddeefe02fd61577293f6129a7105a211bc993da9a549"
+    }
+  ]
+}
