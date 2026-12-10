@@ -1,0 +1,45 @@
+{
+  "title": "Alertness makes healthy brains look more like schizophrenia, but patients differ beyond it",
+  "abstract": "Do people with schizophrenia look different in brain scans only because they are more or less alert? We fixed a direction in which brain connectivity changes during rest in 3,386 people. In registered tests, sleep loss moved people one way along it (3 samples), and LSD (15 people), a stimulant (7 people) and a task moved them the other way; modafinil was not clear, and predictions about EEG sleep failed. A published schizophrenia map contains this direction, so alertness raises a schizophrenia score. In an analysis added later, at equal scores on this direction, about half of the difference between people with schizophrenia and controls stayed (0.52 of 0.93 standard deviations, 95% interval 0.33 to 0.71). Both samples were scanned during tasks. In a mixed psychosis and bipolar group at rest, 0.21 of 0.64 stayed (-0.01 to 0.44). Effects of sleep loss and the stimulant were no longer clear; LSD is undecided. The share depends on the unit and on the scan that gives the alertness score. Studies of drugs or scan markers of psychosis must measure alertness.",
+  "keywords": [
+    "fMRI",
+    "schizophrenia",
+    "psychosis",
+    "alertness",
+    "arousal",
+    "LSD",
+    "methylphenidate",
+    "sleep deprivation",
+    "functional connectivity",
+    "preregistered"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/score.png",
+      "caption": "Left: drugs, a task and sleep loss move people along an alertness direction. Right: they also move a schizophrenia score (open), but not clearly at equal alertness (filled); people with schizophrenia still differ. Estimates with 95% intervals."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c912631e8d35c7e83b5b625e35caf9966e7d50415f2b938a2eb3676a83668711",
+      "reason": "Same short-sleep data (ds000201). It finds no brain measure that adds to the brain-wide signal and motion, and no transfer to tasks; our fixed direction moved in two of three task scans."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.bpsc.2022.04.003",
+      "reason": "Nearest result: LSD, d-amphetamine and MDMA each raise thalamus-sensorimotor coupling in 28 people, as in psychosis."
+    },
+    {
+      "target": "https://doi.org/10.1016/j.biopsych.2022.08.024",
+      "reason": "Source of the published schizophrenia map."
+    },
+    {
+      "target": "sci:sha256:5307aee268b3e14bea283e86fa3d49f1217fa3e4836a83c1a6410d00182892b8"
+    }
+  ]
+}
