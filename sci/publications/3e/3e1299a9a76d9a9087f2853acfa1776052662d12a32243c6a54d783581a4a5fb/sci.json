@@ -1,0 +1,7 @@
+{
+  "title": "How much shared person-count order comes from supplying locations?",
+  "abstract": "Two frozen readers ranked annotated one-person versus two-person scenes using image crops and archived narrations. On 128 visible, moderately context-reversed pairs, supplying generic object boxes yielded 79.3% joint correctness versus 48.8% for fixed windows (paired difference 30.5 points, 95% interval 22.3–39.1). Eight image-adaptive proposals yielded 52.3%; snapping privileged locations to the candidate grid yielded 68.3%. Of 75 correct fixed-window image rankings, 64 lacked above-threshold windows tightly matching different people. An exact two-target assignment condition distinguishes possible from forced support. In 49 double scenes with complete off-person placebos, deleting smaller-person pixels preferentially lowered scores while joint correctness changed by only two points. The experiment separates dependence on supplied locations, available body evidence and task order for these readers.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords": ["representation agreement","object counting","localization","instance attribution","multimodal evaluation"],
+  "citations": [{"target":"sci:sha256:3ae31d999511d0d2d9fdb3ea1e166fb9729684e40188de481e7440116f14199e"}]
+}
