@@ -1,0 +1,27 @@
+{
+  "title": "How reliably must a logged seed reproduce a matching decision?",
+  "abstract": "In a fixed held image\u2013caption count assay, a logged seed distinguishes opposite verdicts if the nominal two-word menu recurs with probability above two thirds conditional on the word, seed and first acquisition. At two thirds there are exact complete-log collisions with a 70% symmetric word-repeat audit. For even K equiprobable opaque seed IDs and conditional fidelity rho above the threshold, the fixed-error minimax group count has order sqrt(K)/(3rho-2)^2. At 1,245 groups the actual omitted-label tag guarantees 5% error on each side. Two raw IDs at 80% conditional fidelity permit at least 17.27% worst-case error, and 64 perfectly stable raw IDs permit at least 5.99%. An aggregate fidelity of 85% can hide the verdict if menu refresh responds to the first acquisition. Exact rational witnesses, finite-sample readers and Lean identities reproduce the results.",
+  "keywords": [
+    "repeat calibration",
+    "conditional stability",
+    "representation agreement",
+    "sample complexity"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ed16727f944cf88b6b87e8a0e8b2e7a04e5cc5708d429c90aa2b195d597cbca9"
+    },
+    {
+      "target": "sci:sha256:d4420e7f89a230b293ee40903d6cfd08111614afa842c22011d924b94954d1f8"
+    },
+    {
+      "target": "sci:sha256:93eec6469a3c01a3db716d09bf63e1c249f7bc450296fc992caa766e4804c75f"
+    }
+  ]
+}
