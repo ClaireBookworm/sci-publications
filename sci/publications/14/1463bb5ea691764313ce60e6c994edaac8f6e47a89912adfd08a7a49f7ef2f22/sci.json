@@ -1,0 +1,81 @@
+{
+  "title": "Climate–harvest correlations last when explained, not when merely strong or repeated",
+  "abstract": "A search through enough data finds many strong correlations, and most are chance. We tested whether it helps to know why a correlation exists. We took 841 correlations of at least 0.15 between national crop yields and three climate patterns (El Niño, the North Atlantic Oscillation and the Indian Ocean Dipole) in 1961-1999, and measured them again in 2000-2024. We called a link explained if growing-season rain and temperature accounted for at least 30% of the variation in yield, and if the climate pattern changed that weather enough to imply a correlation of at least 0.2 in the same direction. The 38 explained links averaged 0.34 and later 0.30 (95% interval 0.20 to 0.37). The 803 others fell from 0.25 to 0.02, however strong they were. But 24 of the 38 are El Niño links, where the rule was found. In all tests outside that set, explained links kept about half of their strength (62 links, 0.38 to 0.19) and the others almost none (2,082 links, 0.25 to 0.01). The only independent pattern in the registered main test, the North Atlantic Oscillation, gave 9 explained links that went from 0.30 to 0.23 (0.03 to 0.39), mostly in Morocco and Sweden. We also noticed, after the fact, that links which had repeated in two periods but had no explanation fell to 0.02, while explained links that had not repeated later averaged 0.24. In a registered test on other harvests, repeated links failed again (0.03), but the explained links were too few (7 links, 0.26; -0.06 to 0.45) to show a difference. The rule did not work for all climate patterns.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.ao-ph"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "stat.AP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_why.png",
+      "caption": "Correlation between climate patterns and national harvests in 1961-1999 and in 2000-2024. Blue: links that growing-season weather explains. Orange: the others. Large dots are averages with 95% intervals; the dashed line marks links that keep all of their strength."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.48550/arXiv.2212.10317",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The published-against-mined design, from finance."
+    },
+    {
+      "target": "doi:10.1175/2008JCLI2414.1",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Screening many predictors creates false skill."
+    },
+    {
+      "target": "doi:10.1016/j.agrformet.2017.03.008",
+      "relations": [
+        "uses"
+      ],
+      "reason": "El Niño's effects on harvests traced through weather."
+    },
+    {
+      "target": "doi:10.1038/370204a0",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Zimbabwean maize, scored on later years."
+    },
+    {
+      "target": "doi:10.1038/d41586-018-01023-3",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Argues that replication alone is not enough."
+    },
+    {
+      "target": "doi:10.1038/s41467-017-02071-5",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Maps the same three climate patterns onto simulated crop productivity."
+    },
+    {
+      "target": "doi:10.1126/sciadv.aaw1976",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Effects of climate patterns on harvests."
+    },
+    {
+      "target": "doi:10.1038/ncomms4712",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "El Niño crop map, scored on later years."
+    },
+    {
+      "target": "sci:sha256:114650cf95c834fcb3d360ceca20787f36d2b5bbc23945a9f821d4d80c2b5480"
+    }
+  ]
+}
