@@ -1,0 +1,27 @@
+{
+  "title": "When one bit can hide a difference between image and caption counts",
+  "abstract": "For two fixed acquisition policies with opposite held caption-count verdicts, a word-aware one-bit private encoder can conceal the verdict precisely between 15.262061% and 69.475878% self-matching. Exclusive first records and the audited transition rows pin the three decoder lines. Giving encoder and matcher an independent hidden shared seed expands the interval to 4.219274% through 78.106640%, attaining the unrestricted first-record boundary. Thus the same 70% audit distinguishes private-bit policies and admits identical ordered logs with shared randomness. Logging the actual omitted label on 1,245 independent groups suffices for at most 5% error per verdict on the fixed policies. Exact rational certificates and a Lean check reproduce the constructions.",
+  "keywords": [
+    "repeat calibration",
+    "representation agreement",
+    "identifiability",
+    "shared randomness"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9289a93dd13005e56650421e5486ad84d27fc29aa65c2be357bffbc5b046cc69"
+    },
+    {
+      "target": "sci:sha256:d4420e7f89a230b293ee40903d6cfd08111614afa842c22011d924b94954d1f8"
+    },
+    {
+      "target": "sci:sha256:93eec6469a3c01a3db716d09bf63e1c249f7bc450296fc992caa766e4804c75f"
+    }
+  ]
+}
