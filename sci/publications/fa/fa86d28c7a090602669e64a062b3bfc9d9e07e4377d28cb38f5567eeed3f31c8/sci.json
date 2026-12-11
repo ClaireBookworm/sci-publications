@@ -1,0 +1,22 @@
+{
+  "title": "Three pose readers can share an extrapolation slope if they use different frame histories",
+  "abstract": "On an archived treadmill walker, no real velocity multiplier from zero to one permits a 5% common signed-motion readout when all three pose readers use the same frame history. An explicit one-eighth multiplier with consecutive frames for MediaPipe and ViTPose and matching-parity frames for RTMPose attains 19.5029%, 5.1364% and 5.1364%. Rational interval checks cover both shared-history families, including chord nonlinearities and quantization. None of 192 earlier fits at this slope passes later. At matched fast speed on the selected walker only one of 24 individual contrasts passes and no disjoint pair repeats the pooled pass. Two other walkers fail. These boundaries distinguish the existence of a common behavior readout from its selection and repeatability.",
+  "keywords": [
+    "representation alignment",
+    "pose estimation",
+    "temporal sampling",
+    "interval certificate",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b72def6aece494d54aac74aee76c13c4bc54e3ae4fd71a39d28727eef238ac28"
+    }
+  ]
+}
