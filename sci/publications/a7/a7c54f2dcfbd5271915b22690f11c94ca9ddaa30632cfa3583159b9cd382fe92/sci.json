@@ -1,0 +1,25 @@
+{
+  "title": "Image and description readers recover the second person when the field of view changes",
+  "abstract": "On 128 photographs with nested, human-described regions, two fixed visual detectors and a phrase-based count reader jointly ranked two visible people above one on 69.14% of comparisons. With visual decisions fixed, replacing the corresponding phrases with reports from area-matched enlargements retaining one person gave 50.20%, a paired difference of 18.95 percentage points (95% interval 10.35 to 27.73). Covering the newly visible person or the previously visible person reduced shared order by 33.33 or 23.76 points relative to congruent background silhouettes. Five spatially retrieved alternative descriptions of the same photos achieved 66.02% with a crop-trained expected-count reader, leaving the benefit of acquiring another description uncertain. The independent whole-photo test found that correct text-box attachment gained only 0.84 points over shuffled attachment. The finite rectangle-depth criterion and a part-mention counterexample delimit when repeated localized mentions identify multiple referents. The workers chose the regions while viewing the source photo.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "shared person count",
+    "region descriptions",
+    "field of view",
+    "representation alignment",
+    "caption acquisition"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fdaf18311c3be57e1333768290f9b9f2b5ff23360549dcfe0267ec890ea918e6"
+    },
+    {
+      "target": "sci:sha256:bd4c45cb921ef0a91d5a89c994eecbc0f62345e70291f42c214d51bdc4027a2e"
+    }
+  ]
+}
