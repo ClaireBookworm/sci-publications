@@ -1,0 +1,7 @@
+{
+ "title":"Gait calibration transfers better when its camera and optical observations come from the same walking condition",
+ "abstract":"A camera trajectory at a target walking speed can guide three optical verification reads per later stride. On five walkers across four evaluation speeds, measuring the optical-minus-camera discrepancy at an earlier source speed and applying it to the target-speed camera trajectory yielded 93.02% sampled stride-range order accuracy. Using the very same optical observations but subtracting the target-speed trajectory yielded 87.56%. Camera-only accuracy was 92.63%, missing a prespecified one-point gain required to justify collecting source optical readings. Switching to different phase-matched source cycles gave 92.17%. An exact identity isolates the part of real condition change erased by the unmatched correction. All empirical results use synchronized records on one capture system.",
+ "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+ "keywords":["representation alignment","motion capture","gait phase","multi-fidelity calibration","active model comparison"],
+ "citations":[{"target":"sci:sha256:574d7e389106c53c2102aeaeefb48fe8713e3973e793d517f2cf582c50681df1"}]
+}
