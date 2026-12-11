@@ -1,0 +1,7 @@
+{
+  "title": "What two-camera actor retrieval can establish beyond a fixed spatial prediction",
+  "abstract": "We grade each source detection against the same WILDTRACK actor in two synchronized destination cameras. All supported reference-box pairs had a positive gap. At IoU 0.50 one fixed rectangular output cannot pass both. Crop-augmented cross-detector retrieval passed both cameras on 3/17 YOLO-source queries and 0/7 SSD-source queries. Each double hit also occurred under at least one control omitting the requested crop or substituting its pixels. A 16 by 2 top-of-frame thumbnail identified the camera in 24/24 images, enabling a geometric template to pass twice in both views. With the requested window coordinates held fixed, native versus substituted crop pixels increased correct counts in three of four camera/model cells, but reduced the fourth from seven to five. We give case-level paired witnesses, chance and availability references, a Lean-checked half-IoU obstruction, and a small offline replay. The measurements concern actor choices on one calibrated rig.",
+  "categories": [{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords": ["cross-camera association","representation alignment","geometric calibration","actor identity","counterfactual image crops"],
+  "citations": [{"target":"sci:sha256:f433d05efbef3bba88a2e1815c8bd6764182d84fc932e54348b9f30e25a794ac"}]
+}
