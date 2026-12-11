@@ -1,0 +1,25 @@
+{
+  "title": "One added speed changes whether a pose decoder passes two disjoint walking blocks",
+  "abstract": "On one selected walker, a MediaPipe decoder calibrated on an earlier session gained at least 8.16% over a phase-and-duration cache on a later ViTPose hip contrast across twelve window starts. On 23 pairs at three speeds, exhaustive partitioning into two address-disjoint blocks with all speeds represented gives a different answer. Even selecting the partition and a speed-specific two-feature linear decoder using all later optical labels cannot reach 5% in both blocks at all starts: the native best lies between 4.70848% and 4.70850%. All four alternative references also exclude 5%. Restoring nine pairs at a fourth speed lets the earlier decoder pass in two of eight partitions. Its first passing partition requires 7.92078% weight on that speed. The same earlier export fails on three other walkers. These are finite readout and sampling boundaries on a common physical installation.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:1830d9e1815a051f1a33adfa4c4f9e27cf3d2f3461db07cfa8428ea9858b3a10"
+    },
+    {
+      "target": "sci:sha256:24a144b3301216c813fd6a66ebf6d8e36de54ef9a7581d8414fbe7ed885ac53c"
+    }
+  ]
+}
