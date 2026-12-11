@@ -1,0 +1,25 @@
+{
+  "title": "Which person-count changes do image and caption readers recover together?",
+  "abstract": "With two fixed visual detectors and one fitted caption model, the advantage of reading person presence over second-person probability changed sign across two ways of increasing an assembled scene from one person to two. On 69 disjoint four-photo blocks the interaction in three-reader correctness was 35.87 percentage points (95% block bootstrap interval 21.01 to 52.17). Under product component posteriors, donor order survives every anchor count mixture exactly when both donor tails agree in direction. A same-marginal coupling witness reverses that order. On 37 complementary-image blocks, conditioning on the anchor caption improved mean accuracy against exchanged weights but tied simple expected count on both-layout success at 39.19%. A separate test on 254 natural Open Images quartets found 28.81% all-four joint correctness against 22.80% on a conditional caption shuffle. That metric is invariant to exchanging descriptions within each count. The evidence concerns shared behavioral count order. Whole-scene reports and independently adjudicated natural count changes remain open.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "person count",
+    "representation alignment",
+    "ordinal readout",
+    "visual question answering",
+    "conditional independence"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bd4c45cb921ef0a91d5a89c994eecbc0f62345e70291f42c214d51bdc4027a2e"
+    },
+    {
+      "target": "sci:sha256:948cf94aa60e844c18f89ae35d2e82ba854d3e6f00e5472d8c52a759d481f143"
+    }
+  ]
+}
