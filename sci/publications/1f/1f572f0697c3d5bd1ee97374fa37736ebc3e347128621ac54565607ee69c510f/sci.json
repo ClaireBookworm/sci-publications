@@ -1,0 +1,155 @@
+{
+ "title": "Two cohorts say little about which cancer signatures beat random genes",
+ "abstract": "Cancer gene signatures are usually validated in one or two cohorts, often against random genes of the same size (Venet et al. 2011). We measured what such a test can tell, using 511 published signatures from 11 cancers in 67 independent cohorts, each only in cohorts its paper does not name, against random genes of equal size and quality, beyond proliferation, age, stage and grade. Split-half cohorts separate sampling noise from what a cohort does to a signature. In raw accuracy, noise in one cohort is about twice the true spread between signatures (SD 0.066 v 0.034); in the cohorts fitted, cohorts also disagreed beyond noise by about as much (0.036), a size a registered out-of-sample test did not confirm. The reliability of a two-cohort ranking of the excess over random genes is 0.23 (0.11-0.34; 0.01-0.49 across cancers, highest in acute myeloid leukaemia); independent cohorts rank signatures alike at 0.21 (pairs 0.30), and two sets of ten breast cohorts at 0.63 (registered; predicted 0.74). In pools like ours a reliable ranking needs some 20-30 cohorts. The usual test, beating 95% of random lists in both of two cohorts, passes 2.3% of signature-by-cohort-pair cells; outside AML (set aside post hoc) a pass repeats in another pair no more often than a failure (9 of 495; kappa 0.00), although passes still carry 0.038 (0.020-0.053) more excess elsewhere. Pooled, Venet's 46 breast signatures do no better than random genes (-0.016; long lists; about half the deficit is size). Recent signatures do slightly better (0.022 in correlation with outcome, against 0.054 for the average signature; about three in four with true excess above zero); a registered test in four fresh breast cohorts confirmed it (positive in 4 of 4), but there Venet's lists were not below zero (registered prediction failed) and recent lists beat them by only 0.004. Not registered: about 40% of the recent lists' excess is a second universal axis (wound healing, hypoxia, immune); beyond both axes they beat random TCGA-prognostic genes by 0.005 (all signatures 0.004, -0.001 to 0.009). In breast cancer, random gene lists flagged the two cohorts already known to be discordant (dropping them lifts ranking agreement from 0.68 to 0.79), but registered tests of the screen across cancers narrowly failed; the standalone screen also found a cohort (GSE9893) whose array cluster is confounded with death. Of 25 registered predictions, 13 held and 12 failed. We give a ranked list and a scoring tool.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "stat.AP"
+  }
+ ],
+ "display": [
+  {
+   "path": "files/figures/figure1.png",
+   "caption": "A: empirical-Bayes excess of each signature over random genes of equal size and quality (orange: Venet 2011 breast signatures). B: agreement between rankings made in disjoint sets of cohorts: raw accuracy observed (blue) and modelled (line); the registered 10 v 10 breast split on excess (orange) and its own prediction (open). C: shares of recent signatures above random genes under three nulls, against the usual two-cohort test and its repeat rates outside AML."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544",
+   "reason": "Campaign charter: what do prognostic signatures capture?"
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1002240",
+   "reason": "Random gene sets predict breast cancer outcome: the starting point and the proliferation index."
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "reason": "Published signatures do as well as a search of random genes; source of the cohorts and signatures.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1111/j.2044-8317.1963.tb00206.x",
+   "reason": "Generalizability theory: separating facets of measurement error (Cronbach et al.)."
+  },
+  {
+   "target": "doi:10.1017/CBO9780511761362",
+   "reason": "Large-scale inference and empirical Bayes (Efron)."
+  },
+  {
+   "target": "doi:10.1056/NEJMoa052933",
+   "reason": "Concordance among breast cancer signatures."
+  },
+  {
+   "target": "doi:10.1186/bcr2124",
+   "reason": "Breast signatures reduce to proliferation, ER and HER2 modules (Wirapati et al. 2008)."
+  },
+  {
+   "target": "doi:10.1093/bioinformatics/btu279",
+   "reason": "Cross-study validation of prediction models."
+  },
+  {
+   "target": "doi:10.1038/s41467-021-24698-1",
+   "reason": "Site-specific signatures in TCGA histology (our killed lead)."
+  },
+  {
+   "target": "doi:10.1186/s12885-015-1102-7",
+   "reason": "351 breast signatures against 37,000 random signatures in 31 data sets."
+  },
+  {
+   "target": "doi:10.1093/annonc/mdw683",
+   "reason": "42 lung signatures against random signatures; 18 better after clinical adjustment."
+  },
+  {
+   "target": "doi:10.1093/jnci/dju049",
+   "reason": "Ovarian cancer prognostic models compared with random signatures."
+  },
+  {
+   "target": "doi:10.1073/pnas.0601231103",
+   "reason": "How many patients a stable gene list needs."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1002875",
+   "reason": "SAPS: significance of prognostic signatures against random sets."
+  },
+  {
+   "target": "doi:10.1038/nm.3909",
+   "reason": "PRECOG: genes that predict survival across cancers."
+  },
+  {
+   "target": "doi:10.1093/jnci/djr545",
+   "reason": "Signatures compared over many breast cancer cohorts."
+  },
+  {
+   "target": "doi:10.1136/bmj.i3140",
+   "reason": "External validation varies between settings; one validation misleads."
+  },
+  {
+   "target": "doi:10.1016/j.jclinepi.2014.06.018",
+   "reason": "Case-mix relatedness for interpreting external validation."
+  },
+  {
+   "target": "doi:10.1016/j.jclinepi.2015.04.005",
+   "reason": "Validation across settings in clinical prediction."
+  },
+  {
+   "target": "doi:10.1016/S0140-6736(05)17866-0",
+   "reason": "Gene lists for cancer outcome are unstable across training sets."
+  },
+  {
+   "target": "doi:10.1093/bioinformatics/bth469",
+   "reason": "Outcome signatures are not unique."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0028320",
+   "reason": "Random signatures look prognostic in single datasets; fewer across several."
+  },
+  {
+   "target": "https://arxiv.org/abs/2406.08628",
+   "reason": "Empirical-Bayes heterogeneity between validation settings in clinical prediction models."
+  },
+  {
+   "target": "doi:10.1186/s12916-023-02779-w",
+   "reason": "There is no such thing as a validated prediction model."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0110840",
+   "reason": "Inter-study variability and estimates of prediction error."
+  },
+  {
+   "target": "doi:10.1093/biostatistics/kxy044",
+   "reason": "Sources of heterogeneity in cross-study loss of genomic prediction accuracy."
+  },
+  {
+   "target": "sci:sha256:1dca81dabc00674aeb22255ee454b2e94bd897c1251ccf490920991d9ee5e7a8",
+   "reason": "The universal wound-healing, hypoxia and immune score used as an adjustment.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "sci:sha256:555f51c9f374fbdfc411ca2477668e890d020f44130b0dabfef040eb9e7bdd37",
+   "reason": "Source of the mined signatures and cohorts; signatures worth about 40 patients.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "sci:sha256:74cd299444e4837e1b1500c97502abed672653837fc076c2cbfbdd7bb5603a70",
+   "reason": "Pooling studies of one cancer."
+  },
+  {
+   "target": "sci:sha256:a978ca3ce30df0f1d86d8902f69a28b1cfdbbc261afc731a244e081f1ad5d18b",
+   "reason": "Papers report validation success whatever the cohort."
+  }
+ ]
+}
