@@ -1,0 +1,29 @@
+{
+  "title": "Same-run contrastive negatives let fMRI movie MLPs beat linear decoders",
+  "abstract": "We asked what the in-distribution gain of nonlinear fMRI movie decoders over linear ones is made of, using the open CNeuroMod data (Algonauts 2025 release; 4 people; Friends seasons 1-6 and four films) and small decoders: ridge, a linear map and an MLP trained with a contrastive loss, and a small windowed transformer. With standard contrastive training the MLP beat ridge by 0.176 (retrieval score, chance 0.5) in distribution. In a pre-registered test 63% of that gain vanished with candidates from the same show or film (post hoc, 75% with candidates from the same run; both unwhitened, 53-55% with per-run whitening). An MLP trained on fMRI shifted by half a run, which never sees the right moment, scored 0.77 in the published pool and chance within runs; its source credit was not carried by signal shared with other viewers (25%) and did not transfer to other people (21%), so it rests on person-specific signal; exploratory checks do not separate a recording fingerprint from slow response drift. With standard training on unwhitened input the MLP gained nothing over the linear contrastive decoder at the moment level. Drawing each contrastive batch from a single run (as NeuroSync-Bench did for EEG-fMRI encoders) removed the shortcut (the moment-blind MLP fell to 0.49) and revealed a nonlinear gain: within runs the MLP beat the linear contrastive decoder in all 4 subjects, in distribution and on a held-out film (pre-registered, whitened input: +0.031 and +0.019; plain input +0.038 and +0.027; per-run whitening alone had given +0.029 in distribution), and it recovered a planted quadratic code in synthetic fMRI (a planted even code only partly). In a frozen, pre-registered replication on splits not used to develop the remedy, the MLP beat the linear decoder within runs in 12/12 held-out-film cells and 8/8 in-distribution cells, while same-size random batches gave +0.004 in distribution, a loss on the held-out film, and still learned the shortcut. For a small windowed multi-subject decoder the same change largely removed the source credit and improved within-run scores, but it beat the linear decoder only under a post hoc centred metric (5-TR windows); under the registered raw metric it stayed below at both window lengths. Our decoders are far weaker than the published one, failed pre-registered predictions are reported, and we recommend same-run negatives in training and same-run candidate pools, a linear-contrastive baseline and a shifted-fMRI sham in evaluation.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/main_figure.png",
+      "caption": "a, Parts of the contrastive MLP's in-distribution gain over ridge in the published retrieval metric (standard training). b, Scores by candidate pool for the real MLP and a moment-blind MLP fed the person's own fMRI, the signal shared with three other viewers, or the person's residual. c, With standard training, MLP minus linear-contrastive score as candidates get closer in time, by source. d, MLP minus linear-contrastive score within runs and within 45 s, in distribution and on a held-out film, with standard batches or batches drawn from one run. 4 subjects; error bars s.e.m. over subjects."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
