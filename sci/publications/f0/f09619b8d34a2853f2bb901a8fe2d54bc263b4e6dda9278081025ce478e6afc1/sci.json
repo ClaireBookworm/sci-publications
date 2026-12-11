@@ -1,0 +1,22 @@
+{
+  "title": "A quarter-turn restores a shared hip-motion decoder that earlier calibration misses",
+  "abstract": "On matched three-speed recordings, a MediaPipe and rotated ViTPose linear hip decoder selected from an earlier session gained at least 7.33% and 6.34% on walker 006. On walker 003 each reader admitted a separately fitted decoder exceeding 5% across five optical reconstructions. Exact optimization on the projected later features bounded every shared decoder by 0.696%, or 2.674% on native optics alone. A further 90-degree rotation admits a common decoder achieving 6.5624% on those same observations. Earlier optical validation chose the original map, and no earlier candidate passed even on MediaPipe. The locked earlier selector lacked coverage at two speeds in 003. A one-frame relaxation in donor duration matching restored coverage but yielded no common pass among 201 calibration orders. These finite recordings distinguish coordinate incompatibility from insufficient information in either reader under the tested linear readout.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:44cfbe646186e87a2ffbb72dccf8b0cef1c626a4850719aef91e89c0556145e5"
+    }
+  ]
+}
