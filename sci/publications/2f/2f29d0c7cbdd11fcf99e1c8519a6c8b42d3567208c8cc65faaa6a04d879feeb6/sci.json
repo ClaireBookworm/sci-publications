@@ -1,0 +1,22 @@
+{
+  "title": "Reusing a sentence and its region reports increases agreement on the wrong person",
+  "abstract": "On 100 held multi-person photos, sharing ten Visual Genome region reports increased the same-actor agreement advantage of SSD-MobileNet and Tiny YOLO by 22.06 percentage points with identical wording and 6.38 points with different wording. The 15.69-point interaction (95% paired photo-bootstrap interval 12.19 to 19.50) consisted of 6.94 points of jointly correct choices and 8.75 points of agreement on the wrong person. Balanced reassignment held both readers\u2019 individual accuracies exactly fixed. With disjoint report IDs and independently collected RefCOCOg and RefCOCO+ descriptions of the same physical people, same-target agreement still exceeded crossed-target agreement by 13.53 points (9.19 to 18.22). This confirms a separate 84-photo test under a report selector frozen before the evaluation words. The result concerns actor choice within a common image frame.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "repeat agreement",
+    "shared observations",
+    "referring expressions",
+    "actor identity",
+    "representation alignment"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:4ec22a3b55e1357f2e7c03500b438b9e15957ccbaad57a7b8474ba0461760490"
+    }
+  ]
+}
