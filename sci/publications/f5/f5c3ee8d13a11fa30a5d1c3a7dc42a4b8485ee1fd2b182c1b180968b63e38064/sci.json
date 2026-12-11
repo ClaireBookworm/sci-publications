@@ -1,0 +1,7 @@
+{
+  "title":"Four balance windows rule out a single monotone motion calibration across walkers with stable reader clocks",
+  "abstract":"In 200 eyes-open balance windows from five walkers, we tested whether a single coordinatewise nondecreasing decision rule on three pose readers can identify at least 4 mm of optical lateral travel. Four recorded windows force opposite timing corrections from the same reader. One pair requires a ViTPose offset above +0.124 frame, another below −0.503. Neither other reader can rescue either pair within one frame. The optical comparisons allow independent one-frame shifts per window and 1 mm magnitude uncertainty. Separate person-specific rules are compatible at one fixed set of three reader offsets, as is a pooled rule allowing window-specific offsets. Applying the person-feasible clocks to an eyes-closed transfer test yielded 103 correct nominal calls out of 107, versus 103 out of 105 at zero shift. The result distinguishes a stable timing explanation from movement-dependent errors under a specified threshold and registration model.",
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords":["pose estimation","order restrictions","motion capture","time calibration","representation alignment"],
+  "citations":[{"target":"sci:sha256:bf1922d18529419d74d25f0036d8b76453023c4486cc98bde1b9a3fca1c41b56"}]
+}
