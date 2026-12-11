@@ -1,0 +1,25 @@
+{
+  "title": "Window timing and calibration strides determine whether a hip-motion decoder transfers",
+  "abstract": "On one selected treadmill walker, a MediaPipe decoder calibrated on earlier changes across sampling origins passed a 5% signed hip-contrast criterion on both MediaPipe and rotated ViTPose in a later session after removing measured gait-phase and ankle predictors. The minima across five optical references were 5.19% and 5.31%. Only 19 of 199 alternative address-disjoint earlier rosters passed both readers. On a fixed ten-origin panel, moving ViTPose one observed frame in either direction changed its native gain from 13.39% to losses exceeding 10%. A spectral bound distinguishes arbitrary temporal nuisance waveforms from measured timing templates. The source and recipient can respond differently even with the same task and decoder. The recordings share one installation.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:24a144b3301216c813fd6a66ebf6d8e36de54ef9a7581d8414fbe7ed885ac53c"
+    }
+  ]
+}
