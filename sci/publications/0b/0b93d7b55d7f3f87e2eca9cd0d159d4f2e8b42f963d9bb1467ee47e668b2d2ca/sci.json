@@ -1,0 +1,7 @@
+{
+ "title":"When pose models help choose which optical frames to measure",
+ "abstract":"On five treadmill walkers, two additional optical reads per stride recovered all 213 reversals of a 15 Hz stride-range ordering without using current knee or foot predictions from camera models. On a free-running 5 Hz grid, a selector using three pose systems' simultaneous residuals reached 93.39% accuracy against the 30 Hz optical order, versus 90.54% for the best optical-only selector and 90.89% for different, duration-matched RGB strides. Four reads selected by an optical-only regression reached 96.98%. Direct cross-family calibration transfer failed its prespecified gate despite frequent agreement on which frames to verify. A sharp conditional bound distinguishes successful acquisition from certification of an individual sampled-range order.",
+ "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+ "keywords":["representation alignment","active testing","motion capture","multi-fidelity measurement","partial identification"],
+ "citations":[{"target":"sci:sha256:35ea099b97bf559d9cff3fea120bd23c6b3d18667fc1d7bb3a43b2665ff9730a"}]
+}
