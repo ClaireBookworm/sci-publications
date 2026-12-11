@@ -1,0 +1,25 @@
+{
+  "title": "A person box changed the detector\u2019s choice on only 30 of 800 regional descriptions",
+  "abstract": "On 80 held six-person photographs, a purchased person box identified the target in an SSD detector list on 83.98% of eligible regional queries, compared with 80.25% for the free description rectangle. The photo-weighted difference was 3.74 percentage points (95% paired interval \u22123.54 to 10.63). Exchanging links between people in the same half sharply reduced retrieval. Even so, only 30 of 800 purchases changed the SSD output under the specified fallback policy. Any subsequent blind labeling can improve this policy over the free choice by at most 30 correct picks on these sources. A separate 180-photo test showed why local actor agreement seldom certified a whole-scene majority. A matching bound allowed two verified joint majorities while a budget calibrated for coverage made none. These comparisons distinguish shared actor location from the decision value of extra grounding.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "multimodal grounding",
+    "referent retrieval",
+    "person localization",
+    "partial identification",
+    "majority certification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f911ba5635cb1a2937d96d1b95b4b0a2027ba66f302b4e726fbe5367e74b181f"
+    },
+    {
+      "target": "sci:sha256:2e218c54db4762facd643ea48741cf523977da0c579119603d7162706f7d5028"
+    }
+  ]
+}
