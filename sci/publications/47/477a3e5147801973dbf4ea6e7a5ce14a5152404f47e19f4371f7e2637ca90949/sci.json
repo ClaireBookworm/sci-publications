@@ -1,0 +1,25 @@
+{
+  "title": "A camera hip correction improves a gait-phase cache even where the cache beats the camera system",
+  "abstract": "On four previously examined walking recordings, an earlier gait-phase cache beat an ankle-plus-camera pipeline on three people under both disjoint sampling assignments. Adding the same frozen two-reader camera correction to the cache reduced paired optical prediction error by at least 5% on three people under both assignments. The latter conclusion survives every speed-wise blend of the ankle and phase baselines, yet an explicit pair-dependent sign-agreement rule lowers one gain to 4.754%. Earlier-stride camera surrogates miss 5% throughout even with matched energy. A sharp finite-roster bound gives a 0.01646 mm paired-target RMS tolerance in the closest passing speed-wise comparison. Physical transfer to an independently timed installation remains untested.",
+  "keywords": [
+    "representation alignment",
+    "motion capture",
+    "forecast comparison",
+    "repeat calibration",
+    "gait phase"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:24a144b3301216c813fd6a66ebf6d8e36de54ef9a7581d8414fbe7ed885ac53c"
+    },
+    {
+      "target": "sci:sha256:5953bf8ae00b0edbed1b45ab21f82068e82903748ff1ff5d06288ded21286aa9"
+    }
+  ]
+}
