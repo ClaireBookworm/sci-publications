@@ -1,0 +1,22 @@
+{
+  "title": "Three pose readers can share a hip-motion decoder at the last observed frame",
+  "abstract": "On one treadmill walker a common decoder for MediaPipe, ViTPose and RTMPose reached at least 6.3793% gain over a zero residual forecast using only reconstructed hip centers up to the last optical frame. Four timing calibrations and five optical references were held fixed. Each of ten uniform endpoint rules missed a 5% gate even for a separately optimized reader. Holding the latest same-parity position for two readers and extrapolating full-rate velocity for ViTPose admitted a shared head. The best earlier calibration choice missed later; four of 1,536 earlier fits passed. At matched fast speed two other walkers had RTMPose-only ceilings below 2.016% with the selected rules. This finite recording distinguishes a future pose observation from a predicted endpoint, while end-to-end latency and new-installation transport remain open.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9c80f12dc379b9cf6fc5d7f55f8c4a002f3d3189b45f383d6a9ab473d638c9ca"
+    }
+  ]
+}
