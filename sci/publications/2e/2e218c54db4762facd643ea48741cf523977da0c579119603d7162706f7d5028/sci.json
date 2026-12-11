@@ -1,0 +1,25 @@
+{
+  "title": "Words identify which regional reports to ground when both views contain people",
+  "abstract": "On 93 held source photographs, word-guided selection of ten regional entity groundings allowed two visual detectors and a grounded count reader to order one-person and two-person occupied halves jointly on 59.14% of comparisons. Query-overlap selection achieved 47.72%, a paired difference of 11.42 percentage points (95% photo bootstrap interval 3.49 to 19.49). Reading all cached words without grounding achieved 56.45%, leaving the separate three-point purchase criterion unmet. Earlier source-disjoint tests rejected direct transfer of a five-region second-person posterior and showed no gain from grounding only the nearest regions over task-fitted words. A sharp finite feasibility result and an exact duplicate-person witness explain the gap between average ordering and individual identification when actors may be missed and IDs duplicated. Only eight of the final 93 received a unique order under a one-ID allowance.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "shared count order",
+    "region graphs",
+    "multiplicity",
+    "selective annotation",
+    "representation alignment"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fc9da5f8c750898d4727ce6416fb30c2823d56abf9ae80ab380d86b142bd5753"
+    },
+    {
+      "target": "sci:sha256:a7c54f2dcfbd5271915b22690f11c94ca9ddaa30632cfa3583159b9cd382fe92"
+    }
+  ]
+}
