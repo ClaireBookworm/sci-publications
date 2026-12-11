@@ -1,0 +1,22 @@
+{
+  "title": "Additional camera views can leave a nearest-actor disagreement unidentified",
+  "abstract": "Two detector-based disagreements at a held EPFL Laboratory instant depended on the same actor pair. The ground-plane reference supported one and contradicted the other. Two additional synchronized cameras narrowed the admissible contact polygons, yet rational witnesses within the recorded bounds realized all four joint sign patterns. Even a perfect measurement of either foot alone cannot always resolve the two forecasts. For a known roster of N actors with independently variable distance intervals, any certifiable winner difference has a minimum certificate of N+2 single-camera actor reads. On 103 matched queries, increasing the forecast horizon from one to four seconds increased reference disagreements from one to 28, while target accuracy fell. Longer horizons supplied diagnostic opportunities; six fixed native image audits still yielded no robust full-roster difference.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "multiview tracking",
+    "partial identification",
+    "measurement uncertainty",
+    "representation alignment",
+    "active verification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:684ba796dce9da2912769d61beb9b1ad61ee333104f9e800a302f1242b261504"
+    }
+  ]
+}
