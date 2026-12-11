@@ -1,0 +1,7 @@
+{
+  "title":"Two pose readers each fit a third, but the fits require different reference clocks at a fixed landmark",
+  "abstract":"On four poses in one standing-balance recording, MediaPipe and RTMPose each fit ViTPose within 1 mm while using the same ViTPose landmark. Allow the two comparisons to retime that reference separately and maximum errors of 0.997 and 0.885 mm are attainable. Require a single ViTPose landmark and clock and the best possible maximum error exceeds 1.032 mm. A different participant under the same condition supplies a shared-clock positive control that fails to transfer to a second recording. A weighted quadratic certificate covers continuous clock and landmark uncertainty, both parities, translation and any positive scale. Across twenty within-condition blocks, RTMPose and Qualisys exclude a 1 mm similarity in all twenty. Camera-only comparisons give 45 exclusions, 10 constructive fits and 5 undecided cases out of 60. The timing and spatial bounds concern reported positions; the data provide no independent physical accuracy at this scale.",
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords":["representation alignment","pose estimation","Procrustes analysis","temporal calibration","measurement uncertainty"],
+  "citations":[{"target":"sci:sha256:fbddf8fadb6efc9254810316e397ba87764c5b699db0cc65473788bf85c470e8"},{"target":"sci:sha256:a6de2ff61b24ceb32d253b1792c6a7ea5c00e264b63c4d2cd774ced94cc56037"}]
+}
