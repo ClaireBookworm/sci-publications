@@ -1,0 +1,7 @@
+{
+"title":"Two hip movements admit one rotation while their four positions exclude every similarity",
+"abstract":"In a held standing-balance recording, three camera readers and an optical tracker registered two disjoint turns in the same directions. On the four selected poses, RTMPose and optical hip-displacement vectors admit a single exact rotation with less than 0.036 mm error on each change under either of two proposed camera landmarks. No global similarity fits the four positions to 1 mm per pose, even allowing independent stable clocks within one frame and arbitrary 10 mm local landmark adjustments in both instruments. Two chords require incompatible global scales. Rotations and calibrations fitted on one complete recording failed on the other. Only one of five held recordings met the two-pair shared-turn criterion and the four high-turn times lay outside the labeled activities. Within labeled standing, the same four-read comparison excluded a 1 mm rigid fit for RTMPose on all five held recordings. Testing a distance across the two pairs adds a global geometry check without acquiring more poses.",
+"categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+"keywords":["representation alignment","pose estimation","motion capture","orthogonal alignment","calibration"],
+"citations":[{"target":"sci:sha256:a6de2ff61b24ceb32d253b1792c6a7ea5c00e264b63c4d2cd774ced94cc56037"},{"target":"sci:sha256:96da190bfb79fef7382ba2d3c3a7468f5cb7e5f9baeb832cfa6d717081513b9e"}]
+}
