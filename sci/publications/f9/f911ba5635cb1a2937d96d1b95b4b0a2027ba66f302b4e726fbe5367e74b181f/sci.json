@@ -1,0 +1,25 @@
+{
+  "title": "Separate count bounds certify a majority only when one reader already can",
+  "abstract": "When the total number of people is known, intersecting separate feasible count intervals can establish a strict majority only if one reader already establishes it. A shared error budget can resolve additional cases, but a calibrated pooled budget made just one correct call on 170 sealed photos. Subtracting each reader\u2019s unavoidable overcount increased correct majority calls from zero to 76 on 214 new untied photos. The centered rule also made six false calls on 52 real ties and included the true count on 226 of 266 photos, below the 90% target. Averaging the signed count differences of two image detectors gave 67 correct calls with three mistakes and zero false calls on ties. When calibrated to the same nominal tie risk, adding a reader of ten grounded region descriptions missed its required gain on fresh four-person scenes.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "count order",
+    "multimodal agreement",
+    "calibration",
+    "region graphs",
+    "selective prediction"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2e218c54db4762facd643ea48741cf523977da0c579119603d7162706f7d5028"
+    },
+    {
+      "target": "sci:sha256:fc9da5f8c750898d4727ce6416fb30c2823d56abf9ae80ab380d86b142bd5753"
+    }
+  ]
+}
