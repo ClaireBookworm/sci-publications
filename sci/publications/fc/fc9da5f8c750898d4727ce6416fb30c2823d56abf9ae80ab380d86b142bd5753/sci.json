@@ -1,0 +1,25 @@
+{
+  "title": "Regional descriptions recover a change in visible people when queried on the differing pixels",
+  "abstract": "On 80 held COCO and Visual Genome photographs, two fixed visual detectors and a regional text reader jointly ordered two-person above one-person crops on 76.88% of comparisons when five cached descriptions were retrieved for the differing pixels of each crop. The same text head on the complete crops achieved 64.69%, a paired gain of 12.19 percentage points (95% photo bootstrap interval 3.13 to 21.25). Both equal-size crops expand to identical final pixels, so a final-view shortcut cancels. The exclusive regions contain zero versus one annotated person. Reading the probability of at least one person gained 25.00 points over the second-person probability and 8.46 over matched within-photo word-to-box swaps. Expected count was within 3.75 points. Region selection and detector training exposure limit transport. A monotone recalibration witness shows why growth ordering on distinct final views can be ambiguous even when all individual score ranks are known.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "shared person count",
+    "region descriptions",
+    "field of view",
+    "representation alignment",
+    "caption acquisition"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a7c54f2dcfbd5271915b22690f11c94ca9ddaa30632cfa3583159b9cd382fe92"
+    },
+    {
+      "target": "sci:sha256:fdaf18311c3be57e1333768290f9b9f2b5ff23360549dcfe0267ec890ea918e6"
+    }
+  ]
+}
