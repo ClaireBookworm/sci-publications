@@ -1,0 +1,28 @@
+{
+  "title": "One pose reader on two sampling phases recovers a gait signal beyond a phase cache",
+  "abstract": "On four walking recordings, one ViTPose reader calibrated on earlier trials from two other walkers gained 9.35\u201328.95% over a phase-and-duration cache at half rate. Averaging two complementary half-rate contrasts from the same reader gained 10.29\u201348.69%. At the identical fourteen input positions per window, the equally calibrated MediaPipe\u2013ViTPose combination won on both assignments in only one walker. Its smaller advantage there fell from 1.150 percentage points on the native optical target to \u22120.056 under odd-phase linear reconstruction. The practical one-point comparison has a paired-target RMS tolerance of 0.00265 mm in that case. Earlier-stride surrogates and speed deletions qualify the result. Upstream camera acquisition is shared and an independent timed rig has not been tested.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:477a3e5147801973dbf4ea6e7a5ce14a5152404f47e19f4371f7e2637ca90949"
+    },
+    {
+      "target": "sci:sha256:24a144b3301216c813fd6a66ebf6d8e36de54ef9a7581d8414fbe7ed885ac53c"
+    },
+    {
+      "target": "sci:sha256:5953bf8ae00b0edbed1b45ab21f82068e82903748ff1ff5d06288ded21286aa9"
+    }
+  ]
+}
