@@ -1,0 +1,136 @@
+{
+ "title": "Scan-date batches differ in survival in one in six public cancer cohorts",
+ "abstract": "We read scan dates from the headers of raw array files at GEO (20,597 dated; 13,816 in tested cohorts with outcomes) and grouped arrays into processing batches. Batch was associated with survival at p < .01 (permutation log-rank, calibrated at 1.07% on shuffled outcomes) in 13 of 85 tested GEO cohorts (95% CI 9-24%; 10/56 compendium, 3/23 fresh cohorts curated blind to dates, 0/6 in a second fresh set) and, by RNA-seq plate, 5 of 24 TCGA cancers: a detection share and lower bound (Storey pi1 about 0.4). By exploratory classification the batches mostly differ in which patients they hold (treatment eras, merged sites, cohorts arrayed by outcome or stage). In no flagged cohort did the between-batch contrast rank published signatures significantly worse, against external cohorts, than arbitrary groupings of the same patients (registered; 3 of 9 below the arbitrary median), but the test missed all 45 planted technical shifts, so it excludes only large, coherent artefacts. GSE31210, a lung adenocarcinoma dataset mentioned in about 1,900 papers, is in stage I a nested case-control sample (37 relapses, 131 matched controls; documented only in a supplement of its source paper) whose cases were arrayed weeks before its controls (relapse rate by run 69%, 59%, 4%, 3%, 0%). There 84% of 150 published signatures 'validate' for relapse, 3% within runs (registered after the run-by-relapse table was seen; 89% to 16% on GEO's 204-patient set). A run-stratified model with a common effect would keep the composite z near 5.0 within runs (about 4 in a simulation with outcome-formed runs); it keeps 0.6, the information coming about half from stage II, so this and the post hoc stage II comparison are linked, fragile evidence. The between-run ranking matches external cohorts, consistent with biology, but a processing shift along the same proliferation axis would do the same: neither the source nor the strength of a GSE31210 validation can be verified within the dataset. Hybridisation spike-ins detected only 4% of planted batch-survival links. We found no detectable association between batch and why cohorts disagree about which genes predict (rho -0.05, 95% CI -0.44 to 0.36). Of 37 genuine registered predictions, 20 held, 15 failed and 2 were underpowered. We release the date of every array, a per-cohort lookup table and batchcheck.py, a one-command check of any GEO cohort.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.QM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.GN"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "stat.AP"
+  }
+ ],
+ "display": [
+  {
+   "path": "files/figures/figure1.png",
+   "caption": "A: scan-date batch v survival (permutation log-rank p) in compendium GEO cohorts, fresh GEO cohorts and TCGA plates; filled, p < .01. B: GSE31210 tumours by scan date and stage (stage I is a nested case-control sample); orange relapsed; relapse rate per run. C: relapse z of 150 published signatures (blue) and random gene lists (grey), whole cohort v within runs (corrected relapse times). D: Cox beta (GSE31210 relapse-free survival; comparators overall survival) of the published-signature composite by stage, GSE31210 v other lung adenocarcinoma cohorts (post hoc)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:d8232c6be2939cb936652d8116d6d0ce08e56a4a9a7fb1172d2227a7f813e544",
+   "reason": "Campaign charter: what do prognostic signatures capture?"
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1002240",
+   "reason": "Random gene sets predict breast cancer outcome: the starting question."
+  },
+  {
+   "target": "doi:10.1200/JCO.2007.15.1951",
+   "reason": "Run dates confounded with outcome in an ovarian signature: the single-case precedent."
+  },
+  {
+   "target": "doi:10.1038/nrg2825",
+   "reason": "Batch effects and processing date as a surrogate."
+  },
+  {
+   "target": "doi:10.1097/EDE.0b013e3181d61eeb",
+   "reason": "Negative controls; the spike-in test is a negative-control exposure."
+  },
+  {
+   "target": "doi:10.1158/0008-5472.CAN-11-1403",
+   "reason": "Source of GSE31210."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0043923",
+   "reason": "Yamauchi 2012: Information S1 documents GSE31210 stage I as a nested case-control sample."
+  },
+  {
+   "target": "doi:10.1093/biostatistics/kxr034",
+   "reason": "Negative-control genes (RUV); the spike-in test borrows the idea for detection."
+  },
+  {
+   "target": "doi:10.1200/CCI.22.00138",
+   "reason": "BatMan: stratifying survival models by batch."
+  },
+  {
+   "target": "doi:10.1093/bib/bbab257",
+   "reason": "Sample handling and normalisation distort survival prediction."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0360937",
+   "reason": "GSE10846 expression states coupled to treatment era (known flag)."
+  },
+  {
+   "target": "doi:10.1038/s41587-022-01440-w",
+   "reason": "Unwanted variation in TCGA RNA-seq."
+  },
+  {
+   "target": "sci:sha256:1f572f0697c3d5bd1ee97374fa37736ebc3e347128621ac54565607ee69c510f",
+   "reason": "Predecessor: cohort discordance on random gene lists; its cohort_discord table is the input of registered test P4.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "reason": "Source of the harmonised cohorts and the published-signature corpus.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "doi:10.1515/1544-6115.1766",
+   "reason": "Parker & Leek 2012: CEL-date batches in GSE2034 (ER outcome)."
+  },
+  {
+   "target": "doi:10.1038/s41467-021-24698-1",
+   "reason": "Howard 2021: TCGA tissue-source site associated with survival."
+  },
+  {
+   "target": "doi:10.1186/gb-2008-9-2-r26",
+   "reason": "Eklund & Szallasi 2008: technical factors drive gene-clinical associations."
+  },
+  {
+   "target": "doi:10.1371/journal.pcbi.1006026",
+   "reason": "Shimoni 2018: random gene sets and survival across cancers."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0100335",
+   "reason": "Soneson 2014: batch-outcome confounding biases performance estimates."
+  },
+  {
+   "target": "doi:10.1093/biostatistics/kxv027",
+   "reason": "Nygaard 2016: batch adjustment in unbalanced designs."
+  },
+  {
+   "target": "doi:10.1158/1078-0432.CCR-13-3155",
+   "reason": "Qin 2014: arraying in collection order inflates classifier accuracy."
+  },
+  {
+   "target": "doi:10.2307/3109770",
+   "reason": "Neuhaus & Kalbfleisch 1998: within/between decomposition used here."
+  },
+  {
+   "target": "doi:10.1038/nm.3909",
+   "reason": "PRECOG: removing processing-date batches changed prognostic z only modestly."
+  },
+  {
+   "target": "doi:10.1101/360495",
+   "reason": "Mestres 2018: technical biases in signature-survival associations, corrected by gene randomisation."
+  },
+  {
+   "target": "doi:10.1038/ng0707-807",
+   "reason": "Akey 2007: processing date confounded with population."
+  },
+  {
+   "target": "doi:10.1371/journal.pone.0061872",
+   "reason": "Krzystanek 2013: Biasogram, confounding technical bias."
+  }
+ ]
+}
