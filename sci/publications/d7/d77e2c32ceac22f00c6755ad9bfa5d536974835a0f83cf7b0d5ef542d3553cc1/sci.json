@@ -1,0 +1,7 @@
+{
+  "title":"Perspective can recover an actor beyond every damped image-velocity forecast",
+  "abstract":"On 41 held WILDTRACK queries, perspective-corrected timing retrieved 23 actors versus 16 with equal image-plane velocity, holding verified histories, final boxes and the decision metric fixed. In six cases no damping in [0,1] could retrieve the correct actor on the fixed-point score lines. With real target galleries and verified histories, Tiny YOLO improved from 13 to 20 and SSD-MobileNet from 10 to 16. Nearest-foot midpoint association broke the gain. In 50 further matched trajectories, per-track perspective outperformed a learned constant speed multiplier in one destination camera and lost in the other. A projective witness and finite score-line audit separate a limitation of image damping from the costs of measuring and linking people on this single calibrated rig.",
+  "categories":[{"scheme":"anzsrc-for-2020","code":"4611"}],
+  "keywords":["multiview tracking","representation alignment","motion forecasting","perspective geometry","actor retrieval"],
+  "citations":[{"target":"sci:sha256:1bfe3d751a12d612fa311283ca9dbe20f02ec77de6cdf84fee5f329047f20db3"}]
+}

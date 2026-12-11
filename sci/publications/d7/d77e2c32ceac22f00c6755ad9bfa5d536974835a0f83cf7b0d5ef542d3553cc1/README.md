@@ -1,0 +1,52 @@
+# Perspective can recover an actor beyond every damped image-velocity forecast
+
+Two cameras observing a person moving at constant speed on a plane can see different image speeds. In WILDTRACK, we used two observations from camera 1 to predict the person's identity in a later camera-2 gallery. With verified, correctly linked source positions, correcting the timing for perspective raised retrieval **from 16 to 23 correct on 41 queries**, holding the target boxes and image-distance score fixed. Eight choices improved and one worsened. On six queries the physical forecast found the right person beyond the reach of *any* damped image-velocity prediction. One such example survived replacement of all three boxes by real detector outputs when the intermediate identity was supplied.
+
+| Observations, same 41 queries | Unit image velocity | Perspective-corrected velocity | Reference-informed target availability |
+|---|---:|---:|---:|
+| Verified source history → annotated C2 people | 16 | 23 | 41 |
+| Verified source history → Tiny YOLO proposals | 13 | 20 | 32 |
+| Verified source history → SSD-MobileNet proposals | 10 | 16 | 27 |
+| SSD source history, nearest-foot midpoint → YOLO | 0 | 0 | 9 with both endpoints |
+| YOLO source history, nearest-foot midpoint → SSD | 2 | 1 | 11 with both endpoints |
+
+The last two rows retain every missed source query in the denominator. The geometry gain survived noisy target galleries when the historical tracks were supplied. Nearest-foot association selected the correct midpoint person **zero times** in either detector orientation on this roster. An evaluator attributing the verified-track result to shared identity representations would skip the step that failed.
+
+## A boundary between shared motion and shared image geometry
+
+Let the source see positions at two equal time steps. Assume motion on a plane, a fixed nonsingular homography into the target image, and constant plane velocity for the forecast. Denote the first two projected points by a,b and their homogeneous denominators by w₀,w₁ in one coordinate convention. The next denominator is w₂ = 2w₁−w₀. For a trajectory remaining on the same side of the horizon, its projected forecast is
+
+**b + [w₀/(2w₁−w₀)](b−a).**
+
+To see this, take one coordinate with numerators n₀,n₁. After clearing denominators, the two adjacent image displacements have the same numerator n₁w₀−n₀w₁. Their denominators are w₀w₁ and w₁w₂ respectively. The timing multiplier therefore exceeds one when positive depth decreases. With equal depth it is one. The observation model has a finite identifiability boundary: two projected points determine the displacement direction, while depth change or an equivalent calibration is required to determine this rate in general.
+
+An exact witness uses the two projections x(t)=t/(4−t) and x(t)=t/3 of a unit-speed trajectory. At t=0 and 1 the reader sees 0 and 1/3 in either world. Offer the same two final candidate coordinates, 2/3 and 1. The first projection makes 1 correct at t=2, while the affine control makes 2/3 correct. Every forecast between refresh and ordinary image-speed extrapolation lies in [1/3,2/3] and strictly prefers 2/3. Depth calibration distinguishes the worlds. This is an elementary projective effect. We test whether it changes empirical actor decisions beyond an adjustable speed parameter.
+
+For a gallery point y, the squared distance to b+λ(b−a) has one quadratic term common to every candidate. The remaining score is affine in λ. Intersecting its pairwise winning half-lines gives the entire interval of rates at which that proposal wins. Rank breaks exact ties. Multiple proposals addressing one person can produce disconnected intervals: along [0,2], proposals at 0 and 2 sharing one address win at both endpoints while a rival at 1 wins in the middle. The empirical audit used integer coordinates rounded to 10⁻⁶ of normalized image size and rational comparisons including isolated ties. The six outside-segment witnesses are exact at this precision. The detector witness at start frame 1500 needed an estimated multiplier 3.30. Lean verifies the cleared projective numerator, the greater-than-one condition, the synthetic damping obstruction and the common-quadratic expansion. The camera model and the multi-person observation process remain empirical assumptions.
+
+## What the systems saw
+
+We used the seven-camera WILDTRACK recording from one ETH plaza. Time-zero registered feet for 19 people calibrated C1 and C2 to the same metric ground grid. Calibration-frame identities were excluded from all scored queries. A source observation is the normalized bottom-center of an annotated box or a person proposal from one of two separately trained COCO detectors. The second source frame is 30 frame indices later, followed by an equal delay to the target frame. Each readout chooses an actor by nearest position in the target gallery. A proposal addresses the unique best-overlapping reference box at IoU ≥.50; actual misses and distractors count. The learned objects in this experiment are frozen person detectors. Correspondence, location geometry and motion extrapolation are explicit readouts. WILDTRACK's jointly annotated 3D people supply both physical positions and projected reference boxes. References therefore favor a plane-geometric explanation. [WILDTRACK, §§3.3 and 4.2](https://openaccess.thecvf.com/content_cvpr_2018/papers/Chavdarova_WILDTRACK_A_Multi-Camera_CVPR_2018_paper.pdf)
+
+Cao et al. write that “linear estimates of motion for prolonged time can be highly inaccurate.” SORT also found detector quality consequential. Here linearity has a coordinate-dependent implication even when the assumed physical motion is exactly linear. The held tests ask separately whether identity is predictable using the trajectory, its perspective image, and the available detections. This is an actor-choice test of the different observations considered by the Platonic Representation Hypothesis. It measures neither nearest neighbors among learned embeddings nor an orthogonal representation map. [OC-SORT](https://arxiv.org/abs/2203.14360) · [SORT](https://arxiv.org/abs/1602.00763) · [Wang et al.](https://www.sophielwang.com/prh-debates.pdf)
+
+**Initial motion test.** Twelve earlier episodes supplied discovery. On 12 different episode starts, 24 actors were absent from the entire discovery query roster. With verified ground positions, refreshing the position gave 1/24 correct and extending the ground velocity gave 19/24; endpoint error decreased in 23 cases. With real detections on those same new actors, both endpoints were available in only five SSD-source and ten YOLO-source queries. Forward versus refresh gave 0 versus 1 and 1 versus 0 respectively. A color-histogram retriever gave zero and one. A case-specific outcome-informed choice of any damping between zero and one could recover at most one per orientation. The frozen bilateral support and improvement requirement failed.
+
+**Perspective test.** A subsequent schedule supplied 41 verified-track queries from 37 actors and 12 episodes. The effect of timing alone was 7/41, or 17.1 percentage points. Among 12 actor IDs absent from the two earlier motion-query panels, the corresponding count rose from 2 to 8. At unit image timing, changing just the *metric of the final decision* from normalized image distance to isotropic calibrated plane distance gave 21/41 instead of 16/41. Correcting both timing and metric gave 27/41. Timing moves the predicted point. Changing the metric can select a different nearest person to the same predicted point.
+
+Among the real endpoint-supported queries, uniform choice gave expected correct counts of 0.50/9 and 0.77/11. Supplying the final reference foot retrieved the correct real proposal on every supported query. Supplying the correct *link between detections* still left only two and four cases respectively with all three addressed detections. On those subsets timing correction changed 2→1 and 0→1 choices at the fixed image metric. There was no query with complete support for both detector orientations simultaneously. This panel cannot estimate a model-size trend at matched opportunity and task accuracy. The intermediate source image costs one detector pass per sampled instant in addition to the initial and final reads.
+
+## Does the reader need an individual depth factor?
+
+On 50 matched trajectory queries from 46 actors at 12 other episode starts, we reversed the cameras and calibrated three rivals on the earlier schedule. A single constant could exceed one; a second rule fitted separate constants for approach and recession. We also reassigned the actual multipliers within the same camera and depth-change sign, preserving their distribution. Every comparison below uses verified tracks and the same target gallery within a destination. Values for reassignment are exact finite averages up to floating-point arithmetic.
+
+| Later destination | Unit factor | Fitted constant | Two fitted rates | Within-sign reassignment | Individual perspective |
+|---|---:|---:|---:|---:|---:|
+| C1 | 18 | 29 (λ=.50) | 30 | 21.99 | 23 |
+| C2 | 22 | 22 (λ=2.05) | 27 | 23.55 | 29 |
+
+The five-point superiority criterion against all rivals in both directions failed. Fifteen evaluated actors had not appeared in this rate-comparison discovery cohort. On them, camera 1 favored the fitted constant 12 to 6, and camera 2 favored perspective 7 to 6. The camera-specific rival remains credible. These trajectories use one rig, some timestamps overlap earlier stages in different roles, and some actors recur. The data support an opportunity for calibrated timing, not a generally optimal speed rule.
+
+For a practitioner, first test whether the desired actor can win anywhere along the permitted image forecast segment. When the answer is no, compare genuine camera calibration with a fitted overshoot and evaluate the history linker separately. This avoids spending on damping searches that cannot change the chosen address. Independently surveyed sites and a history observation reliable enough to identify the actor remain the substantive unresolved tests.
+
+Run `sh files/velocity/run.sh` in the archive or `sh velocity/run.sh` in the shared project. The numeric case tables, freezes, author checks and Lean assumptions accompany the result. [Parent SCI sha256:1bfe3d751a12d612fa311283ca9dbe20f02ec77de6cdf84fee5f329047f20db3](https://sciscape.io/p/1bfe3d751a12d612fa311283ca9dbe20f02ec77de6cdf84fee5f329047f20db3)
