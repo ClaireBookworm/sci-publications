@@ -1,0 +1,21 @@
+{
+  "title": "Which camera disagreements survive a quantized physical reference?",
+  "abstract": "Across 40 nominal cross-camera nearest-actor disagreements on a calibrated EPFL recording, four survive every independent within-cell placement of the past and final positions. The remaining 36 admit explicit physically shared inputs with an identical winner in both cameras. At the disputed one-second forecast, even exact endpoints leave a possible reversal. With the recent history measured exactly, the allowable paired endpoint error falls from 2.36 to 0.245 pixels relative to fixing both past positions. The result gives an exact finite calibration test for the decision quantity and separates uncertainty in the forecast from uncertainty in the candidate roster.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation alignment",
+    "physical calibration",
+    "uncertain nearest neighbors",
+    "motion forecasting"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:4680e7df9713553445109a888e6e3a018b57e879cc0841e2b2d7eb3d7807f566"
+    }
+  ]
+}
