@@ -1,0 +1,22 @@
+{
+  "title": "Different descriptions recover the same person more often than another person in the same photo",
+  "abstract": "A language reader selected Visual Genome regions from independently elicited descriptions of people. On 83 held photos its free region votes guided an SSD detector to the named person on 73.59% of queries, averaged by source, versus 50.06% for detector confidence. One targeted person link scored 71.18%. On 34 photos with repeated descriptions of two or more targets, SSD and Tiny YOLO selected the same person 26.47 percentage points more often for distinct descriptions of the same actor than for descriptions of different actors in the same scene. Reusing identical wording raised the contrast to 45.83 points. For independent categorical observations, each of two readers being correct on each of two targets with probability strictly above 1/\u221a3 forces positive same-target agreement relative to crossed targets. A third possible actor makes the boundary sharp; a common observation seed can reverse the sign at 60% accuracy.",
+  "keywords": [
+    "shared actor identity",
+    "repeat agreement",
+    "referring expressions",
+    "multimodal grounding",
+    "observation dependence"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2cf7667023057441751f6fbda851094df67258bd02298dbd51f432facc2afe40"
+    }
+  ]
+}
