@@ -1,0 +1,22 @@
+{
+  "title": "When two camera views can identify a difference in actor choice",
+  "abstract": "With stable rankings on a known roster, repeated partial-gallery choices force a cross-view disagreement exactly when their possible full-roster winner sets are disjoint. On WILDTRACK, neither detector orientation retained any of nine reference disagreements on a shared full-frame proposal gallery, even at depth 80. On eight held differences, forecast-directed crops recovered one exact pair in each orientation despite increasing ordinary target availability. Repeated separate galleries correctly forced a difference for the same unseen actor in both orientations, and falsely forced one on another held query. Deleting one distinct comparison undid every measured forced difference. The result isolates an observable limit of agreement tests under incomplete camera observations.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "keywords": [
+    "representation alignment",
+    "revealed preference",
+    "multiview tracking",
+    "partial rankings",
+    "actor retrieval"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d77e2c32ceac22f00c6755ad9bfa5d536974835a0f83cf7b0d5ef542d3553cc1"
+    }
+  ]
+}
