@@ -1,0 +1,29 @@
+{
+  "title": "Universal Brain Model's EEG decoders do not read its MEG embeddings",
+  "abstract": "Universal Brain Model (Meta FAIR, 2026) reads EEG, MEG, intracranial EEG, fMRI and fNIRS with one shared encoder. We tested whether its released v0.1 encoders (1.6M to 85M parameters), read out with fixed pooled readouts, give the same brain events one code across devices. We used EEG and MEG recorded at the same time in two public datasets (faces, 15 people; tones, 17-18 people) and pre-registered tests. A decoder trained on the 85M model's EEG embeddings does not read its MEG embeddings of the same trials, and the reverse also fails (transfer ratio 0.03 [-0.02, 0.08] and -0.01 [-0.14, 0.12], where 1 means as good as the device's own decoder). The same test detects transfer between two separately encoded halves of one device's sensors (0.94 and 0.68) and between people on one device. A topography-preserving readout raises each device's own decoding but still transfers at 0.04 and 0.09. This is consistent with the authors' note that no pretraining objective aligns simultaneous devices. The devices share trial-to-trial variation, partly band power. Its partial correlation across devices is larger than in raw sensors for the 85M model and rises with model size in the face data (predicted only after the pre-registered every-step test failed on the tone data), but a test across different trials of the same image cannot tell whether it is stimulus content or shared state. A linear map fitted on other people aligns a new person's EEG and MEG trials better than raw sensors do (AUC 0.89 and 0.98 vs 0.76 and 0.90), but moves decoders no better than a raw-sensor map.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Where a decoder can go (a), cross-device trial geometry by model size (b), and cross-device item geometry from the same vs different trials (c), for simultaneous EEG and MEG."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
