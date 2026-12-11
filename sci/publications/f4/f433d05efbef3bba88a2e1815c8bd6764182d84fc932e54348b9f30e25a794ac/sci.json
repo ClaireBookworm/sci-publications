@@ -1,0 +1,7 @@
+{
+  "title": "One DAVIS validation clip separates actor appearance from starting position",
+  "abstract": "A frozen temporal actor-choice test required at least three DAVIS17 validation clips where starting-position assignment favored swapping two named people and both detectors offered both people. One of five eligible clips met those conditions. Both appearance readers recovered the two identities in that sampled frame, but their unrestricted same-target and swapped-target agreement across separated frames were both 25%. An exhaustive follow-up found seven position reversals in 351 jointly visible eligible pair-frames from the first quartile onward, all in the last seven frames of one clip. All seven survived independent one-pixel perturbations of box centers. Additional frame sampling in the same panel cannot meet the independent-clip requirement, even with perfect proposal coverage.",
+  "categories": [{"scheme": "anzsrc-for-2020", "code": "4611"}],
+  "keywords": ["actor identity","temporal transfer","representation agreement","position assignment","video object segmentation"],
+  "citations": [{"target": "sci:sha256:2f29d0c7cbdd11fcf99e1c8519a6c8b42d3567208c8cc65faaa6a04d879feeb6"}]
+}
