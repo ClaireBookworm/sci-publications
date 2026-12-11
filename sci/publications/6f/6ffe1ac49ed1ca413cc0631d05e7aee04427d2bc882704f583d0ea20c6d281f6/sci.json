@@ -1,0 +1,56 @@
+{
+  "title": "Transcriptomic ageing clocks read a lifespan-shortening steroid as younger in cultured cells",
+  "abstract": "The universal transcriptomic clocks of age and mortality (Tyshkovskiy et al., Nature 2026) can score any RNA data set, including cultured cells. We tested how culture conditions and drugs move them, against tissue and measured cellular lifespan. Of 62 pre-registered predictions, 29 failed and 1 was void. In the fibroblast-lifespan series that the clock paper used, of which it reported only the 2-DG and oligomycin arms (both reproduce in direction on the elastic-net clocks), dexamethasone gives fewer maximal population doublings in 8 of 8 lines (all 5 lines followed at least 140 days) yet reads 12 to 26 clock-years younger in 6 of 7 lines with RNA. In mouse muscle, liver and adipose, by contrast, chronic glucocorticoids read older in 13 of 17 contrasts, so the young reading belongs to the culture. Across conditions in that series, no ranking of lifespan was detected: mortality clock Spearman rho -0.04 (18 pairs from 5 lines; 95% CI about -0.5 to +0.5), non-PC DNAm skin & blood +0.19. Pre-registered positive controls (early growth rate, rho +0.38) also fall short, so the test excludes only a strong ranking. The data owners' per-division PC-clock analyses (not repeated here) found faster DNAm ageing with these conditions. In a replication registered before download, serum starvation reads +11.6 +- 1.2 clock-years in 16 of 16 lung-fibroblast donors (+13.6 against same-batch controls, post hoc), similar to bleomycin senescence in the same donors (descriptive). In a discovery panel, 13 serum-depletion contrasts give a median of +10.6 (11 of 13 older; post hoc, all 13 scored after 3 were initially left out) against +24 for senescence; two experiments read about 0, one in p53-mutant cells. Nutlin-3a (p53 activation) alone reads +12 to +24 older in 4 of 4 experiments, but senescence readings survive p53 knockdown. In 47 GTEx v10 tissues the clock correlates positively with donor age (median r 0.35; above a shuffled-weight placebo in 37) but reads only 0.27 clock-years per donor-year. Exploratory: the dexamethasone shift on the mortality clock is carried mainly by extracellular-matrix genes; about 60% of the serum shift's alignment with tissue ageing is shared with composition, proliferation and death circumstances. In-dish clock-years are cell-state readings, not years of ageing; in-dish claims need medium-, feeding- and density-matched controls and confirmation in tissue. Code, GTEx tables and a check tool are shipped.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    }
+  ],
+  "keywords": [
+    "transcriptomic clock",
+    "ageing clock",
+    "tAge",
+    "serum starvation",
+    "growth factor",
+    "GTEx",
+    "fasting",
+    "senescence",
+    "culture medium",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Pre-registered replication in 16 lung-fibroblast donors: chronological clock vs full-serum control for serum withdrawal (orange), bleomycin (blue) and irradiation (aqua) senescence. (B, C) Pre-registered lifespan test in the paper's fibroblast-lifespan data: clock shift vs change in maximal population doublings per line x condition; (B) tAge mortality clock, (C) DNAm skin & blood; blue diamonds = dexamethasone. (D) MCF10A refeeding time course, DMSO vs CDK4/6 inhibitor, mean +- SE. (E) Discovery panel in clock-years: 13 serum contrasts (hollow = 3 added in revision), 11 senescence, 59 other perturbations. (F) Clock-age correlation in GTEx tissues vs shuffled-weight placebo."
+    },
+    {
+      "path": "files/figures/fig2.png",
+      "caption": "(A) Cosine between each in-dish change and the GTEx age direction, with raw and with covariate-adjusted GTEx slopes (sex, death circumstances, ischaemic time, RNA integrity, immune and proliferation scores). (B) Fasted minus fed in vivo on the chronological clock, % of the species lifespan scale (mouse 48 months, human 122.5 years), mean +- SE; n per arm in labels. (C) The paper's own lifespan data (GSE179848): condition minus control within cell line and matched days in culture, one dot per line; orange = the paper's reported accelerators (2-DG, oligomycin)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/s41586-026-10542-3"
+    },
+    {
+      "target": "doi:10.1038/s42003-022-04303-x"
+    },
+    {
+      "target": "doi:10.1016/j.psyneuen.2023.106322"
+    },
+    {
+      "target": "doi:10.1038/s41597-022-01852-y"
+    },
+    {
+      "target": "doi:10.1038/s43587-022-00220-0"
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
