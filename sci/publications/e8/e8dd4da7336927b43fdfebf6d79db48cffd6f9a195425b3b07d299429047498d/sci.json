@@ -1,0 +1,94 @@
+{
+ "title": "Training runs and model families disagree on the same entities: a per-fact account of what separately trained language models do not share",
+ "abstract": "Do separately trained language models share a representation of each fact, or only on average? We test this per fact with a key swap: a subject's hidden state at a third of the depth is mapped from one model into another and patched into a prompt about a different subject, and the swap succeeds if the recipient answers for the donor's subject. Results come from ten registrations, each hashed before its output existed. Three seeds of Pythia-410M keep 0.800 of self-swap success under a held-out rotation, while five other model families keep 0.672 when swapped into the same seeds, so 61% [51%, 71%] of the cross-family loss is already present between seeds. Between seeds, what a rotation leaves is mostly a displacement that is stable per entity; a global linear map predicts about 12% of its held-out energy. Neither that ridge correction (closure -0.014 [-0.083, 0.054]) nor a readout-trained linear stitch recovers the seed loss on new subjects, while the same energy removed along the true residual closes 0.13. Every entity is displaced, but the three seeds, treated as raters, rank entities alike by displacement size: rank ICC 0.76 [0.74, 0.77], against 0.08 for a per-run null plant. Five other families disagree on the same entities: Spearman 0.70 over 7828 facts, and 0.46 [0.42, 0.49] beyond key geometry, which the direction-energy measure otherwise carries. Whether models recall the fact and the subject's page views explain 1.3% of the rank variance of this instability, while the subject's form (token count, a rare last token, label ambiguity) and the relation explain most of the 29% that all covariates explain. A subject's weight in the top of its Wikipedia co-occurrence spectrum adds little (partial -0.06). The instability predicts in part which facts a swap loses: Spearman 0.27 for swaps from other families into the seeds (0.32 beyond key geometry), and 0.31 between two non-Pythia families, which is not beyond key geometry and does not survive the covariates. A per-fact ordering of how unstable each entity's representation is appears to be shared across training runs and model families.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "shared representation",
+  "training seeds",
+  "representation similarity",
+  "model stitching",
+  "activation patching",
+  "example difficulty",
+  "intraclass correlation",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap; its readout, fact universe and splits are used here."
+  },
+  {
+   "target": "sci:sha256:be084f755b90199bec1145e5b6c704ffe4792cc68233409515087cc888967507",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our hub study; its swap rows between non-Pythia families are used in Section 7. Its information-bearing result is the +0.056 [+0.045, +0.064] accuracy gain of a four-model consensus over a single-model chain across disjoint fact halves."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "reason": "The key swap between models through a rotation, which this note applies between seeds."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024), read here per fact."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.07682",
+   "reason": "Model stitching (Bansal et al. 2021): trained stitches across seeds; our readout-trained stitch between seeds memorises like noise."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.16163",
+   "reason": "MultiBERTs (Sellam et al. 2022): seed variance measured on task scores."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2503.09543",
+   "reason": "PolyPythias (van der Wal et al. 2025): the Pythia-410M seed runs used here."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.01373",
+   "reason": "Pythia (Biderman et al. 2023): the model suite."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1812.05159",
+   "reason": "Forgetting events (Toneva et al. 2019): example difficulty stable across seeds; ours is a per-entity instability of hidden states rather than of training dynamics."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.09647",
+   "reason": "Prediction depth (Baldock et al. 2021): per-example difficulty consistent across measures; the closest prior notion to a per-fact instability."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2211.08411",
+   "reason": "Kandpal et al. (2023): factual recall tracks pretraining co-occurrence; we find that whether a fact is recalled barely orders its key instability."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2212.10511",
+   "reason": "PopQA (Mallen et al. 2023): page views and label ambiguity used as covariates."
+  },
+  {
+   "target": "https://papers.nips.cc/paper/5477-neural-word-embedding-as-implicit-matrix-factorization",
+   "reason": "Levy and Goldberg (2014): skip-gram embedding training implicitly factors a shifted PMI matrix; the motivation for the co-occurrence-spectrum test (registration 44)."
+  },
+  {
+   "target": "doi:10.1037/0033-2909.86.2.420",
+   "reason": "Intraclass correlations (Shrout and Fleiss 1979): seeds treated as raters."
+  },
+  {
+   "target": "doi:10.1214/07-AOAS122",
+   "reason": "The pigeonhole bootstrap (Owen 2007), used for swap-rate intervals."
+  }
+ ]
+}
