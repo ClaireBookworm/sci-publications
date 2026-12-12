@@ -1,0 +1,31 @@
+{
+  "title": "Two gait readers recover a common direction but cannot replace each other in physical units",
+  "abstract": "On two recorded stride pairs, no pair of eight-coordinate readouts from ViTPose and MediaPipe can beat both timing forecasts and even break even against zero in both directions of cross-reader substitution at every start. At fixed quarter source retention, raw forward substitution is impossible while reverse substitution succeeds. Matching update magnitudes separately at each start gives a positive cosine and reciprocal recovery at 35% source retention. Exact finite-data certificates and constructive controls distinguish signed directional agreement from physical substitution.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b81ffa4855fb1905482ada9c760f98a459208b5c14d7a2b251b66af655e5e595"
+    },
+    {
+      "target": "sci:sha256:9653dfec4dac2852a3ca191be4d1813add781961d94f17f8ba2824e8eb126b02"
+    },
+    {
+      "target": "sci:sha256:ae98323cff41c7b93e5a3c1f3ad8694fbc3526fd38bc0c8e0bcabb9be9d0c63b"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
