@@ -1,0 +1,28 @@
+{
+  "title": "Two pose readers share a signed gait readout at the same native-frame deadline",
+  "abstract": "Two pose estimators on one treadmill recording support the same signed hip-motion readout after a rotation fitted on four stride pairs. On five address-disjoint pairs, both beat two timing forecasts by at least 5% in squared error and 0.040 mm in RMSE under specified registration errors. A rational certificate excludes the earlier donor map across a continuous two-frame lag interval. A head using the two most recent MediaPipe reports reaches at most 0.964% worst-case gain on the measured records. Reconstructing one endpoint from native positions already sampled by the same deadline restores transfer with the frozen head. Both blocks were previously opened. Physical registration and delivery time remain unmeasured.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0e13909c466072ee749432d33f29b53a1a3541b26c109c57405dbccbd24208f9"
+    },
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
