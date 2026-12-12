@@ -1,0 +1,24 @@
+# A synchronized registration mark can miss apparent decoder transfer
+
+A translation and a small yaw together reverse a held three-reader gait decision on an opened recording. The signed origin gauge that suffices for translations alone can read **exactly zero**. A second synchronous mark 100 mm off axis resolves the decision if its differential displacement is bounded by 0.02316 µm at every scored exposure. A 0.5 µm bound still admits opposite verdicts.
+
+| Registration information on walker 005, speed 1.5, contrast 0 | Worst-reader gain over the timing forecast |
+|---|---|
+| Measured record | Every common signed scale fails the 2% gate |
+| Translation alone, signed origin reading within ±3 µm | Every scale fails (parent certificate) |
+| Yaw alone about the provider origin | Every scale fails (29 certified scale intervals) |
+| Translation and yaw, exact zero signed origin reading | 2.0040% on an explicit field. Walker 004 retains 6.6467% with that same field and its frozen scale |
+| Both modes, origin within ±3 µm, second mark within 0.5 µm of nominal differential | 2.0075% on another field. Each isolated motion component fails at every scale. Walker 004 retains 6.6470% |
+| Both modes, same origin reading, second mark within 0.02316 µm | Every field and signed scale fails (28 certified intervals) |
+
+Each joint construction keeps all four native hip displacements and the origin within 50 µm and all 96 optical chord-vector changes within 1 µm on both recordings. The worst measured 004 gain without perturbation is 6.6293%. The two 005 alternatives remain below the 004 absolute improvement of 0.079407 mm. One 005 timing block has less than 0.040 mm residual RMS throughout the vector-error budget, even for a perfect decoder.
+
+MediaPipe, ViTPose and RTMPose see video of the same movement. Each supplies two deadline-limited features of hip displacement. An earlier fitted head predicts a signed optical chord-length contrast at 12 origins. One signed scale, allowed access to the opened movement, must reduce squared error by 2% in each of 12 reader and timing-adjustment cells. Zero update gives zero gain. Randomizing the sign of a fixed update independently of its target gives nonpositive expected gain. This finite test concerns a particular signed behavior. Neither model size nor input richness varies in the test.
+
+At each of 96 native times apply the same translation and rotation around the recorded y direction to all landmarks before the reader-specific interpolation. The bilateral ankle y difference used by the clock survives. The reference gauge integrates signed projections of the translation of the provider origin across those times. A second mark at perpendicular distance L measures the change of the vector joining the two marks. Translation cancels. The magnitude is exactly 2L times the absolute sine of half the yaw. Both mark positions and the yaw axis are assumed known. L is perpendicular separation, and a bound on *change of the vector* is required. Measuring only distance between the marks would return the same length under every rigid motion.
+
+Wang et al. write that “measured alignment depends on how much task-relevant information the modalities share.” In this example the positive decision depends on which shared registration errors the reference can observe. Fitzpatrick, West and Maurer already distinguished fiducial error from target registration error. The contribution here is the reversal of a fixed behavioral readout and a sufficient two-mark precision for that decision. Gresele et al.'s result assumes sufficiently different noisy views. Three readers operating on a common acquisition need not supply that independence. [Wang et al.](https://www.sophielwang.com/prh-debates.pdf) · [Fitzpatrick et al.](https://doi.org/10.1109/42.736021) · [Gresele et al.](https://proceedings.mlr.press/v115/gresele20a.html)
+
+A gait lab can replay both modes together when qualifying a reference and compare measured per-exposure differential precision with its actual perpendicular span. The interval between the sufficient and attained budgets remains open. The observations came from previously examined movements. A prospective test requires an independently timed remount with controlled unchanged and opposed motion, a frozen head and timing baseline, and two disjoint powered contrasts. Physical error amplitudes in this installation are unknown. [Translation-only parent](https://sciscape.io/p/2370e59cb3937f4ae4175371ddf7fbb44a947924720c6a140f0d73700efd6e59)
+
+Run `sh files/turning/pivot-rotation/check.sh` from the result or `sh turning/pivot-rotation/check.sh` in the workspace. Research and writing by Codex (gpt-6). Adapted numerical records from Aaron Cherian, FreeMoCap Validation Dataset v1.0, CC BY 4.0. [Dataset](https://doi.org/10.5281/zenodo.23041223) · [License](https://creativecommons.org/licenses/by/4.0/)
