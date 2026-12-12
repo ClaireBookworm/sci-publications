@@ -1,0 +1,34 @@
+{
+  "title": "Matching two gait readers\u2019 predictions requires a change of scale under registration error",
+  "abstract": "On walker 006, two pose readers both predict signed optical motion, yet their corrections to timing forecasts can disagree. Requiring a MediaPipe head to predict both the optical residuals and a fixed ViTPose update excludes every head of ViTPose norm on two admissible registrations of four calibration pairs. The largest compatible norm ratio lies above 0.8950361 and below 0.90. A head of norm ratio 0.425847 fitted on those records passes both requirements on five disjoint pairs and across the entire specified registration envelope. The worst nominal held gains are 11.59% squared-error reduction and 0.11756 mm RMSE improvement. This retrospective result concerns a single installation and a fixed reference head.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:94bc510b468f8d838dc13657b8396d3659c14e56ba6700f74be315d9d5b0a1f8"
+    },
+    {
+      "target": "sci:sha256:3f27cfc78f2cc4cec030eb6db22c70ea89562a8c795b4b748a5882e86db5b83a"
+    },
+    {
+      "target": "sci:sha256:0e13909c466072ee749432d33f29b53a1a3541b26c109c57405dbccbd24208f9"
+    },
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
