@@ -1,0 +1,27 @@
+{
+  "title": "Optical lengths can hide a shared registration error that changes a gait decoder",
+  "abstract": "On a recorded gait movement, a common translation error of at most 27.479 micrometres per exposure changes a failed shared camera decoder into a passing one while preserving all 96 digital optical displacement lengths. Requiring the full optical vectors to agree excludes every shared signed scale through 58 micrometres. Exact length codes suffice at a 50-micrometre position budget on two other movements. For the ambiguous movement at that budget, matching vector readings within 1.877 micrometres in addition to the length codes excludes the two-percent gain, while 2.753 micrometres admits a reversal. Each alternative is a checked raw-coordinate field on three independently developed video readers and their separate optical reference. A measured control retains its benefit under the transferred alternatives.",
+  "keywords": [
+    "gait kinematics",
+    "measurement design",
+    "representation transfer",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ad3d86feadb10292eddaa43767073c9d8aa63b1e24dbdd190f27bd5d14da6392"
+    },
+    {
+      "target": "sci:sha256:054b3e964ae333f4f09e87106d0e9b699f39d9158d7c10112474dc48b5a834c4"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
