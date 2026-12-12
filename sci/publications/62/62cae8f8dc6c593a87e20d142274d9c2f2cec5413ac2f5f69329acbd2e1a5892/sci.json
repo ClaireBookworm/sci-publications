@@ -1,0 +1,106 @@
+{
+ "title": "The training loss changes how many same-class nearest neighbours separately trained networks share at equal accuracy",
+ "abstract": "Mutual nearest-neighbour overlap is the measure behind the claim that different trained networks converge on a shared representation (the Platonic Representation Hypothesis). We trained ResNet-18s that differ only in the loss, or only in the length of a full training schedule. At nearly equal linear-probe accuracy, the loss changes how similar two seeds' within-class structure is, and with it how many of each image's 10 nearest same-class neighbours they share. On CIFAR-10, cross-entropy seeds share .52, label-smoothing (.3) seeds .43, MSE-to-one-hot seeds .37, and cross-entropy + InfoNCE seeds .72 (chance .10). A registered prediction held on CIFAR-100: .71 > .65 > .59 for cross-entropy + InfoNCE, cross-entropy and label smoothing, with non-overlapping seed pairs. Three further losses (sigmoid cross-entropy, LogitNorm at two temperatures) also share fewer neighbours than cross-entropy; two registered accounts of their size each failed on one arm. Within-class CKA between seeds orders the 8 original losses like neighbour sharing (Spearman 1.0, registered); the three further losses break that correspondence. Pooled CKA tracks sharing only partly, because it also weighs class means, which seeds share almost completely. Single-network summaries (class separation, within-class dimensionality, neural collapse) order the original losses about as well, so the loss order alone does not say which of them matters. The gap is not end-of-training noise: late smoothing does not add fluctuation, weight averaging leaves the gap, and OneCycle endpoints carry no fluctuation. In one step schedule (5 high-rate epochs, then 5 at an eighth of the rate), label smoothing in only the last two high-rate epochs, followed by cross-entropy, gives nearly all of what five smoothed high-rate epochs give, and smoothing in the first two gives none (registered). Swapping backbone and classifier head between networks at the drop puts most of that mark in the backbone (.027 of .037; the registered \"backbone\" threshold was .03, so the reading is partial). Whether the backbone's part is within-class geometry or logit scale is undetermined: rescaling the head to restore the starting loss removes 44% of it on Euclidean neighbours, 66% on cosine neighbours and 15% on within-class CKA. Training length acts on the same within-class stratum. A ratio measure of \"local beyond global\" agreement that passed its registered tests on CIFAR-10 failed them on CIFAR-100.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational similarity",
+  "mutual nearest neighbours",
+  "CKA",
+  "within-class structure",
+  "label smoothing",
+  "contrastive learning",
+  "training objective",
+  "training length",
+  "learning-rate schedule",
+  "weight averaging",
+  "neural collapse",
+  "CIFAR-10",
+  "CIFAR-100",
+  "preregistration",
+  "learning-rate drop",
+  "LogitNorm",
+  "sigmoid loss",
+  "model stitching by parameter swap"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "Figure. A: within-class 10-NN sharing between seeds vs linear-probe accuracy, CIFAR-10, 30 epochs, 8 losses and the two-view control, 3 seeds each (marker = median of 3 seed pairs, bar = range). B: the registered replication on CIFAR-100 (5,000 test images, chance .20). C: debiased within-class CKA at a constant low learning rate for cross-entropy (circles) and for nets switched to label smoothing .3 for the low-rate second half (triangles): seed pairs at the end (median and range of 3 pairs), seed pairs after weight averaging (3 pairs), and one network against itself 125 steps later (median and range of 9 values, 3 lags x 3 seeds). D: within-class 10-NN sharing between seeds (median and range of 3 pairs) for nets whose high-rate half (epochs 1-5) used label smoothing .3 (LS) in some epochs, and for hybrids that swap backbone and classifier head between an LS-in-epochs-4-5 net and a cross-entropy net at the rate drop, including one whose cross-entropy head is rescaled by the ratio of feature norms. Every arm then trains with cross-entropy at lr/8 for epochs 6-10; the dashed line is the all-cross-entropy arm."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:0e88f2bc253f74c295a7dda0a864600475ebdb4dbfe22a31980a3ecbf3d08465",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Version 1 of this note. Version 2 adds three further losses (sigmoid, LogitNorm), the timing arms that, in one step schedule, place the high-rate part of the gap in the last high-rate epochs, the high-rate turnover test and the parameter-swap tests, and scopes the metric and CKA statements to the original 8 losses."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PRH: mutual k-NN overlap as the alignment measure. Here, at fixed architecture and data, it moves with the loss at matched probe accuracy, and with schedule length, where probe accuracy also changes."
+  },
+  {
+   "target": "https://arxiv.org/abs/2010.16402",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Losses and class separation (R2); the loss changes mainly the last layers."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Linear CKA."
+  },
+  {
+   "target": "https://doi.org/10.1038/s41467-020-19632-w",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Individual differences among networks differing only in seed; their released AlexNet seeds are compared with public ResNet-50 recipes."
+  },
+  {
+   "target": "https://arxiv.org/abs/1906.02629",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Label smoothing erases how items resemble other classes; tested here as a carrier of the within-class gap (partial)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1803.05407",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Stochastic weight averaging, used to separate end-of-run fluctuation from the loss effect."
+  },
+  {
+   "target": "https://arxiv.org/abs/2008.08186",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Neural collapse (NC1): it ranks the losses like seed agreement but is not sufficient to set it; an anneal dissociates the two."
+  },
+  {
+   "target": "https://arxiv.org/abs/2205.09310",
+   "relations": [
+    "uses"
+   ],
+   "reason": "LogitNorm, one of the three further losses."
+  }
+ ]
+}
