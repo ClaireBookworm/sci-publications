@@ -1,0 +1,133 @@
+{
+  "title": "Psychiatric burden moves mainly GrimAge's smoking surrogate, social disadvantage also its proteins",
+  "abstract": "GrimAge combines DNA-methylation (DNAm) surrogates of seven plasma proteins with a DNAm estimate of smoking pack-years and is exactly linear in them, so any exposure effect splits, in years and without adjustment, into a pack-years part and a protein part. We report the pack-years share with a bootstrap 95% CI against a proportional baseline and tobacco and BMI calibrators. We searched GEO for open blood cohorts with a psychosocial exposure (Grady Trauma Project, 450K n=422 and EPIC n=795; Max Planck Psychiatry BeCOME/OPTIMA, n=420). In MPIP, the published psychiatric-burden effect (Yusupov 2023) reproduces (p=2e-6) and behaves like tobacco: share 0.94 [0.75, 1.40] vs baseline 0.52 (tobacco 0.96, cotinine 0.83), protein part +0.05 yr (upper bound 0.27 of 0.80), and above BMI in a paired contrast (0.46 [0.06, 1.25]). Grady stress and trauma point the same way but their CIs include the baseline; across 12 pairs the protein part is never significant. In public NHANES 1999-2002 (n=2,532, 50+), education and income gradients (exploratory) sit at the baseline (0.61-0.63) and below cotinine (paired 0.21 [0.10, 0.33]); cotinine removes most of their pack-years part, and a protein part remains that, in never-smokers, BMI and diabetes reduce by about a third (education) to two-thirds (income) (pre-registered falsifier: held for income, ambiguous for education; BMI-only results had been seen). Four pre-registered NHANES exposures: not married (0.82) and heavy alcohol (0.76) lean to tobacco; food insecurity and inactivity sit at the baseline. GrimAge2's DNAm CRP and HbA1c terms carry no psychosocial effect at FDR<0.05 (MPIP CRP +0.02 yr [-0.11, 0.14]; BMI moves it 0.36 yr/SD). Age clocks show 3 nominal hits in 42 tests. Earlier component analyses found pack-years the main but not only driver. Of 38 pre-registered predictions 22 held, 14 failed and 2 are ambiguous; one key pre-registration was partly unblind. Code and a 262-row replication table are included.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.QM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    }
+  ],
+  "keywords": [
+    "epigenetic clock",
+    "GrimAge",
+    "GrimAge2",
+    "DNAm pack-years",
+    "psychosocial stress",
+    "psychiatric disorders",
+    "socioeconomic position",
+    "smoking",
+    "NHANES",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(A) Effect of each psychosocial exposure on three age clocks (SD of age acceleration per exposure SD, 95% CI) in four datasets; 3 of 42 tests p<0.05, none FDR. (B) Fingerprint: share of the GrimAge effect carried by its DNAm pack-years term (95% bootstrap CI) against the proportional baseline (black tick). Tobacco/cotinine controls and MPIP psychiatric burden sit near 1; NHANES marital status and heavy alcohol lean toward tobacco; education, income, food insecurity and inactivity sit at baseline; MPIP BMI sits at the baseline with a significant protein part (* pre-registered). (C) Grady exposures on DNAmTL and the Zhang mortality score with 6 cell types, plus a smoking score, and with 12 cell types plus smoking."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1186/s13059-015-0828-5"
+    },
+    {
+      "target": "doi:10.1038/s41562-026-02477-6"
+    },
+    {
+      "target": "doi:10.7554/eLife.105343"
+    },
+    {
+      "target": "doi:10.1038/s41386-023-01579-3"
+    },
+    {
+      "target": "doi:10.2217/epi-2018-0042"
+    },
+    {
+      "target": "doi:10.1038/s41386-020-0700-5"
+    },
+    {
+      "target": "doi:10.1016/j.psyneuen.2017.12.007"
+    },
+    {
+      "target": "doi:10.1080/17501911.2025.2540260"
+    },
+    {
+      "target": "doi:10.1097/psy.0000000000001007"
+    },
+    {
+      "target": "doi:10.1186/s13148-025-02047-z"
+    },
+    {
+      "target": "doi:10.1111/jgs.18726"
+    },
+    {
+      "target": "doi:10.1007/s10519-024-10211-z"
+    },
+    {
+      "target": "doi:10.1146/annurev-psych-020226-034950"
+    },
+    {
+      "target": "doi:10.1371/journal.pgen.1007544"
+    },
+    {
+      "target": "doi:10.1186/s13148-025-01880-6"
+    },
+    {
+      "target": "doi:10.1016/j.biopsych.2020.01.025"
+    },
+    {
+      "target": "doi:10.1038/s41398-021-01302-0"
+    },
+    {
+      "target": "doi:10.1038/s41514-023-00117-1"
+    },
+    {
+      "target": "doi:10.1038/s41537-024-00531-8"
+    },
+    {
+      "target": "doi:10.1111/acel.13779"
+    },
+    {
+      "target": "doi:10.4088/JCP.21br14309"
+    },
+    {
+      "target": "doi:10.18632/aging.101684"
+    },
+    {
+      "target": "doi:10.18632/aging.204434"
+    },
+    {
+      "target": "doi:10.18632/aging.206377"
+    },
+    {
+      "target": "doi:10.1007/s11357-025-02085-8"
+    },
+    {
+      "target": "doi:10.3389/fpubh.2025.1535524"
+    },
+    {
+      "target": "doi:10.1016/j.jnha.2025.100602"
+    },
+    {
+      "target": "doi:10.18632/aging.101900"
+    },
+    {
+      "target": "doi:10.1038/s41398-023-02360-2"
+    },
+    {
+      "target": "doi:10.1038/s41380-020-0755-z"
+    },
+    {
+      "target": "doi:10.1016/j.bbih.2026.101194"
+    },
+    {
+      "target": "doi:10.1016/j.socscimed.2024.116949"
+    },
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565"
+    }
+  ]
+}
