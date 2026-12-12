@@ -1,0 +1,25 @@
+{
+  "title": "Three pose readers can share a gait decoder at either observer velocity and need different decoders across velocities",
+  "abstract": "At two constant observer velocities on an archived walker, a common signed hip decoder achieves the 5% residual-gain gate separately in each frame. Three measured cells cap every common head across the two frames below the gate. On the 193 tested velocities through \u00b12.88 mm/s the sharp error tolerance for selecting a passing head is strictly below 2.865 mm/s. A free hip-drift reference qualified for all readers on only one of three other walkers. Explicit local registration changes preserve every unscored survey reading while defeating a common decoder. The guarantees are finite and conditional on the stated drift and exposure model.",
+  "keywords": [
+    "multiview decoding",
+    "reference velocity",
+    "gait",
+    "calibration",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a94b9477dd019fd6d7caceafd9d93093e86479118a8689601ac309dfe540b18b"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
