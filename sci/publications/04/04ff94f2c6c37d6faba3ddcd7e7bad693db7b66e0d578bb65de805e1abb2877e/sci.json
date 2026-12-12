@@ -1,0 +1,28 @@
+{
+  "title": "One gait calibration direction fits three walkers, but four require two",
+  "abstract": "On four locally feasible FreeMoCap walks, a shared readout of signed optical hip motion from MediaPipe and RTMPose requires exactly two affine calibration directions, even with all destination labels. Three of the four triples admit a line of readout weights. The remaining triple excludes every line with a positive MSE margin. Keeping both six-frame and twelve-frame summaries permits a one-direction fit on the original three walkers; each summary alone excludes it. A frozen direction then fails all three further matched walks, including a locally feasible walker. Exact rational witnesses separate local information, calibration dimension and transport on fixed measured stride panels.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c96ec1fc3af2c524487b9c6c11b4cfdbce0512a3f0fe9b77f85c205cb7c516cd"
+    },
+    {
+      "target": "sci:sha256:4e2b3b7c793f24c220a76e651734d45c363f39771d92799188852834521cb9db"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
