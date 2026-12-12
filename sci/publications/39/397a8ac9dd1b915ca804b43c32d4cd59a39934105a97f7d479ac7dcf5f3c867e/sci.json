@@ -1,0 +1,32 @@
+{
+  "title": "One minute of your own recording beats fourteen strangers' for EEG-MEG decoder transfer",
+  "abstract": "A decoder trained on one brain-recording device normally fails on another, and a linear map between the devices' sensors can repair this. We asked whose data the map needs. In 15 people with simultaneous EEG and MEG (OpenNeuro ds000117), a map fitted on 59 seconds of a person's own activity between images moved a decoder of faces against scrambled faces between the devices with an AUC of 0.70 (chance 0.50). A map from the same amount of data from each of 14 other people reached 0.65, and one other person gave 0.61. A decoder trained on the target device reached 0.92. Our registered primary prediction, that 14 strangers would come within 20% of the person's own map, was not supported. The registered alternative, that the own map is better, was supported (gain difference 0.044 [0.012, 0.078], 12 of 15 people). The response to a fixation cross and the response button do not explain the result. Maps from responses paired across different trials also work, so simultaneous recording is not strictly required. The gaps between images are not true rest, and this is one dataset with one strong contrast.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "AUC of a face decoder moved between EEG and MEG through maps built from 1 to 14 other people (blue), compared with one minute of the person's own recording (orange). Bands: 95% intervals over 15 people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a"
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
