@@ -1,0 +1,24 @@
+{
+  "title": "Which direction must a calibration mark measure to select a shared gait decoder?",
+  "abstract": "On two selected fast gait contrasts, three pose readers admit passing shared decoders for opposite sideways coordinate velocities, but their best common head across them is capped at 4.61335% gain. Four specified horizontal velocities yield a sharp 0.830 mm/s scalar-meter threshold even at the best orientation, versus 1.419 mm/s per component for two readings. On a purely longitudinal continuum a causal-forecast head policy tolerates 2.8575 mm/s; two fractional speeds exclude 2.859375 mm/s. An earlier-only hip survey failed the scalar-meter qualification on all three held walkers when every reader was required to qualify. This is an archive intervention, with physical registration still unmeasured.",
+  "keywords": [
+    "directional calibration",
+    "representation transfer",
+    "observer velocity",
+    "interval certificate"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:803aabcf2e50125cf5fd23288d9b3f8c0e24f363b27b11ad75ff1a9f395f242a"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
