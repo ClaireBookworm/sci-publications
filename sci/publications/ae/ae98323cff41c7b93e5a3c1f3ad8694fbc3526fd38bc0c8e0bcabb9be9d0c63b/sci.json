@@ -1,0 +1,37 @@
+{
+  "title": "A subdegree change in the gait readout restores equal-length transfer on two registrations",
+  "abstract": "On two admissible registrations of four gait calibration pairs, an integer cover excludes every equal-norm MediaPipe readout for any common positive rescaling of a fixed ViTPose direction. Revising the source by 0.586 degrees at fixed norm restores joint optical and paired prediction on both records and five exposure-disjoint held pairs, with over 96.20% source optical gain retention per calibration cell. Reversing the calibration perturbation defeats the revised pair while preserving both optical passes. The reference output specification determines whether orthogonal substitution is feasible on these records.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f48a8670a69de3bcf46d062c82767b37ad841687ef30b92f548e22e2879c8253"
+    },
+    {
+      "target": "sci:sha256:94bc510b468f8d838dc13657b8396d3659c14e56ba6700f74be315d9d5b0a1f8"
+    },
+    {
+      "target": "sci:sha256:3f27cfc78f2cc4cec030eb6db22c70ea89562a8c795b4b748a5882e86db5b83a"
+    },
+    {
+      "target": "sci:sha256:0e13909c466072ee749432d33f29b53a1a3541b26c109c57405dbccbd24208f9"
+    },
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
