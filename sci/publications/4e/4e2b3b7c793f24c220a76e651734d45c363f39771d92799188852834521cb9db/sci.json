@@ -1,0 +1,28 @@
+{
+  "title": "A fitted moving origin can make two gait readers transfer either sign",
+  "abstract": "On two previously studied movements of walker 004, a destination-fitted common translation of at most 0.846 mm per coordinate makes frozen MediaPipe and ViTPose heads transfer both ways. Other common translations of at most 1.634 mm make them pass on sign-reversed optical targets. Exact optical exclusions show that no translation within 0.166 mm rescues either direction. Two targeted stationary readings distinguish particular fitted fields, but other ordinary and reversed fits agree exactly at those readings. Shoulder- and ankle-derived optical translations fail in both directions. An independently qualified coordinate frame is needed to interpret signed transfer on these records.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:825d90e3419ddfb9fa7f24b0bb9a9def8f5b3993d67de013b258c1395ee8f795"
+    },
+    {
+      "target": "sci:sha256:0dc689d34596137748c20b782cda245e50f978da9225d7b6bff31731fbbb4fca"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
