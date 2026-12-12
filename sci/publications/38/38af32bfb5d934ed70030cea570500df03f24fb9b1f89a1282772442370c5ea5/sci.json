@@ -1,0 +1,40 @@
+{
+  "title": "A shared error in two gait readers can hide disagreement from an exact optical reference",
+  "abstract": "On five exposure-disjoint held gait pairs, equal-length pose readouts trained on four pairs and 64 registration variants retain their optical gains throughout the declared error budget. Prediction of one reader\u2019s numerical update by the other fails under a common displacement even with exact surveyed optical chord vectors. With no camera-specific error every held gate passes through 44.6927% common budget; a measured-coordinate construction fails at 45.4%. All camera-specific fields pass through the full budget with common position fixed. At full camera-specific allowance, all fields pass through 7.8205% common budget and a witness fails at 8.4%. Five same-deadline endpoint rules cancel the six-frame error mode, but even unrestricted heads retain at most 65.05% of original optical gain in their weakest calibration cell. This is a retrospective single-installation result.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ae98323cff41c7b93e5a3c1f3ad8694fbc3526fd38bc0c8e0bcabb9be9d0c63b"
+    },
+    {
+      "target": "sci:sha256:f48a8670a69de3bcf46d062c82767b37ad841687ef30b92f548e22e2879c8253"
+    },
+    {
+      "target": "sci:sha256:94bc510b468f8d838dc13657b8396d3659c14e56ba6700f74be315d9d5b0a1f8"
+    },
+    {
+      "target": "sci:sha256:3f27cfc78f2cc4cec030eb6db22c70ea89562a8c795b4b748a5882e86db5b83a"
+    },
+    {
+      "target": "sci:sha256:0e13909c466072ee749432d33f29b53a1a3541b26c109c57405dbccbd24208f9"
+    },
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
