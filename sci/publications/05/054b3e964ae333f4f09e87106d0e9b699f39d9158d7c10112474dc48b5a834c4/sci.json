@@ -1,0 +1,27 @@
+{
+  "title": "A measured motion bound saves one reference reading in a shared gait decoder test",
+  "abstract": "On one recorded three-reader gait test, the number of timing-residual RMS reports needed to exclude a two-percent common gain changes from three to two when the optical trajectory obeys a third-difference bound measured on a separate walker. The 48 surveyed positions, interpolation envelope, four-report menu and two-percent RMS precision are held fixed. One pair of reports is uniquely sufficient under the motion bound. Without it every pair admits an explicit opposite-verdict integer trajectory. For the absolute improvement attained on a measured passing control, one report suffices even without the motion bound. Rational certificates and raw-coordinate alternatives distinguish relative explanatory power from absolute recovery on these fixed camera predictions.",
+  "keywords": [
+    "gait kinematics",
+    "measurement design",
+    "representation transfer",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a514b144ad3137321c5ac732e85b83f2257d98a1fc84ac76511b1a9f18a537ef"
+    },
+    {
+      "target": "sci:sha256:e0a127ba41b9dccb082a111bfd44cc42e54986039d259f3a6fe10f17cfc35cb5"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
