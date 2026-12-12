@@ -1,0 +1,22 @@
+{
+  "title": "Recovering missing hip positions can preserve a common decoder\u2019s apparent gain and lose its transfer",
+  "abstract": "On an archived walking trial we withheld two optical hip frames in each of eight segments. Six visible body landmarks halved position RMS error relative to a temporal fit. For consecutive synchronized gaps, 13 of 21 placements admitted a shared signed-motion decoder for three camera readers on the reconstructed target, yet only two fitted heads passed on the withheld native target as well. Twelve placements admitted a head passing both given both sets of labels. A mean-innovation control gave eight jointly passing fitted heads but lost that advantage when placements were staggered. The prespecified frozen-head improvement missed. Two other walkers remained negative under all tested completions. An explicit two-frame common-origin shift preserves the measured data while reducing the best gain below 3.69% in a previously passing case. The experiment separates optical completion accuracy from behavioral transfer and identifies the role of independent interior registration.",
+  "keywords": [
+    "representation alignment",
+    "marker reconstruction",
+    "pose estimation",
+    "temporal gaps",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0e42e228ecee40321fe48371cae6ac7ee5be431f09802702f3f10f8e8de79da3"
+    }
+  ]
+}
