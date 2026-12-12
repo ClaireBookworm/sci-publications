@@ -1,0 +1,106 @@
+{
+ "title": "Separately trained Pythia runs reach or pass their final agreement on entity representations by step 1000, before they settle which entities they disagree on",
+ "abstract": "When do separately trained language models come to share a representation of entities, and what decides which entities they disagree on? We follow each fact's subject key (the last subject token's hidden state at a third of the depth) through public checkpoints of Pythia-160M and Pythia-410M runs (PolyPythias) that differ in seed. Agreement is a held-out Procrustes ratio whose chance level is 1. Results come from seven registrations, each hashed before its output existed. By step 1000 the runs reach or pass the agreement they end with: 0.411 at step 1000 against 0.417 at the end for one 160M pair and 0.421 against 0.406 for a disjoint pair, both within the seed-pair tolerance (0.030), while a 410M pair is closer at step 1000 (0.405) than at its end (0.444; equal on the balanced scale). That is before the 160M runs know more than a few dozen facts. Afterwards the level moves by up to 0.05 on the held-out scale; at 160M it ends within tolerance of its step-1000 value. Two runs that share their initial weights (documented to differ only in data order, which a third-party audit questions) end 88-93% as far apart as runs that differ in seed. At the end the 410M runs do not agree more than the 160M runs. A key built from Pile next-token counts carries little of the level. At 160M, which entities the runs disagree on is reproducible at step 1000 (0.85 between disjoint pairs), but it correlates only 0.55 after disattenuation with the final order, and it has not settled by step 2000. In each of three 410M runs, the entities whose key still moves late in training are the ones the other two runs disagree on (partial correlations +0.35, +0.35 and +0.31 given frequency, tokenization, knowledge, relation and mappability). Most of this link is a property of the entity; a smaller part is indexed by run (within an entity, the run that moves it more between steps 33k and 110k disagrees more with the other two at the end, +0.26), which we have not separated from run-specific fragility of the measure or per-run estimation noise. The two registered forms of our test of whether the other runs converge faster on these entities disagree, so we make no convergence claim. At 160M, when the model learns a fact, on a log-probability proxy, does not predict how its entity moves between the early and final orders (partial -0.025). We also show that the balanced Procrustes score of our earlier work has a chance level of 0.86-0.91 that shifts between sizes by more than the size effect.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "shared representation",
+  "training dynamics",
+  "training seeds",
+  "representation similarity",
+  "Procrustes",
+  "PolyPythias",
+  "Pythia",
+  "example difficulty",
+  "pre-registered"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:e8dd4da7336927b43fdfebf6d79db48cffd6f9a195425b3b07d299429047498d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our per-fact account of what separately trained models do not share; its direction energy, covariates and per-fact export are used here, and its per-entity order is the final order traced back through training."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap; its fact universe and subject keys are used here."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): convergence with scale, tested here per entity over training and across two sizes."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2503.09543",
+   "reason": "PolyPythias (van der Wal et al. 2025): the seed and data-seed runs and their checkpoints."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2610.30884",
+   "reason": "Tracing Subliminal Learning Through Pretraining (2026), Appendix A.4: reports that the PolyPythias 160M data-seed checkpoints do not match their documented data orders; the reason our data-seed result is stated for runs that share initial weights."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.01373",
+   "reason": "Pythia (Biderman et al. 2023): the model suite."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1706.05806",
+   "reason": "SVCCA (Raghu et al. 2017): representations converge to their final form early in training."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1912.05671",
+   "reason": "Linear mode connectivity (Frankle et al. 2020): runs forked from one initialization diverge early; our data-seed pair is the representational analogue."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1811.00225",
+   "reason": "Saphra and Lopez (2019): SVCCA learning dynamics of LSTM language models, with part-of-speech structure acquired early; the form-first picture we test per entity."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2308.15419",
+   "reason": "Chang, Tu and Bergen (2024): per-token learning curves in five GPT-2 runs that first track unigram and then bigram statistics, with frequency shaping stability."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1812.05159",
+   "reason": "Forgetting events (Toneva et al. 2019): example difficulty is stable across runs."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.09647",
+   "reason": "Prediction depth (Baldock et al. 2021): per-example difficulty consistent across measures."
+  },
+  {
+   "target": "doi:10.1037/h0025105",
+   "reason": "Lord's paradox (Lord 1967): why the switch analysis is also run in ANCOVA form."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.01012",
+   "reason": "Biased CKA (Murphy, Zylberberg and Fyshe 2024): similarity scores are biased when features are many relative to samples; our in-sample Procrustes ratio has the same problem."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2401.17377",
+   "reason": "Infini-gram (Liu et al. 2024): Pile subject and continuation counts."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2101.00027",
+   "reason": "The Pile (Gao et al. 2020): the training corpus of every model here."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1609.07843",
+   "reason": "WikiText-2 (Merity et al. 2016): the tokens for the loss comparison."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2212.10511",
+   "reason": "PopQA (Mallen et al. 2023): page views and label ambiguity used as covariates."
+  }
+ ]
+}
