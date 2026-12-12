@@ -1,0 +1,43 @@
+{
+  "title": "Five individually insufficient gait summaries jointly support a shared signed readout",
+  "abstract": "Five separately insufficient causal pose summaries jointly support a signed gait correction. Their observable rank is eight. Granting an optical oracle all nine stride pairs yields 102.44955% worst-cell retention of the original source optical gain and an equal-norm recipient passing optical and paired prediction gates. Imitation constrained to four calibration pairs retains only 64.95% on five exposure-disjoint pairs. A six-periodic displacement that defeated the original pair leaves the pooled predictions exactly unchanged. This distinguishes finite behavioral feasibility from calibration-only recovery in one retrospective installation.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:38af32bfb5d934ed70030cea570500df03f24fb9b1f89a1282772442370c5ea5"
+    },
+    {
+      "target": "sci:sha256:ae98323cff41c7b93e5a3c1f3ad8694fbc3526fd38bc0c8e0bcabb9be9d0c63b"
+    },
+    {
+      "target": "sci:sha256:f48a8670a69de3bcf46d062c82767b37ad841687ef30b92f548e22e2879c8253"
+    },
+    {
+      "target": "sci:sha256:94bc510b468f8d838dc13657b8396d3659c14e56ba6700f74be315d9d5b0a1f8"
+    },
+    {
+      "target": "sci:sha256:3f27cfc78f2cc4cec030eb6db22c70ea89562a8c795b4b748a5882e86db5b83a"
+    },
+    {
+      "target": "sci:sha256:0e13909c466072ee749432d33f29b53a1a3541b26c109c57405dbccbd24208f9"
+    },
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
