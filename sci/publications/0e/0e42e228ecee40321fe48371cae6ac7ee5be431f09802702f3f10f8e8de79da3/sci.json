@@ -1,0 +1,22 @@
+{
+  "title": "Nine optical frame checks decide whether three pose readers share a readout. Returning one takes 22.",
+  "abstract": "On two disjoint gait contrasts, three camera readers share a signed hip-motion readout on the native optical target. We enumerated 252 single-frame alternative targets that reduce both acceleration and jerk energy. Nine exact optical surveys settle whether a common decoder reaches 5% residual gain. Returning a head that works whenever one exists requires 22 exact surveys, while checking the original frozen head takes 44. An exact certificate covers the real coefficient plane. The existence verdict is identifiable with these nine readings below 0.073619 mm of worst-case error, with the exact cutoff given in the paper. At the cutoff even a full survey can report identical positions for opposite verdicts. Two individually tolerated edits defeat the single-error guarantee. These finite results inform precision and logging requirements for an independent physical test.",
+  "keywords": [
+    "representation alignment",
+    "pose estimation",
+    "active measurement",
+    "identifiability",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fa86d28c7a090602669e64a062b3bfc9d9e07e4377d28cb38f5567eeed3f31c8"
+    }
+  ]
+}
