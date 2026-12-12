@@ -1,0 +1,30 @@
+{
+  "title": "One synchronized registration measurement can settle a shared gait decoder test",
+  "abstract": "On a recorded gait movement, a one-micrometre bound on all 96 optical displacement vectors can leave a three-reader decoder verdict ambiguous. A single signed measurement of the common native position error within three micrometres of zero rules out every shared signed scale attaining a two-percent reduction in all reader and timing cells, without separately measuring chord lengths. One frame early, the same gauge can indicate 0.164413 micrometres on a passing field whose on-time reading is \u22126.445568 micrometres. A fractional timing shift makes that reading exactly zero. A separate 96-length design excludes at 0.140 micrometres per length and admits a passing alternative at 0.342647 micrometres. The certificates and alternatives regenerate both camera and optical observations on the same native error fields.",
+  "keywords": [
+    "gait kinematics",
+    "measurement design",
+    "representation transfer",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:54d8ac28a356b60fb9180a44382de3ca7783827e15cad450db0e552b2bb427d3"
+    },
+    {
+      "target": "sci:sha256:ad3d86feadb10292eddaa43767073c9d8aa63b1e24dbdd190f27bd5d14da6392"
+    },
+    {
+      "target": "sci:sha256:054b3e964ae333f4f09e87106d0e9b699f39d9158d7c10112474dc48b5a834c4"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
