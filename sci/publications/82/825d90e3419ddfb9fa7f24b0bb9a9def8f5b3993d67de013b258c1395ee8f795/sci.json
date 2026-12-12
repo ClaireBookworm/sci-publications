@@ -1,0 +1,28 @@
+{
+  "title": "A gait survey can restore a shared readout even when it cannot identify failure",
+  "abstract": "On two recorded stride pairs, a common vertical origin drift can leave each pose reader optically predictive while excluding uniform reciprocal prediction by any pair of eight-coordinate heads in a fixed energy-switch family. At 5 micrometres of bounded survey error, the raw pass/fail verdict is ambiguous even with complete sampling over 385 constructed fields. Seven targeted interior exposures suffice for any compatible template to restore both optical and reciprocal predictions throughout this finite library. Unrestricted framewise errors can defeat direct subtraction at the same precision. Whole-head transfer to another movement failed.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:787d70f90a3a150f5b570bad622f9b18f83113261890e33187260481385e5236"
+    },
+    {
+      "target": "sci:sha256:0dc689d34596137748c20b782cda245e50f978da9225d7b6bff31731fbbb4fca"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
