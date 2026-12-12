@@ -1,0 +1,28 @@
+{
+  "title": "A fixed delay cannot rescue a pose decoder across disjoint walking blocks",
+  "abstract": "On a previously opened seven-pair walking block, no common lag within one frame and no signed scaling of a frozen MediaPipe-to-ViTPose readout improve on a timing forecast at every tested start. This remains true under bounded native registration errors and every blend of two earlier timing forecasts. To improve at all ten interior starts a positive scale needs more than 0.241083 frame of lag variation. A 0.94-frame range chosen on this block yields at least 5.00985% nominal gain and transfers to a 16-pair disjoint block at 7.72580%. A common three-micrometre edit to one native exposure defeats the selected schedule. The model interpolates completed camera reports and holds the timing addresses fixed.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:7ea16ac615681693a22fd23a2c7343ded73a1764ff6bd37b4ad2b005573697bf"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
