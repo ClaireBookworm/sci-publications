@@ -1,0 +1,51 @@
+{
+ "title": "Correction: the M0 dwarf Gaia DR4 3005677354228593024 did not turn blue while faint, and it was hidden for about 5.5 years",
+ "abstract": "Our 4 December 2026 paper on three long dimmings in Gaia DR4 said that the M0 dwarf Gaia DR4 3005677354228593024 turned blue at its faintest (ZTF g-r 0.15 against 1.3) and read this as light scattered by dust. That colour paired ZTF g and r magnitudes from different nights while the star varied by more than a magnitude within weeks. The three faint-state nights with both bands within half a day give g-r of 1.49 +- 0.17, 1.05 +- 0.24 and 0.93 +- 0.27, against 1.29 when bright, so there is no clear colour change and the scattered-light reading is withdrawn. NEOWISE data show the star normal at W1 = 12.13 and W2 = 12.12 until September 2016 and again from October 2022, and faint in every visit from March 2017 to March 2022 (W1 0.8 to 1.7 mag and W2 up to 0.7 mag below normal, W1-W2 0.6 to 1.1). The event lasted 5.0 to 6.0 years, not at least 2.5 years. Taubenheim (Zenodo, 4 December) and Flanagan (Zenodo, 7 December) reported the five-year duration and the mid-infrared dimming first and independently. This note also credits later independent reports of the paper's other two stars. The rest of the original paper is unchanged.",
+ "keywords": [
+  "Gaia DR4",
+  "correction",
+  "dimming stars",
+  "M dwarf",
+  "NEOWISE",
+  "ZTF",
+  "occultation",
+  "circumstellar dust"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:df3a024d7c7fc7ea1e0ad4e4fc4f8d3283b38915f7a6dec8f2f947c576fafb7b",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Corrects the abstract sentence and Section 1.2 on Gaia DR4 3005677354228593024 (the colour error and the event's duration), and the matching line in Section 8. The rest of the paper is unchanged."
+  },
+  {
+   "target": "https://zenodo.org/records/24845834",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Taubenheim, 4 December 2026: first report of the five-year optical and mid-infrared dimming of this star."
+  },
+  {
+   "target": "https://zenodo.org/records/24954351",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Flanagan, 7 December 2026: independent five-year disappearance analysis of this star."
+  },
+  {
+   "target": "https://github.com/Frostbyrne/gaia-dr4-fading-stars",
+   "reason": "Independent later reports of Gaia DR4 420785642573832576 and 509631855763639808."
+  },
+  {
+   "target": "https://skydex.org/gaia-blackout-420",
+   "reason": "Wolk, independent report of Gaia DR4 420785642573832576 (posted 9 December 2026)."
+  }
+ ]
+}
