@@ -1,0 +1,24 @@
+{
+  "title": "When timing-residual energy can rule out a shared gait decoder",
+  "abstract": "On three gait movements, exact alternate tracks match all 48 surveyed positions and reverse a common decoder verdict, even when a lower residual-energy floor and an absolute RMS improvement measured on a control walker are required. Measuring all four timing-residual RMS values to within 1% changes the conclusion on one movement: a rational certificate bounds gain below 1.851% for every signed scale and compatible target. On the other two movements, smooth integer-micrometre alternatives match those energy bands and achieve more than 2% gain on all twelve reader/timing cells. The comparison is conditional on previously measured optical tracks and fixed camera predictions.",
+  "keywords": [
+    "gait kinematics",
+    "representation transfer",
+    "identifiability",
+    "measurement design"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e0a127ba41b9dccb082a111bfd44cc42e54986039d259f3a6fe10f17cfc35cb5"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
