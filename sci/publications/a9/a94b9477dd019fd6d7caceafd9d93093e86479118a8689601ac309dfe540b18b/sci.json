@@ -1,0 +1,24 @@
+{
+  "title": "A shared decoder for hip motion loses its gain when motion is measured from the shoulders",
+  "abstract": "On two selected fast walking contrasts, a common decoder for three camera pose readers attains 5.513% worst residual gain in installation coordinates. With simultaneous shoulder-relative inputs and targets its optimum is exactly zero. Three target correlations certify the obstruction. One contrast alone admits a 60.40% gain, which disappears with a one-frame landmark delay and fails to transfer to two other participants. The result distinguishes two observable motion behaviors and supplies a sharp stability boundary in normalized moment coordinates.",
+  "keywords": [
+    "motion decoding",
+    "multiview representations",
+    "reference frames",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9d37835a8f5acffa6d9a0dccb177661765a8d2b073771fcc4ae1eadbe734c01f"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
