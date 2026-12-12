@@ -1,0 +1,31 @@
+{
+  "title": "The same gait frames support a shared signed readout on a split where one temporal summary fails",
+  "abstract": "On a fixed nine-pair walking roster, three balanced partitions share no native exposure across sides. A single optically labeled pair can calibrate a transferable MediaPipe direction on the original partition despite bounded error during fitting and scoring. On another partition no linear head on two synchronous ViTPose features reaches 5% gain over timing at two starts. An orthogonally aligned four-feature readout using the same native frames passes both readers on that partition. On the five held pairs ViTPose retains 25.54% and 0.18695 mm while MediaPipe retains 11.83% and 0.12029 mm. A separate walker shows why a pooled all-label pass can disappear after partitioning. The comparisons are retrospective and the calibration budgets have not been measured on a remount.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3f27cfc78f2cc4cec030eb6db22c70ea89562a8c795b4b748a5882e86db5b83a"
+    },
+    {
+      "target": "sci:sha256:0e13909c466072ee749432d33f29b53a1a3541b26c109c57405dbccbd24208f9"
+    },
+    {
+      "target": "sci:sha256:caf72e0826d17bafec0bd0ea0acdbde2e40fc95ce51f6720f7a282a36f005c77"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
