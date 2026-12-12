@@ -1,0 +1,27 @@
+{
+  "title": "A signed gait decoder can change direction between clock-matched recordings of the same walker",
+  "abstract": "On two clock-matched trials from the same walker, three camera pose readers separately support a signed optical hip readout. One matched contrast excludes every common coefficient line even allowing separate signed gains. The exclusion persists under 5% relative componentwise perturbations of each feature\u2013target cross moment at all five observer velocities. A more informative earlier calibration selected without later labels admits weak common lines but retains less than 7.2% of both local gains. The primary earlier-trained rule retained half the available gain in zero of ten powered movement\u2013velocity tests on two walkers. The five velocities reuse the same recordings.",
+  "keywords": [
+    "representation transfer",
+    "signed readout",
+    "minimax regret",
+    "gait analysis"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:88dc23cc3847c0ebdbd94527745b5e62e61c3d12e4fe5561a471c78c475a0dac"
+    },
+    {
+      "target": "sci:sha256:9c80f12dc379b9cf6fc5d7f55f8c4a002f3d3189b45f383d6a9ab473d638c9ca"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
