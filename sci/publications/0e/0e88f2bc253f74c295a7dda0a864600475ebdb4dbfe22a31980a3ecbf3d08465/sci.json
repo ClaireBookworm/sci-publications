@@ -1,0 +1,88 @@
+{
+ "title": "The training loss changes how many same-class nearest neighbours separately trained networks share at equal accuracy",
+ "abstract": "Mutual nearest-neighbour overlap is the measure behind the claim that different trained networks converge on a shared representation (the Platonic Representation Hypothesis). We trained ResNet-18s that differ only in the loss, or only in the length of a full training schedule, and asked what the training choices change. At nearly equal linear-probe accuracy, the loss changes how similar two seeds' within-class structure is, and with it how many of each image's 10 nearest same-class neighbours they share. On CIFAR-10, cross-entropy seeds share .52, label-smoothing (.3) seeds .43, MSE-to-one-hot seeds .37, and cross-entropy + InfoNCE seeds .72 (chance .10). A registered prediction held on CIFAR-100: .71 > .65 > .59 for cross-entropy + InfoNCE, cross-entropy and label smoothing, with non-overlapping seed pairs. Within-class CKA between seeds orders all 8 CIFAR-10 losses like neighbour sharing (Spearman 1.0, registered). Pooled CKA follows the supervised losses only partly (.77) and misorders the contrastive ones (.24 over all 8), because it also weighs class means, which seeds of one loss share almost completely. Single-network summaries (class separation, within-class dimensionality, neural collapse) order the losses about as well, so the loss order alone does not say which of them matters; elsewhere they come apart from sharing. The gap is not end-of-training noise: late smoothing does not add fluctuation, weight averaging leaves the gap, and OneCycle endpoints carry no fluctuation. Crossing the loss between the two halves of training puts two thirds of the neighbour-sharing gap in the first half, which is both earlier and at a higher learning rate; per unit of learning-rate dose the second half contributes more than its share. Training length acts on the same within-class stratum. A ratio measure of \"local beyond global\" agreement that passed its registered tests on CIFAR-10 failed them on CIFAR-100.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational similarity",
+  "mutual nearest neighbours",
+  "CKA",
+  "within-class structure",
+  "label smoothing",
+  "contrastive learning",
+  "training objective",
+  "training length",
+  "learning-rate schedule",
+  "weight averaging",
+  "neural collapse",
+  "CIFAR-10",
+  "CIFAR-100",
+  "preregistration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_main.png",
+   "caption": "Figure. A: within-class 10-NN sharing between seeds vs linear-probe accuracy, CIFAR-10, 30 epochs, 8 losses and the two-view control, 3 seeds each (marker = median of 3 seed pairs, bar = range). B: the registered replication on CIFAR-100 (5,000 test images, chance .20). C: debiased within-class CKA at a constant low learning rate for cross-entropy (circles) and for nets switched to label smoothing .3 for the low-rate second half (triangles): seed pairs at the end (median and range of 3 pairs), seed pairs after weight averaging (3 pairs), and one network against itself 125 steps later (median and range of 9 values, 3 lags x 3 seeds)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PRH: mutual k-NN overlap as the alignment measure. Here, at fixed architecture and data, it moves with the loss at matched probe accuracy, and with schedule length, where probe accuracy also changes."
+  },
+  {
+   "target": "https://arxiv.org/abs/2010.16402",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Losses and class separation (R2); the loss changes mainly the last layers."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Linear CKA."
+  },
+  {
+   "target": "https://doi.org/10.1038/s41467-020-19632-w",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Individual differences among networks differing only in seed; their released AlexNet seeds are compared with public ResNet-50 recipes."
+  },
+  {
+   "target": "https://arxiv.org/abs/1906.02629",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Label smoothing erases how items resemble other classes; tested here as a carrier of the within-class gap (partial)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1803.05407",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Stochastic weight averaging, used to separate end-of-run fluctuation from the loss effect."
+  },
+  {
+   "target": "https://arxiv.org/abs/2008.08186",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Neural collapse (NC1): it ranks the losses like seed agreement but is not sufficient to set it; an anneal dissociates the two."
+  }
+ ]
+}
