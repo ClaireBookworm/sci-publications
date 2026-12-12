@@ -1,0 +1,30 @@
+{
+  "title": "When can an optical reference distinguish a shared gait decoder from a failed one?",
+  "abstract": "On three recorded gait contrasts, errors of 4.59 to 13.93 micrometres in a complete optical reference suffice to reverse a two-percent shared camera decoder verdict. We bracket each movement\u2019s instability radius within 0.32 micrometres and bound the inter-frame variation needed for reversal. A separately measured passing control retains its two-percent benefit for every error field within 50 micrometres. At that precision none of the three ambiguous tests can match the absolute RMS improvement on the control. Exact coordinate witnesses and signed cone certificates distinguish reference error that varies across exposures from drift that cancels in the signed readout.",
+  "keywords": [
+    "gait kinematics",
+    "measurement design",
+    "representation transfer",
+    "identifiability"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:054b3e964ae333f4f09e87106d0e9b699f39d9158d7c10112474dc48b5a834c4"
+    },
+    {
+      "target": "sci:sha256:a514b144ad3137321c5ac732e85b83f2257d98a1fc84ac76511b1a9f18a537ef"
+    },
+    {
+      "target": "sci:sha256:e0a127ba41b9dccb082a111bfd44cc42e54986039d259f3a6fe10f17cfc35cb5"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
