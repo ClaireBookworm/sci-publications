@@ -1,0 +1,28 @@
+{
+  "title": "Changing gain cannot transport a signed hip correction between two movement blocks",
+  "abstract": "On walker 004 at one treadmill setting, eight-coordinate MediaPipe and ViTPose readouts each meet optical thresholds on either block with local directions. Exact certificates exclude every direction shared across blocks, even allowing each block an unrestricted signed gain. A ViTPose direction attaining 5.13% squared-error reduction has worst RMSE benefit of just 0.002833 mm. Local pairs can recover optical movement and predict one another, but the two-pair block cannot preserve the earlier ViTPose behavior at the required level. This finite archive test distinguishes directional recalibration from gain drift.",
+  "keywords": [
+    "representation alignment",
+    "human pose estimation",
+    "temporal sampling",
+    "forecast calibration",
+    "gait"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9653dfec4dac2852a3ca191be4d1813add781961d94f17f8ba2824e8eb126b02"
+    },
+    {
+      "target": "sci:sha256:94bc510b468f8d838dc13657b8396d3659c14e56ba6700f74be315d9d5b0a1f8"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
