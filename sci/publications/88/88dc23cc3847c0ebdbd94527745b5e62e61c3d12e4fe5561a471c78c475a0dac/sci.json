@@ -1,0 +1,24 @@
+{
+  "title": "Two gait readout directions retain half the attainable gain. Retaining 55% takes three.",
+  "abstract": "Two address-selected fast-walking contrasts each admit a shared signed-motion decoder across three camera pose readers. At the same exactly known observer velocity, no single coefficient direction achieves positive gain on both even with separate sign and magnitude. Among 74 eligible movement\u2013velocity cases, two fixed directions are necessary and sufficient to retain 50% of the locally attainable gain; three are necessary and sufficient at 55%. A two-direction selector trained at one velocity retained half in 45 of 54 eligible new digital-velocity cases when its assignments and gains were frozen. The exact minimum counts use labelled settings on a finite archive.",
+  "keywords": [
+    "representation transfer",
+    "signed readout",
+    "minimax regret",
+    "gait analysis"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4611"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bf8c6dcb416a941e67787505edce6881d6f54fbbc7f7c3a6357c5a9f9b48c8e6"
+    },
+    {
+      "target": "sci:sha256:ebe6392a92e1529e50c834335452b9362c61a24dacd78e5bc9b9dbdd07992b3c"
+    }
+  ]
+}
