@@ -1,0 +1,120 @@
+{
+  "title": "Donor depth, not episode diversity, sets what strangers' fMRI decoders are worth",
+  "abstract": "Other people's decoders, mapped onto a new person with a few shared minutes, can stand in for many hours of that person's labelled fMRI. What sets that price, and how should donor scan hours be spent? On CNeuroMod (Algonauts 2025; 4 people; contrastive MLP decoders of video, image, audio and language latents on Schaefer-1000 parcels; three held-out films), three donors' decoders were averaged after local ridge maps fitted on 20 shared, unlabelled Friends minutes. They were priced in the new person's own labelled hours: the hours at which the person's own three-seed ensemble decodes as well (centred cosine). With donors trained on 3, 11, 30 and 48 labelled Friends hours, median prices over 12 person-films were under 3, 6.9 (leave-one-person-out 6.3-7.3), 13.7 (11.5-14.3) and 15.2 (12.4-16.1) own hours, rising at each step in 11-12 of 12 person-films and flattening after 30 h (pre-registered; the 48 h threshold of 15 h passed narrowly). Mapped donors delivered a near-constant fraction (0.84-0.90) of what the same hours give one's own ensemble (exploratory), and, under centred cosine only, from 30 h on the shared minutes added more than further donor hours. At a fixed 11 h per donor, episode diversity across donors helped little: donors who had watched different episodes beat donors on the same episodes by only 2.2 share points (about 0.7 own hours) (12 of 12 person-films; registered 4 points not reached), while the same diversity added 5.8 points to the person's own ensemble. One mapped 30-hour donor, averaged over which donor, beat three diverse 11-hour donors in 12 of 12 person-films (28 of 36 single-donor choices), against the registered prediction. Adding feature films to donor training raised the price further but mixes content with depth and is reported separately. Of 7 registered predictions, 5 passed. Limits: four people who are also each other's donors, one decoder family, one calibration draw, equal epochs at every depth, Friends as the only depth source, and a shared time-locked stimulus. The direction of the depth effect was known for aligned encoding models (Tang and Huth 2026).",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "(a) Price of three donors' averaged decoders in own labelled Friends hours matched (centred) against each donor's Friends hours, after 20 shared minutes of local maps (orange) or with no calibration (grey). (b) Centred share of own for three 11 h donors on the same or different episodes, one 30 h donor and three 30 h donors."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the own-hours decoders and curves used as the price scale, and the 20 h full-recipe price."
+    },
+    {
+      "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Earlier varied donor data on the same people without calibration (one-third data transferred as well as full data)."
+    },
+    {
+      "target": "sci:sha256:52cadb26e4c921744f61bc83e35399c5f7cc470a4fbcced4854f70457ead2761",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Local label-free maps."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Suggested that cross-participant decoding improves with reference participants' data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2505.21304",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Stimulus overlap had a negligible effect on a pooled decoder; here diversity adds little for mapped donors."
+    },
+    {
+      "target": "https://arxiv.org/abs/2608.25204",
+      "relations": [
+        "supports"
+      ],
+      "reason": "A deep single participant improves decoding for shallow ones (MEG)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "sci:sha256:cc35a01f4fdd3b3fccdb32024820e5d177dea97bff7ef8704c51b2ebd0183095",
+      "relations": [
+        "supports"
+      ],
+      "reason": "A low price with shallow donors on BOLD Moments (a different design)."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1349",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Aligned cross-participant encoding models improve with reference participants' data; closest prior result."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Conjectured that not all people need to watch the same movies."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Per-person depth beats more people in image decoding."
+    },
+    {
+      "target": "doi:10.1038/s42003-022-04347-z",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Ensembles of other people's encoding models match own models trained on far more data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2407.12056",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Ensembles of other people's classifiers at equal per-person sample sizes."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
