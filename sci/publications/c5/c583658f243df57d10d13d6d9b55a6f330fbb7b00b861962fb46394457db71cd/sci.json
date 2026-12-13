@@ -1,0 +1,97 @@
+{
+ "title": "Entity keys across separately trained language models: run-specific placement, the position-0 trap, and what shared initial weights leave",
+ "abstract": "Separately trained language models disagree more on some entities than others. Our earlier note found that, for three Pythia-410M seeds, part of this disagreement is indexed by run: within an entity, the run that moves it more in mid-training ends farther from the other runs. Twelve registrations, each hashed before its output and with planted checks of its rule, test where that run part comes from and what runs share. (1) It gets no support from when a run saw the entity's name. On exact subject counts in 1000-step windows of the training stream, the registered primary was unresolved, and a pooled amendment shows no movement of keys (+0.005 [-0.007, +0.017]). Post hoc, input-embedding rows track exposure only for tokens rarer than any keyed subject's. Nor is it explained by per-run context sensitivity: it survives keys read under four prompt contexts (+0.216 with that as a covariate, +0.257 on context-averaged keys). (2) One rotation carries entity keys across demonstration contexts, for seeds and for four model families (retention 0.99). Prompts with nothing before the subject are not context-free: 3 of 4 tokenisers put a content word at position 0, the attention-sink position, where models share a geometry of their own. One separator or newline token restores cross-family transfer. (3) At 160M the run part holds (+0.278) and is as strong between runs that share their initial weights (+0.285). The 160M release contains three verified cells. A shared init, at each of three inits, leaves a largely shared residual coordinate basis (identity-map energy 1.02-1.11 against 2.00; 0.54-0.57 under the best rotation), overlapping outlier coordinates, and a lower but still large loss barrier (3.80-4.43 nats, against 8.98-9.70 for different seeds; for the data seeds 0.74 of the gap to a unigram model). Block-4 MLP units keep a trace of the init in their weights; their responses mostly do not. With inits fixed, a shared data order (weight seeds with identical first batches) moves the entity geometry by less than 0.0112 (one pair, one checkpoint), against 0.07 for a shared init. Different seeds' residual coordinates are not relabellings of one another, though matching pairs up some of their outliers. Yet the best rotation takes their entity keys 0.67 of the way from chance to the within-run ceiling, against 0.72 with a shared init. So at block 4 the coordinate basis comes mostly from the init; the rotation-aligned entity geometry is reached by every run.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "shared representation",
+  "representation similarity",
+  "training seeds",
+  "initialization",
+  "linear mode connectivity",
+  "permutation symmetry",
+  "attention sink",
+  "Procrustes",
+  "PolyPythias",
+  "pre-registered"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:c6fac9e99a1502ebe9e3d1161deaac3bf49cf099f22582173832afe1a8a6931e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our earlier note (P15): the run part of entity disagreement in Pythia-410M, whose two named explanations are tested here; its statistics are used unchanged."
+  },
+  {
+   "target": "sci:sha256:e8dd4da7336927b43fdfebf6d79db48cffd6f9a195425b3b07d299429047498d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our per-fact account (P14): its direction energy, covariates and per-fact export are used here."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap: its fact universe is used here."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.01373",
+   "reason": "Pythia (Biderman et al. 2023): the model suite and its checkpoints."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2503.09543",
+   "reason": "PolyPythias (van der Wal et al. 2025): the seed, data-seed and weight-seed runs."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2610.30884",
+   "reason": "Tracing Subliminal Learning Through Pretraining (2026), Appendix A.4: reports that the PolyPythias 160M data-seed checkpoints do not match their documented data orders; why our data-seed results are stated for runs that share initial weights."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1912.05671",
+   "reason": "Linear mode connectivity (Frankle et al. 2020): the loss-barrier test applied to the 160M pairs."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2209.04836",
+   "reason": "Git Re-Basin (Ainsworth, Hayase and Srinivasa 2023): weight matching of units, used to align different-seed runs."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2307.06966",
+   "reason": "Layer-wise linear mode connectivity (Adilova et al. 2024): interpolating parts of the network, used for the key-producing blocks."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1511.07543",
+   "reason": "Convergent learning (Li et al. 2016): units of different networks may match one to one or only up to subspaces; the near-duplicate reading tested for the 160M MLP units."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2309.17453",
+   "reason": "Attention sinks (Xiao et al. 2023): why position 0 is special in the context-free condition."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2402.17762",
+   "reason": "Massive activations (Sun et al. 2024): the large key coordinates seen without a BOS token."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2401.17377",
+   "reason": "Infini-gram (Liu et al. 2024): Pile subject counts used as a covariate."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2101.00027",
+   "reason": "The Pile (Gao et al. 2020): the training corpus of the Pythia runs and the source of the held-out tokens."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2212.10511",
+   "reason": "PopQA (Mallen et al. 2023): page views and label ambiguity used as covariates."
+  }
+ ]
+}
