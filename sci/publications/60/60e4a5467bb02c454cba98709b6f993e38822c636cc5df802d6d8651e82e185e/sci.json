@@ -1,0 +1,134 @@
+{
+  "title": "Spreading labelled fMRI videos across nine brains costs little once responses are mapped",
+  "abstract": "Is a labelled fMRI video worth the same whichever brain it was recorded in? On BOLD Moments (OpenNeuro ds005165; 10 people watching the same 3-s videos; fsLR32k betas; 10,000 reliable grayordinates; contrastive MLP decoders of Qwen2.5-7B embeddings of the shipped text descriptions), one decoder was trained in a hub person's response space on 450 labelled videos and tested on a tenth person mapped into the hub with label-free ridge maps fitted on 500 other shared videos that each person also watched. With the 450 videos spread over nine brains (50 each; eight donors mapped into the hub, plus the unmapped hub), centred retrieval among 102 test videos was 0.826. With all 450 from one mapped donor (mean over eight choices) it was 0.829: a difference of -0.003 (95% CI -0.016 to +0.010; pooled ahead in 4 of 10 people), and -0.010 under raw cosine. The pre-registered prediction that pooling would match or beat one donor failed narrowly, as a tie. This spreads labels, not scan time: with map videos, the spread arm used about 5,000 person-videos of scanning against 1,500. Power to detect a true cost of 0.01 was only about 0.35. The hub's own unmapped videos did better centred (0.848, +0.019) but worse under raw cosine (0.800 vs 0.821), so whether mapping costs anything depends on the metric. The interval does not exclude a spreading cost larger than the registered 0.01. A CNeuroMod result, where one 30-hour model beat three 11-hour models for donors and own decoders alike, is consistent with a cost of splitting data across models rather than brains, but neither dataset tested both, and one earlier ensemble result goes the other way. Limits: one dataset of short videos, 500 labelled videos per person, one split and one decoder seed, and people who are also each other's donors.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Centred retrieval among 102 test videos for 10 test people: one hub-space decoder trained on 450 labelled videos from one mapped donor, from nine brains (eight mapped plus the hub, 50 each), or from the hub's own unmapped responses; lines join the same test person; bars are means."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cc35a01f4fdd3b3fccdb32024820e5d177dea97bff7ef8704c51b2ebd0183095",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments preparation, targets and label-free maps."
+    },
+    {
+      "target": "sci:sha256:5183be239cb89e1561ac2ada5c0caa2526e37e1bc43d537255e166437bec39bc",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Depth and splitting results on CNeuroMod that this test complements."
+    },
+    {
+      "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pricing mapped donors in own hours."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2505.21304",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Pooling people adds little; stimulus overlap negligible."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Aligned decoder pooled over two people beats one-person decoders, with more data."
+    },
+    {
+      "target": "sci:sha256:dfd27cce6df15a82e2a7cffc3d0c6abd722a5ad0f5756c9914887898d216a9d9",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Splitting data across models costs decoding for donors and own decoders alike; the across-brains contrast here complements it."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Per-person depth beats pooling people in image decoding."
+    },
+    {
+      "target": "doi:10.1162/imag_a_00170",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ridge alignment on shared stimuli."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2023.120007",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Decoders pooled over people through converters did slightly better than single-person decoders."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1349",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Varied reference people and hours per reference separately (encoding)."
+    },
+    {
+      "target": "doi:10.1038/s41467-025-65499-0",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Favours few deep participants for a fixed M/EEG budget."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.35056",
+      "relations": [
+        "supports"
+      ],
+      "reason": "EEG: trial and subject scaling become interchangeable as data grow."
+    },
+    {
+      "target": "https://arxiv.org/abs/2403.11207",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Pretraining on one, three or seven people gives similar fine-tuning (appendix A.11)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2403.11517",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Neural code conversion without shared stimuli."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
