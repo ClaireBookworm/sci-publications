@@ -1,0 +1,39 @@
+{
+  "title": "Decoders trained on MEG read other people's EEG in another laboratory",
+  "abstract": "MEG is recorded in few laboratories and EEG in many. We tested whether labels collected in MEG can be used in EEG, on new people, in another laboratory. Linear decoders were trained on the MEG of 15 people (OpenNeuro ds000117) and carried to EEG electrodes with one linear map, learned without labels from the same people's simultaneous EEG and MEG between images. They read the EEG of 38 other people, recorded in another laboratory without MEG (ERP CORE). Faces against scrambled faces reached an AUC of 0.73 (chance 0.50), above chance in all 38 people, and left against right hand responses, through the same map, 0.65, in 37 of 38. Decoders trained on the first group's EEG reached 0.75 and 0.72, so the MEG labels kept 93% [84%, 103%] and 66% [58%, 74%] of their gain. Both results beat all 200 control maps that pair the devices across different moments. The new people gave no labels and no calibration recording. When no one gave both the map and the labels, the AUC was 0.70 and 0.63, 97% and 93% of the gain of overlapping groups of the same size. The best fixed textbook rules, without training, did better on both responses (0.79 for faces, 0.74 for hands), so the test shows that decoders transfer, not that MEG labels are needed. All registered predictions for the cross-laboratory tests were supported. The tests cover two strong contrasts, linear decoders and the direction from MEG to EEG.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "AUC in the EEG of 38 people in another laboratory for decoders trained on other people's EEG (direct), on other people's MEG (translated), and through control maps. Large dots: means with 95% intervals. Small dots: people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a"
+    },
+    {
+      "target": "sci:sha256:397a8ac9dd1b915ca804b43c32d4cd59a39934105a97f7d479ac7dcf5f3c867e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Uses the same 15 people and the same kind of map between EEG and MEG; that paper moved a person's own decoder, this one moves other people's decoders to a new laboratory."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
