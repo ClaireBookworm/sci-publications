@@ -1,0 +1,92 @@
+{
+  "title": "Label smoothing just before a learning-rate drop lowers same-class neighbour sharing between CIFAR-10 ResNet-18 seeds; two epochs earlier it leaves little in 10 epochs, most of it in 20 (step)",
+  "abstract": "Two untrained ResNet-18s of one architecture already share their class means (class-mean CKA .96) and more of their same-class nearest neighbours (.59 of within-class 10-NN on CIFAR-10) than 30-epoch seeds trained with cross-entropy (.42) or label smoothing (.33-.34), while three losses with a contrastive term end above that floor (.66-.74; descriptive). We ask when in training label smoothing leaves its mark. CIFAR-10 ResNet-18s are trained at a high learning rate, then at an eighth of it. In 10-epoch runs, label smoothing in the two epochs just before a drop at epoch 3 lowers within-class 10-NN sharing between seeds at epoch 10 by .049, .035 and .036 (three seed pairs; registered), 9.4% of the cross-entropy value, against 9.1% for smoothing just before a drop at epoch 5. The same smoothing followed by two high-rate cross-entropy epochs before the drop leaves little (median .003). The deficit appears after the drop (descriptive): at the drop it is .007 or negative, one low-rate epoch later .063 and .039. A registered replication on a 20-epoch schedule reads \"neither\". With a step drop at epoch 16, smoothing in epochs 15-16 lowers sharing at the end by .031, .031 and .020 (registered reading undetermined, since one pair is under .025), and the same smoothing in epochs 13-14 followed by two high-rate cross-entropy epochs still lowers it by .021, .023 and .016 at matched fit, so the timing rule fails there. With a linear decay that keeps the optimiser state, the late dose's deficit is undetermined (median .013) and the earlier dose's clean (.008). The 20-epoch schedule also differs in when the drop comes and in the low-rate share, so which change breaks the rule is not known. Pooled CKA between seeds falls about as much as within-class sharing at 10 epochs (.042 against .048, post hoc) but barely at 20 with a step drop (.009 against .027; differences of medians). A registered test in a small language model reads \"no\". A 4-layer GPT makes one pass over 150M TinyStories tokens, with label smoothing (.1) just before a step drop or a linear cooldown. At the registered readout (block 2 of 4), sharing within next-token classes differs by .0007, with a passed gate and large headroom. At the final state (secondary), smoothed seeds end .023 lower, but the deficit is largest while smoothing is in force and shrinks afterwards, and earlier smoothing leaves .008. Only label smoothing against cross-entropy is tested; on step schedules the drop also restarts AdamW.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CV"
+    }
+  ],
+  "keywords": [
+    "platonic representation hypothesis",
+    "representational similarity",
+    "mutual nearest neighbours",
+    "within-class structure",
+    "label smoothing",
+    "learning-rate schedule",
+    "learning-rate drop",
+    "warmup-stable-decay",
+    "seed variability",
+    "training dynamics",
+    "CIFAR-10",
+    "ResNet-18",
+    "language model",
+    "TinyStories",
+    "pre-registration",
+    "negative result",
+    "replication",
+    "training length"
+  ],
+  "display": [
+    {
+      "path": "files/fig_drop.png",
+      "caption": "Figure. A: CIFAR-10 sharing deficit in 10-epoch runs (cross-entropy minus smoothed; within-class 10-NN sharing between seeds, median and range over three seed pairs) at the learning-rate drop, after one low-rate epoch and at epoch 10. The three readouts are evenly spaced, not to scale in epochs (drop at 3: epochs 3, 4, 10; drop at 5: epochs 5, 6, 10). Circles: label smoothing .3 in epochs 2-3, drop at 3. Squares: smoothing in epochs 4-5, drop at 5. Diamonds (grey): smoothing in epochs 2-3, cross-entropy in 4-5, drop at 5 (control). B: end-of-run deficit for smoothing in the two epochs just before the drop (blue circles) and for the same smoothing two epochs earlier followed by two high-rate cross-entropy epochs (grey diamonds), in 10-epoch runs (drop at 5) and in the registered 20-epoch runs (step drop or linear decay from epoch 16). C: deficit at the end by relative depth (CIFAR: 10 epochs). Circles: ResNet-18 stages 1-4, drop at 3. Squares: the language model's block 2 of 4 and its final LayerNorm state (shifted right to avoid overlap; not joined, because blocks 3-4 were not read). In C, filled markers are registered readouts and hollow markers exploratory or secondary. D: change in seed sharing from the early low-rate readout (one epoch after the drop on CIFAR; one fifth into the low-rate phase in the language model, step schedule) to the end. CIFAR 20 epochs: triangles, step branch. Language model: block 2 filled, final state hollow."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:62cae8f8dc6c593a87e20d142274d9c2f2cec5413ac2f5f69329acbd2e1a5892",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "The earlier note found that label-smoothed ResNet seeds share fewer same-class neighbours and that, with a drop at epoch 5, smoothing in the last high-rate epochs leaves the deficit. This note moves the drop to epoch 3, adds a fit-matched gap control, re-tests the timing on a 20-epoch schedule and tests a small language model."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.07987",
+      "relations": [
+        "uses"
+      ],
+      "reason": "PRH: nearest-neighbour overlap between networks as the alignment measure; here applied between seeds within a class."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.18392",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Warmup-stable-decay schedule with a linear cooldown, used for the CIFAR 20-epoch wsd branch and the language model's second family."
+    },
+    {
+      "target": "https://arxiv.org/abs/2305.07759",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TinyStories data for the small language model."
+    },
+    {
+      "target": "https://arxiv.org/abs/1906.02629",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Label smoothing tightens penultimate-layer clusters; basis of registered prediction P2 (final-state deficit above block 2), which held."
+    },
+    {
+      "target": "https://arxiv.org/abs/2010.16402",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Networks trained with different losses differ mainly in later layers; compared, after the fact, with the CIFAR stage profile of the deficit."
+    },
+    {
+      "target": "https://arxiv.org/abs/1905.00414",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CKA, reported (debiased, within class) beside neighbour sharing."
+    }
+  ]
+}
