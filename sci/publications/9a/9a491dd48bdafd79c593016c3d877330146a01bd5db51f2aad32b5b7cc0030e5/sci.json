@@ -1,0 +1,78 @@
+{
+  "title": "On new ECoG patients, a brain foundation model is not clearly better than pooled band power",
+  "abstract": "A brain foundation model pretrained on many people might make decoders portable to new patients even if, within a patient, it adds little beyond spectra. We tested this with a pre-registered design on the Miller ECoG motor library (hand vs tongue, 19 patients; a dataset not listed in UBM's pretraining set). We trained a decoder on 18 patients and tested it on the 19th. Universal Brain Model (UBM) tokens (1.6M to 85M encoder parameters) and classical spectra were pooled onto the same 250 anatomical sites with one distance kernel and read out by linear-kernel ridge. UBM-base reached a new-patient AUC of 0.736, against 0.707 for pooled 6-band power and 0.723 for the pooled log spectrum. The tokens were not clearly better: the UBM-minus-band-power difference was +0.029 [95% CI -0.019, 0.074], an interval that does not exclude the registered 0.05 gain; UBM was ahead in 14 of 19 patients. One patient, whose hand and tongue blocks are fully confounded with time, scored near zero for spectra and every pretrained size; without this patient the AUCs are 0.783 and 0.742 (+0.041 [-0.005, 0.089], 10 of 18). The gap grew with model size (+0.033 per decade), mainly because the smallest model started below band power. Random weights gave 0.572. Shuffling contact positions before pooling reduced both representations (band power to 0.547 and UBM to 0.615; 0.602 and 0.653 without the confounded patient); UBM's smaller loss is exploratory and confounded by the encoder having seen the true positions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "ECoG",
+    "cross-patient decoding",
+    "spectral features",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) Leave-one-patient-out hand-vs-tongue AUC (19 Miller ECoG patients) for UBM tokens by encoder size versus pooled band power and spectrum (shaded: band-power 95% CI), with random-weight and shuffled-position controls. (b) UBM-base minus band power per held-out patient."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://github.com/facebookresearch/universal-brain",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Model under test (weights CC BY-NC 4.0)."
+    },
+    {
+      "target": "doi:10.1038/s41562-019-0678-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Miller ECoG library."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.10337",
+      "reason": "Zero-shot decoding on the Miller data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2509.21671",
+      "reason": "Neuroprobe: frozen BrainBERT vs spectrogram averaged over regions, cross-subject."
+    },
+    {
+      "target": "doi:10.1088/1741-2552/abda0b",
+      "reason": "HTNet: cross-participant ECoG decoding through anatomical projection."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.32067",
+      "reason": "Random-weight and band-power controls for EEG foundation models."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.18104",
+      "reason": "iMINDBench: spectral baselines competitive with pretrained iEEG models."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.13507",
+      "reason": "MAPA: frozen iEEG features vs spectral bands over the same regions, cross-subject (+0.021)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2512.19097",
+      "reason": "DIVER-1: frozen iEEG model above a linear spectrogram on Neuroprobe."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.37346",
+      "reason": "Maye-Lasserre et al.: EEG pretraining gains vanish once spectral and covariance features are added."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
