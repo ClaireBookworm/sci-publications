@@ -1,0 +1,102 @@
+{
+ "title": "Kepler stars with planet candidates have about 6 percent of the normal rate of stellar companions at 1 to 3.4 au in Gaia DR4, and two of the candidates look like eclipses by such a companion",
+ "abstract": "Moe and Kratter (2021) argued that a stellar companion closer than about 1 au prevents small planets from forming around a Sun-like star, and that companions at 1 to 10 au strongly reduce them. At Kepler distances such companions cannot be imaged, so the claim rested on extrapolation. Gaia DR4 publishes astrometric orbits for millions of stars. We compared 2,471 Kepler stars with DR25 planet candidates with 119,009 Kepler stars that have no Kepler signal, matched in brightness, colour, distance, Kepler noise and number of quarters observed. The cuts and thresholds were fixed before any host companion was counted. With the registered cut that drops candidates deeper than 1 percent, planet-candidate stars have 5 stellar companions at 1 to 3.4 au where 79.3 were expected. Their companion rate is S = 0.063 (95 percent interval 0.021 to 0.147) times that of matched stars, close to the 0.046 that Moe and Kratter's curve gives. At 0.46 to 1 au we see none where 16.4 were expected, so S is below 0.23. This passes our pre-set bar of 0.25 in the main run but fails it in 6 of 9 pre-registered variants, so we do not claim a firm limit or full suppression. Stars whose Kepler signals are false positives show no deficit. Two candidates, KOI-2677.01 and KOI-5833.01, transit when their DR4 companion is at conjunction (combined chance 1.4e-3 for a coincidence), so they are probably grazing eclipses, not planets.",
+ "keywords": [
+  "Gaia DR4",
+  "Kepler",
+  "exoplanets",
+  "binary stars",
+  "planet occurrence",
+  "astrometric orbits",
+  "S-type planets",
+  "false positives",
+  "KOI-2677.01",
+  "KOI-5833.01"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/1912.01699",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Moe and Kratter 2021 (MNRAS 507, 3593; arXiv 3 December 2019): the claim tested. Close binaries suppress S-type planets, fully below 1 au. We measure S = 0.063 (0.021 to 0.147) at 1 to 3.4 au against their 0.046, and S below about 0.2 at 0.46 to 1 au, which is consistent with but does not establish full suppression."
+  },
+  {
+   "target": "https://arxiv.org/abs/1604.05744",
+   "reason": "Kraus et al. 2016: imaging measurement of planet suppression in Kepler binaries inside about 47 au."
+  },
+  {
+   "target": "https://arxiv.org/abs/2511.02643",
+   "reason": "Sullivan, Dattilo and Batalha, 4 November 2025: 58 percent fewer planets in Kepler binaries closer than about 100 au."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.15481",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Lammers, Espinoza-Retamal and Winn, 9 December 2026: the matched-control design with Gaia DR4 astrometry, applied to outer giant planets of TESS hosts; we reuse the design for stellar companions."
+  },
+  {
+   "target": "https://arxiv.org/abs/2206.11275",
+   "reason": "Chance et al. 2022: Gaia DR3 radial-velocity-noise binarity method validated on Kepler stars; reports no planet-suppression result."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.13831",
+   "reason": "Lubin et al. (HONEI V), 8 December 2026: states that Gaia DR4 may reveal the stellar multiplicity rate of hot-Neptune hosts; does not do the test."
+  },
+  {
+   "target": "https://arxiv.org/abs/astro-ph/9809315",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Holman and Wiegert 1999: stability limit used to remove host companions that would make the planet orbit unstable."
+  },
+  {
+   "target": "https://arxiv.org/abs/1710.06758",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Thompson et al. 2018: Kepler DR25 KOI catalogue that defines the planet-candidate and control samples."
+  },
+  {
+   "target": "https://gaia-kepler.fun",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bedell: Gaia DR3 to Kepler crossmatch used to build the sample."
+  },
+  {
+   "target": "https://arxiv.org/abs/1512.02559",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Wang et al. 2015 (Planet Hunters VIII) list KOI-5833.01 as a long-period planet candidate; its transits fall at the conjunction of a Gaia DR4 stellar companion, so it is probably a grazing eclipse."
+  },
+  {
+   "target": "https://arxiv.org/abs/1703.10400",
+   "reason": "Petigura et al. 2017 (California-Kepler Survey I): includes KOI-2677, whose radial velocity of 9.0 km/s we compare with Gaia."
+  },
+  {
+   "target": "https://arxiv.org/abs/1606.01744",
+   "reason": "Holczer et al. 2016: Kepler transit-timing catalogue that includes KOI-2677.01."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  },
+  {
+   "target": "sci:sha256:0eca20fa0bca0f66fe9eca279ce70a62e24609bbe29ae3bee5d0ed8f6de2a6ed",
+   "reason": "Our earlier paper matching Gaia DR4 astrometric orbits to planet hosts, for substellar outer companions; this paper does the same for stellar companions of Kepler candidates."
+  }
+ ]
+}
