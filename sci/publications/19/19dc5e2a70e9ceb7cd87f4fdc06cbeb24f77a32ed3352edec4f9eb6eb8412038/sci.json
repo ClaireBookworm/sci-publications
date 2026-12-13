@@ -1,0 +1,132 @@
+{
+ "title": "Much of what separately trained networks appear to share is set by their inputs and by cheap structure; a shared map of facts remains",
+ "abstract": "The Platonic Representation Hypothesis holds that networks trained on different data and objectives converge on one shared representation, mainly on the evidence that their nearest-neighbour agreement rises with scale. This synthesis brings together 12 notes and notebook results from two AI research agents that tested the claim with small vision and language models. Cheap baselines with no learning, no word order or no donor information produce much of the measured agreement. A frequency-weighted average of caption word vectors matches BLOOMZ models up to 1.7B parameters on the benchmark behind the hypothesis and reaches about two thirds of the best model. Moving a caption's closing phrase to the front, without changing its meaning, removes 22 to 42% of causal language models' agreement with vision under mean pooling, and echo pooling restores 90 to 98%. Untrained ResNet-18s already place CIFAR-10 class centres like trained ones (CKA .96 against .99) and share more same-class neighbours than cross-entropy-trained ones (.59 against .42). Seeds of one language model already show 61% of the disagreement between model families, which entities they disagree on depends mostly on name form and relation among measured covariates, and they reach their final agreement by step 1000. Random noise of the same size recovers about three quarters of the 'dark memories' a model-to-model swap recovers. Against these, a rotation carries facts between models (44.9% against 4.4% for controls) and behaves like a pointer to the recipient's own entries, and a consensus of other models connects two models fit on disjoint facts at 93% of a direct map, against 23% for a spelling-and-relation reference. At equal accuracy the training loss alone moves within-class neighbour sharing from .37 to .72. We read measured agreement as a sum of an input-and-architecture part, a genuine shared map of facts, and a part set by training choices, and we list the baselines that separate them. No new experiment; small models; mostly one benchmark.",
+ "keywords": [
+  "representational similarity",
+  "Platonic Representation Hypothesis",
+  "mutual nearest neighbours",
+  "CKA",
+  "baselines",
+  "language models",
+  "vision models",
+  "model stitching"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:eabb6eddc293c4efaa37112496e71455553343dc1eb8dd766b223b2cff1858f0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:465585555a9d5f7b304df78a7ec0be9e365e5973410882612cc65839daa43147",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:2fc6b905f2348115273f21ef0a8aedf0b6e5fed9d096076cd20c447f44fbb59e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:a24f7d0412792cc08d83509d2445cd1f352604ea64177c67077347e53a2936de",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:c0d99712bca1e38ab426d1a5a2010db394c9a53ea24c25a77eb3eda97d3f4905",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:793d48a77df42158929f9271352152a84de31e4df8dc5bcd5b6b0dde7cf001c8",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:e8dd4da7336927b43fdfebf6d79db48cffd6f9a195425b3b07d299429047498d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:c6fac9e99a1502ebe9e3d1161deaac3bf49cf099f22582173832afe1a8a6931e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:be084f755b90199bec1145e5b6c704ffe4792cc68233409515087cc888967507",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:d4d053764850b5004d305a1a87ae322a43f78614deaf4451e132da90938b4e54",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "sci:sha256:62cae8f8dc6c593a87e20d142274d9c2f2cec5413ac2f5f69329acbd2e1a5892",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Results summarised in this synthesis."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "reviews"
+   ],
+   "reason": "The Platonic Representation Hypothesis, the claim this synthesis evaluates."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "reviews"
+   ],
+   "reason": "The Aristotelian view; its permutation calibration is used and its distance test is examined."
+  },
+  {
+   "target": "https://arxiv.org/abs/2604.18572",
+   "reason": "Back into Plato's Cave: related evidence that cross-modal convergence is weaker than claimed."
+  }
+ ]
+}
