@@ -1,0 +1,78 @@
+{
+  "title": "Averaging other people's fMRI movie decoders recovers most of a new person's decoding",
+  "abstract": "With standard (shortcut-prone) contrastive decoders, a new person's movie fMRI can be decoded with no calibration beyond per-run z-scoring, by averaging the predictions of decoders trained on other people. On CNeuroMod (Algonauts 2025; 4 people, about 65 h each; contrastive MLP decoders of video, image, audio and language latents on Schaefer-1000 parcels), averaging three other people's unchanged decoders kept 84% (Wolf of Wall Street), 78% (Bourne Supremacy) and 87% (Hidden Figures) of the person's own decoder, against 69%, 65% and 72% for one other person. The Wolf 84% was first reported in a companion study; Bourne is the clean test. Three seeds of one person kept 74%, 69% and 77%, about one third of the gain from three people, who also supply three times the data. With shortcut-free decoders shares were lower (one person 59%, three 72%; no seeds control). Pooled training tied averaging on raw cosine (84% vs 84%); averaging won centred (87% vs 84%). With 20 minutes of the new person's data, local mapping onto each reference raised the raw share from 84 to 90% (Wolf), 78 to 79% (Bourne) and 87 to 92% (Hidden Figures); at 5 minutes it lowered raw Bourne (76%). Among 49 Le Petit Prince listeners, averaging 40 others' decoders beat one's own, a single decoder trained on about 1 h (0.590 vs 0.564). On BOLD Moments (10 people), 1, 3 and 9 other people kept 51, 69 and 79% (centred), three seeds 61%. Test runs were normalised with the new person's own unlabelled data. Of 22 pre-registered predictions, seven failed and are reported, including the 95% target for calibrated averaging on Bourne. Calibration-free across-person ensembles are known in MEG/EEG classification (Fazli 2009; Olivetti 2014); new here are movie-fMRI latent decoding, the seeds control, and measured shares across three films and two datasets. Shares are relative to a parcel-level own decoder.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Share of the new person's own decoding kept by averaging 1-3 other people's unchanged decoders, for two held-out films; open squares are three seeds of one person; the diamond is one decoder pooled over three people; mean ± s.e.m. over 4 target people (raw cosine)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:52cadb26e4c921744f61bc83e35399c5f7cc470a4fbcced4854f70457ead2761",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Companion study; first reported the Wolf three-person average (84%) as a control arm, and supplies the calibration maps compared here."
+    },
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Defines the source shortcut and the shortcut-free (same-run) decoders used here; same data and decoders."
+    },
+    {
+      "target": "doi:10.1016/j.neunet.2009.06.003",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Earlier calibration-free combination of other people's EEG classifiers for a new user."
+    },
+    {
+      "target": "https://arxiv.org/abs/1404.4175",
+      "relations": [
+        "supports"
+      ],
+      "reason": "MEG: ensemble of per-subject classifiers beats pooled training without the new person's labels."
+    },
+    {
+      "target": "doi:10.1038/s41597-022-01625-7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Le Petit Prince fMRI corpus (ds003643)."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset (ds005165)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
