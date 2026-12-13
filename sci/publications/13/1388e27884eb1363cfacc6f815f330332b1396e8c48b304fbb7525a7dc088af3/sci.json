@@ -1,0 +1,89 @@
+{
+  "title": "A brain foundation model adds image information beyond a whitened EEG waveform",
+  "abstract": "Universal Brain Model (UBM) carries more linearly readable image information than the raw recording, and its stimulus targets gave little EEG vision benefit in its own ablation. We asked what its frozen embeddings add beyond a strong classical EEG feature set, using NOD-EEG recordings that are in no UBM corpus (1,000 unique images per person; 10 pre-registered primary people, 19 in total). Some people may appear through another dataset, so we also report results without the 7 linked people. The classical set was spectra, cross-spectra and a per-run whitened, 40-ms-binned evoked waveform, proposed in a reviewer's pilot. The target was DINOv2 image embeddings, scored by pairwise identification. UBM-base adds +0.015 [95% CI 0.010, 0.021] within person. On new people, with all model tokens and 18 training people, it adds +0.018 [0.015, 0.023], positive in all 19; without the linked people the gains are +0.018 and +0.020. Random weights add nothing. Within person the gain grows with model size (1.6M to 85M; exploratory for this set). Across people, base exceeds the 1.6M model by +0.003. The gain persists with a CLIP target (+0.010), but over the tuned set it is mostly low-level visual: with colour, HOG and Gabor features regressed out of the target, it is +0.002 [-0.001, 0.007]. REVE-base, a reconstruction-only model, read out below its own random weights here, so it is a weak comparator. Over the original set, after low-level removal, REVE-large (390M) adds as much as UBM-base. On NOD-MEG (30 people), a whitened waveform beats every UBM size alone by 0.067, and UBM adds +0.001 (exactly zero in 13). Of 38 pre-registered predictions, 23 were supported. We do not attribute the gain to UBM's training objective.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "EEG",
+    "visual decoding",
+    "spectral ceiling",
+    "scaling",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Image information that model embeddings add over a tuned classical EEG feature set (spectra, cross-spectra, whitened 40-ms waveform), DINOv2 pairwise identification, by encoder size. (a) Within person, 10 primary NOD-EEG people: UBM (blue), REVE (orange; REVE-base reads out below its own random weights), UBM-base random weights (hollow). (b) New people, leave-one-person-out over 19, all model tokens, 3 (gray) or 18 (blue) training people. Person-bootstrap 95% CIs."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://github.com/facebookresearch/universal-brain",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Model under test (weights CC BY-NC 4.0)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2510.21585",
+      "relations": [
+        "uses"
+      ],
+      "reason": "REVE, the reconstruction-only comparator."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds005811",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD-EEG data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.32067",
+      "reason": "Spectral ceiling for EEG foundation models."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.20738",
+      "reason": "Whitening improves EEG-image decoding (SATTC)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2606.00815",
+      "reason": "OmniEEG-Bench: model size and linear-probe quality, in tension with our cross-person result."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "reason": "Deep models beat linear ones mainly on the noisiest devices, consistent with our EEG-MEG contrast."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.11410",
+      "reason": "What EEG foundation models capture, relative to handcrafted features."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.37346",
+      "reason": "Maye-Lasserre, Nguyen, Simidjievski: Promises and perils of EEG foundation models (spectral ceiling)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds005810",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD-MEG data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.00020",
+      "reason": "CLIP, the alternative image target."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
