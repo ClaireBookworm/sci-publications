@@ -1,0 +1,86 @@
+{
+  "title": "UBM adds little to context-wide spectra for ECoG hand and tongue movement",
+  "abstract": "An earlier pre-registered test found that Universal Brain Model's (UBM) frozen tokens add little beyond spectral descriptors on held-out ECoG, but it gave UBM 1-s windows, an eighth of its pretraining context, and had no known answer. This pre-registered follow-up uses the Miller ECoG library (not listed in UBM's pretraining set): hand vs tongue movement and imagery, and finger movements, with 26 non-saturated recordings from 19 patients, block-grouped cross-validation, family-weighted means and a patient bootstrap. Each 1-s target window was embedded in an 8-s input. UBM-base alone improves by +0.025 [95% CI 0.013, 0.039] over 1-s windows, but most of this (+0.017) survives splicing in unrelated context, so much of it reflects input length. Over target-second spectral and covariance descriptors UBM adds +0.012 [-0.003, 0.032]. Over the primary set, spectra and band covariances of all 16 half-second patches of the same 8 s (which themselves add +0.020 over target-second descriptors), it adds +0.003 [-0.004, 0.011], narrowly missing the registered ceiling rule. The null is informative for hand and tongue movement (motor -0.002), where high gamma added to sub-70-Hz descriptors gains +0.11. It is uninformative for imagery, where that known answer fails; sensitivity is shown for gains of about 0.04 and above. Fingers show an excess (+0.019, 7 of 8 patients), for which a random-weight control is missing. In a time-reversal control, descriptors sit at chance by construction and UBM detects reversal (0.93); separately, 1-s UBM tokens add +0.004 [-0.006, 0.015] to movement decoding once third-order waveform statistics are in the baseline. Ten of 15 pre-registered predictions were supported.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "ECoG",
+    "spectral features",
+    "context length",
+    "positive control",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) What UBM-base tokens computed with an 8-s context add over descriptor sets of increasing coverage (target second; plus the 8-s spectrum; all 16 patches of the 8 s, primary), beside the high-gamma known answer; 26 held-out ECoG recordings, family-weighted, patient-bootstrap 95% CIs. (b) Per task family: UBM over the 16-patch descriptors vs the high-gamma known answer (*finger electrode coordinates partly wrong)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9a491dd48bdafd79c593016c3d877330146a01bd5db51f2aad32b5b7cc0030e5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU11: contains the first (1-s) within-patient test that this follow-up extends."
+    },
+    {
+      "target": "sci:sha256:8dab9ef6e0b058c7c4e40653633dbeb65ec9af3760f2f8e66a96a84241d2cbc5",
+      "reason": "LU14: UBM's gain over a tuned classical set on image EEG, the contrast."
+    },
+    {
+      "target": "https://github.com/facebookresearch/universal-brain",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Model under test (CC BY-NC 4.0)."
+    },
+    {
+      "target": "doi:10.1038/s41562-019-0678-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Miller ECoG library."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.37346",
+      "reason": "Pretraining gains vanish once spectral and covariance features are added."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.32067",
+      "reason": "Controlled evaluation of EEG foundation models."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.10337",
+      "reason": "CORTEG: frozen iEEG models below high-gamma ridge on Miller data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2602.02494",
+      "reason": "MEG-XL: longer pretraining context improves linear probes."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.13022",
+      "reason": "TSAP: input length matters for iEEG models."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.11410",
+      "reason": "Hand-crafted features recover most of EEG foundation models' advantage."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.29367",
+      "reason": "Matched-surrogate test of structure beyond the power spectrum."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
