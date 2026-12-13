@@ -1,0 +1,36 @@
+{
+  "title": "Which negatives, not how many, let fMRI MLPs beat linear decoders",
+  "abstract": "In contrastive fMRI movie decoders, an MLP's within-run lead over an identically trained linear-contrastive decoder depends on which items count as negatives. On CNeuroMod (Algonauts 2025 release; 4 people), with batches held fixed at four runs of 56 TRs, restricting each anchor's negatives to its own run raised the MLP's lead by about +0.018 in distribution and +0.028 on a held-out film (4 of 4 subjects; found on seed 0 and confirmed in a pre-registered test on seeds 1 and 2) and removed a run shortcut (a moment-blind sham MLP fell from 0.72 to 0.49 in the mixed pool). About half of the in-distribution lead already appeared when same-run items joined the batch while cross-run negatives still counted (+0.013 in distribution and +0.026 on the film from random to four-run batches, with the sham still at 0.72). Giving each anchor the same number of negatives (55) drawn at random from the batch, mostly from other runs, produced no lead (+0.002 in distribution, -0.045 on the film) and left the shortcut in place (sham 0.75). Dropping the nearest same-run negatives (within 45 s, about 13% of them) kept 93% and 84% of the lead. Of the numbered predictions, one failed by 0.0001, and one failed clearly: with all negatives, the four-run batches kept a +0.017 lead in distribution against a predicted at most +0.008. Same-run masks, near-negative exclusion and count-matched comparisons appear in NeuroSync-Bench (EEG-fMRI) and Gulati and Nemenman (contrastive learning in general); new here, for stimulus decoding from fMRI, are a linear baseline trained with the same loss and negatives, count matching by subsampling, a direct comparison with and without the nearest negatives, and the sham under each rule. Four subjects, one held-out film and small decoders limit generality.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "MLP minus linear-contrastive retrieval score within runs by batch rule; bars are means of 4 subjects (seed 0), dots are subjects; blue in distribution, orange held-out film."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Companion study that found the source shortcut and the same-run remedy whose mechanism is dissected here; same data and decoders."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
