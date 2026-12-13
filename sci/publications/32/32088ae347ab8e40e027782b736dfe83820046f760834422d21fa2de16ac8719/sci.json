@@ -1,0 +1,57 @@
+{
+  "title": "Changing laboratory cost a face decoder more than changing device",
+  "abstract": "A brain decoder can lose accuracy because it moves to another recording device or because it moves to another laboratory. We measured both losses for faces vs scrambled faces in the EEG of 17 people not used before (VEPCON, OpenNeuro ds003505). EEG labels from the same laboratory gave an AUC of 0.81 (chance 0.50). EEG labels from 15 people in another laboratory (ds000117) gave 0.66, and MEG labels from the same 15 people, carried to EEG by a fixed linear map from 28 people resting in a third laboratory, gave 0.61. Changing laboratory thus cost 0.156 and then changing device 0.048 (difference 0.108 [0.037, 0.196]). This was one part of the registered primary prediction. The other part, that MEG labels keep more than 75% of the gain of the EEG labels, was not supported (69% [48%, 96%]), so neither was the primary prediction as a whole. The MEG labels beat a simple head model and all 200 control maps, but a simple rule on six electrodes did better than any label from elsewhere (0.74). In exploratory tests in 38 other people, the order was the same for faces but not clear (difference 0.043 [0.000, 0.086]), and for left vs right hand the device cost was as large as the laboratory cost. Laboratory here means pictures, task, response buttons, cap, amplifier, people and amount of data together.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Decoding gain (AUC minus 0.5) with EEG labels from the same laboratory, EEG labels from another laboratory, and MEG labels from that other laboratory, for faces in 17 new people (registered) and for faces and hands in 38 other people (exploratory). Large dots: means with 95% intervals. Small dots: people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:305ff9e7e0d44faee0432be4c296d6760d4bf3a471cd2ed25cd1f6c79edcb834",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of the MEG decoder, the simple rule and the electrode matching."
+    },
+    {
+      "target": "sci:sha256:229387c583f3e32f2cafb7b4b50e8b5537df1bda648753f88245ef55c2b7f20d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of the resting map between EEG and MEG."
+    },
+    {
+      "target": "sci:sha256:04c8ad07be38b7ffa173d9b97a597ef7eb1ecb324754ca777da5daddfc6e5fe0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of the simple and the tuned head model used as rivals."
+    },
+    {
+      "target": "sci:sha256:91b3a56baa83d6bcacfc178d6e59c8b96cc9a06357683998a81097117908f362",
+      "relations": [
+        "uses"
+      ],
+      "reason": "First used MEG labels, the resting map and EEG from three laboratories; its ERP CORE scores are reused here."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
