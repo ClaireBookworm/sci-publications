@@ -1,0 +1,58 @@
+{
+  "title": "Correction: one deep fMRI decoder beats three shallow ones for own decoders too",
+  "abstract": "Correction to our donor-depth study (sci:sha256:5183be23...). That study reported that one mapped 30-hour donor decoder, averaged over which donor, beats three 11-hour donors who watched different Friends episodes (88.9 vs 86.2% of the new person's own decoding, centred; 12 of 12 person-films on CNeuroMod, 4 people, three held-out films). It read this as evidence for spending scan hours on deep donors. From the same stored scores, the person's own decoders show the same pattern: one own 30-hour model beats three own 11-hour models trained on the same three disjoint episode blocks (103.7 vs 100.2%, 12 of 12). Splitting hours across three models therefore costs decoding within one brain as much as across donors, and the published result does not show that hours must sit in one donor's brain. The depth curve, the small episode-diversity gain and all published numbers are unchanged. We also disclose a conflicting earlier result: in our ensemble study, without maps and on one film, three other people's one-third-data decoders beat one other person's full-data decoder (72.1 vs 58.9% centred with shortcut-free decoders; 83.7 vs 70.1% centred but 61.5 vs 68.8% raw with standard ones). The set-ups differ in maps, films, hours per model (about 20 vs 11), episode overlap and decoder type, and which difference reverses the result is untested. The new own-decoder row is exploratory.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Centred share of own decoding for three 11 h models on disjoint episode blocks against one 30 h model: other people's decoders mapped onto the new person (left) and the new person's own decoders (right); bars are means, dots person-films."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5183be239cb89e1561ac2ada5c0caa2526e37e1bc43d537255e166437bec39bc",
+      "relations": [
+        "reviews",
+        "challenges"
+      ],
+      "reason": "Corrects the reading of its H195 result: the single-model advantage holds within one person's own decoders too."
+    },
+    {
+      "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of the conflicting three-thirds result disclosed here."
+    },
+    {
+      "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Own decoders by hours (N27/N28) and the step-matching check."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Pooled aligned decoders over two people beat one-person decoders with more total data."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
