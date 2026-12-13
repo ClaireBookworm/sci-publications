@@ -1,0 +1,78 @@
+{
+  "title": "Label-free maps let other people's fMRI decoders match one's own",
+  "abstract": "On BOLD Moments (OpenNeuro ds005165; 10 people viewing the same 1,000 training and 102 test 3-s videos; fsLR32k GLM betas; 10,000 reliable grayordinates; contrastive MLP decoders of Qwen2.5-7B embeddings of the shipped text descriptions), other people's decoders applied unchanged to a new person kept 50% (one other) and 82% (average of nine) of the person's own single decoder trained on 500 labelled videos (retrieval among 102 test videos, centred cosine, chance 0.5). After label-free ridge maps from the new person's responses to each reference person's, fitted on the other 500 videos that both watched (1,500 presentations, no labels), the average of nine mapped decoders scored 0.904 centred (0.846 raw) against 0.844 (0.837) for the own 500-video decoder: ahead in 10/10 people centred (+0.059, 95% CI +0.044 to +0.075) and 6/10 raw. With 100 shared videos it still led centred (10/10) but rarely raw (1/10). The own decoder trained on all 1,000 labelled videos stayed ahead under raw cosine (10/10 people); centred, the difference was not resolved (0.912 vs 0.904; 7/10), and the own nine-seed ensemble won under raw cosine in all 10 people. Shuffled maps gave chance. Exploratory: under centred cosine, 20 shared minutes (100 videos) were worth about 690 of the person's own labelled videos (about 2.3 h) against a single own decoder, but fewer than 500 under raw cosine or against the own nine-seed ensemble. Local maps (vertices within 20 mm) at one fixed light penalty did better than full maps at their cross-validated penalties (0.915 vs 0.904), but tied them when the local penalty was also cross-validated (0.902; 4/10 people). At the fixed penalty, a distant-patch control recovered 64% of the local gain (prediction failed) and a self-only map 38%. Matching a person's own decoder after label-free alignment is known (Haxby et al. 2011; Tang and Huth 2025; Thual et al. 2023; our CNeuroMod study); this is a replication and extension on a second, ten-person dataset, with a shared-video curve on both metrics, stronger own baselines and the penalty dependence of local maps. The averaging results were reported in brief in our ensemble study. Of 19 pre-registered predictions, 7 failed and are reported. Limits: one dataset, one split, one decoder seed, and normalisation using each person's full training data.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Retrieval of 102 test videos for each person's own decoder, other people's decoders unchanged (1 and 9), after label-free maps (1 and 9), and with shuffled maps; bars are means over 10 people, dots are people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Reported the BOLD Moments averaging and mapped-averaging results in brief (79-82%, 100%, 118%); this paper gives the full study."
+    },
+    {
+      "target": "sci:sha256:52cadb26e4c921744f61bc83e35399c5f7cc470a4fbcced4854f70457ead2761",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The label-free ridge and local maps applied here to a second dataset."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset (ds005165)."
+    },
+    {
+      "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The output-norm correction tested here on BOLD Moments."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2011.08.026",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Hyperaligned between-subject classifiers equivalent to within-subject ones."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Label-free converters with two reference decoders beat within-participant decoders on equal data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "30 aligned minutes reach what needs about 100 within-subject minutes."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
