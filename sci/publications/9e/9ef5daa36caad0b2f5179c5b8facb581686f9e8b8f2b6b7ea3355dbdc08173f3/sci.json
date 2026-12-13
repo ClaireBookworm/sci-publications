@@ -1,0 +1,36 @@
+{
+  "title": "A map of the new person helps MEG decoders more than EEG decoders",
+  "abstract": "A brain decoder trained on other people must work in a new person. We tested this in 14 people who each saw the same pictures in EEG and in MEG, on different days (Natural Object Dataset). For five contrasts within broad object groups, decoders from 18 strangers reached d' 0.39 in EEG but 0.20 in MEG. We then gave each person one linear spatial map, learned from their responses to pictures of other categories through the responses that the strangers' data predict. The map raised MEG to 0.39 (gain 0.184 [0.123, 0.242], 13 of 14 people; registered primary prediction supported) and EEG to 0.41 (gain 0.019 [-0.025, 0.056]; 0.076 in the four people with most pictures). The gain in MEG held in 11 further people with MEG only (0.146 [0.086, 0.200]), after correction for head position, and against the map of another person. In a second registered test in 8 people, five of them pilot people, a map learned on another day still helped (+0.120 [0.065, 0.174]) and kept 65% [39%, 90%] of the same-day gain. So much of what makes MEG personal here does not depend on the picture and can be taught by the person's other pictures. In an unregistered analysis, a decoder that took the class difference only from the person's own calibration pictures and picture features, without the strangers' picture responses (the noise model still came from strangers), showed no clear difference from strangers plus map in MEG (0.40) but was worse than strangers alone in EEG (0.28). With 300 calibration pictures the gain was not clear in the first group. The contrasts are hard (0.39 is an AUC near 0.61), the data come from one laboratory, and the cause of the personal map, cortical folding or the place of visual areas, is open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Accuracy (d') of decoders in new people for EEG and MEG: from strangers, from strangers with another stranger's map, from strangers with the person's own map, from the person's own other pictures without strangers, and from the person's own labels; a second group of 11 people with MEG only; and a map learned on another day."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cca9fe77e74bb17a93b6014d72da28411c701c48f81cf3d87066ce2fdc5c4b5c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same data extraction and picture features, for another question (image features against MEG labels)."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
