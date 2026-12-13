@@ -1,0 +1,50 @@
+{
+  "title": "Resting recordings from a third laboratory carry MEG decoders to EEG",
+  "abstract": "A decoder trained on MEG can read other people's EEG if a map links the two devices. So far the map came from the laboratory that supplied the labels, except in one test with win vs loss feedback, where a map from a third laboratory did no better than shuffled maps. We tested whether labels, map and recordings can come from three laboratories with nobody shared. Labels came from the MEG of 15 people (OpenNeuro ds000117), one linear map from 28 people resting with simultaneous EEG and MEG in a second laboratory (ds004012), and the test was the EEG of 38 people in a third (ERP CORE). Nothing was tuned. The decoders reached a mean AUC of 0.66 (chance 0.50): 0.72 for faces vs scrambled faces (above 0.50 in all 38 people) and 0.60 for left vs right hand (36 of 38). This kept 84% [78%, 90%] of the gain of a map from the labels' own laboratory, and ranked first of 201 against 200 fixed maps with shuffled electrodes and 200 that paired each resting person's EEG with another's MEG. The registered primary prediction was supported. A second bridge, from 28 people watching a film in another laboratory, kept only 49% [41%, 57%] (registered prediction of more than half not supported), no better than a simple head model without any bridge people. The resting bridge did beat that model (post hoc, all of it from faces), but a head model tuned on these contrasts did about as well. So the choice of bridge recording matters. In exploratory analyses, eight resting people gave most of the effect. The best simple rules (a few electrodes and one time window) read these two contrasts better than MEG labels do, so the result shows that the link works, not that these labels are needed. The test covers two contrasts with strong, focal responses and one type of MEG machine. We ship the bridge as a file with a small tool.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "AUC in the EEG of 38 people for faces vs scrambled faces and left vs right hand: EEG labels; MEG labels through bridges from the labels' laboratory, from resting people and from people watching a film in other laboratories, and through a simple head model; 200 control maps below. Right: AUC against the number of resting people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:305ff9e7e0d44faee0432be4c296d6760d4bf3a471cd2ed25cd1f6c79edcb834",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same decoders, test people and tool; its bridge came from the labels' laboratory."
+    },
+    {
+      "target": "sci:sha256:04c8ad07be38b7ffa173d9b97a597ef7eb1ecb324754ca777da5daddfc6e5fe0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that such bridges are weak on a contrast without a strong focal response."
+    },
+    {
+      "target": "sci:sha256:229387c583f3e32f2cafb7b4b50e8b5537df1bda648753f88245ef55c2b7f20d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Introduced this resting bridge; this paper uses it with labels and EEG from other laboratories, and adds a stronger control for it."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
