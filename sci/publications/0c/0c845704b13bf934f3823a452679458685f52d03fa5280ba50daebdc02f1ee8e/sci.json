@@ -1,0 +1,112 @@
+{
+ "title": "In Gaia DR4 the leading tidal tail of the Hyades holds about 1.8 to 2 times as many stars as the trailing tail, about 2 sigma above equal; our earlier near-equal count was biased",
+ "abstract": "A star cluster loses stars to the pull of the Galaxy, and the escaped stars form two streams called tidal tails. The leading tail runs ahead of the cluster on its orbit and the trailing tail runs behind it. Newtonian gravity predicts tails of nearly equal size. Kroupa et al. (2022) found that the leading tail of the Hyades, the nearest open cluster, holds about 2.5 times as many stars as the trailing tail at 50 to 200 pc from the cluster, and argued that this favours MOND, a modified law of gravity, over Newtonian gravity. We measured this ratio, q, in Gaia DR4 with a selection fixed in advance. It gives q = 1.83 +- 0.27 to 2.06 +- 0.33, depending on the Galactic model used to build it. With a systematic range of 1.2 to 2.9 from the size of the selection region, the excess is about 2 sigma above q = 1. That is weak evidence. Smooth Newtonian models of the Galaxy give q = 1.00 to 1.02, partly because of how our simulation releases stars. Encounters with giant molecular clouds give q >= 2 in 1 of 50 runs (95% interval 0.05 to 11%). An earlier count of ours gave q = 1.10 +- 0.47. We withdraw it, because a test showed that its method recovers only 60 to 80% of the leading tail. We ran no MOND model, so these results neither support nor rule out MOND.",
+ "keywords": [
+  "Gaia DR4",
+  "Hyades",
+  "tidal tails",
+  "open clusters",
+  "MOND",
+  "Praesepe",
+  "giant molecular clouds",
+  "injection-recovery"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.GA"
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2210.13472",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Kroupa et al. 2022 report a Hyades leading-to-trailing ratio near 2.5 and read it as evidence against Newtonian gravity. Our selection fixed in advance finds a smaller excess in Gaia DR4, q = 1.83 to 2.06, about 2 sigma above 1 with the region-size systematic."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.09609",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Kroupa et al. 2024 extend the tail-asymmetry argument; the Hyades excess it relies on is smaller in our DR4 count."
+  },
+  {
+   "target": "https://arxiv.org/abs/2301.02251",
+   "reason": "Pflamm-Altenburg et al. 2023, related work on the asymmetric-tail claim."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.12080",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Jerabkova et al. 2021 Hyades member list (VizieR J/A+A/647/A137), recounted in DR4 (q = 2.61 +- 0.42); its template idea is the basis of our template selection."
+  },
+  {
+   "target": "https://arxiv.org/abs/2309.05733",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Thomas et al. 2023: N-body bar simulations give q of about 1 and their own DR3 selections give q = 1.2 to 1.6; they also found q = 2.86 +- 0.89 for the Jerabkova list after radial-velocity cleaning. Credited for the escape part of the Newtonian expectation."
+  },
+  {
+   "target": "https://arxiv.org/abs/2406.18767",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kos 2024 member lists (VizieR J/A+A/691/A28) recounted in DR4; earlier finding that the Hyades excess shrinks under probability weighting."
+  },
+  {
+   "target": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/621/L2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Roeser, Schilbach & Goldman 2019 Hyades tail table, recounted in DR4 both with all rows (q = 0.95) and with their members only (q = 1.89, post hoc)."
+  },
+  {
+   "target": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/627/A4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Roeser & Schilbach 2019 Praesepe members, recounted in DR4 (q = 2.13 +- 0.32)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2605.31439",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kos, Risojevic & Ilc 2026: the giant molecular cloud population used for our encounter simulations; they also found cloud encounters give both leading-heavy and trailing-heavy tails, as our seed-145 re-runs do."
+  },
+  {
+   "target": "https://arxiv.org/abs/2603.29360",
+   "reason": "Zhou et al. 2026: Hyades N-body stream with bar and spirals; the leading-side density peak they report appears in all our simulations."
+  },
+  {
+   "target": "https://arxiv.org/abs/2606.06248",
+   "reason": "Parul et al. 2026: test-particle tails of many clusters; data not yet released on 12 December 2026."
+  },
+  {
+   "target": "https://arxiv.org/abs/2607.13747",
+   "reason": "Ramezani et al. 2026 review: Hyades tail extent and membership depend on the adopted selection."
+  },
+  {
+   "target": "https://doi.org/10.5281/zenodo.25104323",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Mathur 2026 (11 December 2026): the first Gaia DR4 tail number, a near-tail ratio of 0.78 +- 0.10 at 8 to 30 pc; our model-free cut gives 0.79 +- 0.10 at 10 to 50 pc."
+  },
+  {
+   "target": "https://zenodo.org/records/22728900",
+   "reason": "Nguyen 2026: re-examination of the combined significance of the published tail counts."
+  },
+  {
+   "target": "https://doi.org/10.1088/0067-0049/216/2/29",
+   "relations": [
+    "uses"
+   ],
+   "reason": "galpy (Bovy 2015): Galactic potentials, orbit integration and the particle-spray model."
+  }
+ ]
+}
