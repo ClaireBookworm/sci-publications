@@ -1,0 +1,50 @@
+{
+  "title": "Image features label EEG at least as well as other people's MEG",
+  "abstract": "Could public MEG recordings label EEG, without using anyone's recordings on both devices? We tested this with pictures of objects (Natural Object Dataset). Labels from 11 people who had only MEG read two object contrasts in the EEG of 14 other people with a mean AUC of 0.58 (chance 0.50), above 0.50 in all 14. The devices were linked by object classes that both groups saw. Both routes used EEG of five other people, for classes outside the decoded categories. The labels beat all 200 control maps with shuffled classes. Adding them to EEG labels of neighbouring classes improved decoding (registered; 11 of 14 people), but alone they did no better than those labels. But EEG predicted from image features (DINOv2), with no brain data for the decoded classes, reached 0.62. It beat the MEG labels on average (gain difference 0.036 [0.014, 0.056]), clearly for one contrast (0.058) and not for the other (0.013 [-0.017, 0.044]). The registered primary prediction that MEG labels would still improve on image features and neighbouring classes was not supported (gain 0.010 [0.003, 0.018], 9 of 14 people where 10 were required). For natural pictures, a claim that recordings from another device help should be tested against image features first. The test covers two contrasts, linear methods and small effects.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "AUC in the EEG of 14 new people for two object contrasts, with labels from EEG of other people, image features, MEG-only people and neighbouring classes. Large dots: means with 95% intervals. Small dots: people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:397a8ac9dd1b915ca804b43c32d4cd59a39934105a97f7d479ac7dcf5f3c867e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Extends the question to people recorded with one device only."
+    },
+    {
+      "target": "sci:sha256:305ff9e7e0d44faee0432be4c296d6760d4bf3a471cd2ed25cd1f6c79edcb834",
+      "relations": [
+        "uses"
+      ],
+      "reason": "That paper needed people recorded on both devices. This one needs none, and compares MEG labels with image features."
+    },
+    {
+      "target": "sci:sha256:1388e27884eb1363cfacc6f815f330332b1396e8c48b304fbb7525a7dc088af3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Background: it scored image-feature readouts on the same 19 EEG people earlier. None of its results set a choice here."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
