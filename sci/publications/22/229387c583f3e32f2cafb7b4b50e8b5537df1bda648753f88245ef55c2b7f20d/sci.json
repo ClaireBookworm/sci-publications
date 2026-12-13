@@ -1,0 +1,63 @@
+{
+  "title": "Strangers' resting recordings from another lab can move an EEG-MEG decoder",
+  "abstract": "A decoder trained on EEG can read MEG, and the reverse, if a linear map links the two devices' sensors. We tested whether the map can come from people the decoder has never met. We fitted one map on simultaneous resting EEG and MEG of 28 people in one laboratory (OpenNeuro ds004012, one minute each) and used it to move each person's own decoder of faces against scrambled faces between the devices in 15 people recorded elsewhere (OpenNeuro ds000117). The moved decoder reached an AUC of 0.61 (chance 0.50; 0.92 for decoders trained on the device they read), above 0.50 in all 15 people on the mean of both directions. Labelled data from the person on one device are still needed. This kept over half the gain of a map from 14 strangers in the decoder's own laboratory (AUC 0.65), which was the registered primary prediction; it held on average and when reading EEG, but was not established when reading MEG alone. A map from an untuned template head model gave 0.51, no better than its shuffled control; in a later test a tuned one did better on these faces but did not carry to a new contrast. Going from 8 to 28 people added only 0.01. Sound listening gave no better maps than rest; a state specific to the visual task, the laboratory and differences in cleaning remain possible reasons for the weaker map. One minute of the person's own recording gave 0.70. The test covers one decoded contrast and one type of MEG machine.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "AUC of a face decoder moved between EEG and MEG through maps built from strangers at rest in another laboratory (orange) or strangers in the decoder's own laboratory (blue). Bands: 95% intervals over 15 people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a"
+    },
+    {
+      "target": "sci:sha256:397a8ac9dd1b915ca804b43c32d4cd59a39934105a97f7d479ac7dcf5f3c867e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same decoder people; that paper's maps came from the same laboratory."
+    },
+    {
+      "target": "sci:sha256:35efb70108b68caecc5c822a0af1d4c9823364a8349f24f48b601353b97c1167"
+    },
+    {
+      "target": "sci:sha256:04c8ad07be38b7ffa173d9b97a597ef7eb1ecb324754ca777da5daddfc6e5fe0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Later test of a tuned head model; it puts this paper's weak template rival in context."
+    },
+    {
+      "target": "sci:sha256:305ff9e7e0d44faee0432be4c296d6760d4bf3a471cd2ed25cd1f6c79edcb834",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Closest earlier result: a map from strangers in the decoder's own laboratory carried MEG decoders to EEG elsewhere. Here the map comes from another laboratory, at rest."
+    },
+    {
+      "target": "sci:sha256:f6278ee39f361129d3d895e3263d37d7c685be1433a7f03ec23c0b603f577ca3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same 15 people and same-laboratory strangers' maps, through a frozen brain model."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
