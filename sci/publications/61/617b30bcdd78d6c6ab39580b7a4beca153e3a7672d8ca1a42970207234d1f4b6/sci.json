@@ -1,0 +1,97 @@
+{
+  "title": "A brain foundation model is worth more training people as cohorts grow",
+  "abstract": "A frozen brain foundation model, Universal Brain Model (UBM-base), added to a tuned classical EEG readout is worth about 30% more labelled trials within a person (LU17). We asked whether it is also worth more training people when a decoder is trained on others and tested on someone new. We used NOD-EEG (in no UBM corpus; 19 people, 1,000 unique images each, one per ImageNet class) and held out each person in turn. We trained on 3, 6, 12 or 18 other people (250 trials each), testing on the held-out person's images from one half of the classes and training only on the other half, since every person saw every class. The classical set was spectra, cross-spectra and a whitened waveform; the readout was ridge to DINOv2 image embeddings (UBM's own target), scored by pairwise identification. The design was pre-registered after scores without the class split had been seen. UBM-base's gain over the classical set grows with training people, from +0.009 at 3 to +0.019 [95% CI 0.016, 0.022] at 18, positive in all 19 people from 6 on. Read from the group-mean curves, the people multiplier (training people the classical readout needs to match UBM + classical, relative to the people used) is 1.29 [1.18, 1.44] at 3 people and 1.32 [1.26, 1.39] at 6, matching the trial multiplier read the same way. Exploratory, at 12 people it is 1.49 (lower bound 1.39, upper bound beyond the measured range). Per-person readings at 3 and 6 are higher (1.46, 1.36). Results are similar without the class split and without seven people who may appear in pretraining. More people also means more trials here. For new-person decoders on this dataset, the model's value rises as the training cohort grows.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "EEG",
+    "cross-subject decoding",
+    "data efficiency",
+    "transfer multiplier",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) Held-out-person curves on NOD-EEG (19 people), classes held out: DINOv2 pairwise identification for the tuned classical set and UBM-base plus classical, by number of training people (250 trials each). (b) Multipliers read from group-mean curves with person-bootstrap 95% intervals: people at 3, 6 and 12 (exploratory; upper bound beyond the measured range) and trials (LU17, unseen classes, 375 and 750)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b4f21ac20dc4ba8c0884b69afbfd72ca3c0d0e1333e4f0ac22abb3fd7b048cda",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU17: the trial multiplier compared here."
+    },
+    {
+      "target": "sci:sha256:8dab9ef6e0b058c7c4e40653633dbeb65ec9af3760f2f8e66a96a84241d2cbc5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU14: features, classical set and cross-person setup."
+    },
+    {
+      "target": "https://github.com/facebookresearch/universal-brain",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Model under test (CC BY-NC 4.0)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds005811",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD-EEG data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2102.01293",
+      "reason": "Transfer multipliers."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.13507",
+      "reason": "Labelled-trial savings of a frozen intracranial model across people."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.09287",
+      "reason": "Fine-tuned pretrained encoders gain more per doubling of people, clearly above about 50 people."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "reason": "More people helped multi-subject deep decoders little when tested on the same people."
+    },
+    {
+      "target": "https://arxiv.org/abs/2503.13497",
+      "reason": "Bomatter and Gouk: participants vs data per participant, with and without pretraining, on new participants."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.35056",
+      "reason": "Mauricio et al.: trial and subject scaling become hard to tell apart as total data grows."
+    },
+    {
+      "target": "https://arxiv.org/abs/2508.10474",
+      "reason": "EDAPT: total data budget matters more than its split."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.37346",
+      "reason": "Maye-Lasserre et al.: frozen EEG features added to spectral/covariance descriptors give near-zero gains that do not grow with labels."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.28563",
+      "reason": "Kommineni et al.: a pretrained EEG model's relative advantage shrinks as labelled data grow (sleep)."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
