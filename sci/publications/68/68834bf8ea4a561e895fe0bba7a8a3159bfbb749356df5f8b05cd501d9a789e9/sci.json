@@ -1,0 +1,100 @@
+{
+  "title": "Twenty shared fMRI minutes plus strangers' decoders match about 20 labelled hours",
+  "abstract": "How much of a new person's labelled fMRI can other people's decoders replace? On CNeuroMod (Algonauts 2025; 4 people, about 65 h each; contrastive MLP decoders of video, image, audio and language latents on Schaefer-1000 parcels), a new person's responses to the same 20 sitcom minutes that three other people had watched were mapped onto those people without decoder targets, and the three people's unchanged decoders were averaged. On three held-out films this matched the person's own three-seed decoder trained on 13 to about 48 labelled Friends hours, a median of 20 h over 12 person-films (centred cosine; robust to leaving out a film, person or target, 17-21 h). It was pre-registered on Life, then repeated with the pipeline frozen on two more films, where the rate was lower (13-21 h) and the 30-hour criterion failed (0 of 4 people on each). The strangers matched the person's best own decoder (a Friends-only 48-h ensemble) in only 2 of 12 person-films, both ties. With no calibration the strangers' decoders already matched a median of 9 h (exploratory), so the shared minutes roughly double it. Own decoders retrained with matched update counts scored lower at 3 and 11 h and the same at 30 h, so the rate is not explained by too few training updates. Across four films the local-mapped average kept 94-111% of the person's own full-recipe single decoder, reaching it in all four people on two films and in none on Bourne. Raw cosine had under-rated these maps: on another person's data decoder outputs shrink to about 60% of their own-data norm, unchanged by full maps and to 38% with local maps. One label-free scalar per decoder and target, an established correction (Shen et al. 2019) with a new cross-person reference, removes this; re-z-scoring mapped parcels does not. With fine-tuning selected on centred cosine and every arm norm-fixed, local maps beat fine-tuning at 5-20 minutes on two films (Bourne 84 vs 74% at 20 min), separating a raw-cosine tie in our earlier unpublished Bourne run. Thual et al. (2023) reported a smaller rate (30 aligned minutes for about 100 own minutes). Of 27 pre-registered predictions, 10 failed and are reported. Limits: four people, one decoder family, a shared time-locked stimulus, and Friends as the only own training data.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Exchange rate, centred cosine, three held-out films: the person's own three-seed ensemble trained on 3-48 labelled Friends hours (blue) against three other people's decoders after mapping with 20 shared Friends minutes (orange) or with no calibration (grey); crossings interpolated in log hours; ≈48 marks ties."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:52cadb26e4c921744f61bc83e35399c5f7cc470a4fbcced4854f70457ead2761",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Supplies the label-free maps, decoders and fine-tuning recipe; the norm-fixed, centred-selected rerun confirms its local-map advantage over fine-tuning on a second film."
+    },
+    {
+      "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supplies the three-reference ensembles; its raw-cosine calibration gains are under-stated (Bourne 79% becomes 93% norm-fixed)."
+    },
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Reported the raw-cosine scale artefact within a person, on the same data."
+    },
+    {
+      "target": "doi:10.1371/journal.pcbi.1006633",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Established one-scalar norm matching of decoded features."
+    },
+    {
+      "target": "https://arxiv.org/abs/2001.11761",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Rescales decoded latents to training statistics."
+    },
+    {
+      "target": "https://arxiv.org/abs/2403.11207",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Data-efficiency comparison for new people (1 h vs 40 h, with labels)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Earlier minutes-for-minutes exchange rate: 30 aligned minutes reach what needs about 100 within-subject minutes."
+    },
+    {
+      "target": "https://arxiv.org/abs/2407.12056",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Ensembles of other people's classifiers reduce per-person data needs."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.40280",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Frozen heads transfer across people without shared stimuli; contrast with our shared-stimulus maps."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
