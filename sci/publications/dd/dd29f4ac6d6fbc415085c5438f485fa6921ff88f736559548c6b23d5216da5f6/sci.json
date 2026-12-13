@@ -1,0 +1,93 @@
+{
+  "title": "Pairing EEG with MEG aligns trials but not face decoders in a brain foundation model",
+  "abstract": "Universal Brain Model's EEG decoders do not read its MEG embeddings zero-shot (LU1). We fine-tuned UBM-base (85M encoder, one shared trunk) for 500 steps with a symmetric contrastive loss on simultaneous EEG and MEG trials from 10 people (OpenNeuro ds000117, faces; arms of 100, 400 or a pool of 8,850 pairs, of which about 5,300 were seen, under one epoch; plus a shuffled-pair control), and tested 5 held-out people. The pre-registered main prediction failed: the face-decoder transfer ratio was 0.12, against 0.11 after shuffled-pair training, and true minus shuffled transfer AUC was -0.002 (t 95% CI -0.019 to 0.016). A ridge map fitted on the same pool over the frozen model transferred better on the registered readout (ratio 0.32; +0.05 AUC [0.02, 0.08]), and equally on the trained vector. Post hoc, on the 768-d vector the loss actually trained: same-trial EEG-MEG retrieval (z-scored cosine) rose from 0.61 to 0.92 on faces (shuffled 0.58; frozen ridge map 0.81) and from 0.77 to 0.89 (shuffled 0.77) on an unseen tone paradigm; transfer still did not beat shuffled pairs (+0.009, t CI -0.032 to 0.051, so a gain of about 0.05 AUC is not excluded); and own-device face decoding fell against shuffled pairs (-0.074 [-0.112, -0.036]; -0.021 [-0.041, -0.001] on the registered readout). This short contrastive fine-tune therefore aligns trial identity but does not move face decoders, and it costs face information. Feature suppression by contrastive losses is a candidate mechanism that we did not test. One seed, 10 training people and 5 test people limit the conclusion to this fine-tune.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "EEG",
+    "MEG",
+    "contrastive learning",
+    "cross-device transfer",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) Short paired contrastive fine-tune of UBM-base (500 steps; arms of 100, 400 or a pool of 8,850 pairs), 5 held-out face subjects, trained 768-d vector (post hoc): same-trial EEG-MEG retrieval (raw cosine) rises; decoder transfer stays near chance, as does a ridge map on the frozen model; own-device face decoding falls. Open markers: shuffled-pair control. (b) True minus shuffled pairs per person, with mean and percentile-bootstrap 95% CI (t intervals in the text)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU1: zero-shot failure of EEG-MEG decoder transfer and the frozen-model ridge map (retrieval 0.89/0.98, transfer ratio 0.50); this paper tests the paired fine-tune that LU1 planned."
+    },
+    {
+      "target": "https://github.com/facebookresearch/universal-brain",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Model weights (CC BY-NC 4.0); Appendix B.5 suggests paired pretraining data."
+    },
+    {
+      "target": "doi:10.1038/sdata.2015.1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ds000117 dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2106.11230",
+      "reason": "Shortcut solutions in contrastive learning: candidate mechanism (untested here)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2011.02803",
+      "reason": "Feature suppression in contrastive losses."
+    },
+    {
+      "target": "https://arxiv.org/abs/2606.11190",
+      "reason": "Theory of alignment under correlated within-pair nuisance; its simulated order (prediction fails first) differs from ours."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.09287",
+      "reason": "EEG-video alignment gains beyond about 50 subjects."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds006629",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ds006629 (tones; Inbar et al. 2025, Brain Topogr 38:71) dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2411.09723",
+      "reason": "Ferrante et al. 2024: contrastive EEG/MEG/fMRI alignment through images, not simultaneous pairs."
+    },
+    {
+      "target": "doi:10.64898/2026.09.09.750152",
+      "reason": "FUSE: shared EEG-MEG latent from simultaneous data by spectral prediction."
+    },
+    {
+      "target": "https://arxiv.org/abs/2402.17510",
+      "reason": "Bleeker et al. 2024: shortcuts under contrastive fine-tuning."
+    },
+    {
+      "target": "https://arxiv.org/abs/2606.06647",
+      "reason": "The Identity Trap in EEG foundation models: a different fine-tuning shortcut."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
