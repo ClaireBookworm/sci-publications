@@ -1,0 +1,36 @@
+{
+  "title": "A label-free linear map beats fine-tuning for moving an fMRI movie decoder to a new person",
+  "abstract": "To reuse one person's fMRI movie decoder for a new person, the new person's brain responses can be mapped onto the original person's with a label-free linear map fitted on a movie both watched. On CNeuroMod (Algonauts 2025 release; 4 people with about 65 h each; contrastive MLP decoders; test on a held-out film), a map that predicts each of 1,000 parcels only from its 10 nearest parcels kept 73.5, 77.8 and 81.5% of the new person's own above-chance decoding with 5, 10 and 20 minutes of the new person's data, against 70.5, 73.8 and 76.5% for full-weight fine-tuning of the standard decoder with labels (pre-registered confirmation on fresh calibration draws and decoder seeds; 9/12 and 12/12 pairs at 5 and 10 min). A full (all-parcel) map with a fixed penalty, chosen after the test scores were seen, did about as well under raw cosine (73.4 vs 73.0% at 5 min; local ahead by about 1 point at 10-20 min), because the full map's cross-validated penalty was unreliable (a registered grid floored at 1e3 closed most of the gap at 5 min and none of it at 10-20 min); with a cross-validated penalty the full map did not beat fine-tuning (65.1, 73.5 and 76.7% against 70.7, 73.8 and 75.9%, six draws); the local map stayed ahead under centred cosine (12/12 pairs at 5-20 min). The gain is mostly personal: a map fitted on other people kept 65% raw (below the unchanged decoder's 68%) and recovered about a quarter of the gain under centred cosine; random neighbours recovered about half (28% raw). With decoders trained without the source shortcut identified in a companion study, shares were lower (unchanged 59%; local 65 and 75% at 5 and 20 min). Averaging three other people's unchanged decoders, with no calibration, kept 84%, more than one locally calibrated decoder at 5-20 min under raw cosine. Five of 17 pre-registered predictions failed and are reported. Local maps fitted on minutes of movie data are known (Feilong et al. 2023); new here are local versus full maps for transferring a fixed decoder, the comparison of a label-free map with fine-tuning on the same minutes, and the controls. Four people and one test film limit generality.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Share of the new person's own above-chance decoding kept after calibration, by minutes: local map (10 nearest parcels), tuned fine-tuning, full map, and the unchanged decoder; mean ± s.e.m. over 12 ordered pairs of 4 people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Defines the source shortcut and the same-run (shortcut-free) decoders used here; same data, decoders and held-out film."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
