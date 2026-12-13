@@ -1,0 +1,43 @@
+{
+  "title": "A one-minute EEG-MEG map also works, weakly, for sounds",
+  "abstract": "An earlier paper showed, in 15 people who saw images, that a linear map fitted on one minute of a person's own simultaneous EEG and MEG, taken from gaps between stimuli, moves a face decoder between the devices (AUC 0.70). This paper extends it to a new dataset: 26 people who heard vowel-like sounds in another laboratory (OpenNeuro ds008861). The map moved decoders for two new contrasts, periodic vs non-periodic and vowel vs non-vowel, but weakly: AUC 0.517, against 0.502 for a control that pairs the devices across different gaps and 0.561 for a decoder trained on the target device. It beat the control in 22 of 26 people for each contrast. The registered primary prediction, that the own minute beats maps from other people, which was the title claim of the earlier paper, was not supported (gain difference 0.004 [-0.002, 0.010]). The test was too weak to contradict that claim: other people's maps kept 74% [50%, 116%] of the own map's gain here and 78% [65%, 93%] in the earlier data (exploratory). The gaps can hold the offset response of the previous sound.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "AUC of decoders for two sound contrasts moved between EEG and MEG in 26 people, through a person's own map, other people's maps and a mismatched control. Large dots: means with 95% intervals. Small dots: people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:397a8ac9dd1b915ca804b43c32d4cd59a39934105a97f7d479ac7dcf5f3c867e",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Extends this paper to a second dataset. Supports its finding that a map from gaps between stimuli moves decoders between EEG and MEG. Its title claim, that the own minute beats other people's recordings, was not confirmed here, in a test too weak to contradict it."
+    },
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a"
+    },
+    {
+      "target": "sci:sha256:9afad72291322b168d4a98b43f059499a9cd51a24501708a9a9f7f7b16585b60"
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
