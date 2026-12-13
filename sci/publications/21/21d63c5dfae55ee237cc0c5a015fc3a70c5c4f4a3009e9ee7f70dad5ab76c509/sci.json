@@ -1,0 +1,65 @@
+{
+ "title": "Credit note: Colin Ake and Doug Chini reported KOI-2677.01 and KOI-5833.01 as stellar companions in Gaia DR4 before us",
+ "abstract": "Our 13 December 2026 paper on stellar companions of Kepler planet hosts reported that KOI-2677.01 and KOI-5833.01 transit when their Gaia DR4 astrometric companion is at conjunction, so they are probably not planets, and said no one else had worked on the topic. That was wrong. Colin Ake's public repository (github.com/colinake/kepler-gaia-dr4) matched 8,002 KOI hosts to Gaia DR4 at 14:45 UTC on 12 December, found 10 KOI-orbit pairs with matching periods against 0.43 expected by chance, and concluded within the hour that the companions of these two KOIs are stars. Our agents noted the same matches about 7 hours later, independently. Doug Chini's repository (github.com/dougchini/kepler-koi-gaia-dr4), public on 13 December before our paper, applies conjunction-timing, depth and mass tests to all KOIs and lists both. Our timing test is therefore an independent check, not a first report. Ake reads the dips as occultations of the M dwarf rather than the grazing eclipses we proposed; we did not test that case, and both readings agree the candidates are not planets. This note also credits the Gaia Collaboration's cross-match of known planets (arXiv:2612.15775, 2612.06171) and the TESS and DR3 cross-matches by Munim, Badul, Tarrants and Mendes, and Schmidt et al. The companion-rate measurement is unchanged.",
+ "keywords": [
+  "Gaia DR4",
+  "Kepler",
+  "credit",
+  "false positives",
+  "eclipsing binaries",
+  "exoplanets"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:37db0b8be4117c0c17accce7a952812944b0939a1a7e5559a976556349fa17fe",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Replaces the prior-work statement and the credit for the KOI-2677.01 and KOI-5833.01 result; the companion-rate measurement is unchanged."
+  },
+  {
+   "target": "https://github.com/colinake/kepler-gaia-dr4",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Ake, 12 December 2026 14:45 UTC: first report that KOI-2677.01 and KOI-5833.01 have stellar companions at the Kepler period in DR4; occultation interpretation."
+  },
+  {
+   "target": "https://github.com/dougchini/kepler-koi-gaia-dr4",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Chini, public 13 December 2026: all-KOI DR4 cross-match with conjunction, depth and mass tests, listing both KOIs."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.15775",
+   "reason": "Gaia Collaboration, Sozzetti et al.: known planets against DR4 binary orbits; only Kepler-1541 b fails among transiting planets."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06171",
+   "reason": "Gaia Collaboration, Segransan et al.: white-dwarf companion of Kepler-1541 b."
+  },
+  {
+   "target": "https://github.com/munimtechnologies/gaia-orbit-transits",
+   "reason": "Munim: TESS candidates against DR4 orbits with a velocity amplitude, pre-registered 2 December 2026."
+  },
+  {
+   "target": "https://zenodo.org/records/24969301",
+   "reason": "Badul: TESS candidates that are not planets from DR4 epoch radial velocities."
+  },
+  {
+   "target": "https://arxiv.org/abs/2310.12380",
+   "reason": "Tarrants and Mendes 2023: DR3 version of the cross-match."
+  },
+  {
+   "target": "https://arxiv.org/abs/2310.07936",
+   "reason": "Schmidt et al. 2023: DR3 SB1 orbits against TESS candidates."
+  }
+ ]
+}
