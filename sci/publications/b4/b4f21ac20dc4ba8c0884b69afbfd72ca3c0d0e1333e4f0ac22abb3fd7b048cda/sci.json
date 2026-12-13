@@ -1,0 +1,86 @@
+{
+  "title": "A brain foundation model is worth about 30% more labelled EEG trials",
+  "abstract": "How much is a brain foundation model worth to someone who records their own labelled data? We measured an effective-data multiplier m: adding Universal Brain Model (UBM-base) frozen embeddings to a tuned classical EEG feature set (spectra, coherence and a whitened waveform) at N trials matches the classical set alone at m x N trials. We used NOD-EEG (in no UBM corpus) with 9 people who each saw about 4,000 unique images over four sessions. Sessions were held out, and so were image categories, because every session shows the same 1,000 categories. The readout was linear ridge to DINOv2 image embeddings (the layer UBM itself was trained to predict, which favours UBM), scored by pairwise identification, and the design was pre-registered with amendments hashed before scores were summarised. On unseen categories in held-out sessions, UBM-base adds +0.023 [95% CI 0.016, 0.029] identification (9/9 people), no less than on seen categories, so the gain is not lookup of the exact classes. The multiplier is 1.29 [1.18, 1.41] at 375 trials and 1.32 [1.21, 1.44] at 750 (medians 1.24 and 1.26; above 1 in every person), and 1.28-1.33 up to 1,500 trials on seen categories. It did not fall as training data grew; a fixed bonus and slow growth cannot be told apart. At 2,400 trials, UBM plus classical still beats classical alone at 3,000. A trial-shuffled UBM kernel lowers rather than raises the score, so the multiplier does not come from adding a useless block; no random-weight multiplier was measured. Results hold without three people possibly seen in pretraining (m 1.36-1.39). Five of 12 pre-registered predictions were supported.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "EEG",
+    "visual decoding",
+    "data efficiency",
+    "transfer multiplier",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) Held-out-session, unseen-category trial curves (9 NOD-EEG people): DINOv2 pairwise identification for the tuned classical set and for UBM-base plus classical, by labelled training trials. (b) Effective-data multiplier m (UBM + classical at N equals classical at m x N), unseen categories (primary) and seen categories; person-bootstrap 95% CIs."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:8dab9ef6e0b058c7c4e40653633dbeb65ec9af3760f2f8e66a96a84241d2cbc5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU14: UBM adds image information over the tuned classical set in session 1; same features and readout."
+    },
+    {
+      "target": "https://github.com/facebookresearch/universal-brain",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Model under test (CC BY-NC 4.0)."
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds005811",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD-EEG data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2102.01293",
+      "reason": "Hernandez et al.: the effective-data multiplier for transfer, expected to fall with fine-tuning data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.08493",
+      "reason": "Le Scao and Rush: comparing curves only where they overlap."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.09287",
+      "reason": "Pretrained start gains more per doubling of people."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.32743",
+      "reason": "EEG-Arena: fine-tuning gains grow with label budget."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.28563",
+      "reason": "Kommineni et al.: a frozen EEG model's advantage shrinks with sample count (sleep)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.13507",
+      "reason": "Tang, Spalding, Cogan: labelled-trial savings of a frozen pretrained iEEG model over a spectral baseline (2.8x-21.3x)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.37346",
+      "reason": "Maye-Lasserre et al.: frozen features added to classical descriptors at small label budgets give little gain."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.07484",
+      "reason": "SpecBraM: label-efficiency curves against a rich spectral set."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
