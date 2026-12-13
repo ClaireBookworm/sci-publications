@@ -1,0 +1,39 @@
+{
+ "title": "Correction: the 3.1 to 6.5 solar-mass window in Gaia DR4 is not empty of heavy unseen companions; a solver bug hid them",
+ "abstract": "Our 4 December 2026 paper reported that no Gaia DR4 orbit at periods above 200 days had an unseen companion of 3.1 to 6.5 solar masses, against 8.5 expected. That result came from a bug. The script solved for the companion mass with Newton's method, and for heavy visible stars (median 3.8 solar masses) the first step went negative, was clipped to 1e-4, and stayed there, so 7,014 of 3,458,865 orbits were given a companion mass near zero. A second, smaller error applied the parallax cut to the raw parallax rather than the bias-corrected one the text describes. With a bisection solver, the window holds 37 orbits whose dark-companion mass exceeds the visible star's mass under the paper's cuts, and 49 with the cut as described. Most orbit stars of 2 to 6 solar masses with a companion only about 1.09 times heavier; we have not tested whether these are black holes or hidden pairs of ordinary stars. The deficit claim, its Poisson probabilities and the last clause of the title are withdrawn. Above 7 solar masses there are 23 orbits, not 16, and the period-window enrichment of heavy dark companions becomes 11 to 61 times. The photocentre test of Sections 2 to 4 is unchanged.",
+ "keywords": [
+  "Gaia DR4",
+  "correction",
+  "black holes",
+  "mass gap",
+  "astrometric binaries",
+  "non-single stars"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:c049a7002a32b569cce0ffaecd7f932090b7ad64787ef66ee56ea338735cde2b",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Withdraws Section 5 (the empty 3.1 to 6.5 solar-mass window), the last title clause and the matching abstract result, and recomputes Sections 5.2 to 5.4. Sections 2 to 4 are unchanged."
+  },
+  {
+   "target": "https://zenodo.org/records/25107319",
+   "reason": "Mathur, 11 December 2026: inner A-star pairs that mimic dark companions are often ultraviolet-bright."
+  },
+  {
+   "target": "https://zenodo.org/records/25108288",
+   "reason": "Taubenheim, 12 December 2026: black-hole claim for Gaia DR4 5256805503783961472, one of the orbits the bug hid."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.15148",
+   "reason": "Shui et al.: mass-gap companions around main-sequence hosts; agrees in direction with our post hoc low-mass-host observation."
+  }
+ ]
+}
