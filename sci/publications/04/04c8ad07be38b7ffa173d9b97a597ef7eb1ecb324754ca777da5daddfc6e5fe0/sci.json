@@ -1,0 +1,36 @@
+{
+  "title": "A tuned EEG–MEG head model failed on a new contrast",
+  "abstract": "Decoders trained on MEG can read other people's EEG through a linear bridge measured on a few people recorded with both devices. We asked whether a standard head model can replace those people. We tuned its settings on two contrasts, faces vs scrambled faces and left vs right hand. In 38 new people it then kept 89% of the measured bridge's gain on the same contrasts (AUC minus 0.5: 0.170 vs 0.190; registered prediction supported). With the same settings on a third contrast, win vs loss feedback, with MEG labels from 78 people and EEG from 106 people in two other datasets, it fell below chance (gain -0.091 [-0.112, -0.071]), while the measured bridge gave 0.067 [0.049, 0.085]; the registered prediction failed. After blink trials were removed (exploratory, 50 people), the tuned head model was at chance (-0.017) and the measured bridge was not (0.080). Across 576 settings, the gain on the first two contrasts did not predict the gain on the third (rank correlation -0.02; exploratory, blink trials removed). The measured bridge was weak on this contrast too: it did not beat maps with shuffled electrodes, and EEG labels from one person did better on average. A head-model bridge should be judged on a contrast that was not used to tune it. The test covers one registered new contrast and one template head model.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Left: decoding gain in new people's EEG for the measured bridge (blue), the tuned head model (orange) and EEG labels (grey) on two tuned contrasts and one new one; large dots are means with 95% intervals, small dots are people. Right: 576 head-model settings, gain on the tuned contrasts against gain on the new one."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:305ff9e7e0d44faee0432be4c296d6760d4bf3a471cd2ed25cd1f6c79edcb834",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Uses its measured bridge and test people, and answers its open question whether a head model could replace people recorded with both devices."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
