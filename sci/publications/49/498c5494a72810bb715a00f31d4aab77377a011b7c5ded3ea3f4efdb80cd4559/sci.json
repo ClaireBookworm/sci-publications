@@ -1,0 +1,80 @@
+{
+ "title": "Most checked \"superflares\" on Sun-like stars in the Gaia DR4 flare table fade too fast to be flares on those stars, and Gaia cannot test the once-per-century superflare rate",
+ "abstract": "A superflare is a sudden brightening of a star that releases more than 10^33 erg, more energy than any flare recorded on the Sun. Using Kepler, Vasilyev et al. (2024) estimated that Sun-like stars have one above 10^34 erg about once per century. Gaia DR4 includes a flare table, vari_flaring_star, with 107,847 flares on 89,355 stars. This table cannot test the Vasilyev rate. Gaia measures each star only about 76 times in 5.5 years, so it catches only flares above about 10^35 erg. At those energies, the Vasilyev rate predicts at most 3.8 detections in our clean all-sky sample of about 4 million Sun-like stars (1.9 to 7.9 across model choices). We had required at least 10 before the test could say anything. Yet the table lists 77 of these stars with a significant flare of flare-like colour. Their light curves argue against flares on the stars themselves. Each event is one measurement 2 to 58 percent above normal. A flare that bright should still show hours later. In 12 of the 14 checked events that have another Gaia measurement 1.8 or 4.2 hours later, the star is already back to normal. That is 8 of 10 in a random sample of 20 events (90% interval 49 to 96 percent) and 4 of 4 among the 12 largest. A bright star seen by Gaia's second telescope does not explain them. The cause is unknown. Anyone using this table for flare rates of Sun-like stars should check light curves first.",
+ "keywords": [
+  "Gaia DR4",
+  "stellar flares",
+  "superflares",
+  "Sun-like stars",
+  "vari_flaring_star",
+  "epoch photometry",
+  "data quality",
+  "flare rates"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2412.12265",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Vasilyev et al. 2024 (Science 386, 1301): source of the once-per-century superflare rate; we use their measured rate above 1e35 erg and power law to predict Gaia detections, and find Gaia cannot test it."
+  },
+  {
+   "target": "https://arxiv.org/abs/2011.02117",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Okamoto et al. 2021 (ApJ 906, 72): slow-rotator superflare rate used as the alternative prediction."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.02744",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Distefano et al. (DPAC), Gaia DR4 magnetic-activity paper describing vari_flaring_star and its input selection; we test the table's significant entries for Sun-like stars."
+  },
+  {
+   "target": "https://arxiv.org/abs/2609.20417",
+   "reason": "Distefano et al., description of the Gaia DR3 flare-detection method."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.11971",
+   "reason": "Holl et al. 2023 (A&A 674, A25): contamination by bright sources and scan-angle effects in Gaia DR3 epoch photometry, a related known effect."
+  },
+  {
+   "target": "https://arxiv.org/abs/1411.3723",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Davenport et al. 2014: flare time profile used in the model."
+  },
+  {
+   "target": "https://arxiv.org/abs/1504.00074",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Maehara et al. 2015: flare energy-duration scaling used in the model."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dpac/consortium",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia DR4 data (vari_flaring_star, gaia_source, vari_rotation_modulation, total_galactic_extinction_map_opt, epoch photometry, commanded scan law) processed by DPAC."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  }
+ ]
+}
