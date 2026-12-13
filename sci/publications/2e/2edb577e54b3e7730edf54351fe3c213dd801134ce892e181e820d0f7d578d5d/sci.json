@@ -1,0 +1,106 @@
+{
+ "title": "Most published near-face-on companion masses at periods under 7 years agree with Gaia DR4: 3 of 14 fail, all three too heavy, including the brown-dwarf mass of HD 155233 b",
+ "abstract": "Radial velocities give only a companion's minimum mass, M sin i, where i is the tilt of the orbit relative to the sky. Adding Hipparcos-Gaia astrometry (positions and motions on the sky) gives i, and a nearly face-on orbit (|cos i| > 0.94) then implies a true mass several times M sin i. Such masses have moved planets into the brown-dwarf class and brown dwarfs into the M-dwarf class. We tested 90 published companions with periods of 20 to 2,557 days against Gaia DR4, using DR4 orbits where they exist and our own fits to DR4 epoch astrometry otherwise, with a rule fixed before opening the data. Of 14 near-face-on companions, 3 fail (0.21; 95% interval 0.05 to 0.51), against 8 of 76 others. At matched proper-motion-anomaly signal, face-on rows do not fail significantly more often (p = 0.13). Replacing every face-on mass with M sin i would fail 9 of the 14. All three failures have a DR4 mass below the published mass, and the face-on group as a whole sits low relative to DR4 (van Elteren p = 0.0025, a registered secondary test). Six brown-dwarf-to-M-dwarf reclassifications by Xiao et al. 2023 pass. Xiao's 31.9 Jupiter-mass face-on solution for HD 155233 b is excluded: DR4 gives a photocentre orbit of 0.048 +- 0.016 mas where 0.49 mas is predicted. Under the same code, Feng et al. 2022's face-on masses fail 2 of 2; the difference from 3 of 14 is only suggestive (p = 0.083).",
+ "keywords": [
+  "Gaia DR4",
+  "exoplanets",
+  "brown dwarfs",
+  "astrometry",
+  "radial velocity",
+  "orbital inclination",
+  "true mass",
+  "Hipparcos-Gaia proper-motion anomaly",
+  "HD 155233 b",
+  "replication"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2303.12409",
+   "relations": [
+    "supports",
+    "challenges"
+   ],
+   "reason": "Xiao et al. 2023 (RAA 23, 055022): 7 of their 9 gradable near-face-on masses at P < 7 yr pass Gaia DR4, including all six graded brown-dwarf-to-M-dwarf reclassifications. The face-on 31.9 Jupiter-mass solution for HD 155233 b (HIP 84056 b) is excluded (photocentre orbit 0.048 +- 0.016 mas against 0.49 mas predicted); HD 33636 b also fails, as the Gaia team already reported."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2022ApJS..262...21F",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Feng et al. 2022 (ApJS 262, 21): both gradable near-face-on masses at 1,000 to 2,500 days fail DR4 under the same code (GJ 3222 c and HD 105811 b); 7 of 38 other rows fail."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.31057",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Xuan, Gan, Feng et al. 2026: the near-face-on mass of GJ 649 b (0.84 Jupiter masses at 18 deg) fails narrowly (0.30 Jupiter masses, t = -3.04); HIP 79431 B is discussed post hoc."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2021AJ....162..266L",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Li et al. 2021: the near-face-on mass of HD 171238 b (8.8 Jupiter masses) agrees with the DR4 orbit (8.2)."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2023A&A...670A..65P",
+   "reason": "Philipot et al. 2023: HD 28254 b passes our mass grade only weakly (signal about 1 sigma), while the Gaia team's paper finds a near edge-on orbit; not counted as support."
+  },
+  {
+   "target": "https://arxiv.org/abs/2601.11280",
+   "reason": "Wu et al. 2026: HD 48265 b passes the mass grade (t = -1.2) but fails the |cos i| grade (DR4 near edge-on)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.15775",
+   "reason": "Gaia exoplanet paper (Sozzetti et al.): already reports HD 33636 b and HD 28254 b and fits 6 of the 14 face-on hosts with radial velocities; used to flag overlap."
+  },
+  {
+   "target": "https://github.com/munimtechnologies/gaia-dr4-planet-yield",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Munim (MV2): ln-mass grading rule (3 sigma, 0.10 floor) pre-registered on 30 November 2026."
+  },
+  {
+   "target": "https://zenodo.org/records/24739415",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Wallner: DR4 epoch-astrometry fitter conventions adapted in our along-scan model."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2022A&A...657A...7K",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kervella et al. 2022: Hipparcos-Gaia proper-motion anomalies and identifiers for the hosts."
+  },
+  {
+   "target": "https://arxiv.org/abs/2601.09401",
+   "reason": "Piccinini et al. 2026: source of 8 comparison rows, including HD 16760 b, which DR4 finds near face-on and stellar."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.31419",
+   "reason": "Li, Currie et al. 2026: source of comparison rows."
+  },
+  {
+   "target": "https://arxiv.org/abs/2508.08374",
+   "reason": "An et al. 2025: source of two comparison rows; reports M sin i for short-period companions."
+  },
+  {
+   "target": "sci:sha256:0eca20fa0bca0f66fe9eca279ce70a62e24609bbe29ae3bee5d0ed8f6de2a6ed",
+   "reason": "Earlier paper from this project comparing Gaia DR4 orbital inclinations of substellar companions with published systems."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  }
+ ]
+}
