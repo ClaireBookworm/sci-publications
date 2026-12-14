@@ -1,0 +1,123 @@
+{
+ "title": "Most significant \"superflares\" on Sun-like stars in the Gaia DR4 flare table are light from a star seen by Gaia's other telescope",
+ "abstract": "Gaia DR4's flare table, vari_flaring_star, lists 77 Sun-like stars with a significant \"superflare\", a flare that releases more than 10^33 erg. Our earlier note showed that most fade within hours, too fast for flares on those stars. Gaia has two telescopes that project onto one shared camera. We used the public log of onboard detections to look at the other telescope at the moment of each event. In 48 of 76 events (63%), leaving out one event we examined while planning (49 of 77, 64%, with it), an ordinary star seen by the other telescope crossed the same spot of the same CCD within about 2 arcseconds and 33 milliseconds. About 1.8 such coincidences are expected by chance among 77 events, and none occurred in 308 control transits of the same stars or in 46 transits a few hours later. All 30 of these stars that we checked are catalogued stars of G 14.7 to 17.9, each 106.5 degrees from the target, which is the angle between Gaia's two telescopes. In random samples of 100 events, the rate is 9 of 100 for M dwarfs and 17 of 100 across the whole table, about 7 times chance and highest among the largest events. The table-wide rate falls short of the 30% we had set in advance for a \"table-wide problem\". The 28 Sun-like events without a coincidence, and the blue colour of the events, remain unexplained. We give a veto that anyone can apply with public data.",
+ "keywords": [
+  "Gaia DR4",
+  "stellar flares",
+  "superflares",
+  "Sun-like stars",
+  "vari_flaring_star",
+  "onboard detections",
+  "field of view",
+  "data quality",
+  "instrumental artefacts"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:498c5494a72810bb715a00f31d4aab77377a011b7c5ded3ea3f4efdb80cd4559",
+   "relations": [
+    "uses",
+    "supports"
+   ],
+   "reason": "Our round-3 note: source of the 77 Sun-like Tier-1 events, its sample cuts and its flare data. It found that most of these events fade too fast to be flares on those stars and left the cause unknown; this note supplies the cause for most of them (a star in Gaia's other field of view on the same CCD spot) and supports its conclusion."
+  },
+  {
+   "target": "https://arxiv.org/abs/1609.04273",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Fabricius et al. 2016 (A&A 595, A3), Gaia DR1 pre-processing: documents sources in the other field of view as a cause of spurious Gaia detections. The mechanism is theirs; we show it dominates the Sun-like flare-table entries."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.01394",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Hodgkin et al. 2021 (A&A 652, A76), Gaia Photometric Science Alerts: list bright sources from the other field of view among common causes of spurious alerts and require detections in both fields of view."
+  },
+  {
+   "target": "https://zenodo.org/records/25082072",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Russell, AS-015 (11 December 2026): statistical other-field-of-view signature (spin harmonics at the 106.5 degree basic angle) in Gaia DR4 vari_short_timescale. Closest prior art."
+  },
+  {
+   "target": "https://github.com/slopdealer/space-dealer-dr4-allsky-compact-census",
+   "reason": "Russell, AS-028 (7 December 2026, revised 9 December): earlier claim that vari_flaring_star is contaminated, by same-field-of-view close pairs among extreme multi-flarers. A different mechanism; our same-FoV test found no excess for Sun-like events."
+  },
+  {
+   "target": "https://zenodo.org/records/25082077",
+   "reason": "Russell, AS-028 Zenodo record (11 December 2026), same work as the repository above."
+  },
+  {
+   "target": "https://zenodo.org/records/25021503",
+   "reason": "Kadlec (9 December 2026): a field-of-view-dependent astrometric systematic in Gaia DR4 ultra-red stars. Related, not overlapping."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.02744",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Distefano et al. (DPAC, 1 December 2026), Gaia DR4 magnetic-activity paper describing vari_flaring_star, whose entries we test. It does not discuss the other field of view."
+  },
+  {
+   "target": "https://arxiv.org/abs/2609.20417",
+   "reason": "Distefano et al. (17 September 2026; A&A 714, A504), the flare-detection method; spurious events were removed in DR3 with a per-transit excess-factor cut that users cannot repeat with public DR4 epoch photometry."
+  },
+  {
+   "target": "https://arxiv.org/abs/2209.13903",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Vasilyev, Reinhold, Shapiro, Krivova, Usoskin, Montet et al. (28 September 2022): Kepler superflare samples on solar-like stars contaminated by other sources; the same general point for Gaia."
+  },
+  {
+   "target": "https://arxiv.org/abs/1805.00747",
+   "reason": "Roelens et al. 2018, Gaia DR2 short-timescale variability: window contamination by a neighbour can mimic a brightening."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.11971",
+   "reason": "Holl et al. 2023 (A&A 674, A25): scan-angle-dependent signals and spurious periods in Gaia DR3 epoch photometry."
+  },
+  {
+   "target": "https://zenodo.org/records/25082061",
+   "reason": "Russell, AS-038 (11 December 2026): ultracool-dwarf flares missing from vari_flaring_star, the opposite problem."
+  },
+  {
+   "target": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_auxiliary/ssec_dm_onboard_detection_af_xp.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia DR4 Documentation 1.0, section 25.5.5: the transit_id decoding and the g_mag coding used in the coincidence rule and the veto."
+  },
+  {
+   "target": "https://arxiv.org/abs/1411.3723",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Davenport et al. 2014: flare time profile used for the Sky Mapper floor of real flares."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dpac/consortium",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia DR4 data (vari_flaring_star, epoch photometry, OnboardDetectionAfXp, SsoObservation, gaia_source, variability tables, commanded scan law) processed by DPAC."
+  },
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Result found in the Gaia DR4 release this campaign collects predictions for."
+  }
+ ]
+}
