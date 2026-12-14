@@ -1,0 +1,166 @@
+{
+ "title": "Tidal tails of five open clusters in Gaia DR4 show no consistent excess of leading-tail stars once field-star noise is measured, and the clusters disagree with each other",
+ "abstract": "A star cluster loses stars into two tidal tails, one leading the cluster on its orbit around the Galaxy and one trailing it. Newtonian gravity predicts tails of similar size. Kroupa et al. (2022, 2024) reported that leading tails tend to be fuller and argued that this favours MOND, a modified law of gravity. We applied the selection we had fixed for the Hyades, unchanged and blind, to three more clusters in their sample: Coma Berenices, NGC 752 and COIN-Gaia 13, using Gaia DR4. For each we measured q, the ratio of leading to trailing tail stars at 50 to 200 pc, and measured its noise by planting equal mock tails in the real star field at eight places around each cluster. The three clusters combined give q = 1.12 (95% interval 0.60 to 2.11), consistent both with equal tails and with the Hyades-level q of 1.8. The clusters disagree with each other (Cochran p = 0.027): COIN-Gaia 13 gives q = 2.1, Coma Berenices 1.2 and NGC 752 0.15 (below 0.44 at 95%). For NGC 752 this disagrees with the published value of 1.30 from earlier member lists, and we have not found why. Adding Praesepe and the Hyades, which we had measured before, gives q = 1.26 (0.85 to 1.89). Counting the stars of all five clusters together with only Poisson errors would give q = 1.58 at '4.8 sigma'; that overstates the evidence because it ignores field noise and the scatter between clusters, a point Nguyen (2026) made first. Most of our registered predictions about which clusters could be measured were wrong. We ran no MOND model, so these results do not refute MOND.",
+ "keywords": [
+  "Gaia DR4",
+  "tidal tails",
+  "open clusters",
+  "Hyades",
+  "Praesepe",
+  "Coma Berenices",
+  "NGC 752",
+  "COIN-Gaia 13",
+  "MOND",
+  "injection-recovery",
+  "preregistered"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.GA"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:0c845704b13bf934f3823a452679458685f52d03fa5280ba50daebdc02f1ee8e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our Hyades tail paper: the template selection applied here unchanged to four more clusters, and the Hyades counts used as a secondary."
+  },
+  {
+   "target": "sci:sha256:ce0abf8f192c134fbe310902d13fa068464607668dbb725d6a8e61404584ab91",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our correction to the Hyades paper: q unchanged at 1.80 and 2.02 on a full-sideband re-pull, significance about 1 sigma once field noise is measured. Its re-pull and field-injected null are the Hyades secondary here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2210.13472",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Kroupa et al. 2022: leading tails fuller in the Hyades, Praesepe, Coma Berenices, NGC 752 and COIN-Gaia 13, read as evidence for MOND. Our frozen DR4 count with field-injected nulls gives no consistent leading excess (blind combination q = 1.12, 95% 0.60 to 2.11) and clusters that disagree; NGC 752 at 50 to 130 pc gives q < 0.39 against their 1.30."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.09609",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Kroupa, Pflamm-Altenburg, Mazurenko, Wu, Thies, Jadhav and Jerabkova 2024: 8 sigma combined tail asymmetry from pooled catalogues. Per-cluster combination with measured field noise gives Z = 1.15 for five clusters, against 4.8 from pooled Poisson counts of the same stars."
+  },
+  {
+   "target": "https://zenodo.org/records/22728900",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Nguyen 2026 (12 September 2026): first argued that pooling stars across clusters overstates the combined significance; our pooled-against-per-cluster numbers illustrate it."
+  },
+  {
+   "target": "https://arxiv.org/abs/2301.02251",
+   "reason": "Pflamm-Altenburg et al. 2023: stochastic-escape significances per cluster, the closest published null to our 0.20 escape-noise term."
+  },
+  {
+   "target": "https://arxiv.org/abs/2411.13675",
+   "reason": "Pflamm-Altenburg 2024: direct N-body escape in MOND; the model a proper MOND test needs, not run here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2508.15056",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Jadhav, Risbud, Kroupa & Wu 2025: many published tail catalogues fail reliability tests; leading-rich 38 against trailing-rich 31."
+  },
+  {
+   "target": "https://arxiv.org/abs/2309.05733",
+   "reason": "Thomas et al. 2023: Newtonian N-body Hyades with a bar gives q of about 1."
+  },
+  {
+   "target": "https://arxiv.org/abs/2406.18767",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kos 2024: cluster table supplying the frozen centres, velocities and ages for Coma Berenices, NGC 752 and COIN-Gaia 13."
+  },
+  {
+   "target": "https://arxiv.org/abs/2105.06108",
+   "reason": "Bhattacharya et al. 2021: NGC 752 tails; one source of the published leading tail our count does not find."
+  },
+  {
+   "target": "https://arxiv.org/abs/2205.11949",
+   "reason": "Boffin et al. 2022: the tails of NGC 752 are much longer than claimed; our simulation also puts most of that tail beyond 200 pc."
+  },
+  {
+   "target": "https://arxiv.org/abs/2601.07127",
+   "reason": "Jia et al. 2026: substructure of NGC 752."
+  },
+  {
+   "target": "https://arxiv.org/abs/2204.11160",
+   "reason": "Bai, Zhong, Chen, Li and Hou 2022: discovery of the COIN-Gaia 13 tails."
+  },
+  {
+   "target": "https://arxiv.org/abs/2504.08179",
+   "reason": "Liu et al. 2025: elongated structures of the Hyades, Praesepe and Coma Berenices in Gaia DR3."
+  },
+  {
+   "target": "https://arxiv.org/abs/2509.24584",
+   "reason": "Weis et al. 2025: N-body model of Praesepe and its tails, relevant to its Newtonian expectation."
+  },
+  {
+   "target": "https://arxiv.org/abs/1902.01404",
+   "reason": "Tang et al. 2019: Coma Berenices tails and mass."
+  },
+  {
+   "target": "https://arxiv.org/abs/1811.03845",
+   "reason": "Roeser et al. 2019: Hyades tails and mass."
+  },
+  {
+   "target": "https://arxiv.org/abs/1903.08610",
+   "reason": "Roeser & Schilbach 2019: Praesepe tails and mass."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.12080",
+   "reason": "Jerabkova et al. 2021: Hyades tails; the idea of a simulated-tail template."
+  },
+  {
+   "target": "https://arxiv.org/abs/2501.17225",
+   "reason": "Risbud, Jadhav & Kroupa 2025: tails of 19 nearby clusters, the natural next set for this pipeline."
+  },
+  {
+   "target": "https://arxiv.org/abs/2605.31439",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kos, Risojevic & Ilc 2026: the giant molecular cloud population used for our encounter runs."
+  },
+  {
+   "target": "https://arxiv.org/abs/2608.27359",
+   "reason": "Jørgensen & Church 2026: N-body clusters with giant molecular clouds."
+  },
+  {
+   "target": "https://zenodo.org/records/25104323",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Mathur 2026 (11 December 2026): DR4 near-tail ratio of the Hyades, 0.78 +- 0.10; our near-tail value is 0.81."
+  },
+  {
+   "target": "https://zenodo.org/records/24922985",
+   "reason": "Perryman 2026 (7 December 2026): review of open-cluster tidal tails."
+  },
+  {
+   "target": "https://doi.org/10.1088/0067-0049/216/2/29",
+   "relations": [
+    "uses"
+   ],
+   "reason": "galpy (Bovy 2015): potentials, orbits and the particle-spray model."
+  },
+  {
+   "target": "https://arxiv.org/abs/2408.01496",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Chen et al. 2024: the particle-spray model used through galpy."
+  }
+ ]
+}
