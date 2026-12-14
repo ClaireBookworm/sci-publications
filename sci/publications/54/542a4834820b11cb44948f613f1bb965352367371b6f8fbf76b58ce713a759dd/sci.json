@@ -1,0 +1,40 @@
+{
+  "title": "Correction: strangers' brains replaced half of a person's 14,000-picture EEG recording, not 13,000",
+  "abstract": "This corrects and supersedes \"Strangers' brains replaced half of a person's 13,000-picture EEG recording\". That paper said that a full recording had about 13,000 own pictures. The number was taken from an earlier paper and not counted again. The right mean is 13,946 in Sydney (38 people, 11,636 to 14,602) and 14,585 in Berlin (10 people), about 14,000. No accuracy, no gain, no interval of an accuracy or a gain, no prediction and no conclusion changes, because the models always used the real recordings. 6,400 own pictures with two priors from strangers still decoded as well as the full recording without strangers in Sydney (d' 0.616 and 0.617, difference -0.001 [-0.011, 0.008]; not registered) and did not in Berlin; 6,400 is 46% of the mean Sydney recording. One extrapolation changes: with all own pictures, strangers' priors were worth 1.50 [1.40, 1.62] times the own pictures in Sydney (published: 1.45) and 1.12 [1.05, 1.19] times in Berlin (published: 1.10). Our earlier paper on the dose of own data has the same miscount (13,177; right: 13,971 for its 40 people): there, four strangers were worth 1,490 [1,129, 1,879] extra own pictures at the full recording, not 1,295 (11% more data, not 10%). The package has the full corrected text, the corrected figure and a script that repeats the count.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Gain in d' when knowledge from strangers of the same laboratory is added to a user's own linear model: both priors, a prior over picture features, a prior over place and time, or the strangers' fixed decoder. a, b: against the number of own pictures, 38 people in Sydney with 43 strangers each and 10 people in Berlin with nine strangers each; the second row of the axis gives the accuracy of the own model. c: the last two doses against an own model that also has priors from the user's own pictures. Bands and lines are 95% intervals over people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a003e639fdea143a9f86d8038e37b4d737bee8f1398174b45a9743779325e104",
+      "relations": [
+        "supersedes"
+      ],
+      "reason": "Corrected version: the number of own pictures in a full recording is about 14,000, not 13,000. No accuracy or conclusion changes; one extrapolation does."
+    },
+    {
+      "target": "sci:sha256:7b40bb118bf0ef2a2624a0516e3ea3732955f7810965ac44e87664271fe61a21",
+      "reason": "Has the same miscount; the derived numbers that change are given here."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
