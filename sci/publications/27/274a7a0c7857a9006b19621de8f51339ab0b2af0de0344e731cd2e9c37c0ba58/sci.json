@@ -1,0 +1,43 @@
+{
+  "title": "People share which picture features drive their brain responses",
+  "abstract": "When two people look at pictures, how alike are their brain responses, if noise is removed? We fitted linear models from picture features (DINOv2) to the responses of each person on four separate quarters of the data, so that products of models contain no noise on average. From them we measured the likeness of two people, from 0 (chance) to 1 (the same). In which picture features drive the response, people of one group were 0.78 to 0.86 alike (EEG of 44 people in Sydney, 10 in Berlin, 19 in Beijing; MEG of the same 19 and of 4 in Maryland). Between laboratories they were 0.45 to 0.80 alike, fMRI included (registered only for Sydney and Maryland against Berlin, 0.76 and 0.78). In where and when the response appears they were only 0.04 to 0.19 alike, in units of noise, which count for a decoder. The registered primary tests of this contrast in Sydney and Beijing were supported. In plain sensor units where and when was more alike (0.38 to 0.68), and the contrast was not clear for EEG in Beijing (registered, not supported) and absent in Maryland. The features of one person in EEG resembled those of another person in MEG (0.79) almost as much as their own (0.84); a personal part was not found, but the test was weak (difference 0.05 [-0.03, 0.14]). Shared features imply that one rotation per person, over sensors and times together, makes where and when alike; it did (Sydney 0.26 to 0.60, Berlin 0.23 to 0.87; registered), as was known for learned EEG features of the Berlin people. But the rise is as large with random sensor maps (0 to 0.41 and 0 to 0.62; not registered), so it confirms the shared features and says nothing more about the maps. In a first version, spatial components from six pilots handicapped the Sydney group; corrected numbers are given. Models are linear and use one picture network.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "a: mean likeness of two people of the same group without noise (0 = chance, 1 = the same), in picture features and in where and when the response appears, in units of noise and in sensor units, for five groups; lines are 95% intervals over people. b: likeness in picture features between people of any two of six groups recorded with EEG, MEG or fMRI, in one common feature space; EEG and MEG Beijing are the same eight people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9aa8140eed8f575d38a67e9c88dbce9099281e33c7d6b06ef18db227c6131024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "It showed that feature weights from MEG strangers help users of EEG, MEG and fMRI; here the shared features behind it are measured without a decoder."
+    },
+    {
+      "target": "sci:sha256:9e13526ae47cf61be2aa3b8222962bd59984616afe99a37460259d6b17b16267",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Most of MEG's extra signal is personal; here the personal part is where and when, not which features."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
