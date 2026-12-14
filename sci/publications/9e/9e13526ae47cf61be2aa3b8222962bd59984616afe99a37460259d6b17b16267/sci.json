@@ -1,0 +1,64 @@
+{
+  "title": "Most of what MEG adds over EEG is personal",
+  "abstract": "MEG often shows one person's response to a picture more clearly than EEG. We asked whether the extra signal is shared between people or belongs to the person. The product of response patterns from odd and even runs of one person gives common plus personal power; the product of two people's patterns gives common power; both are free of noise on average. We used three open data sets with both devices: photographs (19 people), faces (15 people, recorded at the same time) and action clips (24 people). In a registered test on the action clips, the response to any clip had 2.4 times the personal power in MEG (+7.9 [4.8, 11.1] in units of the noise of one trial, 20 of 24 people) and no more common power (-0.77 [-1.75, 0.21]). Personal over common power was 2.5 times [1.4, 4.9] higher in MEG for faces (registered). For sports against other clips, 90% [79, 100] of the extra power was personal, and 84% [68, 92] in a second analysis of the same people, where the common part was also clearly larger in MEG (+0.095 [0.043, 0.157]). For faces it was 98% [91, 107]. These shares were computed from the tests, but not predicted. So strangers supply a small part of the extra power, 10% to 16% for sports clips. In d' this is 25% [-1, 51] of the possible gain in the registered analysis and 44% [20, 100] in the second. Over 142 pairs of photographed object classes the ratio was 2.5 times [1.2, 5.2] higher in MEG (registered), but with head position corrected the gain in personal power was not clear (+0.66 [-0.08, 1.30]; registered, not supported). Response size (any clip), spatial detail (faces) and key presses (any clip) did not explain the result. For sports clips the later response, which can include the judgement and the key press, carried most of the gain, and head position was not corrected in the clips. One spatial matrix per person raised strangers' d' in the clips from 0.19 to 0.23 but did not raise the common power (registered primary failed). Personal includes anatomy, function and the placement of the head or cap on that day. Two of the data sets come from one laboratory, and all use vision.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Power of the common and the personal part of the brain's response, with noise removed, in EEG and MEG, for three data sets. Top: response to any picture or clip. Bottom: difference between classes. Lines are 95% bootstrap intervals over people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cca9fe77e74bb17a93b6014d72da28411c701c48f81cf3d87066ce2fdc5c4b5c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same extraction of the photograph data set (NOD), for another question."
+    },
+    {
+      "target": "sci:sha256:397a8ac9dd1b915ca804b43c32d4cd59a39934105a97f7d479ac7dcf5f3c867e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same extraction of the faces data set (ds000117), for another question."
+    },
+    {
+      "target": "sci:sha256:9ef5daa36caad0b2f5179c5b8facb581686f9e8b8f2b6b7ea3355dbdc08173f3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its 65% kept on another day is cited in the limits; this paper measures how personal each device is."
+    },
+    {
+      "target": "sci:sha256:e0dcde0ca7ac74b26678b22d4073b54897ec35708a1a84cb919bd9b11584389a",
+      "relations": [
+        "supports"
+      ],
+      "reason": "In the photographs used here, own pictures beat strangers by more in MEG than in EEG; this paper splits the signal behind it."
+    },
+    {
+      "target": "sci:sha256:387c6e1924fe33bd1176d9b703d396b903960413364829944d174339c5721cc0",
+      "relations": [
+        "supports"
+      ],
+      "reason": "It reports the same failed alignment in the action clips and alignment that works between laboratories with object photographs."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
