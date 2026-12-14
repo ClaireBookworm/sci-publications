@@ -1,0 +1,78 @@
+{
+  "title": "Strangers' picture-to-brain models cross devices and laboratories",
+  "abstract": "Can a brain decoder for a new person be built from strangers recorded with another device in another country? We took a picture-to-brain model of four people with MEG in Maryland and fitted one spatial matrix per user in Beijing from 400 pictures of other classes. Over 123 pairs of object classes, left out of every fit, it decoded the EEG of 14 users (d' 0.28) and the MEG of 25 users (0.31), three quarters of what the same 400 pictures gave without any stranger (0.36 and 0.40). A control that replaces only the model's link to picture features gave 0.14 and 0.18. The model beat it in every user (by 0.138 [0.110, 0.165] and 0.132 [0.106, 0.158]; not registered on these pairs; on five first contrasts, where it was registered for EEG users, 0.086 [0.058, 0.114]), also over users and classes together. Crossing over is not the same as helping. At 400 pictures in EEG users the registered primary test of a gain over own pictures failed (0.009 [-0.015, 0.030]), also with a mixing weight chosen on pilots (0.015 [-0.004, 0.033]). With that weight the model added 0.019 to 0.023 in EEG users with 50 to 200 pictures and 0.015 to 0.032 in MEG users with 50 to 400 (not registered); in EEG users these gains are not established for new classes. Five narrower contrasts that we had used first had overstated the gain. The tests that follow used strangers' measured responses instead of the model. EEG strangers in Beijing decoded three MEG users in Maryland with 400 pictures (0.32; control 0.11); with all pictures the result against the control depended on the settings, and in 15 users of another scanner type with 45 pictures they were not clearly better than the control. In action clips the matrix did not raise the shared signal. Strangers with EEG from a laboratory with fast presentation helped MEG users (0.037 [0.025, 0.049]) but not clearly EEG users (0.021 [-0.002, 0.042]). Strangers with the user's own laboratory and device helped EEG users more; in MEG users this was seen only in a version that was not registered (this test used the model). All decoders are linear, accuracy for single responses is low, and most users are one cohort.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Accuracy (d') over 123 pairs of object classes for users in Beijing and MEG strangers in Maryland. a: 14 EEG and 25 MEG users with 400 pictures: a control that replaces the model's link to picture features, the strangers' model through one matrix per user, own pictures, and both; lines are 95% intervals over users. b, c: accuracy against the number of own pictures for EEG and MEG users, for own pictures, the strangers' model, and both mixed with a weight chosen on pilots."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cca9fe77e74bb17a93b6014d72da28411c701c48f81cf3d87066ce2fdc5c4b5c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same extraction and picture features of the photograph data set (NOD). It read EEG of the same people from other people's MEG inside one laboratory and found image features at least as good."
+    },
+    {
+      "target": "sci:sha256:9ef5daa36caad0b2f5179c5b8facb581686f9e8b8f2b6b7ea3355dbdc08173f3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Uses its spatial matrix per person, here across laboratories and devices."
+    },
+    {
+      "target": "sci:sha256:9aa8140eed8f575d38a67e9c88dbce9099281e33c7d6b06ef18db227c6131024",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Second use of the same strangers on the same users and class pairs; compared here."
+    },
+    {
+      "target": "sci:sha256:305ff9e7e0d44faee0432be4c296d6760d4bf3a471cd2ed25cd1f6c79edcb834",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Earlier transfer from MEG to EEG of new people in another laboratory, for faces and hand presses; here for left-out object classes."
+    },
+    {
+      "target": "sci:sha256:91b3a56baa83d6bcacfc178d6e59c8b96cc9a06357683998a81097117908f362",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Earlier link between the devices from a third laboratory's resting recordings; here the link is fitted on the user's own pictures."
+    },
+    {
+      "target": "sci:sha256:32088ae347ab8e40e027782b736dfe83820046f760834422d21fa2de16ac8719",
+      "relations": [
+        "supports"
+      ],
+      "reason": "It separated the cost of a new laboratory from that of a new device; here the advantage of strangers also needs both the same laboratory and the same device in EEG users."
+    },
+    {
+      "target": "sci:sha256:e0dcde0ca7ac74b26678b22d4073b54897ec35708a1a84cb919bd9b11584389a",
+      "relations": [
+        "supports"
+      ],
+      "reason": "It measured, in the same Beijing people and without a matrix, how many strangers 400 own pictures are worth; here too own pictures are worth more than strangers."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
