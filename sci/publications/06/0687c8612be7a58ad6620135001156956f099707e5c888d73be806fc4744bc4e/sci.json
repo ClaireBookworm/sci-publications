@@ -1,0 +1,94 @@
+{
+  "title": "A stranger's fMRI decoder stands in less well as decoders train longer",
+  "abstract": "Does another person's fMRI decoder stand in for one's own equally well at every amount of training? On CNeuroMod (Algonauts 2025; 4 people; contrastive MLP decoders of video, image, audio and language latents on Schaefer-1000 parcels; three held-out films), we compared one other person's decoder with the person's own, both trained on 3, 11, 30 or 48 labelled Friends hours, scoring centred retrieval with each decoder's own training mean removed. For language latents without maps, the d-prime ratio of one donor to one own seed fell from 0.79 at 3 hours to 0.61 at 48 hours (mean -22%, in 12 of 12 person-films and all four people); averaged over four targets it fell from 0.75 to 0.63 unmapped and from 1.01 to 0.80 with 20-minute label-free maps, on every target. Own decoders gained faster: donors still improved (language d-prime 0.29 to 0.60) but own decoders improved more (0.37 to 0.99). Because single donors and single own seeds are compared, donor averaging does not explain the fall (pre-registered; the averaging null failed); the three-donor unmapped fall had been published before. With films added to training the ratio rose, mainly because own decoders scored lower. The rescore corrects three of our published papers: the 'roughly constant' same-hours efficiency becomes a fall (1.01 to 0.87), most of the published rise in map gain with depth disappears (a 3.5-point rise from visual targets remains), the depth study's prices become 3.2, 7.3, 12.9 and 13.9 own hours, and the full-recipe price on this draw becomes 17.5 rather than 19.6 hours. Limits: four people who are each other's donors, one decoder family, one calibration draw, Friends as the only depth source, and visual and audio results that depend on centring.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "(a) One donor divided by one own seed (d-prime ratio, corrected centring) against labelled Friends hours, unmapped and mapped language and mapped four-target mean; thin lines are person-films. (b) Three-donor map gain by donor depth with old centring (end points published) and corrected."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c8a067c868cbc30a563bd6cc0fae1e73d892b6680ca80abc5db5d53d1cf920b2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gives rescored values for most of the results this notice flagged; the episode-diversity, one-30-hour-donor and one-third-data comparisons remain provisional."
+    },
+    {
+      "target": "sci:sha256:5183be239cb89e1561ac2ada5c0caa2526e37e1bc43d537255e166437bec39bc",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Rescores its depth-arm prices and efficiency."
+    },
+    {
+      "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Uses its saved decoders; corrects its full-recipe price on this draw."
+    },
+    {
+      "target": "sci:sha256:92b9f81ec32a43a4fa32f88bb9859511682bb8ad2b38e60cc934d923d5b5fcc5",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Corrects its background depth trends."
+    },
+    {
+      "target": "sci:sha256:dfd27cce6df15a82e2a7cffc3d0c6abd722a5ad0f5756c9914887898d216a9d9",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Its own-decoder row remains provisional (not rescored)."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1349",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Reference data help cross-participant encoding at every alignment amount."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Own decoders overtake aligned ones when data are plentiful."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Cross-participant decoders had a lower learning slope than within-participant ones."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
