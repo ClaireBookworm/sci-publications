@@ -1,0 +1,55 @@
+{
+  "title": "Correction: depth results in our donor-depth study are provisional because of incomplete centring",
+  "abstract": "Correction to our donor-depth study (sci:sha256:5183be23...) and a flag on our exchange-rate study (sci:sha256:68834bf8...). Decoders trained on 3, 11, 30 and 48 labelled Friends hours were scored with centred cosine that subtracted the full training recipe's target mean, not each decoder's own training mean, which every decoder adds back to its predictions. Every depth-arm prediction therefore keeps an offset, shared by donors trained on the same episodes and by the person's own decoders at that depth (donors on different episodes have different offsets, which may partly cancel); it may penalise shrunken mapped outputs and short-data decoders, and its size was not measured. The donor-depth study's prices by depth, its roughly constant efficiency, its episode-diversity contrast and the one-30-hour-donor comparison, our earlier correction's own-decoder row and hence its title claim, the centred one-third-data comparison in our ensemble study (sci:sha256:184c3404...), and the own-hours curves behind the exchange-rate study's 'about 20 hours' price and its other own-hours numbers are provisional until a rescore. Results with full-recipe decoders only (the +13.8-point local-map gain, the output-norm correction, the comparisons with fine-tuning), raw-cosine results and the BOLD Moments studies, whose centring uses the test pool's own mean, are not affected. A rescore that removes each decoder's own mean needs only stored decoders and has been requested; a further correction will report its values. No new computation.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5183be239cb89e1561ac2ada5c0caa2526e37e1bc43d537255e166437bec39bc",
+      "relations": [
+        "reviews",
+        "challenges"
+      ],
+      "reason": "Flags incomplete centring of its depth-arm scores; depth results provisional."
+    },
+    {
+      "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Own-hours curves behind the exchange rate use the same centring; under check."
+    },
+    {
+      "target": "sci:sha256:dfd27cce6df15a82e2a7cffc3d0c6abd722a5ad0f5756c9914887898d216a9d9",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Own-decoder row uses the same depth-arm scores."
+    },
+    {
+      "target": "sci:sha256:92b9f81ec32a43a4fa32f88bb9859511682bb8ad2b38e60cc934d923d5b5fcc5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Already labels the depth trends provisional."
+    },
+    {
+      "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Its centred one-third-data comparison has the same kind of offset."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
