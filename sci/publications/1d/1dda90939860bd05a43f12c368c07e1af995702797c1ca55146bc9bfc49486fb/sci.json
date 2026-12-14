@@ -1,0 +1,125 @@
+{
+ "title": "Measurement errors alone predict at least as many heavy unseen companions in Gaia DR4's 3.1 to 6.5 solar-mass window as are seen",
+ "abstract": "Our correction of 13 December 2026 found 29 to 49 Gaia DR4 astrometric orbits, at periods of 200 days or more, whose unseen companion would weigh 3.1 to 6.5 solar masses, and more than the visible star, if it gave off no light. We tested what these orbits are, with tests fixed before the analysis. A model with no truly heavier companions, in which each orbit is scattered by its catalogue errors, predicts 78 such orbits (95 percent range 51 to 119) where 29 are seen at a parallax zero point of -0.065 mas, and 96 (61 to 145) where 49 are seen at -0.057 mas. The count therefore gives no evidence for heavy dark companions, but it cannot bound their number. The model over-predicts: both observed counts lie below its 2.5th percentile. In a POST HOC version with all errors scaled by 0.71, a modest excess at mass ratios of 1.0 to 1.3 cannot be excluded at -0.057 mas after orbit-quality cuts (38 observed against 19, range 8 to 37). Gaia's photometric parameters class 39 of the 49 hosts as giants, and a POST HOC reddening-free 2MASS index agrees for 34, so the hosts are provisionally giants. They are so luminous that a hidden pair of ordinary stars would add only about 5 percent of the light. Gaia therefore cannot test that possibility for 28 of the 31 systems with a velocity-based companion mass, and none excludes it. The window is untested, not cleared.",
+ "keywords": [
+  "Gaia DR4",
+  "astrometric binaries",
+  "non-single stars",
+  "dark companions",
+  "mass gap",
+  "giant stars",
+  "measurement errors"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:6d0fb51d1be6b7190c4156c40f7e4866ea491b879d42e878b1570baa82873101",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of the 29 to 49 window orbits. This note extends that correction with a class-level test of the list; it does not supersede it."
+  },
+  {
+   "target": "https://zenodo.org/records/25107319",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Mathur, 11 December 2026: giant hosts with apparently dark companions are often ultraviolet-bright, pointing to hot stellar companions. Our one informative ultraviolet-bright giant in common (2165577215661667840) agrees. Not redone here."
+  },
+  {
+   "target": "https://zenodo.org/records/25105725",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Rush, 11 December 2026: four other giant hosts with 3.2 to 5.2 solar-mass companions, a hidden pair not excluded for any; the same conclusion we reach for this window."
+  },
+  {
+   "target": "https://github.com/macrogrants/skydex/blob/main/findings/hd-241325.md",
+   "reason": "Panigrahi (DeepTrain Gaia DR4 sprint), discovery date 4 December 2026: first analysis of HD 241325 (Gaia DR4 180549365585406848), one of the 49."
+  },
+  {
+   "target": "https://github.com/rpinho/gaia-dr4-dark-companion-scorecard",
+   "reason": "Pinho, 11 December 2026: scorecard of DR4 dark-companion claims, including 5256805503783961472 (undecided) and HD 241325. Also https://zenodo.org/records/25108959."
+  },
+  {
+   "target": "https://github.com/macrogrants/skydex/blob/main/findings/gaia-dr4-bh-5256805503783961472.md",
+   "reason": "Coll, 11 December 2026: claim for Gaia DR4 5256805503783961472, one of the 49, which this note leaves untested."
+  },
+  {
+   "target": "https://zenodo.org/records/25108288",
+   "reason": "Taubenheim, 12 December 2026: claim for Gaia DR4 5256805503783961472 with a reddened K-giant host; our GSP-Phot and 2MASS readings differ through the extinction, not as a correction."
+  },
+  {
+   "target": "https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity.md",
+   "reason": "Bhatt, 12 December 2026: dependence of the companion mass of 5256805503783961472 on the assumed host mass."
+  },
+  {
+   "target": "https://zenodo.org/records/25120376",
+   "reason": "Pieck, 12 December 2026: lower-mass-gap objects; no overlap with the 49."
+  },
+  {
+   "target": "https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia-dr4-mass-ratio-reversal-3/heavy-but-not-dark.md",
+   "reason": "Jayasinghe, 11 December 2026: heavy DR4 companions of other giants shown to be luminous or poorly constrained."
+  },
+  {
+   "target": "https://zenodo.org/records/25140110",
+   "reason": "Mathur, 13 December 2026: related method note on dark-companion mass floors."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.15148",
+   "reason": "Shui et al.: the mass range is empty around main-sequence hosts; our window hosts are luminous cool stars, a different host type."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06171",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Segransan et al.: DR4 orbit-quality statistics used in the artefact screen."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.04293",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DPAC multiplicity of OBA stars: hierarchical-triple rule, reproduced and applied to the 49."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.02782",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bashi et al.: line-integral velocity amplitudes behind 4 of the companion masses used in the hidden-pair test."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.15890",
+   "reason": "Shahaf et al.: triage of DR4 astrometric companions; 5256805503783961472 is not triaged there."
+  },
+  {
+   "target": "https://arxiv.org/abs/2212.11971",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Holl et al. 2023: image-parameter flags for a second source, used in the artefact screen."
+  },
+  {
+   "target": "https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pecaut and Mamajek dwarf sequence, v2022.04.16: main-sequence mass to luminosity for the hidden-pair light."
+  },
+  {
+   "target": "https://arxiv.org/abs/2006.10770",
+   "reason": "Bodensteiner et al. 2020: HR 6819, a stripped-star impostor for a dark companion; such companions are not excluded here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2006.11974",
+   "reason": "El-Badry and Quataert 2021: stripped-companion origin for LB-1 and HR 6819."
+  }
+ ]
+}
