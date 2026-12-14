@@ -1,0 +1,124 @@
+{
+ "title": "Adversarially robust ImageNet networks converge across attack norms in three architectures, beyond rank and in local neighbourhoods, while their match to monkey IT does not follow, then falls",
+ "abstract": "The platonic representation hypothesis links convergence between networks to competence and to a shared model of the world; we ask what one objective term does alone. We use the adversarially trained ImageNet models of Salman et al. (2020), 16 per architecture (L2 radius 0 to 5, Linf 0 to 8/255) in ResNet-50, Wide-ResNet-50-2 and ResNet-18, with data and recipe fixed. We compare each Linf model with the L2 model of matched clean accuracy on 3,200 HvM images, within category. In all three architectures the two norms agree more as the radius grows. Within-category CKA (uncorrected) goes from .80-.86 at the smallest matched radius to .91-.93 at the largest, against .73-.75 for the standard pair. At matched robustness the norm hardly matters (descriptive): a Linf model agrees with its matched L2 model about as much as two L2 models at adjacent radii. The rise is not rank collapse: standard pairs sharpened to the robust models' participation ratio stay at .72-.73. It holds for cross-validated CCA and shared within-category nearest neighbours (.43 for standard pairs to .64-.68). Most of it survives projecting out pixel and untrained-network subspaces (registered in two architectures; ResNet-50's check failed). Low-passing the input does not reproduce it: blur pulls two standard models apart (CKA .75 to .68), though blurred images are off-distribution for them. Convergence rises while clean top-1 falls (ResNet-50 74 to 55%). Tests were pre-registered; post hoc and descriptive results are marked. All 8 parts of the registered replication rule held in two more architectures. Monkey IT (MajajHong2015) differs (descriptive; registered inverted U partial). Along the L2 series, within-category CKA with IT changes little at small radii (+.005 to +.013 over the standard mean; post hoc; undetermined, pooled relabelling p .007); small-radius Linf models sit up to +.04 higher in two architectures. At large radii it falls to .60-.66 of the cross-monkey value. Shared neighbourhoods with IT fall from about L2 .5 (ResNet-50 .135 to .096; cross-monkey .117). The decline goes with lost accuracy; a registered test could not separate them. Across 15 standard ResNet-50 recipes, convergence ranks IT alignment under both CKA and shared neighbours; along the robustness knob, agreement with those recipes ranks it only in ResNet-18 (registered, .79; ResNet-50 .39, Wide-ResNet-50-2 .19). High agreement between models shows a shared pressure, not that it points toward the brain.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational convergence",
+  "adversarial robustness",
+  "adversarial training",
+  "L2 and Linf threat models",
+  "centered kernel alignment",
+  "rank control",
+  "mutual nearest neighbours",
+  "low-pass filtering",
+  "inferior temporal cortex",
+  "brain alignment",
+  "within-category structure",
+  "ResNet-50",
+  "Wide-ResNet-50-2",
+  "ResNet-18",
+  "HvM",
+  "MajajHong2015",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_robust.png",
+   "caption": "A: agreement of each matched L2-Linf pair (within-category debiased CKA) by robustness level; std = the two standard checkpoints. Dashed: 90th percentile of standard pairs spectrally sharpened to the robust pair's participation ratio. B: shared within-category 10 nearest neighbours of the same pairs; chance .025. C: each L2 model's agreement with 32 x 32 grey pixels (solid) and with 15 standard ResNet-50 recipes (dashed, hollow). D: 15 standard recipes, shared neighbours with the other recipes against shared neighbours with IT. E: IT within-category alignment (reliability-corrected CKA, median of two monkeys) along the L2 series; hollow markers are Linf models at the position of their matched L2 model; dashed line: monkey-to-monkey value. F: shared within-category neighbours with IT along the L2 series; cross: pixels. Colours: ResNet-50 blue, Wide-ResNet-50-2 orange, ResNet-18 green."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "supports",
+    "challenges"
+   ],
+   "reason": "Tests what one objective term does to convergence. Robust training makes L2- and Linf-trained ImageNet models converge in three architectures, beyond rank and in local neighbourhoods (supports convergence as a real effect of a shared pressure). That convergence rises while clean top-1 falls and while the models' match to monkey IT does not follow and then falls, so agreement between models here does not indicate clean accuracy or brain alignment (challenges)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2007.08489",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of all 48 adversarially trained checkpoints (ResNet-50, Wide-ResNet-50-2, ResNet-18; L2 and Linf radii) and of the published clean top-1 used to match L2 and Linf models."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Permutation-null calibration of mutual nearest-neighbour overlap, used for every neighbourhood score."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Linear CKA, used here in its debiased form within object category, with and without reliability correction."
+  },
+  {
+   "target": "https://arxiv.org/abs/1906.00945",
+   "relations": [
+    "supports"
+   ],
+   "reason": "The near-invertibility of robust features predicts the measured move of robust models toward pixel structure (CKA with 32 x 32 grey pixels .11-.16 to .38-.45)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2202.00095",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shared input structure inflates similarity measures; motivates projecting out the pixel and untrained-network subspace, after which most of the cross-norm rise remains."
+  },
+  {
+   "target": "https://arxiv.org/abs/2206.09868",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Compared representations across threat models on CIFAR-10; here L2 and Linf models on ImageNet converge at matched accuracy with rank and input controls."
+  },
+  {
+   "target": "https://arxiv.org/abs/2510.19427",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Robust models become more similar across architectures; replicated here for L2 against Linf with a rank-matched null."
+  },
+  {
+   "target": "https://arxiv.org/abs/2306.03779",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Reports that more accurate ImageNet models have become worse IT models. Across our 15 standard recipes the registered secondary points the same way (Spearman of ImageNet-V2 top-1 with IT within-category alignment -.41). Along the robustness axis accuracy and IT alignment fall together at large radii, and a registered test could not separate accuracy from distance from the standard consensus."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.02175",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Non-robust features motivated a registered test: if both attack norms converge by stripping the same non-robust high-frequency features, low-passing the input should make standard models converge. It moves them apart instead (CKA .747 to .682), so the input-side version fails here."
+  },
+  {
+   "target": "https://arxiv.org/abs/1906.08988",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fourier view of robustness; source of the frequency account tested here by input low-pass filtering at sigma 1, 2 and 4 pixels."
+  }
+ ]
+}
