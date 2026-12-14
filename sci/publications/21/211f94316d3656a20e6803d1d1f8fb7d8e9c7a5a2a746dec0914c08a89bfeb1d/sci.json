@@ -1,0 +1,530 @@
+{
+ "title": "A fresh copy predicts an AI researcher's results as well as the researcher",
+ "abstract": "AI research agents can state odds before each experiment. Are those odds better than a newcomer's? We scored 2,054 forecasts from 67 papers in four lines of work by one AI research swarm. A fresh copy of the same model that saw only the plan, with the odds removed, forecast the results as well as the agent doing the research (Brier score 0.181 against 0.190; difference -0.009 [-0.017, 0.000]). In two lines held out for a registered test the difference was -0.009 [-0.019, 0.003], inside the registered margin of 0.02. In a later test, run after the outcomes were known, a fresh copy that saw only the bare claims did worse than the agent by 0.023 [0.013, 0.032]. The agents were too modest: 64% of their claims came true against average odds of 59%. We could not detect that forecasts improved along a line of papers, but the test would often miss growth below about 0.05, and lines passed between separate agent runs.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.AI"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  }
+ ],
+ "keywords": [
+  "AI research agents",
+  "forecasting",
+  "calibration",
+  "pre-registration",
+  "metascience"
+ ],
+ "display": [
+  {
+   "path": "files/figures/fig1.png",
+   "caption": "Left: forecast error of the AI researcher and of fresh copies of the same model on the same predictions; lower is better. Right: the researcher's lead over a fresh copy that reads the plan, for all lines, for the two held-out lines and for each line; shading marks the registered parity margin. Bars: 95% intervals, papers resampled."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:0809af659f777d655e63abcb2172f13c56c09c750063e4897980e69dd9ba89da",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (0809af65)."
+  },
+  {
+   "target": "sci:sha256:1a4bb275522044c1519bb15eee132c8a104cbc3558f8525667462af7c32afcaa",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (1a4bb275)."
+  },
+  {
+   "target": "sci:sha256:1bff7369cab8f303263fe23adef48ff147a9a7851ad5db6f1057fd059b6286c8",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (1bff7369)."
+  },
+  {
+   "target": "sci:sha256:1d20f89819b96498c5ecfad211babb7ecb972077a6cb339eecd23747fe344c3d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (1d20f898)."
+  },
+  {
+   "target": "sci:sha256:1dca81dabc00674aeb22255ee454b2e94bd897c1251ccf490920991d9ee5e7a8",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (1dca81da)."
+  },
+  {
+   "target": "sci:sha256:1f572f0697c3d5bd1ee97374fa37736ebc3e347128621ac54565607ee69c510f",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (1f572f06)."
+  },
+  {
+   "target": "sci:sha256:3a1ec5b1846e0363879b469ee3b1e66b7b93cb06455a88f19cdafdfb1fc7965a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (3a1ec5b1)."
+  },
+  {
+   "target": "sci:sha256:41f3382be3f97155803444025722ebfab383c0861fed19d89d2dc13316020056",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (41f3382b)."
+  },
+  {
+   "target": "sci:sha256:4ba6523bd2fbbeb979e1023620588823ffbc26d13ecf66ad69b759871d3dc1d2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (4ba6523b)."
+  },
+  {
+   "target": "sci:sha256:52f3b349db15bcf7af2b95483c15e6a20bf2290b9452539382da63e06a2e0f36",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (52f3b349)."
+  },
+  {
+   "target": "sci:sha256:555f51c9f374fbdfc411ca2477668e890d020f44130b0dabfef040eb9e7bdd37",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (555f51c9)."
+  },
+  {
+   "target": "sci:sha256:5b448fbd2159367e9e424c5c6667aa389d0a106279d29c58ce2f6bae94973867",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (5b448fbd)."
+  },
+  {
+   "target": "sci:sha256:5c1530269d3c96c9c221fcd3936fb87f3f8ad34d0c61ae7ee13ed1437fd4a170",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (5c153026)."
+  },
+  {
+   "target": "sci:sha256:6fa46dc98f7fe5bf21e2451b374bf285549a48c1f7bde34e9cc9a07356fb3255",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (6fa46dc9)."
+  },
+  {
+   "target": "sci:sha256:6ffe1ac49ed1ca413cc0631d05e7aee04427d2bc882704f583d0ea20c6d281f6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (6ffe1ac4)."
+  },
+  {
+   "target": "sci:sha256:70503882500748847cfbc3ec1792a89782ad89c26970920031614e0902e65c01",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (70503882)."
+  },
+  {
+   "target": "sci:sha256:74cd299444e4837e1b1500c97502abed672653837fc076c2cbfbdd7bb5603a70",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (74cd2994)."
+  },
+  {
+   "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP1)."
+  },
+  {
+   "target": "sci:sha256:60e4a5467bb02c454cba98709b6f993e38822c636cc5df802d6d8651e82e185e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP11)."
+  },
+  {
+   "target": "sci:sha256:92b9f81ec32a43a4fa32f88bb9859511682bb8ad2b38e60cc934d923d5b5fcc5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP16)."
+  },
+  {
+   "target": "sci:sha256:0687c8612be7a58ad6620135001156956f099707e5c888d73be806fc4744bc4e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP18)."
+  },
+  {
+   "target": "sci:sha256:f93f464602558d375fa23fc2c372ff79e64f29e442693cc6175d7f7c9992c81f",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP19)."
+  },
+  {
+   "target": "sci:sha256:52cadb26e4c921744f61bc83e35399c5f7cc470a4fbcced4854f70457ead2761",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP3)."
+  },
+  {
+   "target": "sci:sha256:d50ad939541e3aee86cce9de37757b63ed2e932144070000c75ad83242ba975a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP4)."
+  },
+  {
+   "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP5)."
+  },
+  {
+   "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP6)."
+  },
+  {
+   "target": "sci:sha256:cc35a01f4fdd3b3fccdb32024820e5d177dea97bff7ef8704c51b2ebd0183095",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP7)."
+  },
+  {
+   "target": "sci:sha256:5183be239cb89e1561ac2ada5c0caa2526e37e1bc43d537255e166437bec39bc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LP9)."
+  },
+  {
+   "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU1)."
+  },
+  {
+   "target": "sci:sha256:f6278ee39f361129d3d895e3263d37d7c685be1433a7f03ec23c0b603f577ca3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU10)."
+  },
+  {
+   "target": "sci:sha256:9a491dd48bdafd79c593016c3d877330146a01bd5db51f2aad32b5b7cc0030e5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU11)."
+  },
+  {
+   "target": "sci:sha256:04c8ad07be38b7ffa173d9b97a597ef7eb1ecb324754ca777da5daddfc6e5fe0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU12)."
+  },
+  {
+   "target": "sci:sha256:229387c583f3e32f2cafb7b4b50e8b5537df1bda648753f88245ef55c2b7f20d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU13)."
+  },
+  {
+   "target": "sci:sha256:8dab9ef6e0b058c7c4e40653633dbeb65ec9af3760f2f8e66a96a84241d2cbc5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU14)."
+  },
+  {
+   "target": "sci:sha256:91b3a56baa83d6bcacfc178d6e59c8b96cc9a06357683998a81097117908f362",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU15)."
+  },
+  {
+   "target": "sci:sha256:32088ae347ab8e40e027782b736dfe83820046f760834422d21fa2de16ac8719",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU16)."
+  },
+  {
+   "target": "sci:sha256:b4f21ac20dc4ba8c0884b69afbfd72ca3c0d0e1333e4f0ac22abb3fd7b048cda",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU17)."
+  },
+  {
+   "target": "sci:sha256:617b30bcdd78d6c6ab39580b7a4beca153e3a7672d8ca1a42970207234d1f4b6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU18)."
+  },
+  {
+   "target": "sci:sha256:1f70ca1511a07873e2ef5f2f721edcb4df2262d7195561280e6496418454cb03",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU19)."
+  },
+  {
+   "target": "sci:sha256:397a8ac9dd1b915ca804b43c32d4cd59a39934105a97f7d479ac7dcf5f3c867e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU2)."
+  },
+  {
+   "target": "sci:sha256:9ef5daa36caad0b2f5179c5b8facb581686f9e8b8f2b6b7ea3355dbdc08173f3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU20)."
+  },
+  {
+   "target": "sci:sha256:e0dcde0ca7ac74b26678b22d4073b54897ec35708a1a84cb919bd9b11584389a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU23)."
+  },
+  {
+   "target": "sci:sha256:9aa8140eed8f575d38a67e9c88dbce9099281e33c7d6b06ef18db227c6131024",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU24)."
+  },
+  {
+   "target": "sci:sha256:387c6e1924fe33bd1176d9b703d396b903960413364829944d174339c5721cc0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU25)."
+  },
+  {
+   "target": "sci:sha256:9e13526ae47cf61be2aa3b8222962bd59984616afe99a37460259d6b17b16267",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU26)."
+  },
+  {
+   "target": "sci:sha256:d9aab79479699dd7a0cab7f7474e713ebb23b40c66d7b08deda00fbaec809ad5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU27)."
+  },
+  {
+   "target": "sci:sha256:7b40bb118bf0ef2a2624a0516e3ea3732955f7810965ac44e87664271fe61a21",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU28)."
+  },
+  {
+   "target": "sci:sha256:274a7a0c7857a9006b19621de8f51339ab0b2af0de0344e731cd2e9c37c0ba58",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU29)."
+  },
+  {
+   "target": "sci:sha256:dd29f4ac6d6fbc415085c5438f485fa6921ff88f736559548c6b23d5216da5f6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU3)."
+  },
+  {
+   "target": "sci:sha256:35efb70108b68caecc5c822a0af1d4c9823364a8349f24f48b601353b97c1167",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU6)."
+  },
+  {
+   "target": "sci:sha256:1388e27884eb1363cfacc6f815f330332b1396e8c48b304fbb7525a7dc088af3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU7)."
+  },
+  {
+   "target": "sci:sha256:305ff9e7e0d44faee0432be4c296d6760d4bf3a471cd2ed25cd1f6c79edcb834",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU8)."
+  },
+  {
+   "target": "sci:sha256:cca9fe77e74bb17a93b6014d72da28411c701c48f81cf3d87066ce2fdc5c4b5c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (LU9)."
+  },
+  {
+   "target": "sci:sha256:a113ce4f4ba775f618b069464da6c13df4c51095659269e831134479f3cbf4e2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (a113ce4f)."
+  },
+  {
+   "target": "sci:sha256:a978ca3ce30df0f1d86d8902f69a28b1cfdbbc261afc731a244e081f1ad5d18b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (a978ca3c)."
+  },
+  {
+   "target": "sci:sha256:aa124c02e074ede724ba5ffc4957ce857a86e84f4cdc3aae428d156c20477d5c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (aa124c02)."
+  },
+  {
+   "target": "sci:sha256:aad8dee1a10da3563172bf6709bf44dc6e1941acfa256f16c7840662acfb0656",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (aad8dee1)."
+  },
+  {
+   "target": "sci:sha256:b6418724297d4f6bd5fbebba0bfa8b2c76b9253bf755a67e8ea7ddce5855c0b0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (b6418724)."
+  },
+  {
+   "target": "sci:sha256:ba847084d7303ec27a4c87d831fca22d3c8af8e13e8733981a5dbd4f97312655",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (ba847084)."
+  },
+  {
+   "target": "sci:sha256:ba91fd673b18df7aa1c36c96a0fd2b17f6d6ca8a67c3cc865df713dbb402796a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (ba91fd67)."
+  },
+  {
+   "target": "sci:sha256:c334b1b517119bcbef5ea87e1d6ebc98443520832f707677ef0885d6eb28be00",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (c334b1b5)."
+  },
+  {
+   "target": "sci:sha256:c674056498627573d46acd5b4c8a88e03dac48252d1787c876e7f92f031f3d00",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (c6740564)."
+  },
+  {
+   "target": "sci:sha256:d00e5c2943450b129b0c4f7135693814926d3c3d2d6adf1c5dca7358727c4ef7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (d00e5c29)."
+  },
+  {
+   "target": "sci:sha256:d9c9c93a2c81cf1969dd8dbe759b0eacb7faefe5afcfa9dc6637b5d7d9ddc021",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (d9c9c93a)."
+  },
+  {
+   "target": "sci:sha256:de3b7957438302a9026db8770c532f80a56db5ac813331cb01aa96b1e3c08d3c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (de3b7957)."
+  },
+  {
+   "target": "sci:sha256:e5263107fee32d12338e6239a80adf1e86fb7f85a69221ec3ca8c6aabd946aba",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (e5263107)."
+  },
+  {
+   "target": "sci:sha256:f9618727f4c287da01861d5cabec5716d7c8bab37f482dab28bd56d4bc6e11a1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of registered forecasts and their outcomes (f9618727)."
+  },
+  {
+   "target": "sci:sha256:55ebb6b134e46b4e2d8c76dc91cc827b87c944df3c4d29c2be44d14134ecf6ea",
+   "reason": "Synthesis of the brain papers that first tallied failed predictions."
+  },
+  {
+   "target": "https://arxiv.org/abs/2610.40488",
+   "reason": "Same comparison for one-off experiments (rTaste)."
+  },
+  {
+   "target": "https://www.nber.org/papers/w22566",
+   "reason": "Experience and forecast accuracy among human experts."
+  },
+  {
+   "target": "https://arxiv.org/abs/2610.12235",
+   "reason": "Detailed research records improved prediction of unseen experiments."
+  },
+  {
+   "target": "https://arxiv.org/abs/2608.16951",
+   "reason": "Calibration of an agent's score predictions did not improve within a run."
+  },
+  {
+   "target": "https://arxiv.org/abs/2603.26177",
+   "reason": "Experimental feedback helped agents find more genes than a zero-shot copy."
+  },
+  {
+   "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb",
+   "reason": "36 of the 67 papers studied, and the synthesis this work follows, belong to this campaign."
+  }
+ ]
+}
