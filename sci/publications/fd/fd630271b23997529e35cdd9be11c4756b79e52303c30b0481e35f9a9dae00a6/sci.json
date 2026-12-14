@@ -1,0 +1,171 @@
+{
+ "title": "Separately trained vision networks agree on how images within a fine class relate, beyond pixels and typicality, while their agreement with language models falls faster with semantic grain",
+ "abstract": "The platonic representation hypothesis holds that separately trained networks converge; studies disagree on how finely. We measure agreement by semantic level on ImageNet-V2 with the BREEDS WordNet hierarchy (885 classes in 8 superclasses, 10 images each), using 15 supervised ResNet-50 recipes, five ViT-Bs, untrained networks and small language models reading class names and glosses. Agreement reaches individual images across architecture families: a ResNet-50 and a ViT-B agree at .78 among superclasses and .48 among the 10 images of one class (.49-.54 with CLIP and DINOv2, which saw no ImageNet labels), against .09 for trained-untrained pairs and for pixels. The 15 recipes agree at .96, .86, .83 and .73 from superclasses down to images within a class. Within-class agreement survives a cross-fitted pixel control (.72) and removal of each image's typicality (.72); on HvM, removing an additive, category-shared pose, scale and position code keeps 95%, though position and scale stay decodable. A ridge map between two ResNet-50s fit on HvM views adds little held-out within-object agreement (mutual 10-NN .57 to .60) and loses it when fit on views shuffled within objects. Below the superclass level, untrained networks of one architecture agree even more (.94-.97 within a class) through a low-rank pixel code: a ceiling there, not a null. Vision-language agreement falls faster (.83, .38, .21 from superclasses to classes within a basic group), above random language models at every level. These language models beat a TF-IDF bag of words of the same texts between basic groups (.38 against .20), but not within one (.21 against .22; post hoc CI -.10 to +.07). With cosine on raw mean-pooled states, the registered test finds no gain of .10 or more for a 7B decoder (a tie at the threshold); standardised after the registered result (descriptive), the 7B exceeds it (+.13 [+.04, +.22]); registered on new texts, it holds for names alone in CLIP prompts (+.15 [+.05, +.24]), but GloVe name vectors do about as well (7B minus GloVe +.001 [-.085, +.098], at the bar), so that gain is not shown to need more than static word vectors; glosses alone are undetermined (+.07 [-.03, +.16]). In distillation (one pair per kind), a soft-distilled BiT student moves toward its teacher's within-class structure, about half of it teacher-specific (+.06), while hard-distilled DeiTs share their teacher's errors (post hoc), not that structure. Tests were pre-registered; post hoc results are marked.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational similarity",
+  "granularity",
+  "semantic hierarchy",
+  "WordNet",
+  "BREEDS",
+  "ImageNet-V2",
+  "HvM",
+  "mutual nearest neighbours",
+  "untrained networks",
+  "vision-language alignment",
+  "bag of words baseline",
+  "model stitching",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_gran.png",
+   "caption": "Figure. A: agreement (Spearman correlation of within-unit distance matrices, averaged over units) at four WordNet levels of ImageNet-V2, for trained, untrained and trained x untrained pairs of 15 ResNet-50s and 5 ViT-Bs. B: vision-language agreement (20 vision models x 3 language models reading class names and glosses), against a TF-IDF bag of words of the same glosses, random language models, and language-model pairs. C: calibrated agreement at the finest level for trained ResNet-50 pairs, after removing a cross-fitted pixel readout or each image's typicality (ImageNet-V2) or an additive, category-shared code of pose, scale and position (HvM, 2 x 2 pooled), with trained x untrained agreement for reference. D: a ridge map from one ResNet-50 to another, scored on held-out HvM objects: change in within-object mutual 10-NN agreement relative to the raw features, for maps fit on n object centroids or on n single views (median and interquartile range over 20 pairs) and on all 2,800 training views (105 pairs). Hollow triangles at 2,800 (20 pairs; amendment 2): the all-views map truncated to rank 55 (up) and the same map fit with the target's views shuffled within each training object (down). Dashed line: A projected onto the span of its 56 training centroids, with no map."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The platonic representation hypothesis and its mutual k-NN alignment measure; here measured by semantic level."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.14486",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Permutation-calibrated neighbourhood agreement; the within-unit permutation null follows it."
+  },
+  {
+   "target": "https://arxiv.org/abs/2604.18572",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Finds vision-language alignment on the PRH benchmark mostly coarse; our vision-language results agree, and locate the fall by level."
+  },
+  {
+   "target": "https://arxiv.org/abs/2110.05922",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Trivial or impossible data difficulty; motivated the typicality and accuracy-split controls."
+  },
+  {
+   "target": "https://arxiv.org/abs/1902.10811",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ImageNet-V2 matched-frequency images."
+  },
+  {
+   "target": "https://arxiv.org/abs/2008.04859",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BREEDS calibrated WordNet hierarchy for the levels."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Representational similarity measures (CKA) background."
+  },
+  {
+   "target": "https://arxiv.org/abs/2012.12877",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DeiT hard-label distillation; its distilled students and plain models are the hard pair."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.05237",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Function-matching distillation; its BiT R50x1 student is the soft pair."
+  },
+  {
+   "target": "https://arxiv.org/abs/2006.16736",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Error consistency (kappa), used as the decision-level provenance baseline."
+  },
+  {
+   "target": "https://arxiv.org/abs/1702.01417",
+   "relations": [
+    "uses"
+   ],
+   "reason": "All-but-the-top postprocessing; one rung of the readout ladder of LMSCALE amendment 2."
+  },
+  {
+   "target": "https://arxiv.org/abs/2109.04404",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Rogue dimensions in transformer LMs; motivates the standardised readout of LMSCALE amendment 1."
+  },
+  {
+   "target": "https://arxiv.org/abs/2402.17762",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Massive activations in decoder LMs; the likely source of the dominant dimensions found here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2205.16004",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Students inherit teacher properties beyond accuracy; our distillation section asks which level of structure is inherited."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.00020",
+   "relations": [
+    "uses"
+   ],
+   "reason": "CLIP's 80 ImageNet prompt templates build the name-only text set of the registered replication (LMREP)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1909.00512",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Anisotropy of contextual representations; standardising helps the decoders here, as its account predicts."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.08821",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Contrastive training makes sentence embeddings more isotropic; the contrastive encoders here gain nothing from standardising."
+  },
+  {
+   "target": "https://doi.org/10.3115/v1/D14-1162",
+   "relations": [
+    "uses"
+   ],
+   "reason": "GloVe word vectors; averaged over each class name, they are the registered co-occurrence baseline (GLOVENAMES), which agrees with vision about as much as the 7B on names."
+  },
+  {
+   "target": "sci:sha256:40b6ab853c38db23dfd7386e8073a6a0070701bcde47683aecf6f1a570679c65",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our timing note; its CIFAR-10 untrained-seed result is cited as a second case where the untrained same-architecture pair scores high."
+  }
+ ]
+}
