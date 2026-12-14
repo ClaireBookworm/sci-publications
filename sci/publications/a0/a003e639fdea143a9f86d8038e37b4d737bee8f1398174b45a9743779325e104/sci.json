@@ -1,0 +1,50 @@
+{
+  "title": "Strangers' brains replaced half of a person's 13,000-picture EEG recording",
+  "abstract": "Can other people's brains improve a decoder of a person who has already given plenty of data? A linear model of strangers' responses to pictures holds two kinds of knowledge: which picture features matter to a brain, and where and when a response appears at the electrodes. We gave a new user each kind as a prior and fitted the rest to the user's own EEG, for 123 pairs of object classes left out of every fit. In 38 people in Sydney (THINGS-EEG1), 6,400 randomly drawn own pictures with both priors from 43 strangers decoded as well as all 13,000 own pictures without strangers (d' 0.616 and 0.617, difference -0.001 [-0.011, 0.008]; not registered); the whole unlabelled session was used at every dose. This is a mean: strangers more than replaced half in the third of people with the weakest own data, and not quite in the others (not registered). With all own pictures the priors still added 0.041 [0.035, 0.047], in 37 of 38 people, also over people and classes [0.028, 0.054] (registered primary). The own model had both kinds of priors from the user's own data. With all own pictures the two kinds helped alike and added up. In 10 people in Berlin (THINGS-EEG2, 17 electrodes, mean of four showings) strangers did not replace half of the recording (-0.036 [-0.042, -0.030]); they added 0.008 [0.004, 0.013] to all of it, mostly through features. A ready decoder from the same strangers helped most with 100 own pictures and little at the end. A neural network pretrained on the same strangers added 0.011 on top of the two priors; it added less than they did over people, but not clearly over classes (26 pairs). We withdraw an earlier claim that features last longer than where and when: in a fair test this failed in Sydney (registered primary, not supported) and held in Berlin and in Sydney with 17 electrodes. A control without pictures, run with 17 electrodes or with nine strangers, added at most 0.006. All people had been scored before with other models; all priors are linear; one picture network was used.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Gain in d' when knowledge from strangers of the same laboratory is added to a user's own linear model: both priors, a prior over picture features, a prior over place and time, or the strangers' fixed decoder. a, b: against the number of own pictures, 38 people in Sydney with 43 strangers each and 10 people in Berlin with nine strangers each; the second row of the axis gives the accuracy of the own model. c: the last two doses against an own model that also has priors from the user's own pictures. Bands and lines are 95% intervals over people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9aa8140eed8f575d38a67e9c88dbce9099281e33c7d6b06ef18db227c6131024",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Uses its prior over picture features and its 123 class pairs; here with strangers of the same laboratory and together with a prior over place and time."
+    },
+    {
+      "target": "sci:sha256:7b40bb118bf0ef2a2624a0516e3ea3732955f7810965ac44e87664271fe61a21",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same people and class pairs; there four people with MEG gave only features and added 0.009 at the end."
+    },
+    {
+      "target": "sci:sha256:274a7a0c7857a9006b19621de8f51339ab0b2af0de0344e731cd2e9c37c0ba58",
+      "relations": [
+        "supports"
+      ],
+      "reason": "It measures how alike people are in picture features and in where and when they respond."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
