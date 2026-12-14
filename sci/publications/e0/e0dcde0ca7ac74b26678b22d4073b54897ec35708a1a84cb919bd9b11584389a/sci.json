@@ -1,0 +1,43 @@
+{
+  "title": "Your own pictures are worth far more strangers in MEG than in EEG",
+  "abstract": "To decode a new person's brain one can use labelled recordings of other people, or pictures of any kind shown to the person. We measured the exchange rate between the two with linear decoders in the Natural Object Dataset (14 people with EEG and MEG, 11 more with MEG only; five contrasts within broad object groups). The own decoder predicts brain responses from picture features and is fitted on pictures of categories that are not tested, scattered over the recording. A stranger is one person with about 1,000 or about 4,000 pictures (mean 2,400 in the EEG pool, 1,800 in the MEG pool), used without calibration to the new person. In EEG, 400 own pictures were worth 1.6 strangers [1.0, 2.5]; in MEG, more than the 29 available. With head position corrected in both decoders the MEG value was 28 (at least 18), but this correction lowered the person's own decoder from d' 0.27 to 0.23. These values were computed after the registered tests. In the same 14 people, own pictures minus strangers was higher in MEG than in EEG by 0.274 as recorded and 0.200 [0.152, 0.251] after correction, 14 of 14 each time. Of four registered primary predictions in two registrations, three were supported; the failed one said that the first 400 pictures of a session beat 29 strangers in MEG (0.064 [-0.001, 0.126]). Counted in recorded pictures, with strangers recorded as long as here, own pictures are worth more on both devices. The direction was known from our earlier paper on the same people. The contrasts are hard (d' 0.25 is an AUC near 0.57) and the data come from one laboratory.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Accuracy (d') of decoders from 1 to 29 strangers with a fitted curve, and of decoders from 100, 400 and 700 of the person's own pictures of other categories, scattered over the recording: EEG, MEG with head position corrected, and MEG as recorded. The dotted line marks the number of strangers that equals 400 own pictures."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cca9fe77e74bb17a93b6014d72da28411c701c48f81cf3d87066ce2fdc5c4b5c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same data extraction and picture features, for another question (image features against MEG labels)."
+    },
+    {
+      "target": "sci:sha256:9ef5daa36caad0b2f5179c5b8facb581686f9e8b8f2b6b7ea3355dbdc08173f3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same people and contrasts; already reported that 18 strangers win in EEG (d' 0.39 against 0.20 in MEG) and own pictures in MEG (0.40 against 0.28 in EEG). This paper adds the curves and the exchange rate."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
