@@ -1,0 +1,43 @@
+{
+  "title": "Repeats or new pictures: strangers' brains add almost the same to your EEG decoder",
+  "abstract": "How much other people's brain data improve a decoder of your own EEG depends on your own recording. We asked whether the number of own pictures or the number of own trials decides this. From THINGS-EEG2 (ten people in Berlin, 17 electrodes, each picture shown four times) we cut nine recordings per person: a quarter, half or all of about 14,300 pictures, each shown once, twice or four times. Strangers (the other nine people), whitening and test (every single showing of two left-out object classes, 123 pairs of classes) were identical in all nine. Strangers gave two linear priors, over picture features and over place and time, on top of an own model with both kinds of priors from the user's own data. With equal trials, all pictures shown once and a quarter shown four times left the same gain in d' for strangers within our error. In the first registered test (one random draw) it was 0.021 and 0.025, difference -0.004, 90% interval [-0.006, -0.002], inside the registered 0.01. In a second registered test with eight new draws it was 0.022 and 0.023, ratio 1.05 [0.97, 1.15]. With four times fewer trials, strangers added three times as much (0.021 against 0.007; difference 0.014 [0.012, 0.016]). The gain fell roughly as the number of own trials to the power -0.8 (not registered). Strangers do not just supply pictures the user has not seen: strangers limited to other pictures helped only 0.001 (15%) more than strangers limited to the user's own pictures. The own model itself was better with new pictures (by 0.017 [0.013, 0.020]), as known from the authors of the data. One registered prediction failed: with one showing, half of the pictures and strangers did not reach all pictures without strangers (-0.014 [-0.020, -0.009]). An earlier registered test, that noise makes place-and-time priors nearly as useful as feature priors here, also failed. All people had been scored before in other designs, the small recordings were cut from long ones, and all models are linear.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "One random draw. a: gain in d' when two linear priors from nine strangers are added to a user's own best linear model, against the number of own trials (pictures times showings), for nine recordings cut from the same data of ten people; lines are 95% intervals over people. b: accuracy of the own model alone, tested on single showings. Colour: share of the pictures; marker: number of showings."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7b40bb118bf0ef2a2624a0516e3ea3732955f7810965ac44e87664271fe61a21",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same class pairs. It measured what strangers add against the number of own pictures, each shown once; here pictures and showings vary separately."
+    },
+    {
+      "target": "sci:sha256:542a4834820b11cb44948f613f1bb965352367371b6f8fbf76b58ce713a759dd",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The same two priors and the same own model with own priors; there for one recording length in two laboratories."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
