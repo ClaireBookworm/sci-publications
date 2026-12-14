@@ -1,0 +1,119 @@
+{
+  "title": "Whose fMRI decoder you borrow matters less than mapping it",
+  "abstract": "Context: one person's fMRI decoder (a donor) can stand in for another person's own decoder after a label-free map, and the share it recovers falls as both train longer (our earlier studies). We asked what sets that share. Method: Two pre-registered analyses of stored scores. On CNeuroMod (4 people, 3 held-out films), we split the variance of the donor/own d-prime ratio over 1,728 single-donor cells into unique shares (drop-one Delta R^2, additive OLS). The factors were training depth, map (none, 20, 80, 180 minutes), target, film, recipient, donor and pair, with a five-depth set under three scorings. On BOLD Moments (10 people, 102 test videos), we split the test videos in half 20 ways and asked whether donor rankings repeat and whether a donor picked on one half beats the average donor on the other. Results: In CNeuroMod, with centred scoring, mapping (none, or 20 to 180 minutes; 0.43, or 0.39 for map use alone) and training depth (0.19) dominate the ratio; the donor explains 0.009 and the pair 0.003. All six predictions held, though for language alone depth edges out map, and the means were known at registration. Post hoc: among mapped cells, map length explains 0.06; on the donor's own d-prime, depth leads (0.25 vs 0.20) and the donor explains 0.003; with raw cosine, the target dominates. With maps, the four donors rank identically in all three films, and a donor picked on two films gains +0.024 of own d-prime on the third. In BOLD Moments, donor effects on two halves of 51 videos correlate at a mean Spearman of 0.18 (registered > 0.5; failed), as do recipient effects (0.21), which points to noisy ratios at 51 videos (Spearman-Brown: about 230 videos for 0.5). A donor picked on one half beats the average donor on the other by +0.030 (9/10; registered > 0.03, narrowly failed), against +0.092 when picked and scored on the same half. Picking by the donor's own accuracy showed no detectable gain, and donor effects did not track data reliability. A run under NumPy 2 was invalid: two of 256 target-basis components flip sign. Meaning: with centred scoring, whether a map is used and how long decoders train matter more than which donor is borrowed; picking a donor gains little (about 0.02-0.03 of own d-prime), and whether a test set ranks donors reliably depends on the test set. Limits: 4 and 10 people; one decoder family and one map type per dataset; shares are descriptive.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "CNeuroMod: unique share of variance (drop-one Delta R^2) of one donor's d-prime divided by the person's mean own-seed d-prime. (a) 1,728 cells, maps none/20/80/180 min, three depths, centred scoring. (b) 1,416-1,440 cells, maps none/20 min, five depths, under corrected centring, old centring and raw cosine."
+    },
+    {
+      "path": "files/figures/figure2.png",
+      "caption": "BOLD Moments, 10 people: (a) Spearman correlation of donor effects between two halves (51 videos each) of the 102 test videos, 20 halvings (registered bar 0.5); (b) per recipient, the donor picked on half 1 minus the average donor, scored on half 2, as a share of own d-prime."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0687c8612be7a58ad6620135001156956f099707e5c888d73be806fc4744bc4e",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Uses its stored depth-arm scores under three scorings; the depth share supports its fall with training depth."
+    },
+    {
+      "target": "sci:sha256:f93f464602558d375fa23fc2c372ff79e64f29e442693cc6175d7f7c9992c81f",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Uses its stored map-length scores; its finding that map length does not undo the fall matches the small map-length share."
+    },
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its source-shortcut finding limits the own-decoder reference."
+    },
+    {
+      "target": "sci:sha256:52cadb26e4c921744f61bc83e35399c5f7cc470a4fbcced4854f70457ead2761",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Label-free maps."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.05034",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Reports that the choice of known subject has minimal impact on visual decoding in NSD; consistent with small donor differences."
+    },
+    {
+      "target": "doi:10.1162/imag_a_00170",
+      "relations": [
+        "supports"
+      ],
+      "reason": "All source-target pairs of four NSD people with ridge maps score close to own decoders."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1349",
+      "relations": [
+        "supports"
+      ],
+      "reason": "More reference data helps cross-participant encoding at every alignment amount."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2505.01670",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Reports that the reference subject affects reconstruction quality in NSD, with the strongest individual decoder transferring best; here own-accuracy picks gave no held-out gain."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Results hold for every choice of reference person in a three-person video dataset."
+    },
+    {
+      "target": "https://github.com/facebookresearch/brain-perception-decoder",
+      "relations": [
+        "supports"
+      ],
+      "reason": "One-donor transfer on the same four CNeuroMod participants at full depth."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
