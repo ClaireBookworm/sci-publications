@@ -1,0 +1,106 @@
+{
+ "title": "Training for noise invariance moves networks part of the way toward the code that adversarial training shares, while low-pass training, scored on clean images, does not",
+ "abstract": "Adversarially robust ImageNet networks trained against different attack norms converge toward each other as the attack radius grows. We ask whether the pressure is input invariance in general or worst-case training in particular, with two pre-registered tests. On CIFAR-10, ResNet-18s were trained with two seeds per objective and only the objective changed: cross-entropy, L2 and Linf adversarial training, Gaussian noise and Gaussian low-pass. On ImageNet, released ResNet-50s fine-tuned with random noise or trained on Stylized-ImageNet were compared with 8 adversarially trained and 2 standard ResNet-50s of one release on 3,200 HvM images. Agreement is within-class debiased CKA and shared 10 nearest neighbours. Noise invariance goes part of the way. ResNet-50s fine-tuned with Gaussian or adversarial noise move toward the robust set, measured from their own parent (+.093 and +.057 CKA, +.056 and +.035 neighbours, the last .005 above its bar), but stay below the robust models' agreement with each other; Speckle fine-tuning, which barely changed the weights, does not move (descriptive). On CIFAR-10, Gaussian-noise seeds agree as much as cross-norm adversarial pairs in CKA (.921 against .915) and reach 43% of the adversarial gain in shared neighbours. Low-pass training does not converge at the one width tested: low-pass seeds agree less than standard seeds (CKA .766 against .888; neighbours .379 against .511), though they were scored on clean images, off their training distribution. Input invariance in general is thus supported only in part. With seeds and only the objective changed, adversarial training pulls CIFAR-10 models together mainly in within-class neighbourhoods (+.174 over the standard seed pair) and little in CKA (+.028; +.023 above a rank-matched null), so the registered replication reads partial, and whether the attack norm leaves a mark reads partial (+.034 neighbours, about one seed spread; -.005 CKA). Stylized-ImageNet reads mixed: trained on stylized images alone a ResNet-50 agrees with the standard pair less than any other model; trained on natural images too, it is standard-like. Tests were pre-registered; post hoc and descriptive results are marked.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational similarity",
+  "adversarial robustness",
+  "noise augmentation",
+  "Stylized-ImageNet",
+  "AugMix",
+  "low-pass training",
+  "CKA",
+  "mutual nearest neighbours",
+  "CIFAR-10",
+  "HvM",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_invar.png",
+   "caption": "Figure. A, B: CIFAR-10 ResNet-18 seed pairs (two seeds per objective, 10 epochs, stage-4 features of 2,000 clean test images): within-class debiased CKA (A) and shared within-class 10 nearest neighbours (B) for the standard, low-pass, Gaussian-noise, L2, Linf and cross-norm (L2 x Linf; hollow: the four pairs, filled: their mean) pairs. Dashed: the standard pair sharpened to the adversarial models' participation ratio (A) and chance (B). C: ImageNet ResNet-50s on 3,200 HvM images: J, the best within-category CKA with 8 adversarially robust ResNet-50s minus the best with 2 standard ones, for all 21 models; filled: the torchvision parent (grey), its noise fine-tuned children, Stylized-ImageNet models, and AugMix / RandAugment recipes; hollow: the other recipes."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2007.08489",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Adversarially trained ImageNet ResNet-50s (L2 and Linf series); the robust set and the standard pair."
+  },
+  {
+   "target": "https://arxiv.org/abs/2001.06057",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaussian-noise, adversarial-noise and Speckle fine-tuned ResNet-50s; the noise-trained children."
+  },
+  {
+   "target": "https://arxiv.org/abs/1811.12231",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Stylized-ImageNet ResNet-50s."
+  },
+  {
+   "target": "https://arxiv.org/abs/1912.02781",
+   "relations": [
+    "uses"
+   ],
+   "reason": "AugMix with a Jensen-Shannon consistency loss; the recipe nearest the robust set."
+  },
+  {
+   "target": "https://arxiv.org/abs/1706.06083",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PGD adversarial training, used in the CIFAR-10 arms."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.02175",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Non-robust features account; motivates the frequency and invariance hypotheses tested."
+  },
+  {
+   "target": "https://arxiv.org/abs/1906.08988",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fourier perspective on robustness; motivates the low-pass arm."
+  },
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The platonic representation hypothesis; convergence here is tested for one objective term."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Linear CKA, used within class in its debiased form."
+  },
+  {
+   "target": "sci:sha256:d1ce383daf4fed034c2c6cd6399839ce8478a74d7d3be8ce8107e3c410755273",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our robust note: L2 and Linf adversarial training converge on ImageNet; this note asks what about the objective does it."
+  }
+ ]
+}
