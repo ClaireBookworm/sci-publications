@@ -1,0 +1,43 @@
+{
+  "title": "Picture-feature weights learned from MEG improve decoders for EEG, MEG and fMRI",
+  "abstract": "To decode a new person, one often fits a model from picture features to that person's brain responses; with a short recording it does not know which features matter to a brain. We learned this from the MEG of four people in Maryland, as a 100 x 100 matrix of feature weights, and used it as a prior for new users with 400 own pictures. For each test the matrix was fitted again without the tested classes. Over 123 pairs of object classes, left out of every fit, a model with these weights, added to the plain one, improved EEG users (d' 0.36 to 0.39, gain 0.036 [0.027, 0.045], 14 of 14), MEG users (0.038 [0.028, 0.047], 23 of 25) and fMRI users (0.041 [0.031, 0.051], 23 of 24) in Beijing, one cohort of people. Weights learned from class labels of the same pictures gave 0.010 to 0.015, and a control without the MEG directions gave nothing. All these tests were registered. On five narrower contrasts used first the gains were larger in EEG and MEG users, and held with three image networks and for EEG users in Berlin. Limits: the gain is small; it was gone when Berlin users gave 800 pictures; at MIT (another MEG scanner, 45 pictures) 15 of 15 users gained, but labels did as well; 24 users who saw action clips gained nothing; pairs of two animals showed no clear gain; which pairs gain could not be forecast; and weights learned from fMRI or EEG did not always work. The weights, fitted on all classes, are shared as a small file; this version was itself tested only on the action clips.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Gain in accuracy (d') over the user's plain own model. a: mean gain for each of 123 pairs of object classes, sorted, for 14 EEG, 25 MEG and 24 fMRI users in Beijing when a model with weights from strangers' MEG is added to the plain model; lines show the means for MEG weights and for class-label weights. b: five contrasts used first, in four groups of users and with three image networks, for weights from MEG and from class labels; lines are 95% intervals over people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cca9fe77e74bb17a93b6014d72da28411c701c48f81cf3d87066ce2fdc5c4b5c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same extraction and picture features of the photograph data set (NOD), for another question."
+    },
+    {
+      "target": "sci:sha256:9ef5daa36caad0b2f5179c5b8facb581686f9e8b8f2b6b7ea3355dbdc08173f3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier step of the same line: strangers need a map of the new person; here feature weights replace the map."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
