@@ -1,0 +1,86 @@
+{
+  "title": "Borrowed ridge fMRI decoders lose less of their share with depth than contrastive MLPs",
+  "abstract": "Context: our earlier studies found that when a donor's fMRI decoder and a person's own decoder both train longer, a mapped donor recovers a smaller share of the person's own decoding. Those decoders were contrastive MLPs. Method: On CNeuroMod (Algonauts 2025; 4 people; held-out films Bourne, Hidden Figures, Life) we trained ridge decoders on exactly the earlier splits (nested Friends subsets of 3, 11 and 48 h) with the same 20-minute local maps, decoding the Qwen2.5-7B language target. The measure is a mapped donor's d-prime divided by the person's own d-prime at equal training hours. On LeBel (3 listeners), ridge decoders at 3 and 11 h used 76-minute full ridge maps and a self-mapped own decoder as a second denominator. Four predictions were pre-registered; all four failed. Results: In CNeuroMod, from 11 to 48 h the ridge share fell 8% (0.72 to 0.66, matched centring; registered test-set centring 5%; at least 10% in 4 of 12 person-films), against 19% for the stored MLP scores (0.92 to 0.74; 11 of 12). Ridge fell less in all four people: paired difference +12 points (95% interval +1 to +22 over people; post hoc), or +10 (-2 to +22) with a wider penalty grid. Whether ridge's share falls at all is unresolved (-8%, interval -22% to +7%). Ridge's share stays below the MLP's at both depths on average, and the own-minus-donor d-prime gap grows for both, ending about equal (0.27 and 0.26). A 3 vs 11 h ridge control had no power (own d-prime 0.08 at 3 h). In LeBel, which has ridge only, the share fell by 10% on average from 3 to 11 h (all six pairs, at least 10% in 3), close to the MLPs' 14% over the same hours in CNeuroMod; a self-mapped denominator gave the same fall. Meaning: in CNeuroMod language, the share a mapped stranger's decoder recovers falls less with depth for ridge than for these contrastive MLPs, but ridge donors do not transfer better. Architecture, loss, joint targets and a batch shortcut are not separated. Limits: 4 and 3 people; post hoc comparator and intervals; ridge decodes less well; one test story in LeBel.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Mapped donor divided by own decoder (language d-prime), with equal training hours. (a) CNeuroMod, 12 person-films: contrastive MLPs (stored LP18 scores) and ridge decoders on the same splits and maps, ridge scored with the MLPs' centring (solid) and test-set centring (dashed), registered penalty grid. (b) LeBel, 3 listeners, ridge only: six ordered pairs (grey) and mean."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0687c8612be7a58ad6620135001156956f099707e5c888d73be806fc4744bc4e",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Uses its stored MLP scores as comparator; in the same data, ridge decoders lose less of their share with depth."
+    },
+    {
+      "target": "sci:sha256:f93f464602558d375fa23fc2c372ff79e64f29e442693cc6175d7f7c9992c81f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same depth comparison; the fall it measured with MLPs is smaller for ridge in CNeuroMod."
+    },
+    {
+      "target": "sci:sha256:3a8e676a03d8020dee2b745fdcae0a1db6163d15a56c2f08bfafdcefd1fe368f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same CNeuroMod splits and maps; tests whether its depth effect, measured with contrastive MLPs, is as large with ridge decoders."
+    },
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The contrastive MLP decoders compared here."
+    },
+    {
+      "target": "https://arxiv.org/abs/2606.19081",
+      "relations": [
+        "supports"
+      ],
+      "reason": "A linear contrastive decoder beats ridge and an MLP; loss may matter more than architecture."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Cross-participant decoders gain less per doubling of the target's data."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel natural language fMRI dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
