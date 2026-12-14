@@ -1,0 +1,79 @@
+{
+  "title": "Longer maps do not stop deeper strangers' fMRI decoders from falling behind",
+  "abstract": "Context: our earlier study found that one other person's fMRI movie decoder (a donor) recovers a smaller share of a person's own decoding when both are trained on 48 rather than 3 hours of Friends. One possible cause was that the label-free maps used to carry the donor across were fitted on only 20 shared minutes. Method: On CNeuroMod (Algonauts 2025 release; 4 people, held-out films Bourne, Hidden Figures and Life), we rescored saved contrastive MLP decoders trained on 3 h, 48 h or the full recipe. Donors were mapped with label-free maps fitted on 20, 80 or 180 shared Friends minutes. The map type (local K=10, local K=30, full ridge) was chosen on calibration data only. The measure is one donor's d-prime divided by one own seed's d-prime, with each decoder's own mean removed. The test was pre-registered (N39). Results: Longer maps raise the language ratio at both depths, in 12 of 12 person-films: 1.08 to 1.19 at 3 h, and 0.74 to 0.83 at 48 h. The fall from 3 to 48 h is unchanged: -0.34 with 20-minute maps and -0.36 with 180-minute maps. The change is -0.02 (four-person 95% interval -0.05 to +0.01), where halving the fall needed +0.17 (H208 failed; H209 held: the 48 h ratio stays below 0.95). Without a map the fall is -0.18. Across four targets the fall is -0.20 and -0.21. In d-prime, longer maps help 48 h donors more than 3 h donors (+0.089 vs +0.040), but the widening of the own-minus-donor gap shrinks only 17%. Map length, from 20 to 180 minutes in this map family, is therefore not why deeper decoders transfer less well. Post hoc, the full-recipe ratio of 1.00 at 180 minutes is a denominator effect. Adding films lowers the person's own decoder (language d-prime 0.995 to 0.833, in 12 of 12 person-films), while the mapped donor is unchanged (0.818 to 0.822). Against the better own decoder, the donor reaches 0.83. Limits: four people who are each other's donors; one decoder family and one calibration draw; maps up to 180 minutes and one map family; map type changes between 20 and 80 minutes; own decoders use standard mixed-run batches, which an earlier study showed learn a source shortcut.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "One donor divided by one own seed (language d-prime ratio, corrected centring) at 3 h, 48 h and the full recipe, without maps and with label-free maps fitted on 20, 80 or 180 shared Friends minutes; means of 12 person-films. Full-recipe ratios use the full-recipe own decoder, which scores below the 48 h one."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0687c8612be7a58ad6620135001156956f099707e5c888d73be806fc4744bc4e",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Uses its saved decoders and corrected centring; the fall with training depth that it reported persists with 180-minute maps."
+    },
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its finding that standard batches learn a source shortcut limits the own-decoder reference used here."
+    },
+    {
+      "target": "sci:sha256:52cadb26e4c921744f61bc83e35399c5f7cc470a4fbcced4854f70457ead2761",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Label-free local and full ridge maps."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1349",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Crosses alignment minutes with reference-participant data for encoding models; more reference data helps at every alignment amount."
+    },
+    {
+      "target": "doi:10.1162/imag_a_00170",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Ridge alignment improves with more shared data, reaching the donor's own-brain score through the same decoder."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Alignment helps most when the new person has little data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
