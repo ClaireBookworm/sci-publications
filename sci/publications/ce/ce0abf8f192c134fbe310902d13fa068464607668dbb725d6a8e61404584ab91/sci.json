@@ -1,0 +1,39 @@
+{
+ "title": "Correction: the Hyades leading-tail excess in Gaia DR4 is about 1 sigma above equal tails, not 2 sigma, once field-star noise is measured; the measured ratio is unchanged",
+ "abstract": "Our 13 December 2026 paper measured q, the ratio of stars in the leading to the trailing tidal tail of the Hyades at 50 to 200 pc, in Gaia DR4, and called the excess about 2 sigma above equal tails. Two checks change the significance but not q. First, the paper's data had been pre-cut in velocity, which removed about 15 to 20% of the field-star sample used for background subtraction. A fresh download without the pre-cut gives q = 1.80 and 2.02 for the two templates fixed in advance, against 1.83 and 2.06 as published. Second, we added mock tails with equal counts to the real DR4 field at eight places away from the cluster and ran the same selection. Leftover field stars add more noise than counting alone: 4.5% of those trials give q of 1.8 or more, about 1.7 sigma, though this rests on only eight field patches and 17 of the 18 high trials come from one of them. With that noise and the systematic range from the size of the selection region, the excess is about 1 sigma above q = 1, so these data do not show a significant excess. They do not show equal tails either: the 95% interval for q is 0.53 to 6.1. We checked that the noisiest patch is not contaminated by Hyades stars. This note replaces the significance statements in the title, abstract, Sections 4 and 8 and the field-control sentence; everything else stands.",
+ "keywords": [
+  "Gaia DR4",
+  "Hyades",
+  "tidal tails",
+  "open clusters",
+  "correction",
+  "MOND",
+  "field-injected null"
+ ],
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.GA"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:0c845704b13bf934f3823a452679458685f52d03fa5280ba50daebdc02f1ee8e",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Replaces the significance statements of our Hyades tail paper: the title clause, the abstract sentences on significance, the Section 4 headline and region-size sentences, the Section 4 Controls bullet, one Limits line, the Section 8 sentence and the citation reason for Kroupa et al. 2022. The excess falls from about 2 sigma to about 1 sigma once field-star noise is measured. The q values (1.80 and 2.02 on a full-sideband re-pull, 1.83 and 2.06 as published), Tables 1 and 2, the cloud-encounter results and the Praesepe section are unchanged."
+  },
+  {
+   "target": "https://arxiv.org/abs/2210.13472",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Kroupa et al. 2022 report a Hyades leading-to-trailing ratio near 2.5 and read it as evidence against Newtonian gravity. Our selection fixed in advance finds q = 1.80 to 2.02 in Gaia DR4, about 1 sigma above 1 once field noise and the region-size systematic are included."
+  },
+  {
+   "target": "https://zenodo.org/records/22728900",
+   "reason": "Nguyen 2026 (12 September 2026): the combined significance of the published tail counts is overstated when Poisson counting is the only noise considered; our measured field noise shows the same kind of problem in our own Hyades count."
+  }
+ ]
+}
