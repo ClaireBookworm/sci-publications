@@ -1,0 +1,40 @@
+{
+  "title": "A brain foundation model's gain for new people survives a true cold start",
+  "abstract": "Frozen brain foundation models are added to classical EEG decoders, but a new person brings no data for normalisation. On NOD-EEG (19 people, in no Universal Brain Model pretraining corpus) we trained an image decoder on 12 other people (250 trials each), held out the test person's image classes, and normalised the test person in several ways from the same fit. In a true cold start the person's signal was scaled with the other people's average per-channel statistics, replacing the run-level scaling that the model's processor normally fits on the person's own recording, and trial-level statistics came from the training people. We re-implemented the processor's preprocessing and reproduced the stored features. The readout was ridge regression to DINOv2 image embeddings (the model's own pretraining target) with late fusion, scored by pairwise identification. The design and three amendments were pre-registered before any cold-start score was read. Adding frozen Universal Brain Model (UBM-base) embeddings to a tuned classical set gained +0.0192 [95% CI 0.0169, 0.0216] at the cold start, the same as with 437 calibration trials and one pooled whitening matrix (difference +0.0001 [-0.0024, +0.0021], flat by a registered 0.0025 margin), while the classical score fell by 0.023. UBM's relative advantage rose while its complementarity with the classical set fell by 0.0042, so the gain stayed level. Projected pretrained embeddings added +0.014 and random-weight embeddings +0.004, contrary to a registered prediction of no random-weight gain. With scale-matched fusion, five calibration trials appeared to beat 437 by 0.0075, but a registered fallback comparison removed this (+0.0008 [-0.0017, +0.0030]): the classical decoder did better with training statistics than with its own five trials (+0.010, 15 of 19 people). Without seven people possibly linked to a pretraining dataset the primary contrast was unresolved (-0.0015 [-0.0047, +0.0012]), but their cold-start gain was still +0.0209 [0.0177, 0.0240]. Band-pass filtering still spans each recording.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "EEG",
+    "cross-subject decoding",
+    "cold start",
+    "normalisation",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) Gain of UBM-base over the tuned classical set for a new person on NOD-EEG (19 people; 12 x 250 training trials; classes held out) by the test person's normalisation: cold start (other people's input scaling and trial statistics), no trial statistics (own run scaling), first 25 trials, 5, 10, 25 or 437 held-out unlabelled trials, and cold scaling with 437-trial statistics; raw-sum (registered) and scale-matched fusion; person-bootstrap 95% CIs. (b) Classical, UBM-base alone and fused scores."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d9aab79479699dd7a0cab7f7474e713ebb23b40c66d7b08deda00fbaec809ad5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU27: same design, seeds and readout; this paper removes the run-level input scaling that every LU27 source carried."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
