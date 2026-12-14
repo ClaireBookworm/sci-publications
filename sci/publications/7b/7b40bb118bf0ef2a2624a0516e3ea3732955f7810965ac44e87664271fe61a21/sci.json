@@ -1,0 +1,50 @@
+{
+  "title": "Strangers' brain data help a new person most in the first minutes",
+  "abstract": "How long is it worth to borrow other people's brain data, once a new person has data of their own? We followed 40 people with EEG in Sydney (THINGS-EEG1, ten pictures a second) from 100 to about 13,000 own pictures, or 47 minutes. At each step we added picture-feature weights learned from the MEG of four strangers in Maryland to the best linear model of the person's own data, and decoded 123 pairs of object classes that were left out of every fit. The gain was largest at 400 pictures (d' 0.196 to 0.239, +0.043 [0.039, 0.047]) and then fell, but it did not reach zero: with all own pictures it was +0.009 [0.007, 0.011], in 37 of 40 people, also over people and classes together [0.001, 0.018]. Over an own model with two picture networks it was +0.006 [0.004, 0.007] (not registered). Strangers were worth 46% more own pictures at 400 and 10% at the end. With all own pictures, people whose own data decode badly gained the most. Weights from class labels, and a control with the same strengths but no brain directions, added at most 0.008 at 100 pictures and almost nothing from 400 on. With all pictures, a second picture network added 0.017, more than these four strangers, but 43 strangers with EEG from the user's own laboratory added 0.023 (0.080 at 400 pictures; not registered). So strangers' brains mainly replace data that the person has not yet given. That the gain falls with own data was known from fMRI and from one person with EEG; new are 40 people, another device, a tuned own model and controls. All six predictions of the registered test held, but its own model was too weak at large doses (last gain 0.012). The numbers above come from a registered repair with a better own model in the same 40 people; it is not an independent confirmation, and three of its seven predictions, all about strangers with EEG, failed. Spatial components and noise covariance come from the whole unlabelled session at every dose. The gains are small, all models are linear, and the MEG strangers are one group of four people.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "40 people with EEG, 123 pairs of object classes. a: accuracy (d') against the number of own pictures, for the best own model, and with strangers' weights added. b: gain over the best own model from strangers' weights, from a second picture network (not registered), from class labels, and from a control without brain directions; bands are 95% intervals over people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9aa8140eed8f575d38a67e9c88dbce9099281e33c7d6b06ef18db227c6131024",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Uses its weights, method and class pairs, here in new people and over a wide range of own data."
+    },
+    {
+      "target": "sci:sha256:e0dcde0ca7ac74b26678b22d4073b54897ec35708a1a84cb919bd9b11584389a",
+      "relations": [
+        "supports"
+      ],
+      "reason": "It asked how many strangers own pictures are worth; here the reverse: how many own pictures strangers are worth."
+    },
+    {
+      "target": "sci:sha256:387c6e1924fe33bd1176d9b703d396b903960413364829944d174339c5721cc0",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Another use of the same four strangers, as a whole model through one matrix per user; its text also reports a falling gain with own data for EEG strangers in three MEG users."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
