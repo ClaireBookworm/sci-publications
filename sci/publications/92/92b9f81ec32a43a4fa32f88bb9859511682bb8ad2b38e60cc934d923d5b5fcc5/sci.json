@@ -1,0 +1,162 @@
+{
+  "title": "Spreading fMRI scan time across donors costs decoding, even with label-free maps",
+  "abstract": "Should a dataset spread scanning over many people or concentrate it in few, if new people will be decoded through label-free maps? On BOLD Moments (OpenNeuro ds005165; 10 people watching the same 3-s videos; 10,000 grayordinates; contrastive MLP decoders of Qwen2.5-7B embeddings of the shipped text descriptions), donors' labelled videos were mapped into a hub person's response space with ridge maps fitted on 25, 50 or 100 shared anchor videos, and one decoder was trained on them and tested on a tenth person mapped the same way. With donor scanning matched, eight donors with 50 labelled videos each decoded worse than one donor with the remaining scan time spent on labels: centred retrieval lower by 0.030 with 25 anchors and 0.063 with 50, in 10 of 10 test people each against the average single donor. Most of the loss (94% and 75%) was the scan time each extra donor spends on its map; anchor videos were not used as labelled data in any arm, which would help the eight-donor arm more and was not tested. With labels matched, eight donors trailed one slightly (-0.002 to -0.016; two of three intervals include zero). Both pre-registered predictions favouring many brains failed; one-donor arms were averaged over all eight donors in a post hoc rerun, which flipped one minor verdict. Earlier results in other designs, cited not new, include a tie at matched labels with longer maps and one result favouring spreading without maps. Limits: one dataset of short videos, 10 people, one split and seed, under 1,000 videos per person.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Centred retrieval among 102 test videos by number of shared anchor videos, for one hub-space decoder trained on eight donors x 50 labels, one donor with the same 400 labels, or one donor with the same donor scanning (capped at 850 labels for 100 anchors, so not matched there); one-donor arms averaged over all eight donors; means of 10 test people with per-person dots."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:60e4a5467bb02c454cba98709b6f993e38822c636cc5df802d6d8651e82e185e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Label-matched pooling with 500-video maps (a tie) that this scan-matched test extends."
+    },
+    {
+      "target": "sci:sha256:68834bf8ea4a561e895fe0bba7a8a3159bfbb749356df5f8b05cd501d9a789e9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Reported the +13.8-point local-map gain cited as background."
+    },
+    {
+      "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Earlier result favouring spreading without maps."
+    },
+    {
+      "target": "sci:sha256:dfd27cce6df15a82e2a7cffc3d0c6abd722a5ad0f5756c9914887898d216a9d9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "One deep model beats three shallow ones on CNeuroMod."
+    },
+    {
+      "target": "sci:sha256:cc35a01f4fdd3b3fccdb32024820e5d177dea97bff7ef8704c51b2ebd0183095",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments preparation, targets and maps."
+    },
+    {
+      "target": "sci:sha256:5183be239cb89e1561ac2ada5c0caa2526e37e1bc43d537255e166437bec39bc",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Depth trends cited as provisional background."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2505.21304",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Depth per participant beats pooling; functional alignment named as the untested exception."
+    },
+    {
+      "target": "doi:10.1038/s41467-025-65499-0",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Few deep participants favoured for a fixed M/EEG budget."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Per-person depth beats more people in image decoding."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Decoders trained on several aligned people beat one-person decoders, with more total data."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2023.120007",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Pooled converted data slightly beat single-person decoders."
+    },
+    {
+      "target": "https://arxiv.org/abs/2410.14445",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "More training people help unseen people."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.24364",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "EEG: eight people beat one at equal trials as alignment anchors."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.35056",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "EEG: trial and subject scaling become interchangeable as data grow."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1349",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Crosses alignment minutes with reference depth for encoding models."
+    },
+    {
+      "target": "doi:10.1162/imag_a_00170",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Varies the shared-image fraction for alignment."
+    },
+    {
+      "target": "sci:sha256:eb504dafa8d82c7e0783e1be8e5112f50ec485728ab681d91d5bf2f2af985df8",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Fixed-time-budget test of participant count (no maps, task labels): flat result."
+    },
+    {
+      "target": "doi:10.1038/s41586-025-09250-1",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Longer scans boost prediction and cut costs."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
