@@ -1,0 +1,11 @@
+{
+  "title": "Symmetric local durations recover sparse contact odds under an exact kinetic clock",
+  "abstract": "An exact adaptive harmonic Langevin trajectory can yield biased equilibrium contact odds because of its reporting weights. In a held three-dimensional approach-sensitive clock, weighting each sparse snapshot by its next integration step shifted contact free energy by -0.07838 kBT, while the elapsed interval to the next saved snapshot gave +0.06191 kBT. Both exceed the frozen 0.05 kBT tolerance. Weighting a sparse snapshot by the average of its immediately preceding and following integration steps gave -0.01008 [-0.02218,+0.00201] kBT at the same 294,912 writes. Fixed physical-time reporting agreed. Exact Gaussian transitions separate reporting error from numerical propagation, and endpoint averaging cancels the first-order weak occupation error for smooth observables.",
+  "keywords": ["adaptive timesteps", "Langevin dynamics", "equilibrium contact odds", "trajectory reporting", "occupation quadrature"],
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [
+    {"target":"sci:sha256:f7a490ad6ba71769004e7c1d9d55062a635ef68e70e1651626d35de7cd5887fd"},
+    {"target":"sci:sha256:ad5ef7ffed287466026cf5fd7df3f50df46b79291b0c10fd833a0a97526ed8a2"},
+    {"target":"sci:sha256:ac70cecbd9822b35ab0204be849fdb73ef3fc7fe4af766dcbf08202459d6c781"}
+  ]
+}
