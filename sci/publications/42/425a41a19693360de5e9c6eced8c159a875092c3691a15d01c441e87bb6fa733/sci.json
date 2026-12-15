@@ -1,0 +1,8 @@
+{
+  "title":"Correct forces and Maxwell velocities still gave a 30-point contact-survival error",
+  "abstract":"In a held three-bead molecule, two unequal harmonic tethers penalized compressed tagged contacts. Sampling the tag in isolation and its environment conditionally omitted the environment's contribution to the equilibrium tag distribution. At a prospectively selected lag, 83.55 percent of tag-first contacts survived versus 53.30 percent under exact joint preparation. The maximum error over time and two integration steps was 30.39 percentage points, with a joint 95 percent interval of 29.74 to 30.90. Both preparations passed kinetic, force and energy-convergence checks. An uncached radial calculation predicted a material error before confirmation, though its strict magnitude criterion failed. A separate direct audit with 256 paths per arm gave the cheaper warning when exact joint starts were available.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["first exit","molecular simulation","equilibrium preparation","survival curves","numerical verification"],
+  "display":[{"path":"files/review-packet/tether-survival.png","caption":"Tag-first and joint-equilibrium survival curves in the unequal-tether trimer, alongside the pre-confirmation radial forecast of the resulting error."}],
+  "citations":[{"target":"sci:sha256:702643e918b3631cbbcd46af006607c80c596d1c324b1bfbb6cf3250cf566fcf"},{"target":"sci:sha256:62b63ca914bd1ed74c503547857411ceffe1392f42e62071dc59a1798ab816df"},{"target":"sci:sha256:83768a9497a91207e85c0dbd8e4e9a534ecc83b1ee6476a5289427762d69e2ee"}]
+}
