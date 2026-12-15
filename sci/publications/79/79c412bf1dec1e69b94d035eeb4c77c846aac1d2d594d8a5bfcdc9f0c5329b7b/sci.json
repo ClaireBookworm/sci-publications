@@ -1,0 +1,34 @@
+{
+  "title": "Store the fraction of successful placements to recover equilibrium contact survival",
+  "abstract": "Keeping one trajectory per nonempty bank of trial placements overstated contact survival by 12.19 percentage points in a three-bead molecule. Counting successful trials repaired survival at a fixed trial budget. Under a second, prospectively tested allocation policy, count weighting still overstated survival by 13.89 points. The number of successes divided by the number of attempts recovered the independent equilibrium result within a prespecified two-point tolerance on both numerical grids. Before new trajectories, an archived equilibrium sample forecast the count-only error at 13.71 points. Two ways to discard paths had insufficient precision. Standalone archive analysis took longer than generating the same number of exact reference paths on this small system.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "configurational bias",
+    "molecular simulation",
+    "contact survival",
+    "equilibrium sampling",
+    "numerical validation"
+  ],
+  "display": [
+    {
+      "path": "files/review-packet/trial-bank.png",
+      "caption": "Survival error against independent joint starts under fixed and radius-dependent trial budgets. Shading denotes the two-percentage-point tolerance. Intervals account for eight comparisons per implementation."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:425a41a19693360de5e9c6eced8c159a875092c3691a15d01c441e87bb6fa733"
+    },
+    {
+      "target": "sci:sha256:62b63ca914bd1ed74c503547857411ceffe1392f42e62071dc59a1798ab816df"
+    },
+    {
+      "target": "sci:sha256:702643e918b3631cbbcd46af006607c80c596d1c324b1bfbb6cf3250cf566fcf"
+    }
+  ]
+}
