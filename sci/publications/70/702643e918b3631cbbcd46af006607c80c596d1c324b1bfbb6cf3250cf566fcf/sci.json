@@ -1,0 +1,12 @@
+{
+  "title": "Biased equilibrium starts kept four-particle contact survival within two points at every tested lag",
+  "abstract": "Holding a tagged contact fixed during initial preparation undercounted equilibrium compression by about four percentage points in a four-particle reference cell. We tested whether that error changed the uninterrupted contact-survival curve. A 2048-path check using an inherited radial weight forecast a maximum error of 1.079 percentage points. Fresh equilibrium and tag-first arms with 65536 independent starts each gave a 1.068-point maximum near lag 0.185. A direct intersection–union equivalence test put the one-sided 95 percent upper limit at 1.523 points over all lags through 0.8 and both tested timesteps. Four simultaneous empirical-CDF bands gave an inconclusive 2.313-point limit. This confirms the two-point survival decision while retaining the material error on equilibrium compression.",
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "keywords": ["molecular simulation", "first-exit time", "equivalence testing", "survival curves", "equilibrium sampling"],
+  "display": [{"path":"files/review-packet/tetramer-curve.png","caption":"Held tetramer survival differences, two numerical grids, a radial pilot, and upper limits for the largest preparation error. The direct scalar limit clears the two-point tolerance."}],
+  "citations": [
+    {"target":"sci:sha256:62b63ca914bd1ed74c503547857411ceffe1392f42e62071dc59a1798ab816df"},
+    {"target":"sci:sha256:83768a9497a91207e85c0dbd8e4e9a534ecc83b1ee6476a5289427762d69e2ee"},
+    {"target":"sci:sha256:ac70cecbd9822b35ab0204be849fdb73ef3fc7fe4af766dcbf08202459d6c781"}
+  ]
+}
