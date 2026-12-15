@@ -1,0 +1,106 @@
+{
+ "title": "What separately trained Pythia-160M runs keep private from step 2000 depends mostly on their initial weights",
+ "abstract": "Separately trained language models come to share much of their representations, but not all. We ask when the unshared part is fixed, what fixes it, where it is added and whether it matters. We compare subject keys (the last subject token's hidden state after block 4 of 12) of Pythia-160M runs, using a held-out orthogonal-map energy between one run at an early step and a run at the end of training (step 143k). Labels come from ten registrations with planted controls; we list what was known before each. First, a run's step-2000 keys map onto its own final keys better than onto another run's, by 0.115 [0.109, 0.119] of the energy that separates two runs at the end (a post hoc ratio): about a ninth of the final separation is in place at step 2000 and lasts. Second, this part depends mostly on the initial weights. Runs that share their initial weights but see different data keep 0.030 [0.026, 0.034]; runs that share only the data order keep 0.112 [0.108, 0.119], about as much as runs that share nothing. Shared-init runs thus keep about a quarter of it (post hoc, 0.10-0.39 depending on the runs). Third, it is not linearly present at initialization (-0.002 [-0.008, +0.004]; nearly implied beforehand), at most an eighth of it is in place at step 512, and about half at 1000. These steps fall in the learning-rate warmup, so the runs cannot separate training stage from schedule (post hoc). Fourth, it is added at the subject's last token in two steps: in block 0, mostly from the subject alone, and in block 3, partly from a long preceding text, largely whatever its content. It peaks at blocks 3-4 and fades by block 11. Fifth, a rotation between two final runs carries most of a key's effect on the answer into the other run. Facts with more private part transfer slightly worse, but only through a held-out per-fact misfit between the runs (partial correlation +0.006 [-0.020, +0.035]), which mostly tracks an entity instability that other model families share (post hoc). The rotation's top 64 misfit directions are read by the later blocks: removing them from a run's own block-4 key costs 1.22 [1.17, 1.28] times the same energy along random directions, about what their overlap with high-variance directions predicts (post hoc): ordinary key signal, not unused structure. Limits: one model size, three runs per family, intervals over facts rather than runs, one learning-rate schedule, a shared data order checked on two batches, and several labels near their cuts.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "shared representation",
+  "training dynamics",
+  "training seeds",
+  "initialization",
+  "data order",
+  "representation similarity",
+  "Procrustes",
+  "model stitching",
+  "activation patching",
+  "PolyPythias",
+  "Pythia",
+  "pre-registered"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:c6fac9e99a1502ebe9e3d1161deaac3bf49cf099f22582173832afe1a8a6931e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note on when separately trained Pythia runs reach their final agreement; its fact covariates and its CPU step-0 key job (used for a reproduction check) are used here."
+  },
+  {
+   "target": "sci:sha256:c583658f243df57d10d13d6d9b55a6f330fbb7b00b861962fb46394457db71cd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note on entity keys across separately trained models; its checks of the PolyPythias families (shared step-0 file, first batches, identical initial weights, no step-1 replacement in the corrected weight-seed runs; registrations 62, 66, 67) and its weight result (registration 68) are used here."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap; its fact prompts, key position and swap protocol (a scaled orthogonal map fitted on one fold, partner facts) are used here (registrations 89 and 90). It scored answer rates; the gain in the answer's log-probability used here is new."
+  },
+  {
+   "target": "sci:sha256:e8dd4da7336927b43fdfebf6d79db48cffd6f9a195425b3b07d299429047498d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our per-fact note on what separately trained language models do not share; its per-entity displacement sigma_s between Pythia-410M seeds (registration 41) is compared post hoc with the held-out per-fact misfit ST and with the swap's gains (section 7)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2106.07682",
+   "reason": "Model stitching (Bansal, Nakkiran and Barak 2021): separately trained vision networks stitch at little loss through a task-trained layer, one reading of which is that what they do not share matters little. Registration 90 uses a fixed rotation, not a trained stitch, and finds that the top directions a rotation between runs fails to align at block 4 are read at least as much as random directions, and about as much as their high-variance content predicts (post hoc)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2402.17762",
+   "reason": "Massive activations (Sun et al. 2024); in our runs they form in block 3, where the kept private part's second step is added (descriptive)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2503.09543",
+   "reason": "PolyPythias (van der Wal et al. 2025): the seed, data-seed and weight-seed runs and their checkpoints."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2304.01373",
+   "reason": "Pythia (Biderman et al. 2023): the model suite, including the original pythia-160m, and its released 160M training config (learning-rate warmup 0.01 of 143000 steps)."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2101.00027",
+   "reason": "The Pile (Gao et al. 2020): the training corpus."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2610.30884",
+   "reason": "Tracing Subliminal Learning Through Pretraining (Tang, Anand and Paulo 2026), Appendix A.4.1: reports that the PolyPythias 160M data-seed checkpoints do not match their documented data orders, and that the weight-seed models it checked had step-1 weights matching the original pythia-160m's. Why we use the repositories named '-corrected' (that they fix this is our inference, with our own step-1 check) and rely only on checked facts for the data-seed runs."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1812.07956",
+   "reason": "Lazy training (Chizat, Oyallon and Bach 2019): the picture under which a run-specific leftover of the initialization would be visible at step 0; our step-0 test finds none in the keys."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2010.15110",
+   "reason": "Fort et al. (2020): a short chaotic early phase of training (in epochs, on image classifiers) followed by a stabler one; our time course finds the kept private part forming mostly after step 512, about half by step 1000 (inside the learning-rate warmup) and the rest by step 2000."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1912.05671",
+   "reason": "Linear mode connectivity (Frankle et al. 2020): runs from one initialization under different data noise; here data noise alone leaves much less of the kept private part than a different initialization."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2405.07987",
+   "reason": "The Platonic Representation Hypothesis (Huh et al. 2024): the convergence question; this note studies the part separately trained runs do not share."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2105.06990",
+   "reason": "Outlier dimensions in BERT-family models (Kovaleva et al. 2021); our descriptive check finds no such coordinates in the step-2000 keys."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2212.10511",
+   "reason": "PopQA (Mallen et al. 2023): subjects and page-view counts."
+  }
+ ]
+}
