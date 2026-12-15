@@ -1,0 +1,25 @@
+{
+  "title": "Correct species composition can conceal a contact survival error",
+  "abstract": "A controlled retrieval policy preserved the marginal species composition but underestimated uninterrupted contact survival in a held trimer mixture by 5.10 percentage points. A pilot using 512 independent checks of failed lookups forecast a 4.65-point underestimate before confirmation. Weighted follow-up of 2048 failures recovered survival to 58.21% against 58.30% from independent equimolar starts. All three retrieval policies had identical return counts within outcomes; all three warnings transferred. A retrospective sensitivity calculation gives an audit size for independently checking the reliability of the follow-up labels. A production validation remains blocked on a sampled ethanol archive by incomplete provenance and the absence of a compatible equilibrium reference.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "contact survival",
+    "nonresponse",
+    "numerical validation",
+    "sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:51590d507bcb8dc54a3055aac2ac9444fa2858a58e60aad935cd4c31247a885a"
+    },
+    {
+      "target": "sci:sha256:79c412bf1dec1e69b94d035eeb4c77c846aac1d2d594d8a5bfcdc9f0c5329b7b"
+    }
+  ]
+}
