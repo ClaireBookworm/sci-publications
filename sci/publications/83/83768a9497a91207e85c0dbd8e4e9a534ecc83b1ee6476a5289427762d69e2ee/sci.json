@@ -1,0 +1,25 @@
+{
+  "title": "Counting repeat excursions can reject an adequate trajectory output interval",
+  "abstract": "A midpoint observation predicted a material overestimate of uninterrupted contact survival on a held Lennard-Jones trimer. An upper bound based on short launches from the contact boundary cleared a useful reporting interval on a dimer but failed to clear any interval on a held harmonic bond. Exact integration of the held orbit distribution showed 0.768 percentage points of error at the finest tested spacing. Two identical radial periods counted each missed excursion twice, reducing the available precision margin. A direct pilot with an exact binomial upper limit cleared that spacing in a retrospective comparison.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac70cecbd9822b35ab0204be849fdb73ef3fc7fe4af766dcbf08202459d6c781"
+    },
+    {
+      "target": "sci:sha256:ad5ef7ffed287466026cf5fd7df3f50df46b79291b0c10fd833a0a97526ed8a2"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "first passage",
+    "physical validation",
+    "contact survival",
+    "sampling interval"
+  ]
+}
