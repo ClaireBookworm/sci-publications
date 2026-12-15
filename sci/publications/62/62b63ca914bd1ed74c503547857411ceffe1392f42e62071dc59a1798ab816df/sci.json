@@ -1,0 +1,10 @@
+{
+  "title": "Holding the tagged pair fixed during preparation undercounts compressed contacts",
+  "abstract": "Drawing a tagged pair in isolation and sampling the other coordinates conditionally omits the environment's contribution to the tagged marginal. In a four-particle Lennard–Jones cell this gave 29.02 percent compressed tagged contacts versus 33.23 percent under exact joint rejection and 32.70 percent under independent weighted sampling. A product of two archived three-particle environmental partition functions warned of a 4.11 percentage point underestimate before the held samples. Both observed errors exceeded the two-point decision threshold. The forecast's stricter one-point magnitude criterion remained unresolved, and an 8192-draw coupling probe abstained. The reference comparison supports joint preparation for independent equilibrium contacts in this cell.",
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "keywords": ["configurational sampling", "equilibrium preparation", "molecular simulation", "contact populations", "importance sampling"],
+  "citations": [
+    {"target": "sci:sha256:395ccd1dd5c30f3bd3131f0f562049ede2b022ff5ae66c9e0dcd58402df5330a"},
+    {"target": "sci:sha256:ac70cecbd9822b35ab0204be849fdb73ef3fc7fe4af766dcbf08202459d6c781"}
+  ]
+}
