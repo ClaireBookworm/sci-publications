@@ -1,0 +1,18 @@
+{
+  "title": "A bounded force check accepts a timestep that changes contact odds in a Lennard–Jones dimer",
+  "abstract": "At a fixed budget of 96 million pair evaluations, direct counting against an independent equilibrium integral found a contact free-energy error of +0.0564 kBT for one Langevin setting. A bounded force-based comparison on the same dimer gave +0.0099 kBT and accepted the setting under a ±0.05 kBT tolerance. Both methods accepted a reference-accurate setting. The original unbounded force statistic has a divergent mean after a positive Gaussian drift step in ideal arithmetic. Removing that divergence leaves the false acceptance. An independently sampled Monte Carlo reference illustrates the precision cost of a decision near the threshold.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "Langevin splitting",
+    "equilibrium sampling",
+    "Lennard–Jones dimer",
+    "timestep bias",
+    "physical validation"
+  ]
+}
