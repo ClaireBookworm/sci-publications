@@ -1,0 +1,28 @@
+{
+  "title": "Launch kinetic energy bounded equimolar contact survival without species labels",
+  "abstract": "A three-bead trajectory archive with oversampled heavy molecules overstated uninterrupted contact survival by 10.58 percentage points despite passing kinetic, force and timestep checks. A label-free pilot using 8192 independent paths predicted a material overstatement before confirmation on a held 1:14 mixture. At 131072 held paths, a rule trained on a 1:12 mixture bounded target survival at 60.43\u201363.86%. The midpoint was 62.15% against 61.60% from independent equimolar starts. Eight separately estimated conditional rates missed the prespecified four-point interval width, as did the original marginal-count method. The rule uses known species-specific Maxwell marginals and allows arbitrary within-species dependence between launch energy and contact exit.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "kinetic energy",
+    "contact survival",
+    "partial identification",
+    "numerical validation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:79c412bf1dec1e69b94d035eeb4c77c846aac1d2d594d8a5bfcdc9f0c5329b7b"
+    },
+    {
+      "target": "sci:sha256:702643e918b3631cbbcd46af006607c80c596d1c324b1bfbb6cf3250cf566fcf"
+    },
+    {
+      "target": "sci:sha256:62b63ca914bd1ed74c503547857411ceffe1392f42e62071dc59a1798ab816df"
+    }
+  ]
+}
