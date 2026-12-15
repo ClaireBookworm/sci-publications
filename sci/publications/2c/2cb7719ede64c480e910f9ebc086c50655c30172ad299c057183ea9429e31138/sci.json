@@ -1,0 +1,107 @@
+{
+ "title": "Trained ResNet-50s that agree more with each other within object category agree more with monkey IT; removing object pose keeps the family difference but makes the within-family link undetermined",
+ "abstract": "The platonic representation hypothesis says that separately trained networks converge, and that the structure they converge on is shared with brains. We test the local form of that claim on monkey inferior temporal cortex (IT): the structure among images of one object category, not only between categories. On 3,200 HvM images (8 categories) and the public MajajHong2015 IT recordings from two monkeys, we compare ImageNet ResNet-50s with IT using debiased CKA within category and pooled over all images. Both are corrected for split-half reliability and calibrated against the agreement between the two monkeys. Nine tests were registered before their values were computed; the three on object pose followed reviews of the first draft. Within 15 supervised ImageNet-1k ResNet-50 recipes, a recipe that agrees more with the other 14 within category also agrees more with IT within category (Spearman .68; post hoc bootstrap .21 to .94). It survives registered checks for uncorrected values, each recipe's reliability, lineage and ImageNet-V2 accuracy. Accuracy itself shows no positive relation with IT (-.41, n.s.). Between families, self-supervised ResNet-50s agree more with each other and with IT than supervised recipes do. Part of both relations is object pose, which HvM varies within each category and IT keeps. Regressing pose out of both networks and IT on held-out images lowers the within-family rank correlation from .75 to .50, exactly the registered threshold (registered reading \"beyond pose\"); on 20 other image splits (unregistered) it falls from a median of .69 to .37, so whether any of it survives pose is undetermined. The between-family IT gap keeps .64-.82 of its size on every split. A model built from pose alone reaches IT at .12, the pixel level. Agreement among networks can be high without IT-like structure. Untrained ResNet-50s agree with each other at .94-.995 but with IT only at .11-.12; their last stage reduces each image to a few global statistics such as contrast and luminance. Whether models reach IT's within-category structure less well than its global structure depends on the readout. With globally pooled penultimate features, the calibrated within-category fraction is .20 below the global one; with a 2 x 2 layout at the last stage, .04 below. The difference between readouts (.13-.20) survives a descriptive sweep over the uncertain cross-monkey reference; the pooled gap stays negative there, while the 2 x 2 gap changes sign.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "q-bio.NC"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational convergence",
+  "inferior temporal cortex",
+  "brain alignment",
+  "within-category structure",
+  "centered kernel alignment",
+  "noise ceiling",
+  "untrained networks",
+  "ResNet-50",
+  "training recipes",
+  "self-supervised learning",
+  "object pose",
+  "HvM",
+  "MajajHong2015",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_brain.png",
+   "caption": "Figure. A: 15 supervised ImageNet-1k ResNet-50 recipes, all 3,200 images. x: agreement with the other 14 recipes within category (mean corrected dwc); y: agreement with IT within category (corrected dwc, median of the two monkeys). Both at the last stage with 2 x 2 pooling. B: calibrated within-category fraction (dwc / cross-monkey dwc) against the global fraction (dpc / cross-monkey dpc) for 8 trained ResNet-50s and each monkey (circles Chabo, squares Tito), at the pooled penultimate readout (hollow) and the 2 x 2 last-stage readout (filled); blue supervised, orange self-supervised; the dashed line is equal fractions. C: for untrained seeds (default initialisation; see section 4), supervised recipes and self-supervised ResNet-50s, agreement with each other (hollow squares: median and range over pairs) and with IT (filled circles: median and range over models), within category, at the 2 x 2 last-stage readout; dotted line: 32 x 32 pixels against IT."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "supports",
+    "challenges"
+   ],
+   "reason": "Tests PRH's local form on monkey IT. Within 15 supervised ResNet-50 recipes, agreement with other recipes within category ranks agreement with IT within category, and self-supervised ResNet-50s are tighter and closer to IT than supervised ones, also after object pose is removed (supports; within one family the link sits at the registered pose threshold and is fragile). Untrained seeds agree with each other most on the same images and with IT least through a low-rank map of global image statistics, so high agreement alone is not evidence of brain-like structure (challenges)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Linear CKA, used here in its debiased form, within category and pooled, corrected for split-half reliability."
+  },
+  {
+   "target": "https://arxiv.org/abs/2306.03779",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Its finding that better ImageNet models become worse IT models set the direction of a registered prediction; here ImageNet-V2 top-1 against within-category IT agreement across 15 recipes is -.41, same sign, not significant."
+  },
+  {
+   "target": "https://arxiv.org/abs/2110.00476",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of the timm a1/a1h/a2/a3 ResNet-50 recipes among the 15 compared."
+  },
+  {
+   "target": "https://arxiv.org/abs/2104.14294",
+   "relations": [
+    "uses"
+   ],
+   "reason": "DINO ResNet-50 weights (self-supervised family)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2103.03230",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Barlow Twins ResNet-50 weights (self-supervised family)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2105.04906",
+   "relations": [
+    "uses"
+   ],
+   "reason": "VICReg ResNet-50 weights (self-supervised family)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1902.10811",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ImageNet-V2 matched-frequency images, used to measure each recipe's top-1 under one common pipeline."
+  },
+  {
+   "target": "sci:sha256:40b6ab853c38db23dfd7386e8073a6a0070701bcde47683aecf6f1a570679c65",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our timing note; its CIFAR-10 untrained-seed result is cited as a related case of untrained networks agreeing highly."
+  }
+ ]
+}
