@@ -1,0 +1,22 @@
+{
+  "title": "Timestamps on sparsely saved adaptive steps failed to recover dimer contact odds",
+  "abstract": "A dimer simulation passed kinetic and short conservative energy checks while counting each adaptive update equally inflated contact odds by 14%. Full-resolution time weighting recovered the equilibrium result. In fresh trajectories, saving a frame every 512 updates and assigning it the elapsed time to the next write still inflated the odds by 13%. Saving at equal physical times or writing two accumulated contact durations met the 0.05 kBT tolerance at nearly the same number of writes. An independent pre-run calculation correctly predicted a material equal-frame error in the dimer and its absence in a 32-particle fluid. Its tighter magnitude test remained unresolved.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f7a490ad6ba71769004e7c1d9d55062a635ef68e70e1651626d35de7cd5887fd"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "adaptive time steps",
+    "contact odds",
+    "Langevin dynamics",
+    "physical validation"
+  ]
+}
