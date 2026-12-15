@@ -1,0 +1,129 @@
+{
+  "title": "Only part of a deeper-scanned fMRI decoder's gain reaches another brain",
+  "abstract": "Context: one person's fMRI decoder can serve another person through a label-free map. When the donor's decoder trains on more of the donor's own scans, how much of that improvement reaches the other person? Method: Pre-registered tests run on local CPU. CNeuroMod (Algonauts 2025; 4 people; 3 held-out films; 3 training seeds per decoder): contrastive MLP and linear contrastive decoders at 11 and 48 h of Friends, mapped through local maps fitted on 20 or 180 minutes, with a planted shared control (a synthetic recipient built from the donor's own data, noise calibrated on validation data). LeBel stories (OpenNeuro ds003020): three deep donors at 3 and 11 h and five new listeners, with leak-free 61-minute maps and label-free voxel selection, plus spatial-cluster versions of the inputs. Results: In CNeuroMod (language, 180-minute maps) donors receive 48% of the MLP owner's 11-to-48 h gain (0.173 of 0.357 d-prime) and 63% of the linear owner's; a planted fully shared control receives 75-76%. The MLP's extra gain over the linear decoder (+0.071, 95% interval +0.030 to +0.111) reaches donors not at all (-0.006, -0.025 to +0.012), and a calibrated control agrees that a shared extra gain of this size would have crossed (control minus donors +0.063, +0.015 to +0.110). In LeBel with voxel inputs, MLP donors gain 0.54 d-prime from 3 to 11 h on their own data; five new listeners receive 0.11 (21%; 13-29% over listeners; 5-33% by donor), the other deep listeners (UTS01-03 as each other's recipients) 38%. Ridge passes on 41%, close to its constant loss through the map; linear contrastive donors pass on nothing measurable (one seed). With spatially averaged inputs the fraction of the gain that crosses rises to about two thirds, for MLPs mostly because 3 h donors weaken. In LeBel, about 3 h of a listener's own data roughly matches an 11 h donor (ahead in 4 of 5 listeners, 2 of 5 without the one repeated story; +0.036, -0.092 to +0.164); 61 minutes of own data lose in 5 of 5. Meaning: through label-free maps only part of what deeper scanning adds to a decoder reaches another brain; the fraction depends on decoder, dataset and input features, and is not explained by map loss alone in CNeuroMod. Limits: an input-scale rival is untested; the shared control is synthetic and exists only for CNeuroMod; 4 and 3 donors, one seed in LeBel; language only.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "(a) CNeuroMod, language: extra 11-to-48 h gain of a contrastive MLP over a linear contrastive decoder (d-prime, three seeds), for the owner, for mapped donors (20- and 180-minute maps) and for a planted shared control; means over 4 people with 95% t intervals. (b) LeBel, language, voxel inputs: gain from 3 to 11 h of donor data for the donors themselves, for the other deep listeners, and for five new listeners, by decoder."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:74ac2d08f1a175f4e8d798ba87882056abd0d9c0672967698e8c9cd91c496689",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Replicates its one-seed owner-only extra MLP gain with three seeds and a calibrated control."
+    },
+    {
+      "target": "sci:sha256:79e0f1153948636134109dfa33d14cd4d996e75d0d4f6632c8c601e465f12bc5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same CNeuroMod pipeline and maps."
+    },
+    {
+      "target": "sci:sha256:0687c8612be7a58ad6620135001156956f099707e5c888d73be806fc4744bc4e",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Saved MLP decoders and splits; it first showed donors improve with depth less than owners."
+    },
+    {
+      "target": "sci:sha256:f93f464602558d375fa23fc2c372ff79e64f29e442693cc6175d7f7c9992c81f",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Longer maps do not hand donors the gain."
+    },
+    {
+      "target": "sci:sha256:3a8e676a03d8020dee2b745fdcae0a1db6163d15a56c2f08bfafdcefd1fe368f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mapping design."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Borrowed decoders beat own ones only at small amounts of user data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2505.21304",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Decoding on LeBel scales with data per person."
+    },
+    {
+      "target": "doi:10.1162/imag_a_00032",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Shared versus person-specific fine-grained tuning."
+    },
+    {
+      "target": "https://arxiv.org/abs/1104.5304",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Spatial parcels generalise across subjects in classic decoding; here, for MLPs, spatial clusters left the 11 h level share unchanged but raised the fraction of the depth gain that crosses."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Aligned deep reference decoders beat own decoders below about 100 minutes of the user's data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2403.11207",
+      "relations": [
+        "supports"
+      ],
+      "reason": "The number of pretraining people matters little for a new user with 1 h."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1349",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Deeper reference data help a new participant's transferred encoding models."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
