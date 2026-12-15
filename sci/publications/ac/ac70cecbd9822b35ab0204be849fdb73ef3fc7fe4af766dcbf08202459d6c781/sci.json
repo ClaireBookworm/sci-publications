@@ -1,0 +1,10 @@
+{
+  "title": "Local step weights recovered the equilibrium contact ranking from sparse adaptive trajectories",
+  "abstract": "A periodic three-particle fluid had an equilibrium outer-to-inner log pair-count ratio of +0.175 kBT. Equal counts on every 512th adaptive update gave −0.074 kBT despite passing kinetic and conservative energy checks. Recomputing one local step duration from each saved configuration gave +0.179 kBT. Cheap independent configurations predicted a material raw error, while the stricter forecast magnitude target remained unresolved. A periodic three-body convolution gave an affordable independent reference after the original Monte Carlo agreement gate missed its target.",
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "citations": [
+    {"target": "sci:sha256:ad5ef7ffed287466026cf5fd7df3f50df46b79291b0c10fd833a0a97526ed8a2"},
+    {"target": "sci:sha256:f7a490ad6ba71769004e7c1d9d55062a635ef68e70e1651626d35de7cd5887fd"}
+  ],
+  "keywords": ["molecular simulation", "adaptive timesteps", "equilibrium sampling", "contact populations", "physical validation"]
+}
