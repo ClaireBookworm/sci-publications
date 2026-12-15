@@ -1,0 +1,43 @@
+{
+  "title": "The more you record yourself, the less strangers' short recordings are worth",
+  "abstract": "Priors learned from other people improve a linear decoder of a person's own EEG. Should they come from a few long recordings or from many short ones? We compared equal totals of strangers' trials in 38 people of THINGS-EEG1 in Sydney (17 posterior electrodes, 123 pairs of object classes left out of every fit). At 44,000 trials, 37 short recordings (1,189 trials each, drawn at random from a session) gave 0.99 [0.94, 1.05] of the gain in d' of 4 long ones to users with 200 own pictures, and 0.55 [0.43, 0.65] to users with all 14,162 (0.38 [0.14, 0.58] with a second way of choosing settings). Measured in trials of fuller recordings that give the same gain, and averaged over three totals (1,189, 3,445 or 6,890 trials each; geometric mean), 37 short recordings were worth 108 [86, 130], 97 [80, 114], 78 [67, 92] and 47 [39, 59] percent of their size with 200, 400, 1,600 and all own pictures (second way: 110, 99, 84, 37). That worth is higher with 200 than with 1,600 own pictures, and that it falls in order over the four amounts, were registered predictions, made when the values for 1,600 and all were known. It also held when every stranger gave only consecutive minutes (with the first way of choosing settings more weakly: gain 0.87 and 0.69 of that of long recordings with 1,600 and all own pictures; worth with all over worth with 1,600: 0.59 [0.42, 0.92]). Planted strangers with real noise and personal topographies showed a similar fall for both priors together (69 percent of it, 95% interval 34 to 110; second way 100 percent), but not for the feature prior alone (8 percent), and their short recordings were worth about twice as much as real ones. Estimation noise can produce such a fall; it does not account for the low worth of real short recordings. With 1,600 or more own pictures, more strangers at an equal total did not help in Sydney. A frozen prediction for ten people in Berlin (THINGS-EEG2) failed: nine strangers with a third of the pictures beat three with all (1.12 [1.04, 1.19] of the gain with a quarter of the own pictures), and the role of own data there is undecided. All people had been scored before in other designs, short recordings were cut from long ones, and users and strangers come from the same group.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Sydney, 38 users. a: worth of 37 strangers' short recordings (1,189, 3,445 or 6,890 trials each), as the trials of fuller recordings that give the same gain divided by their own trials, against the number of the user's own pictures. b: gain in d' from strangers' two priors at 44,000 strangers' trials, 4 people with 11,000 or 37 people with 1,189 trials each. Lines are 95% intervals over people and four draws."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:542a4834820b11cb44948f613f1bb965352367371b6f8fbf76b58ce713a759dd",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The two priors from strangers and the own model with own priors."
+    },
+    {
+      "target": "sci:sha256:ca22d794b07e0797aeddb7918e3eabafd18b9d4997cf3a15a78e21feb345bcbc",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Berlin recordings and own models; there the user's own trials, here how the strangers' trials are split."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
