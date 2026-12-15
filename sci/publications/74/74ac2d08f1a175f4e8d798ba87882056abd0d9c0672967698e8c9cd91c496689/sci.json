@@ -1,0 +1,100 @@
+{
+  "title": "The contrastive loss does not explain why MLP fMRI donors lose share faster with depth",
+  "abstract": "Context: in CNeuroMod, a mapped donor's share of a person's own fMRI decoding falls faster with training depth for our contrastive MLP decoders than for ridge decoders. We asked whether the contrastive loss is the reason. Method: We kept the earlier MLP pipeline (four targets trained jointly with a contrastive loss, standard batches, 12 epochs, the MLP's hyperparameters untuned, the same splits, 20-minute local maps and centring) and replaced only the trunk with a linear one. We trained 24 decoders on local CPU (4 people, 3 held-out films, 11 and 48 Friends hours). The measure is a mapped donor's language d-prime divided by the person's own d-prime at equal depth. Two predictions were pre-registered. Results: The linear contrastive share fell from 0.86 to 0.76 (in all 12 person-films; 11% on average), less than the MLP's 19%: linear minus MLP +8 points (95% interval +3 to +13 over 4 people; post hoc). This paired comparison carries the conclusion; the registered test failed narrowly on its count (7 of 12 cells fell at least 10%, against 8 needed) while its mean criterion was met. The linear fall lies between ridge's (8%) and the MLP's; the linear-minus-ridge interval (-15 to +8) is too wide to say how much of the MLP-ridge gap the loss carries. The MLP's extra fall is a higher share at 11 h: at 48 h the shares are about equal (0.74 and 0.76). The MLP owner gains 0.07 d-prime more than the linear owner from 11 to 48 h, while donor gains match (-0.005). At matched own decoding the difference in share change is +3 points (-2 to +7), not resolved. With these hyperparameters the MLP was better both for its owner and as a donor (11 of 12 each), so the second registered prediction failed. Meaning: the contrastive loss does not explain the MLPs' faster fall; what the MLP gains over a linear decoder with more data mostly stays with its owner, and MLP donors still decode strangers best. Limits: 4 people, one seed, untuned linear decoder; MLP components not separated; same-run batches untested; post hoc comparisons; one dataset.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "CNeuroMod, language, 12 person-films, 20-minute local maps, corrected centring. (a) Mapped donor d-prime divided by own d-prime at 11 and 48 h for contrastive MLP (stored scores, seed-0 own; table uses seeds 0-2, difference under 0.01), linear contrastive (this study) and ridge decoders. (b) Mean mapped donor d-prime against mean own d-prime at the two depths; dotted line donor = own."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:79e0f1153948636134109dfa33d14cd4d996e75d0d4f6632c8c601e465f12bc5",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Uses its ridge scores; narrows the cause it left open: the loss alone does not produce the MLPs' faster fall."
+    },
+    {
+      "target": "sci:sha256:0687c8612be7a58ad6620135001156956f099707e5c888d73be806fc4744bc4e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Stored MLP scores and pipeline."
+    },
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The contrastive MLP decoders and the shortcut rival."
+    },
+    {
+      "target": "https://arxiv.org/abs/2606.19081",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Multi-subject linear contrastive decoders beat shallow MLPs; here, untuned and without alignment layers, the MLP beats the linear decoder for its owner."
+    },
+    {
+      "target": "https://neurips.cc/virtual/2026/157337",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Other individuals' decoders age more slowly than one's own in mice; a related reading on a different axis."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Own decoders overtake cross-participant ones as own data grow."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.00504",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Algonauts 2025 CNeuroMod data."
+    },
+    {
+      "target": "sci:sha256:f93f464602558d375fa23fc2c372ff79e64f29e442693cc6175d7f7c9992c81f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Longer maps do not remove the fall with depth."
+    },
+    {
+      "target": "sci:sha256:3a8e676a03d8020dee2b745fdcae0a1db6163d15a56c2f08bfafdcefd1fe368f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mapping matters more than donor choice; same splits and maps."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Decoding scales mainly with data per person."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
