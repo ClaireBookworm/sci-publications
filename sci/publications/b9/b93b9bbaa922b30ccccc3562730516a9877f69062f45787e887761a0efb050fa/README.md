@@ -1,0 +1,27 @@
+# The closest stored cutoff can falsely clear a first-exit decision
+
+At a cutoff requested after the archive closed, the closest stored cutoff falsely cleared a **.020 reduced-time** first-exit limit in a fresh ballistic channel. At tick 31, the exact requested-cutoff mean was **.022401** with simultaneous interval [.020268, .024534]. Using the closest stored cutoff gave **.015395** [.012982, .017809]. Both measurements used the same physical trajectories. The wide rank archive itself admitted both decisions. It could report that ambiguity without retrieving an exact trajectory. [Frozen design](files/method/ghost_exit_post_close_freeze.md)
+
+| Fresh panel and test | Requested .320 cutoff | Closest cutoff .20 | Wide rank archive | Refined rank archive |
+| --- | --- | --- | --- | --- |
+| Ballistic, original | Warn | Clear | Open | Open for population, warn on finite archive |
+| Returning, original | Warn | Open | Open | Warn |
+| Ballistic, matched-size betting follow-up | Warn | Clear | Open | Open for population, warn on finite archive |
+| Returning, matched-size betting follow-up | Warn | Open | Open | Warn |
+
+The table uses tick 31 and summarizes population calls except where specified. Tick 47 is the second registered primary origin and tick 71 is a sensitivity case. The two formal cross-system transfer gates fail. The closest cutoff does not make a statistically decisive erroneous call in the returning geometry, and the refined recorder does not establish the ballistic population warning. Both geometries and both runs confirm usable archive clear and warn controls at other off-menu cutoffs. No archive claim opposes a decisive exact reference. [Precision follow-up](files/method/ghost_exit_post_close_betting_freeze.md)
+
+## How a stored cutoff changes the query
+
+At tick 31, the requested ballistic cutoff enrolls 9,677 pairs. The closest stored cutoff enrolls 6,113 of them. Recomputing first exits at the requested cutoff on those same 6,113 pairs gives .023043. The cutoff's effect on the exit times raises the mean by .007648 on the shared cohort. Including the additional contacts lowers it by .000643. Correcting eligibility alone would leave the wrong ages. The two populations should each be defined by the requested threshold at the actual origin.
+
+For an off-menu cutoff bracketed by two recorded thresholds, the lower and upper signs identify origins that are certainly in, certainly out, or optional. For a possible contact, the first possibly outside tick gives its shortest admissible duration. The first definitely outside tick gives its longest. To check .020, subtract ten ticks per enrolled history. An optional history contributes zero when excluded. Take its smallest and largest possible signed contribution before summing the decision margins. This also gives sharp finite-archive ratio bounds when one sorts the optional durations and adds them only while they improve the respective extrema. The feasible set here uses only rank information. A motion model or a targeted exact observation could exclude some of its sign sequences. [Fractional programming prior art](https://doi.org/10.1287/mnsc.13.7.492)
+
+Ballistic tick 31 has 6,113 definite and 7,368 optional memberships under the wide menu. The sharp range is [.007467, .044870] versus the independent numerator/denominator range [.006981, .064119]. Moving two thresholds into the ambiguous region shrinks the sharp interval to [.021056, .023873]. The sampled population warning still lacks precision there. The returning channel's refined interval at the same origin is [.024685, .028537]. The refined tape uses .854 MB versus .856 MB on the initial ballistic panel and 1.314 MB versus 1.354 MB on the returning panel. The result concerns the stored rank payload and holds the number of radii fixed.
+
+## Independent checks and practical use
+
+Each test uses 131,072 independently prepared pairs per geometry. The two tests use disjoint seed blocks. A one-tick propagator writes the archive and a separate anchored closed form reconstructs all menu signs and exact query lifetimes. In the first test the rank comparisons cover 92,798,976 menu labels across both geometries and menus. A stock LAMMPS control compares 1,024 late-origin rows at .001 and .0005 to discrete recurrence and finds identical enrollment and first-exit ages. The sharp interval computation matches 27,000 exhaustive three-history controls. The fresh follow-up uses independent per-pair margin e-values at identical sample size and leaves the ballistic refined population call open. [Prior art on bounded means by betting](https://doi.org/10.1093/jrsssb/qkad009) · [Native recorder predecessor](https://sciscape.io/p/c385ff15dacd37c048822777aac18bf289056445f5acd2281b6d05757b047f23)
+
+For a later cutoff, derive membership and exit brackets from the stored ranks at the actual origin. Call the limit only if the whole uncertainty band supports it. An open finite interval requires extra observations or a tighter rank menu even when there are many pairs. A closed finite interval still needs a sampling calculation for a population claim. Keep the exact transition or distance evidence when an off-menu call cannot be left open. No native elapsed-time advantage is claimed.
+ A standalone replay reproduces 20 deterministic artifacts and supports the stock-LAMMPS control when supplied with the pinned public runtime. [Run the replay](files/central_rerun.sh) · [Physical and numerical checks](files/author_check.md)
