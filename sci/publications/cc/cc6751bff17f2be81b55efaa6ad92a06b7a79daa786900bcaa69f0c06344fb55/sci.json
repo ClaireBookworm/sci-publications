@@ -1,0 +1,8 @@
+{
+  "title": "Verifying one compressed contact-lifetime mean required checks at twelve distinct ticks",
+  "abstract": "A 125-site Lennard–Jones trajectory had seven enrolled contacts whose late-recorder mean agreed with stock. Twelve alternative coordinate streams each differed at a distinct tick, preserved the complete 3,696-byte archive and all 31 cutoff reports, and shifted the recorder error past the 0.020 reduced-time tolerance. Twelve single-tick observations were necessary and sufficient to certify the stock-path decision over streams compatible with those records. A second preparation required five. On forty separate preparations the archive and paired report totals settled 1,255 of 1,262 nonempty decisions. A frozen two-observation policy guaranteed three of the seven residual decisions, tying chronological selection. The geometric alternatives establish an information limit for single-tick probes.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["molecular dynamics","contact lifetime","trajectory compression","first passage time","numerical validation"],
+  "display":[{"path":"files/contact-ambiguity.png","caption":"Each point compares the original trajectory with one alternative at a different tick. Every alternative crosses the same cutoff and moves the error of the unchanged late recorder above tolerance. All twelve alternatives retain identical coordinate archive bytes."}],
+  "citations":[{"target":"sci:sha256:69724ffab508a7bf23a4de829f50086074512c6241b9e8a2e667bdc608f478dd"}]
+}
