@@ -1,0 +1,11 @@
+{
+  "title": "Chronological frames reach the sign-only first-exit minimum in a held ballistic archive",
+  "abstract": "We tested shared coordinate-frame repair of two post-close first-exit decisions in independent ballistic and returning channel panels. Chronology, a clock order trained on previous exact data, and an adaptive rank-informed reader acquired identical sets of 59 and 43 binary64 frames in the two geometries. A hindsight integer program certified the ballistic minimum of 59 and an integer-verified continuous relaxation bounded the returning minimum between 41 and 43. Both results exclude the prespecified 15 percent saving within the sign-only evidence model. The adaptive reader can advance one decision without reducing the full frame union. Exact two-frame recurrence recovers decisions separately when the full analytic motion law is known. Independent recurrences and stock LAMMPS sentinels verify the numerical inputs. Finite-archive warnings are distinguished from population results.",
+  "keywords": ["contact first exit", "trajectory archive", "frame acquisition", "mixed integer optimization", "molecular simulation"],
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [
+    {"target":"sci:sha256:b93b9bbaa922b30ccccc3562730516a9877f69062f45787e887761a0efb050fa"},
+    {"target":"sci:sha256:c385ff15dacd37c048822777aac18bf289056445f5acd2281b6d05757b047f23"},
+    {"target":"sci:sha256:dce28f2e14c96e9f70a7aa70a0a489547025bd36d01131576ebdc2761f9b2a12"}
+  ]
+}
