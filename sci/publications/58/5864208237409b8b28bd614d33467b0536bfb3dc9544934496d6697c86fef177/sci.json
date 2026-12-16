@@ -1,0 +1,7 @@
+{
+  "title": "A motion bound certifies first contact exits across simulation ranks",
+  "abstract": "A lower-ID observer shortened the capped mean 8 Å contact lifetime by 0.743 ps on a held 500-particle repulsive-fluid path when a partner disappeared from its MPI rank. Force checks and timestep refinement passed. A midpoint visibility bound accounting for motion since neighbor rebuilds predicted the error before dense-coordinate scoring, and the all-rank observer matched all 1,512 held ages. At 11 Å the bound abstained and 117 ages were wrong. A wider halo recovered every age on identical coordinates. Reusing the force halo failed the prespecified 10% CPU-saving criterion.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords": ["contact lifetime", "first passage time", "domain decomposition", "molecular dynamics", "ghost atoms"],
+  "citations": [{"target":"sci:sha256:8462f9bbfd545067e208910a7b3b8e25b0c2e92f42073a11d4ee0bc0168df23a"}]
+}
