@@ -1,0 +1,25 @@
+{
+  "title": "Midpoint timing let small pilots choose how often to save contact snapshots",
+  "abstract": "For the signed mean first-exit error at tolerance 0.020, a midpoint-timed snapshot estimator enabled independent 128-box pilots to select the correct observation interval at both hard-rod temperatures in 64 of 64 repetitions. The raw snapshot estimator left the joint choice open in all 64 paired trials. On an independent planar rotor the midpoint pilots selected all three reference clocks in 63 of 64 repetitions, with one abstention and zero wrong choices. The midpoint allowed 16-tick snapshots at the intermediate rotor temperature where the first saved outside time required eight ticks. The pilot uses a dense reference and production uses ordinary snapshots.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "contact lifetime",
+    "first passage time",
+    "molecular simulation",
+    "snapshot spacing",
+    "numerical validation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:667d608141c8d3b63aabd4438484dc69de496bbe7618b781a6d778e978c73f97"
+    },
+    {
+      "target": "sci:sha256:bf7297572c87532d540454cd558bbd66b7f4aa5508edc119d39ca8671fb6d670"
+    }
+  ]
+}
