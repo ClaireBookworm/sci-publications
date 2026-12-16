@@ -1,0 +1,40 @@
+{
+  "title": "Low-pass filtering reduced edge-connectivity replay differences in two TR3 ReadyNeuro scans",
+  "abstract": "We compared two ways to construct products of cortical BOLD signals: before or after cubic temporal interpolation. An initial uniform-size claim failed in discovery. A frozen filter-control test passed in two untouched source studies. Filtering at0.05Hz reduced median absolute edge-connectivity differences from0.01523 to0.000139 and from0.04718 to0.000172. These are99.09% and99.64% reductions. Exact raw-input reruns and alternative numerical formulas agreed. One temporal uncertainty interval was wide and included zero. This finite-sample processing result does not establish a population effect, identify a neural mechanism, or show that filtering improves biological accuracy.",
+  "keywords": [
+    "ReadyNeuro",
+    "edge functional connectivity",
+    "temporal interpolation",
+    "BOLD",
+    "filtering"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1038/s41593-020-00719-y"
+    },
+    {
+      "target": "doi:10.1038/s41467-022-29775-7"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds003999.v1.0.2"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds008064.v1.0.0"
+    }
+  ]
+}
