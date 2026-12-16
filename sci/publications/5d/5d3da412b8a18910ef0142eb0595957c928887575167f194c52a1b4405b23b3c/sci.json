@@ -1,0 +1,21 @@
+{
+  "title": "Checking contact separation at scheduled refreshes reduced mean lifetime bias by 85.6%",
+  "abstract": "On 96 new Lennard-Jones preparations, waiting for a separated contact partner to become visible added 0.02168 reduced time to the pooled mean first-exit age. Checking the current separation at already scheduled 16-tick refreshes reduced this error to 0.00312 (paired whole-preparation 95% interval 0.00215 to 0.00423) at a 0.020 tolerance. A partner displacement bound classified both fixed-bank decisions before independent stock scoring. The population interval for pure waiting still crossed the margin. All 96 instrumented trajectories and final states matched unmodified LAMMPS continuations.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "contact lifetime",
+    "numerical validation",
+    "first passage time"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2a221dcf90d981044350aa0b8e129513e9016e8f64b8bcc509cd544d2042c332"
+    }
+  ]
+}
