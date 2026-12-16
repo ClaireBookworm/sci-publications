@@ -1,0 +1,11 @@
+{
+  "title": "A valid native force sidecar does not portably replace dense first-exit recording in bulk fluids",
+  "abstract": "A stock LAMMPS callback retained tagged coordinates every eight ticks and a per-site maximum of the applied Langevin force on each block. The resulting position-distance envelopes contained all 277,440 independently scored distances on sixteen new one-rank bulk Lennard-Jones continuations. For a post-close shell-contact first-exit decision at 0.020 reduced time, they certified six of eight dense paths and four of seven nonempty dilute paths without a wrong call. Every open query paid exact fallback, including an empty cohort. Raw output with fallback was 41.9% and 67.1% of full coordinate output in the two geometries. The portable coverage, byte and elapsed gates failed. Independent stock trajectories match all writer coordinates, and off-grid enrollment plus near-threshold clearances explain the remaining ambiguity.",
+  "keywords": ["first exit", "force bound", "LAMMPS", "trajectory archive", "Lennard-Jones"],
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [
+    {"target":"sci:sha256:7c95a5fb0bec8468a4126fa0ca7255918ef8b51862ae531df704e9036c27095b"},
+    {"target":"sci:sha256:252c619cdf571ab4275b264984386bed75d7668e8c890bb16d193d5b5eef2d24"},
+    {"target":"sci:sha256:b93b9bbaa922b30ccccc3562730516a9877f69062f45787e887761a0efb050fa"}
+  ]
+}
