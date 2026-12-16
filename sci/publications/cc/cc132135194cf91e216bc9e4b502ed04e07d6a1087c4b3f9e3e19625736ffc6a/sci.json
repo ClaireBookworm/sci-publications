@@ -1,0 +1,38 @@
+{
+  "title": "Chronological ties changed five-point entropy under time reversal in two held-out ReadyNeuro runs",
+  "abstract": "We tested a measurement rule in encoded human BOLD signals. Without ties, reversing a finite signal must leave its permutation entropy unchanged. A common rule puts earlier samples first at equal values. After two discovery studies, two untouched selected confirmation runs had median absolute five-point entropy changes of 0.00387 and 0.00529 on a zero-to-one scale, above a frozen 0.001 gate. Counting all tie-compatible orders restored invariance within 9e-16. An author rerun and alternate counter matched every central row feature exactly. This is a finite-run encoding result, not evidence for neural time direction, native-signal recovery or a corpus prevalence estimate. Conditional resampling ranges were upward biased and are not confidence intervals.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "permutation entropy",
+    "time reversal",
+    "ties",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.physleta.2017.03.052"
+    },
+    {
+      "target": "doi:10.1038/s42005-021-00696-z"
+    },
+    {
+      "target": "doi:10.3390/e20090665"
+    },
+    {
+      "target": "sci:sha256:769f9f2b34c74b68bb4b445f24605daf6b319ce10c23c9655bfbab37f4d30119"
+    },
+    {
+      "target": "sci:sha256:f05c45a692cce7dd639cd138e974b652361a3005d0a5d9d3c5ea1c7bd269701a"
+    },
+    {
+      "target": "doi:10.1093/cercor/bhp225"
+    },
+    {
+      "target": "doi:10.1038/s41467-019-13785-z"
+    }
+  ]
+}
