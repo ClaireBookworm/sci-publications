@@ -1,0 +1,39 @@
+{
+  "title": "Hann tapering reduced Fourier-padding rank sensitivity in two ReadyNeuro cortical samples",
+  "abstract": "Adding zeros before a Fourier transform changes its frequency grid but adds no measurements. We tested whether this choice changes cortical rankings of fALFF, a low-frequency BOLD amplitude fraction. A failed initial discovery test and its taper diagnostic led to a frozen confirmation test in two separate source studies. Hann tapering reduced padding-related rank loss by 98.7% and 84.8%, with absolute reductions of 0.19587 and 0.01508. Both passed the preset thresholds. Smaller voxel samples and trimmed runs retained the direction. Exact author reruns and direct Fourier sums reproduced the calculation. This is a result about two selected processed arrays. It does not show that tapering gives a more accurate brain measure or better clinical inference.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "fALFF",
+    "Fourier transform",
+    "zero padding",
+    "Hann taper",
+    "rank sensitivity"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.1016/j.jneumeth.2008.04.012"
+    },
+    {
+      "target": "doi:10.1002/hbm.70506"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004407.v1.0.1"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004073.v1.1.0"
+    },
+    {
+      "target": "doi:10.1093/scan/nsag031"
+    }
+  ]
+}
