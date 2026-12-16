@@ -1,0 +1,25 @@
+# Two shared frames certify the hard-rod first-exit reversal
+
+A single shared-frame probe failed the acquisition transfer in the first hard-rod study. A pair of complementary ages, **4 and 8**, was then selected using only the original training boxes and frozen before producing fresh confirmation trajectories. It certified the same material archive error in **eight of eight** replays in both rod geometries. It used median counts of **464.5 and 1,007 frames**, versus **2,238.5 and 2,851** for the weighted complete scan. The savings of **79% and 65%** clear the frozen 25% gate in both systems. [Frozen follow-up](files/method/ghost_exit_rod_two_frame_freeze.md) · [16-rod results](files/data/two/primary-primary-result.json) · [48-rod results](files/data/two/held-primary-result.json)
+
+| Contact-weighted mean early loss | Fresh 16-rod boxes | Fresh 48-rod boxes |
+| --- | ---: | ---: |
+| Exact dense reference | .018116 [.017275, .018970] | .017982 [.017459, .018509] |
+| Shifted archive fill | .021830 [.020958, .022717] | .022386 [.021845, .022930] |
+| Conservative bound with the frame pair | .018993 [.018146, .019855] | .019308 [.018781, .019840] |
+
+All intervals are simultaneous across independent-box totals and contact denominators. Each geometry contributes 16,384 newly prepared boxes. Both controls establish a material .020 reversal in the shifted archive, and the paired frame upper bound clears .020 in each geometry. When age 4 shows a separation, it proves the correction down to that age. Age 8 is checked only when an enrolled contact remains unverified. All proof terms use the earliest verified outside age per contact. This correction remains conservative with multiple departures and returns. [Policy and implementation](files/src/ghost_exit_rod_two_frame.py)
+
+The actual file-backed reader loaded median payloads of **59,456 and 386,688 bytes**, versus **286,528 and 1,094,784 bytes** for the weighted complete scan. Every loaded frame carries all rods, counted once per replay. The probe compared with both complete-scan weighting rules under the same familywise penalty and frame cap. The original one-frame result remains a negative on its separate independent panels. The present result is the prospective test of a revised rule on entirely new boxes. It measures retrieved frame records and omits training, file construction, system-cache traffic and elapsed time. [Two-frame protocol](files/method/ghost_exit_rod_two_frame_freeze.md)
+
+The folded trajectory reference and a separate collision-event solver agree on all contact signs and compact ages in the 32 preselected sentinels. Across the new sentinels the independent solver verifies 13,451 pair collisions and 536 wall reflections, with maximum coordinate discrepancy 2.91×10⁻¹³ and unchanged labeled velocities at all observation ticks. Clean reruns reproduce the frame files, full contact ledgers, check results and paid proof decisions. [Independent events, primary](files/data/two/primary-primary-events.json) · [Independent events, held](files/data/two/held-primary-events.json)
+
+## Why add a second frame?
+
+The first independently generated hard-rod panels already showed the material archive reversal. A single shared-frame policy trained on archive facts cost 2,569 frames against 2,234 for weighted complete scans in the small boxes. It certified zero of eight replays in the larger boxes, while weighted complete scans certified all eight. Complete histories collect more correction per sampled box, which offsets their additional frames. Choosing two ages on the original training boxes adds complementary outside signs. New confirmation boxes provide independent evidence for the revised rule. [Earlier primary panel](files/data/primary-result.json) · [Earlier held panel](files/data/held-result.json) · [Feasibility and training choice](files/data/two/two-frame-feasibility.json)
+
+Both studies use hard rods in a reflecting corridor with exact enrollment, independent event-driven controls and preparation-level inference. Their archive and reads are controlled and file-backed. Related SCI work validates prospective cadence through independent complete histories, and a previous retrospective point probe saved logical pair distances in two reflecting systems. The present two-frame comparison charges whole records and validates a fixed archival repair, with the same physical path on both sides of each contrast. [Single-point distance study](https://sciscape.io/p/679b86ab4bc86c35176095a4ec772d6f7bc263cc3bd08f413724895b2c2252f1) · [Independent rod cadence study](https://sciscape.io/p/667d608141c8d3b63aabd4438484dc69de496bbe7618b781a6d778e978c73f97)
+
+## Reproduce
+
+Run `bash files/central_rerun.sh` with Python 3.12 on Linux. The replay regenerates the training archive from seeds, verifies the two-frame choice, and reproduces both pairs of held studies, all event checks and the paid frame ledgers. The package contains original source, manifests and summary tables. The generated binary64 coordinates are regenerated locally. [Author checks](files/author_check.md) · [Replay entry point](files/central_rerun.sh)
