@@ -1,0 +1,27 @@
+{
+  "title": "Rolling contact enrollments favored a regular eight-tick trajectory",
+  "abstract": "For sixteen contact enrollments spaced 16 ticks apart, a sealed pilot on a periodic pair chose ordinary eight-tick snapshots. A cheaper alternate-cycle clock exceeded the signed mean first-exit tolerance of 0.020 in independent confirmation, even though one enrollment phase met it. Moving one saved phase on the same trajectories reversed the phase-specific errors. Actual ACEMD DCD files on independent physical trajectories verified timestamps, contact status and closed-file sizes. An interacting hard-rod control left the cheaper clock unresolved.",
+  "keywords": [
+    "molecular simulation",
+    "first passage time",
+    "trajectory output",
+    "numerical validation"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5e24597eb6aa6ff867018ba47efbab3e2e38647da34facec66987d792c2f4dc6"
+    },
+    {
+      "target": "sci:sha256:2fae3230b970825b4abdfaf9aa2f6459ca3b59dfa0572363adaf6917415c0cbb"
+    },
+    {
+      "target": "sci:sha256:dce28f2e14c96e9f70a7aa70a0a489547025bd36d01131576ebdc2761f9b2a12"
+    }
+  ]
+}
