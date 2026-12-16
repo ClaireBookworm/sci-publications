@@ -1,0 +1,22 @@
+{
+  "title": "Periodic images produced false contact breaks in a LAMMPS water channel",
+  "abstract": "A stock LAMMPS tracker reported 1,881 oxygen-contact breaks in a held water channel where independently observed coordinates contained 305. At neighbor-list rebuilds, the number of additional periodic images predicted all 1,575 spurious records for pairs that remained in contact. One genuine exit was recorded twice. A shorter neighbor-list skin removed the discrepancy on its own trajectory, with 280 records for 280 exits. A prespecified two-percentage-point change in 16 ps survival was absent on the held path. The result identifies a preflight for tracking distances in small periodic boxes and a limit of validation at a single lag.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "contact survival",
+    "periodic boundary conditions",
+    "neighbor list",
+    "LAMMPS"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:395ccd1dd5c30f3bd3131f0f562049ede2b022ff5ae66c9e0dcd58402df5330a"
+    }
+  ]
+}
