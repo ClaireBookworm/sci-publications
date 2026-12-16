@@ -1,0 +1,25 @@
+{
+  "title": "A velocity bound showed which missing frames mattered for contact lifetimes",
+  "abstract": "In a stationary fluid of 16 colliding hard rods, sparse gap observations predicted a 33.58% overestimate from using occupancy divided by entry rate for the 64-tick capped incident lifetime. The shortcut met the 10% tolerance at 256 ticks on the same trajectories. A chronological collision solver and the Jepsen free-point mapping agreed on every contact over 4,096 independent preparations. A sparse lower bound alone failed its short-cap reading-cost target. In 32 fresh banks, screening sixteen positions and retrieving only interior ticks compatible with an exit gave the short warning in a median of 460 indexed pair reads, versus 1,529 for direct timing. Coarse signs alone cleared the long cap. The result requires a valid speed bound and indexed access for interior retrieval.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "hard rods",
+    "contact lifetime",
+    "first passage",
+    "validation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a6f785d837ffc3d8e3e60354bb51bb6a15e08b634827f600031acb6d10ff4f27"
+    },
+    {
+      "target": "sci:sha256:667d608141c8d3b63aabd4438484dc69de496bbe7618b781a6d778e978c73f97"
+    }
+  ]
+}
