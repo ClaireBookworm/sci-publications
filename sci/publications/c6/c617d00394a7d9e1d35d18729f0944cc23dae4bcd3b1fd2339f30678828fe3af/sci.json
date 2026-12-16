@@ -1,0 +1,22 @@
+{
+  "title": "Checking contact breaks at neighbor-list rebuilds recovered 23 surviving water contacts",
+  "abstract": "In a held two-rank SPC/E channel simulation, a native event logger reported zero surviving contacts at 16 ps. Coordinates saved at neighbor-list rebuilds predicted 23 survivors among 33 initially eligible pair observations. An independent every-step census confirmed the identities and a 13.220 ps underestimate in restricted mean contact time. The sparse check also recovered the first-exit times on a narrower channel across two integration grids. Blanket deletion of rebuild records tied on the selected windows but removed a genuine earlier exit. These finite paths test the scientific consequence of a previously documented periodic-image history error.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "periodic boundary conditions",
+    "contact survival",
+    "restricted mean time",
+    "LAMMPS"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:31fcb6ec30578b6af09e6d2ae2d89c4e3802a0e793d2de0485cca7fb81c06f1e"
+    }
+  ]
+}
