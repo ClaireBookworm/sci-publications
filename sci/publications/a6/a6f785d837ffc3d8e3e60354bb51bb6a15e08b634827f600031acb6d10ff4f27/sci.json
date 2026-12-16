@@ -1,0 +1,22 @@
+{
+  "title": "Sixteen observations per path predicted when occupancy mismeasured contact lifetime",
+  "abstract": "An equilibrium occupancy divided by entry flux estimates an uncapped incident lifetime in a mixing system. In a stationary overdamped harmonic pair, returning to contact between observations can obscure whether the same estimate meets a 10% tolerance for a capped lifetime. A sparse Gaussian bridge check predicted an error above tolerance at a 4 ps cap and within tolerance at 16 ps. Independent timing of 52,624 contacts in 4,096 exact-clock preparations gave paired errors of 35.43% and 3.64%. Both decisions passed their frozen sampling criteria. The 4 ps error interval missed the population error magnitude. Endpoint return alone would falsely warn at 16 ps.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "contact lifetime",
+    "first passage",
+    "Ornstein-Uhlenbeck process",
+    "persistence"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:23bf016685368b9f9b797f0cea79b6a74f11e9e5d84272927831fd0ed152e847"
+    }
+  ]
+}
