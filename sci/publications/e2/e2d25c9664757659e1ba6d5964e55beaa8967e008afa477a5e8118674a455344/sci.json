@@ -1,0 +1,22 @@
+{
+  "title": "Two XTC observations cleared a contact-lifetime estimate that failed at a shorter cap",
+  "abstract": "In 768 independently prepared boxes of a bounded repulsive fluid, occupancy divided by the entry rate overestimated mean capped contact lifetime by 56.83% at 64 ticks and agreed within the 10% tolerance at 256 ticks. A speed-bounded check on indexed compressed XTC positions warned at 64 ticks with 50.19% fewer requested bytes than chronological reading. Two spaced observations after the origin cleared the longer cap with 85.47% fewer bytes than a pilot-selected chronological prefix. The checks allowed for coordinate quantization and were verified against dense double-precision incident timing. The costs cover application reads at a fixed box count.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "trajectory analysis",
+    "contact lifetime",
+    "XTC",
+    "verification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e14a2b33589c4d12263713c3ae93bd4bd88601ce75ebb191de4379b5b0e6791e"
+    }
+  ]
+}
