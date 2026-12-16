@@ -1,0 +1,28 @@
+{
+  "title": "An exact counter resolved two water contact-time decisions left open by a sampled audit",
+  "abstract": "In three independently prepared SPC/E water boxes, a 128-draw online audit classified four of six recording intervals against a 0.32 ps tolerance for mean uninterrupted contact time. A compiled first-exit counter resolved all six at similar CPU cost. A comparison between 200 fs and 50 fs coordinates missed one material 0.327 ps error. Half-step trajectories reproduced five of six cadence decisions. All estimates concern realized paths with independently scored every-step coordinates.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "contact lifetime",
+    "sampling interval",
+    "numerical validation",
+    "SPC/E water"
+  ],
+  "display": [
+    {
+      "path": "files/prefix-audit.png",
+      "caption": "Capped mean contact-time errors from the independent coordinate census at two integration steps, with the sealed sampled intervals on the 1 fs paths."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c617d00394a7d9e1d35d18729f0944cc23dae4bcd3b1fd2339f30678828fe3af"
+    }
+  ]
+}
