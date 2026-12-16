@@ -1,0 +1,8 @@
+{
+  "title": "Saving alternate frames left a contact-lifetime decision unresolved on a fresh fluid trajectory",
+  "abstract": "On a prospectively held 256-particle WCA trajectory, ending contacts at loss of rank visibility shortened their capped mean lifetime by 1.111151 ps. Waiting for visible separation added 0.316960 ps, within a frozen 0.32 ps tolerance. Alternate coordinate frames with verified motion bounds warned on the early rule but placed late excess at 0.316819–0.335888 ps. A matched contiguous prefix settled the same single rule. The predicted complete decision and advantage over a prefix failed to transfer. A retrospective fallback cleared the late rule using 86 omitted atom positions, exceeding its 64-position budget. Independent every-step scoring and force and timestep controls verified the fixed-trajectory comparison.",
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "keywords": ["contact lifetime", "molecular dynamics", "first passage time", "trajectory storage", "physical validation"],
+  "display": [{"path": "files/held-late-excess.png", "caption": "Bounds on mean late-exit error and independent every-step reference values for two 256-site WCA trajectories. The fresh trajectory's alternate-frame bounds span the 0.32 ps tolerance. The third row includes 86 additional positions on that same trajectory."}],
+  "citations": [{"target": "sci:sha256:07260a0437758577e5e90db5ee56e5829b9569eb4392ed46f32e7304c25ee71c"}]
+}
