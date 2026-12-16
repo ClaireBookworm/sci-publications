@@ -1,0 +1,24 @@
+{
+  "title": "Four-second differences retain most local cortical BOLD correlation contrast in two ReadyNeuro runs",
+  "abstract": "Nearby fMRI signals often change together. We tested whether this local pattern remains when we compare changes over four seconds instead of signal levels. Two held-out ReadyNeuro runs retained 92% and 84% of their 6-versus-24 mm cortical correlation contrast. Both passed a discovery-revised 75% threshold and absolute-effect floors. Two-second changes retained only 63% and 58% in a later sensitivity check. The result applies to selected processed arrays. It does not identify a neural cause or a population effect.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD measurement",
+    "spatial correlation",
+    "temporal differencing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:5a61303cce9920cbc3c89bb2aeb05c42844a722cf7deff7d75e0856150ce904d"
+    }
+  ]
+}
