@@ -1,0 +1,7 @@
+{
+  "title": "Checking 119 histories identified two material errors in a contact-lifetime mean",
+  "abstract": "On a held binary-fluid trajectory, 128 draws with probability proportional to the unresolved duration selected 119 distinct contact histories among 7,472. Before independent scoring, the audit warned that extending contacts until a visible exit and ending them on first loss of joint visibility both exceeded a 0.32 ps mean-error tolerance. An every-step census measured opposite errors of +0.618 and −0.605 ps. Uniform sampling settled only one decision. The prepared audit read 902,352 coordinate bytes and passed a paired 10% CPU-saving criterion against a compiled exact stock pass. Preparing the inputs reversed the cost choice for a one-off query. Sampling uncertainty is conditional on the finite trajectory.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords": ["molecular dynamics","first passage time","contact lifetime","probability proportional to size","finite-population auditing"],
+  "citations": [{"target":"sci:sha256:29d96b298126f1fb335072fdc4a2677ba53198f6126bbbb41e99cdb3fd5a1cd0"}]
+}
