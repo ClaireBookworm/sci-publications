@@ -1,0 +1,25 @@
+{
+  "title": "Identical rotor snapshots can conceal incompatible mean contact lifetimes",
+  "abstract": "Two free rotors can exchange their initial angular velocities without changing any labeled position in a 16-tick trajectory archive, total energy or angular momentum. In 256 held two-turn pairs, every ACEMD DCD file agreed byte for byte across assignments, yet mean first-exit time changed from 0.16069 to 0.00487 at tolerance 0.020. A halfway contact sign distinguished one-turn preparations and failed on all two-turn pairs. An early labeled position distinguished both when the unordered velocities were known. In a separate Gaussian velocity control all 1024 archive pairs were distinguishable. An analytic lower bound separates the constructed population means independently of sampling noise.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "temporal aliasing",
+    "first passage time",
+    "trajectory archive",
+    "molecular simulation",
+    "numerical verification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bf7297572c87532d540454cd558bbd66b7f4aa5508edc119d39ca8671fb6d670"
+    },
+    {
+      "target": "sci:sha256:667d608141c8d3b63aabd4438484dc69de496bbe7618b781a6d778e978c73f97"
+    }
+  ]
+}
