@@ -1,0 +1,7 @@
+{
+  "title": "Auditing one contact in 96 detected a mean lifetime error that midpoint checks missed",
+  "abstract": "A periodic contact recorder can miss a departure and return on accurate trajectories. On a thermal reflecting pair with a broad distribution of return times, its 16-tick refresh produced mean first-exit error +0.02486 at a 0.020 tolerance. A midpoint measurement established a lower bound of only 0.01579, although the same test had warned on a fixed-period pair. Auditing 4,096 randomly selected complete contact histories estimated +0.02528 with simultaneous 95% interval [0.02239, 0.02817], using 32,424 extra hidden signs versus 235,154 for the midpoint check. The eight-tick recorder met tolerance. All recorder ages matched independently computed analytic trajectories.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["molecular simulation","first passage time","contact lifetime","sampling bias","numerical validation"],
+  "citations":[{"target":"sci:sha256:5d3da412b8a18910ef0142eb0595957c928887575167f194c52a1b4405b23b3c"}]
+}
