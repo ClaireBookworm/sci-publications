@@ -1,0 +1,11 @@
+{
+  "title": "Random archive phases preserve the contact decision in a thermal disk and reverse it in a channel",
+  "abstract": "A compact first-crossing archive can hide an exit after a contact starts inside a stored block. We tested mean errors in capped first-exit times for two constrained thermal Lennard–Jones pair systems. Dense measurements gave nearly equal means of 0.01822 in a disk and 0.01845 in a channel. Randomizing the phase of a 16-step archive gave 0.01931 [0.01913, 0.01948] in the disk and 0.02160 [0.02135, 0.02184] in the channel, on opposite sides of the 0.020 decision tolerance. A contact-region overlap calculation predicted these decisions before 524,288 independent confirmation paths. Stock LAMMPS at two integration steps verified the trajectories and block readout. Aligning the archive blocks with enrollment recovered every dense first exit. The geometry prediction applies to verified single force-free passages.",
+  "keywords": ["molecular simulation", "first exit", "contact lifetime", "trajectory archive", "observation phase"],
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "citations": [
+    {"target": "sci:sha256:5d3da412b8a18910ef0142eb0595957c928887575167f194c52a1b4405b23b3c"},
+    {"target": "sci:sha256:8f7f5a5115beae9904412c6e904f4c3a793f965df9c2bcc9f62504029e919da0"},
+    {"target": "sci:sha256:8462f9bbfd545067e208910a7b3b8e25b0c2e92f42073a11d4ee0bc0168df23a"}
+  ]
+}
