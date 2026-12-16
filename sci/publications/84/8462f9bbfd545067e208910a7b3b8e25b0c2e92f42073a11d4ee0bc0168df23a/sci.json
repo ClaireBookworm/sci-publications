@@ -1,0 +1,28 @@
+{
+  "title": "A 144 kB archive bounded water contact times at cutoffs chosen after simulation",
+  "abstract": "A table of first crossing times for 13 oxygen-distance thresholds used 143,816 compressed bytes and certified mean capped water contact times within 0.111 ps at every cutoff from 3.20 to 3.80 \u00c5 on a 512-water path. Checking 50 and 200 fs coordinate archives against this table yielded seven correct decisions and one abstention at a 0.32 ps tolerance. Independent every-step distances validated the first exits. At a tighter cutoff, 50 fs output met the tolerance on 29 of 29 smaller preparations. The storage experiment replays dense coordinates and leaves production overhead open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "SPC/E water",
+    "contact lifetime",
+    "first passage time",
+    "simulation output",
+    "error bounds"
+  ],
+  "display": [
+    {
+      "path": "files/contact-radius.png",
+      "caption": "Exact mean contact times and deterministic bounds across oxygen-distance cutoffs on the 310 K held path, with sparse coordinate readouts at the four primary queries."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ffdac73f14cbeffdc6819a78e22bd07cb79c1694ac4d7429cfd24d1d6aba998a"
+    }
+  ]
+}
