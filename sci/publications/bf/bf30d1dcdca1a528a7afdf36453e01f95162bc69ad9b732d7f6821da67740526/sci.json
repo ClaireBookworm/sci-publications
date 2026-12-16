@@ -1,0 +1,47 @@
+{
+  "title": "Cross-fitted phase scaling reduced extreme cortical-change selection imbalance in two TR3 ReadyNeuro scans",
+  "abstract": "ReadyNeuro adds one-second samples to scans acquired every three seconds. Large changes can then be selected mainly by their position inside an acquisition interval. We tested a correction that divides squared cortical changes by the mean change at each of three interval positions. Each mean was fit on the other half of the same run. In two untouched source studies, this reduced the imbalance among the largest tenth of changes by 0.578 and 0.348 on a zero-to-one scale. Conditional within-run 95% intervals were 0.480\u20130.627 and 0.219\u20130.466. Both passed a fixed 0.10 minimum reduction. Two discovery scans also passed. Raw-input reruns and a second implementation agreed. This measures selection in four stored scans, not actual motion detection or independent neural information. The correction may also remove real acquisition-locked effects.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD",
+    "DVARS",
+    "temporal resampling",
+    "phase calibration",
+    "extreme selection"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:adf01d20d81e2e4deaf34a0a6ac950c03573556287172279323c4aa919a510cb"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2017.12.098"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.12.018"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2009.03.014"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2019.01.065"
+    },
+    {
+      "target": "doi:10.1016/j.bpsgos.2025.100567"
+    },
+    {
+      "target": "https://openneuro.org/datasets/ds007135"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
