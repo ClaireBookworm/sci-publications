@@ -1,0 +1,32 @@
+{
+  "title": "Local medians retained more ordinal tie bias than exact means in five ReadyNeuro BOLD runs",
+  "abstract": "Equal encoded MRI values can add a false signed component to counts used to study time direction. We compared two spatial summaries on identical 27-voxel cortical patches: an arithmetic mean and a median. A frozen test passed in five separate source studies. The mean had a 93.4–96.1% smaller reversal-even tie term than the median. Rounding the mean to the original integer bins raised the term again. Exact reruns and a separately coded author check agreed. This is a result about five selected encoded BOLD runs, not evidence about neural time direction or the general quality of either summary.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "spatial median",
+    "quantization",
+    "ordinal patterns",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:769f9f2b34c74b68bb4b445f24605daf6b319ce10c23c9655bfbab37f4d30119"
+    },
+    {
+      "target": "sci:sha256:cf9c6f9359afaf39065990307e34aca65c39c858080f02c536386845252903bf"
+    },
+    {
+      "target": "sci:sha256:f05c45a692cce7dd639cd138e974b652361a3005d0a5d9d3c5ea1c7bd269701a"
+    }
+  ]
+}
