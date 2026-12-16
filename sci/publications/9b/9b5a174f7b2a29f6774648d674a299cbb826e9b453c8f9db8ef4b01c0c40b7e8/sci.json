@@ -1,0 +1,8 @@
+{
+  "title": "Fine XTC coordinates certified 47 of 51 contact-lifetime decisions on one fluid trajectory",
+  "abstract": "A 500-particle WCA mass mixture tested whether a rounded trajectory can certify the errors of two distributed contact recorders without separately saving which contacts existed at each starting tick. Every-tick XTC at 0.0001 nm precision settled both 0.32 ps error decisions at 47 of 51 prespecified radii. At the four remaining radii, three targeted exact contact observations and an earliest-exit comparator each settled zero additional cases. Recording the memberships of the ambiguous starts settled two more in a supplementary comparison. Every-tick binary32 positions settled all 51. All comparisons used one independently prepared fixed trajectory and an every-step stock reference.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords": ["molecular dynamics", "trajectory compression", "contact lifetime", "first exit", "physical validation"],
+  "display": [{"path":"files/held-contact-decisions.png","caption":"Dense early and late recorder errors across 51 contact radii on a fresh WCA mass mixture. The lower panel shows the four unresolved XTC decisions before and after three targeted observations, with the every-tick binary32 comparator."}],
+  "citations": [{"target":"sci:sha256:ba59aed84532779156e008d24eae864af23e51d37b3c75ed23e19898e7375a9c"}]
+}
