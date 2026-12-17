@@ -1,0 +1,31 @@
+{
+  "title": "Longer echoes reduced the ventricular boundary\u2013core cortical correlation contrast in two held-out ReadyNeuro scans",
+  "abstract": "The fMRI signal near a brain fluid space can mix several sources. We tested whether the echo delay changes its correlation with cortex differently at the edge and inside the lateral ventricles. A direction found in two discovery scans was frozen before two new studies were opened. In one selected resting scan and one selected oddball scan, the longer-minus-shorter echo change was more negative at the boundary by 0.198 and 0.083 Fisher-z units. Both passed the frozen 0.05 effect gate. Exact raw reruns and signal-processing controls agreed. Longer time-block uncertainty intervals crossed zero in the oddball scan. This is a result about four selected processed scans, not population reliability, fluid flow or neural causation.",
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.64898/2026.03.19.712948"
+    },
+    {
+      "target": "doi:10.1126/science.aax5440"
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4001078/"
+    }
+  ],
+  "keywords": [
+    "ReadyNeuro",
+    "multi-echo fMRI",
+    "ventricular masks",
+    "cortical correlation",
+    "measurement dependence"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ]
+}
