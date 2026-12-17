@@ -1,0 +1,22 @@
+{
+  "title": "A first-step population check missed a reversal that developed over six steps",
+  "abstract": "A first-drift integral correctly selected a timestep on a held anharmonic trap, where a coarse Langevin splitting reversed angular population log odds to +0.11743 against equilibrium \u22120.04001. A cost-matched direct pilot coupled to an equilibrium-preserving Metropolis trajectory made both timestep decisions. In a designed two-mode trap the first drift retained the equilibrium rank and met a \u00b10.05 log-odds tolerance, but differential accumulation of position variance reversed the ranking after six steps with bias +0.09687. A same-time endpoint check resolves both failures.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:34f1a60ab13b66fea2c9e87a39a0573febee0fc248ed47d74514c985b3adc945"
+    }
+  ],
+  "keywords": [
+    "Langevin splitting",
+    "configurational sampling",
+    "equilibrium populations",
+    "Metropolis correction",
+    "numerical verification"
+  ]
+}
