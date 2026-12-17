@@ -1,0 +1,25 @@
+{
+  "title": "Two adjacent positions recovered a population forecast on an anharmonic oscillator",
+  "abstract": "Two preparations on a held quartic oscillator passed 31 kinetic, coordinate and virial launch checks. At a fixed reporting time, ordinary propagation placed 54.78% and 44.04% outside the same boundary. The source contrast changed by only 0.0025 log odds on halving the timestep (95% interval −0.0087 to 0.0137). A staggered linear forecast retained both majorities and missed a quantitative tolerance of ±0.025 log odds. From two adjacent unrounded positions, the conditional release momentum of the OBABO integrator is known even for a nonlinear force. Four coarse continuation steps recovered 54.70% and 44.08% within tolerance. The forecasts used about 30% of native-step checkpoint continuation cost at equal precision. A full checkpoint using the same four coarse steps achieved comparable cost and accuracy. The method applies here to linked positions with a known force and thermostat, at a specified finite reporting time.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5d73c011aff69f1604aa1bf56ebae79e149c927f2d1783125c17b14b076f48ef"
+    },
+    {
+      "target": "sci:sha256:beadc1cbb5f7f7b1bc1b0785ecfbe95b4966078702895870e306ce65ce68daa3"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "trajectory archives",
+    "conditional momentum",
+    "population verification",
+    "preparation effects"
+  ]
+}
