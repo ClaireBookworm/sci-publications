@@ -1,0 +1,25 @@
+{
+  "title": "An earlier saved frame exposed a population error shared by two restart forecasts",
+  "abstract": "Two forecasts reconstructed from different position-frame spacings on a held coupled oscillator gave 49.01% and 48.37% outside a boundary. Their separation fit a practical agreement band, yet independently implemented ordinary trajectories gave 43.58%. Both forecasts shared a coarse continuation error that also affected a full phase checkpoint. An archive-only check restarted one horizon earlier and compared its predicted rounded population with the actual saved frame. Across 24 prespecified settings on this force it warned in all nine cases with material future error on both reference grids. It also warned in three accurate cases and cleared three whose future accuracy remained unresolved. Applying the earlier error as a quantitative correction left 12 settings materially biased. At fine readout, adjacent frames and four continuation steps qualified; at coarse readout, four-tick spacing with native continuation qualified for both preparations. Numerical timestep refinement also exposed the common coarse-step error.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:39e2bc6cd5a3d0e6779542564b23e1a35620a2107891e5ddc415ddf57d203b3e"
+    },
+    {
+      "target": "sci:sha256:37836accba95a93a20d31332e6f35f4bd169a32838f158bbdcef98dfe9ff7c84"
+    }
+  ],
+  "keywords": [
+    "trajectory archives",
+    "Langevin simulation",
+    "state populations",
+    "timestep refinement",
+    "physical validation"
+  ]
+}
