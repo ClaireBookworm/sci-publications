@@ -1,0 +1,7 @@
+{
+  "title": "Targeted equilibrium samples predicted a shell-ranking reversal before an adaptive simulation ran",
+  "abstract": "In a held three-particle fluid with stronger pair interactions, 24 of 24 independent targeted forecasts predicted that equilibrium favors the outer shell while snapshots at a fixed update stride favor the inner shell. Equal-cost uniform and tagged-shell sampling resolved both signs in 2 and 13 of 24 panels. Independent three-body integration gave outer-to-inner log odds of +0.0630 kBT. Subsequent trajectories gave −0.1930 under equal frame counts and +0.0578 under local-step weighting. Conservative energy scaling, kinetic deciles and a two-temperature energy check passed. The correction met the prespecified ±0.05 kBT tolerance.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords": ["adaptive timesteps","equilibrium populations","physical validation","importance sampling","contact odds"],
+  "citations": [{"target":"sci:sha256:ac70cecbd9822b35ab0204be849fdb73ef3fc7fe4af766dcbf08202459d6c781"}]
+}
