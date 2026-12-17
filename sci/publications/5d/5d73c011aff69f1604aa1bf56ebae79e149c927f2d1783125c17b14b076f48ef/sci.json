@@ -1,0 +1,25 @@
+{
+  "title": "Retiming one saved position frame recovered opposite population decisions",
+  "abstract": "Two Gaussian preparations on a held Langevin oscillator passed all 31 instantaneous checks and had the same law for three regularly spaced position frames, yet independent propagation placed 52.9371% and 45.1658% outside a boundary at the reporting time. Halving the timestep broke exact equality, but the full archive-law divergence still bounds balanced classification error below by 44.9% with 393,216 independent trajectories. Moving the middle frame from tick 80 to 121 left every individual position-frame law equal and recovered both decisions from linked positions at unchanged coordinate count. On a second untuned force with synthetic rounded coordinates, a previously tested 39-step gap and a calibrated 47-step gap both qualified. At the coarsest readout the calibrated schedule required 0.318 and 0.557 times the independent archives of adjacent final frames at matched sampling precision. These results concern linear Gaussian systems and a specified future population.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:beadc1cbb5f7f7b1bc1b0785ecfbe95b4966078702895870e306ce65ce68daa3"
+    },
+    {
+      "target": "sci:sha256:7567eebc3462f25996a8e4d1bd9388a32dc2c24c880fc49b441aaf833bac1c3e"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "sampled observability",
+    "trajectory archives",
+    "population verification",
+    "measurement precision"
+  ]
+}
