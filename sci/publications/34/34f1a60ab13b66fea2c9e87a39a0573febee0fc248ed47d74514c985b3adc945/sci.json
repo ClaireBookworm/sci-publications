@@ -1,0 +1,22 @@
+{
+  "title": "Coarse Langevin steps reversed a nonlinear population while kinetic checks passed",
+  "abstract": "On two nonlinear tethers, coarse OBABO reversed an inner/outer population from exact equilibrium starts while final kinetic means and deciles passed. On the held force, coarse log odds were +0.17797 against equilibrium \u22120.04001. At the same physical time, step 0.1875 restored the equilibrium preference. Exact propagation of a force-matched quadratic reduced coarse log odds by 0.15761 but left a material error and the wrong ranking. A full Metropolis correction recovered the population. A coupled harmonic control variate detected the coarse reversal but its fine-step decision gain failed to transfer at the registered budget.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:be09713605a3daa6143f7004c13e58bb4c99e135ba337f006cb269af2b49fc4d"
+    }
+  ],
+  "keywords": [
+    "Langevin splitting",
+    "equilibrium population",
+    "control variates",
+    "quadratic propagator",
+    "Metropolis correction"
+  ]
+}
