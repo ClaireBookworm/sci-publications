@@ -1,0 +1,28 @@
+{
+  "title": "Weak torque can leave angular populations biased after kinetic-energy checks pass",
+  "abstract": "A scalar thermostat preserved a hidden initial position\u2013velocity correlation long enough to reverse early angular sector rankings in five weakly anisotropic harmonic traps. All total kinetic decile checks passed. Independently seeded direct trajectories confirmed the early reversals, and randomizing the initial velocity direction restores the canonical joint law. At a fixed frequency span of 0.060 the predicted material late axial deficit was ruled out. Calibrated axial kinetic forecasts tied direct sector counts at matched CPU on three held spectra, resolving early errors and abstaining late.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:8720d2089fda3c3bf56d5ac2f47b4c4e8cb9c15183170f8ea6e006d8e4d0f233"
+    },
+    {
+      "target": "sci:sha256:3b15b0e9c9f5e17b55316c6f3de90b5eba9a5ce57157101c9010ec594473b405"
+    },
+    {
+      "target": "sci:sha256:04f43aba1cb1513f9e5d06c8bec568a0d029334702664b5a6c2b9e55ad0afd42"
+    }
+  ],
+  "keywords": [
+    "angular population",
+    "stochastic velocity rescaling",
+    "noncentral force",
+    "finite-time sampling",
+    "equipartition"
+  ]
+}
