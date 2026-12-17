@@ -1,0 +1,22 @@
+{
+  "title": "A weighted Metropolis rejection predicted a coupled trap\u2019s population reversal",
+  "abstract": "A coarse Langevin splitting changed the preferred sector of a held nonseparable trap while both directional velocity second moments, a velocity-sector check and kinetic deciles passed. Independent production gave a log-odds bias of +0.08535 at step 0.75 and +0.00706 at step 0.1875. Using canonical invariance, we accumulated the terminal consequences of one weighted Metropolis rejection over the possible remaining times. This estimate qualified on both held grids. Multiplying the immediate defect by four overestimated coarse log odds by 0.15254. A separate switch experiment traced most attenuation to loss of the initial position displacement\u2019s influence. Weighting gave the narrowest fine-step interval at matched CPU; a complete paired Metropolis pilot made the same setting decisions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e3f1084a456b10a2430cc391b86499c0e759ee5fe0ac852c740efb63001c50eb"
+    }
+  ],
+  "keywords": [
+    "Langevin integrator",
+    "equilibrium populations",
+    "finite-time bias",
+    "Metropolis correction",
+    "coupled Monte Carlo"
+  ]
+}
