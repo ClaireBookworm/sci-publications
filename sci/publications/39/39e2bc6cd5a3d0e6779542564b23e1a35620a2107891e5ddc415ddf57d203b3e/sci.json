@@ -1,0 +1,25 @@
+{
+  "title": "Rounding two adjacent trajectory frames reversed a population decision",
+  "abstract": "Two adjacent rounded XTC frames on a held quartic oscillator placed 50.73% of an inward-prepared ensemble outside a boundary, against an independent ordinary population of 46.18%. The underlying trajectories and force were fixed. Moving the earlier frame four integration steps back at the same precision gave 46.36% at equivalent encoded size. A separately implemented half-step solver qualified this repair for both preparations. On a second force, a preflight using the same rounding-grid origin across each position pair predicted an erroneous 55.08% inward majority before an independent XTC round trip gave 55.15%; ordinary propagation gave 42.94%. Independent additive noise predicted 63.13%. The outward archive error on this force stayed within tolerance. A momentum checkpoint also qualified against the original reference at comparable file size. Eight-step spacing at the coarsest readout retained the correct majorities but left outward quantitative accuracy unresolved against the second solver. These tests use a known separable force, synthetic path ordering and reduced coordinates.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:37836accba95a93a20d31332e6f35f4bd169a32838f158bbdcef98dfe9ff7c84"
+    },
+    {
+      "target": "sci:sha256:5d73c011aff69f1604aa1bf56ebae79e149c927f2d1783125c17b14b076f48ef"
+    }
+  ],
+  "keywords": [
+    "trajectory archives",
+    "XTC",
+    "quantization",
+    "Langevin simulation",
+    "state populations"
+  ]
+}
