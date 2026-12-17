@@ -1,0 +1,28 @@
+{
+  "title": "Initial orbital planes predict a hidden angular population error under scalar velocity rescaling",
+  "abstract": "A scalar velocity thermostat acting with a central force preserves the orbital plane of each trajectory. A joint preparation with individually canonical positions and velocities produced a reversed angular population on a held quartic tether despite passing production kinetic-energy deciles, conservative timestep scaling and a two-temperature potential-energy comparison. An initial-plane forecast gave polar/equatorial log odds \u22120.09979 versus measured \u22120.09761 and canonical +0.04001. Independently rotating each entire replica restored the canonical ranking and met \u00b10.05 log-odds accuracy. A short direct pilot also warned, while the measured axial kinetic energy identified a directional discrepancy.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "stochastic velocity rescaling",
+    "orbital planes",
+    "ensemble preparation",
+    "angular populations",
+    "physical validation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9d2c424e19aa23286d9f1e573cf92f5f8917cf1fa2ca233680256c1f0eaf4ea4"
+    },
+    {
+      "target": "sci:sha256:37712686f9b1c4edfbf9e779daa9d1c88f3d4ec87f51fe7b4e572b1d4db68872"
+    },
+    {
+      "target": "sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"
+    }
+  ]
+}
