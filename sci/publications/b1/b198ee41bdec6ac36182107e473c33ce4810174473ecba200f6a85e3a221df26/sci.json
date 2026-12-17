@@ -1,0 +1,22 @@
+{
+  "title": "The cost of predicting a population correction from part of a Langevin trajectory",
+  "abstract": "Two independent continuations of a common trajectory prefix measure the maximum possible squared correlation between any prefix-based predictor and the terminal population correction. On a held asymmetric Langevin tether, the fine-grid launch explained 33.2% of the variance. A deeper prefix explained 79.1% but already cost 79.1% of a full sample. Simultaneous lower limits on cost at equal precision exceeded 0.80 at every tested cut on both grids, even with free predictor evaluation and optimal uniform nested allocation. Independent production found an outer majority of 57.297% at coarse step 0.75 and a minority of 49.664% at fine step 0.1875 against equilibrium 49.334%. Coarse kinetic controls warned. Full-energy verification qualified the fine grid and cost 0.030 times direct conditioned sampling at equal precision there.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:16969ee117215b0c456996d789ec7a542c06dfe2c355510647478e4fd4e4de7d"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "multifidelity Monte Carlo",
+    "population bias",
+    "verification",
+    "uncertainty"
+  ]
+}
