@@ -1,0 +1,22 @@
+{
+  "title": "The starting population and its numerical correction had different sampling uncertainties",
+  "abstract": "Under a stationary source that retained its configuration with probability 0.97, sampling variance for the initial outer population was inflated 44.44-fold but the variance of the fine-timestep population correction only 1.91-fold. In 1024 equal-population comparisons, treating visits as independent produced 161 false statistical differences; analyzing independent chain means produced 40. Only three and one differences, respectively, exceeded the practical agreement margin. Two local samplers with identical observed x histories but different transverse-coordinate persistence had correction design effects in a ratio of 1.091 [1.044, 1.140], ruling out the registered 20% hidden-coordinate effect. Coverage-aware bounds from a conditional-replica pilot overbudgeted all three correlated kernels; a direct chain pilot qualified for the hold source and left the two local cost margins open. Independent ordinary production gave 56.935% outside at step 0.75 and 49.668% at step 0.1875 against equilibrium 49.422%.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3cd1fe6c27ac5478cc99e2566c3ae81789ed609de48d1eaec45a0227c5b12d9a"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "multifidelity Monte Carlo",
+    "population bias",
+    "verification",
+    "uncertainty"
+  ]
+}
