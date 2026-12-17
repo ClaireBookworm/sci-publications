@@ -1,0 +1,7 @@
+{
+  "title":"One adaptive trajectory reversed a broad shell preference while meeting the error tolerance for neighboring shells",
+  "abstract":"On one stiff harmonic bead in OpenMM 8.6.1 Reference, the same adaptive paths gave a broad shell log-odds error of +0.19808 kBT and a neighboring-shell error of +0.01498 kBT. The paired 95% interval for their difference was +0.15757 to +0.20865 kBT. A forecast based on the bead’s share of squared force falsely warned about the neighboring shells. An independently sealed four-picosecond response forecast predicted both errors within the frozen ±0.05 kBT margin. A short tagged kinetic-temperature estimate tied its threshold calls and left the broad error magnitude unresolved. A fixed native step of 0.003125 ps recovered the broad equilibrium preferences for both stiff and soft beads.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations":[{"target":"sci:sha256:ea605455ea2d06956952d65ee640c00afca129e3d4ba3583cf7b882ff962ab25"},{"target":"sci:sha256:165ef3db3137f7edd50145e1415071f3d0ddfaf4fca4a3995e68221c58d9c7fa"},{"target":"sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"}],
+  "keywords":["adaptive timestep","equilibrium shell populations","Langevin dynamics","kinetic temperature","linear response"]
+}
