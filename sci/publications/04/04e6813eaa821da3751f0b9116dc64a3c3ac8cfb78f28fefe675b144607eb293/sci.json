@@ -1,0 +1,7 @@
+{
+  "title": "Replaying an adaptive step schedule on an independent trimer restored equilibrium shell populations",
+  "abstract": "A native OpenMM 8.6.1 Reference trimer whose forces controlled its next timestep overestimated the equilibrium preference for an outer shell. A second trimer used the identical ordered durations with independent thermal noise and initial conditions. Independent equilibrium integration gave log odds of +0.06300. The two arms measured +0.15269 and +0.04638 across 32 schedule pairs observed at the same physical times. The paired difference was +0.10632 kBT with a 95% interval of +0.08044 to +0.13219. Only the independent recipient met the frozen ±0.05 kBT tolerance. This isolates a contribution from feedback between the evolving state and the integrator schedule.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [{"target":"sci:sha256:79e316d872857f4115c6fe9777dd5d857c5412547b7203250ee781c216394d98"},{"target":"sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"}],
+  "keywords": ["OpenMM","adaptive timestep","equilibrium populations","physical validation","schedule replay"]
+}
