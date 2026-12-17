@@ -1,0 +1,7 @@
+{
+  "title": "A smaller adaptive step restores equilibrium shell preferences on a held power-law tether",
+  "abstract": "An energy and angular-momentum balance forecast two broad equilibrium shell preference reversals with OpenMM Reference adaptive Langevin dynamics, including on a held power-law trap. None of its four prospective magnitude intervals qualified within 0.05 log units. The assumed independence of energy and circularity failed on both wide-ceiling trajectories. Direct pilots at matched nominal force evaluations predicted both deeper-tail magnitudes. Tightening the ceiling from 0.0125 to 0.002 ps restored the inner preference and both population margins on the held trap. A scalar forecast tied the two-variable forecast on that setting. Fixed 0.003125 ps passed on both traps.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [{"target":"sci:sha256:37712686f9b1c4edfbf9e779daa9d1c88f3d4ec87f51fe7b4e572b1d4db68872"},{"target":"sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"}],
+  "keywords": ["adaptive timestep", "shell populations", "Langevin dynamics", "angular momentum", "physical validation"]
+}
