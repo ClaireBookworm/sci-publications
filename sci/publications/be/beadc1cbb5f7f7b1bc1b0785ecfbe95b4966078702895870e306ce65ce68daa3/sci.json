@@ -1,0 +1,25 @@
+{
+  "title": "A warm-up can pass 31 equilibrium checks while position\u2013momentum correlation reverses a later population",
+  "abstract": "On a held quartic Langevin oscillator, all 31 instantaneous configurational, virial and kinetic checks passed after 7.375 time units of warm-up. Three time units later, 51.1441% of prepared trajectories lay outside a fixed position boundary versus 49.6759% of matched canonical trajectories. The paired difference was +0.05874 [0.05559, 0.06188] log odds and survived timestep halving. An equilibrium-matched harmonic projection using the slow position\u2013momentum cross moment predicted 51.1504%, at 0.257 [0.175, 0.376] of optimized direct variance times CPU. Omitting the cross moment gave a minority. Reversing all velocities preserved every static reading yet changed the later majority, with the direction of the contrast switching between two prospectively predicted horizons. Neighboring warm-up snapshots warned; at warm-up 36 the residual preparation difference was within the practical margin.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a730b0c59cc1854af0fdfa253b424a38e93f39e00b90eae5b2b6f9f13b6f71ad"
+    },
+    {
+      "target": "sci:sha256:e0bb3b6ad55994454a4ce034eb479d05fe50dedd70ab42d826adab55ffe77fe2"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "equilibration",
+    "phase-space covariance",
+    "population bias",
+    "physical validation"
+  ]
+}
