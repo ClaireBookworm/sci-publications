@@ -1,0 +1,22 @@
+{
+  "title": "Measuring the canonical population preserves a precision gain, but misses the full cost target",
+  "abstract": "Path reversal can estimate a finite-time population cheaply when its canonical probability is known. We tested the cost of measuring that probability on an independent coupled sextic oscillator with an externally fixed position boundary. Independent Cartesian launches put 48.195% outside after inward preparation and 51.217% outside after outward preparation. Native and half-step grids resolved both ranks within 0.025 log odds. Using 20 independent canonical positions per reversed path took 61.5% and 64.1% of direct-counting CPU at matched precision. The outward comparison against final-kick averaging missed the prespecified 20% saving. For a majority decision, paid reversal and four-look direct counting each resolved all 12 held campaigns per sign. Finite-sample lower bounds on fresh staged reversal power exceeded 96% for both signs, while the cost advantage over four-look counting remained unconfirmed. An auxiliary eightfold timestep diverged on one of 1,048,576 inward launches, a failure reproduced in two coordinate implementations.",
+  "keywords": [
+    "Langevin dynamics",
+    "canonical sampling",
+    "path reversal",
+    "numerical verification",
+    "state populations"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0d422a1e76685f1b8e7c667cddebd48d9ccb4cf2cc41f4e8b6175ad42fedf14b"
+    }
+  ]
+}
