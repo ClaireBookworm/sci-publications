@@ -1,0 +1,7 @@
+{
+  "title": "A balanced launch direction can clear a timestep that misses contact by 6.61 points",
+  "abstract": "On a held coupled well with 50.02% outward launches, shifting the physical reference window to launch falsely qualified a coarse source step at a 2.5-percentage-point tolerance. Outward direction depended on conserved energy. The clock-matched coarse bias was +6.61 points. Across two held wells, shortening the reference only for tagged untouched Gibbs launches reproduced all eight setting choices at median 0.399 of direct and 0.638 of two-level CPU. Tag-free within-band matching preserved the choices but cost 1.644 times two-level verification.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords": ["simulation validation","stationarity","population kinetics","integration timestep"],
+  "citations": [{"target":"sci:sha256:83bf5b30f7ba687950258547c16f4f5eb3ab030a1b62efacd0b2dcc02b1045af"}]
+}
