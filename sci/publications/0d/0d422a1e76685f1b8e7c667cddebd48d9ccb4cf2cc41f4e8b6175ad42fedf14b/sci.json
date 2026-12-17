@@ -1,0 +1,22 @@
+{
+  "title": "Path reversal halves the work of estimating a prepared population on a held oscillator",
+  "abstract": "A reader choosing a simulation timestep may need to know which of two states is more populated after a particular preparation. On a held coupled oscillator, independent Cartesian trajectories gave 47.930% outside for inward preparation and 50.693% for outward preparation. Halving the timestep preserved both decisions within a prespecified tolerance of 0.025 log odds. With a known canonical outer probability, the accepted part of a trajectory and its momentum reversal supply two readings of the same prepared endpoint. A bounded rejection correction recovers the unadjusted Langevin population. At matched precision the reversal estimator used 0.413 and 0.526 times the single-query CPU of fixed counting. Its finite-sample decision rule resolved all 12 campaigns per preparation. For the inward majority alone, a four-look direct audit stopped after 9,557 paths on average and was cheaper. On the near-even outward case, a 90% fresh-campaign power guarantee remains unresolved.",
+  "keywords": [
+    "molecular simulation",
+    "path reversal",
+    "state populations",
+    "Langevin dynamics",
+    "variance reduction"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:4f91d0ba02f60f1f8ee4b24c2f61e4a2e6f9a0d10584d3e49b340258cf087e06"
+    }
+  ]
+}
