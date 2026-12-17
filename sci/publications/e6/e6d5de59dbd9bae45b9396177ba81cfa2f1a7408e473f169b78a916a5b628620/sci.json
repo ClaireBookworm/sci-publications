@@ -1,0 +1,25 @@
+{
+  "title": "A displaced launch reversed a population that passed two kinetic checks",
+  "abstract": "At time 3, a curved-tether Langevin simulation placed 51.2857% of trajectories outside a fixed boundary after a positive one-standard-deviation displacement of the launch position transverse to the tether. A canonical rejection check predicted 49.4185% and both terminal velocity second moments passed. Halving the fine timestep preserved the preparation effect. A paired shift contrast at step 0.375 added to an independently verified fine canonical forecast predicted 51.3636%. The method transferred from development to a held force at both signs, costing 36\u201340% of direct fine production at matched sampling precision. A cheaper 0.75 contrast also qualified at 17\u201319%. Forward tilting separated odd and even components of the displacement response and predicted independent half-shift populations. The check assumes a known launch law.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2389a365c3abec8b303d5f006b2f42b5ab3f4324d73bca817b4a87cc348b4b3f"
+    },
+    {
+      "target": "sci:sha256:e0bb3b6ad55994454a4ce034eb479d05fe50dedd70ab42d826adab55ffe77fe2"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "multifidelity Monte Carlo",
+    "population bias",
+    "verification",
+    "uncertainty"
+  ]
+}
