@@ -1,0 +1,25 @@
+{
+  "title": "Suppressing scalar velocity reversals reduced late angular population bias on a held quartic trap",
+  "abstract": "In a three-coordinate equilibrium simulation, suppressing scalar thermostat sign reversals increased polar/equatorial log odds by 0.06742 (95% interval 0.05970 to 0.07515) on a preregistered quartic trap. Total kinetic-energy deciles passed in both arms. Against independent equilibrium quadrature, the positive-only arm qualified for the late population window and the signed arm had a material deficit by both estimators. Independent raw trajectories left the signed ranking unresolved. The fixed-force intervention corroborates a finite-time sampling mechanism discovered on a harmonic trap. An earlier burn-in forecast tied direct endpoint sampling at matched acquisition cost.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fdea62a90951f8c9f1e50a34d09ab93d6b457684837f6b2eacb389a1d43c8a76"
+    },
+    {
+      "target": "sci:sha256:8720d2089fda3c3bf56d5ac2f47b4c4e8cb9c15183170f8ea6e006d8e4d0f233"
+    }
+  ],
+  "keywords": [
+    "stochastic velocity rescaling",
+    "equilibrium population",
+    "burn-in",
+    "velocity reversal",
+    "finite-time sampling"
+  ]
+}
