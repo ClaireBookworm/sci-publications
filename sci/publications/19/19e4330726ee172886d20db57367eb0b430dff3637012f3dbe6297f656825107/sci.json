@@ -1,0 +1,31 @@
+{
+  "title": "Centering the adaptive force impulse restores physical-time progress on two quartic tethers",
+  "abstract": "Changing the duration of the force impulse in native adaptive OpenMM increased mean progress from 1.81 to 863.37 ps in 262,144 updates on a quartic tether. On a held softer quartic the paired gain was 558.30 ps (95% interval 451.45 to 665.15). Centering recovered the equilibrium shell preference on both, while its absolute population error at the original strength remained unresolved against the frozen ±0.05 kBT limit. A fixed 0.003125 ps step met the population criterion at both strengths. An early tagged-temperature warning caught all 14 slow stock launches on the held system and falsely warned on 15 of the 18 remaining launches.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:165ef3db3137f7edd50145e1415071f3d0ddfaf4fca4a3995e68221c58d9c7fa"
+    },
+    {
+      "target": "sci:sha256:b26d34c262efb0dfd8cae8a03c4e4c4fd0eba10a3061e04604f1f834f3dfff1c"
+    },
+    {
+      "target": "sci:sha256:ea605455ea2d06956952d65ee640c00afca129e3d4ba3583cf7b882ff962ab25"
+    },
+    {
+      "target": "sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"
+    }
+  ],
+  "keywords": [
+    "adaptive timestep",
+    "Langevin integrator",
+    "equilibrium populations",
+    "force impulse",
+    "physical-time sampling"
+  ]
+}
