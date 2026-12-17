@@ -1,0 +1,7 @@
+{
+  "title":"Changing the step after a leapfrog checkpoint changed reported contact by eleven points",
+  "abstract":"A same-step binary checkpoint reproduced uninterrupted OpenMM trajectories. On a held coupled harmonic well, changing the leapfrog step from 0.4 to 0.1 ps without converting the velocity lag lowered reported contact by 10.85 percentage points relative to a correctly phased restart. Four deterministic test launches predicted 10.87 points. A fresh million-history comparison ruled out a material residual error after conversion on the held system. On the discovery oscillator earlier coarse integration had already caused a six-point error, requiring source refinement.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["OpenMM","checkpoint","leapfrog","contact probability"],
+  "citations":[{"target":"sci:sha256:8fd9aabe789a4df040c40bfb62ea09f29248b9d91d524fa01b3e4c87d36f4698"}]
+}
