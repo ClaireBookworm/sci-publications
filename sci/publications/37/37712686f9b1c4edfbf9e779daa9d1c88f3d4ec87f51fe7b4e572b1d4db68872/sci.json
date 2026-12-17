@@ -1,0 +1,31 @@
+{
+  "title": "An adaptive radial force impulse favors radial orbits and reverses shell preferences on cubic tethers",
+  "abstract": "Two radial populations of a canonical cubic tether obey a temperature-independent survival identity. Stock adaptive OpenMM 8.6.1 Reference reversed the broad shell preference and exceeded the deeper population inferred from that identity by 7.68% at the original strength. Supplying actual energies to a microcanonical reconstruction still overpredicted broad shell log odds by +0.09225 and +0.06821 on two strengths. Also supplying angular momentum recovered both measured contrasts within ±0.05. Centering the radial force impulse restored normalized angular momentum, the inner-shell preference and the deeper-tail relation at both strengths. A fixed 0.003125 ps stock setting passed the population criteria. Short angular projections tied direct counting for deeper-tail forecast magnitude at matched native acquisition.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:19e4330726ee172886d20db57367eb0b430dff3637012f3dbe6297f656825107"
+    },
+    {
+      "target": "sci:sha256:b26d34c262efb0dfd8cae8a03c4e4c4fd0eba10a3061e04604f1f834f3dfff1c"
+    },
+    {
+      "target": "sci:sha256:165ef3db3137f7edd50145e1415071f3d0ddfaf4fca4a3995e68221c58d9c7fa"
+    },
+    {
+      "target": "sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"
+    }
+  ],
+  "keywords": [
+    "adaptive timestep",
+    "Langevin dynamics",
+    "angular momentum",
+    "equilibrium shell populations",
+    "central force"
+  ]
+}
