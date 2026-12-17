@@ -1,0 +1,17 @@
+{
+  "title": "Thermal transverse speeds can give the wrong contact lifetime",
+  "abstract": "A central Langevin contact has an exact radial phase representation that retains transverse speed. On a held low-damping trap, refreshing that speed from its thermal marginal after each observation produced mean capped first-exit age 0.018331, while two independent fine Cartesian splittings gave 0.021358 and 0.021374. This crossed the 0.020 warning despite identical first-observation outcomes. A four-observation survivor-phase check classified the held failure and two equivalence controls. On fresh histories of these exposed traps, it matched nine paired full-age decisions at median 0.127 times their CPU. A one-observation version gave the wrong error direction. Exact radial coupling with separately rotating kick frames increased paired timestep-bias variance, favoring shared physical kick frames for scientific verification.",
+  "keywords": [
+    "Langevin dynamics",
+    "first exit",
+    "radial dynamics",
+    "transverse velocity",
+    "survivor selection"
+  ],
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "citations": [
+    {"target": "sci:sha256:6be38ce756dc51c9bad98306aec51c9824c9929d3bfb60dc681f06b883a9ea48"},
+    {"target": "sci:sha256:232d399d771388c8148b94bd660cab2dfa70d48d598a2739773ffb364d922b5b"},
+    {"target": "sci:sha256:bc19a7358eb3463b936b37c0b69a8e2bb0f4e14dbc5c26096bda6d4bd228b95c"}
+  ]
+}
