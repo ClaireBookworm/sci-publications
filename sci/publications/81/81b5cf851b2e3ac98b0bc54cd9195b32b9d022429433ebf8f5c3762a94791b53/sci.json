@@ -1,0 +1,46 @@
+{
+  "title": "Phase-matched cortical AR(1) maps gave lower mean cross-run error in two selected ReadyNeuro samples",
+  "abstract": "We tested whether a map that predicts each cortical BOLD value from its previous value transfers better between resting runs with matching phase-encoding polarity. Three discovery participants and 12 independent confirmation participants had two runs per polarity. The frozen confirmation contrast was 0.01427 normalized mean squared error beyond a scalar-coefficient baseline (95% participant bootstrap interval 0.01132\u20130.01709). All 12 contrasts were positive. These selected released scans support a run-transfer warning, not a causal polarity effect or a neural time constant. Fixed scan order, motion and release processing remain alternative explanations.",
+  "keywords": [
+    "BOLD",
+    "ReadyNeuro",
+    "phase encoding",
+    "autoregression",
+    "cross-run transfer"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for",
+      "code": "3209"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "doi:10.3389/fnins.2022.1051424"
+    },
+    {
+      "target": "doi:10.1038/s41467-019-09230-w"
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02664-4"
+    },
+    {
+      "target": "sci:sha256:363dbea59f56ff61b15910e3cd8e7a3e653c7ea77dfdf919eca958443c97b027"
+    },
+    {
+      "target": "sci:sha256:e66d3e2f6081420e718c4c21d866f5f433736cf503d525a7cd3f354f270c2774"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds004466.v1.0.3"
+    },
+    {
+      "target": "doi:10.18112/openneuro.ds005237.v1.1.3"
+    }
+  ]
+}
