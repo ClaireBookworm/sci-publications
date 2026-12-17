@@ -1,0 +1,22 @@
+{
+  "title": "Thermostat noise limits the value of selecting checkpoints for a later population count",
+  "abstract": "A random checkpoint audit at higher sampling precision resolved a 49.60% late population that a smaller packet had left open. On a new coupled oscillator, selecting checkpoints using both early and late forecasts recovered all four finite-time populations to within \u00b10.025 log odds against independently implemented native and half-step references. Uniform sampling at the same larger budget also qualified. Joint stratification used 0.610 and 0.545 times uniform CPU at matched early precision, but 0.934 and 0.851 at the later time. Two stochastic continuations from each of 131,072 release states per preparation measured the contribution of future noise. For the later inward population the ideal proportional single-continuation variance was at least 0.804 of uniform variance at the adjusted confidence limit, even with a free release forecast. The proposed 20% saving across both reporting times failed.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:1b15ac22ee5d0e4f4b6431af357e248d9351f47822301dd454ecb122024b236d"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "thermostat noise",
+    "stratified sampling",
+    "checkpoint selection",
+    "population verification"
+  ]
+}
