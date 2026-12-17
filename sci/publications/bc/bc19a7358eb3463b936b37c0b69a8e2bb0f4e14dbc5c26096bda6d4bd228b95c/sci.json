@@ -1,0 +1,10 @@
+{
+  "title": "A Gaussian return bound saves first-exit verification work in a deep basin",
+  "abstract": "For a Langevin contact with a known affine inward force region, a Gaussian bound at every numerical force site certifies the expected error of capping selected first-exit histories early. In a held deep-basin preparation, the bounded computation retained a scientific reversal at a .020 warning threshold and used 82.5% fewer force evaluations than the cheapest qualified full comparison. Independent larger histories resolved the coarse endpoint side, and two refined integrators qualified the reference at the fixed .002 observation clock. On a shallow control the certificate saved negligible work, while a position-only stopping rule raised the mean age from .00972 to .02810 and falsely warned. A measured actual-stopping CPU comparison and independently checked force and covariance calculations establish the scope of the savings.",
+  "keywords": ["Langevin dynamics", "first-exit time", "certified early stopping", "Gaussian tail bound", "numerical verification"],
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "citations": [
+    {"target": "sci:sha256:232d399d771388c8148b94bd660cab2dfa70d48d598a2739773ffb364d922b5b"},
+    {"target": "sci:sha256:6be38ce756dc51c9bad98306aec51c9824c9929d3bfb60dc681f06b883a9ea48"}
+  ]
+}
