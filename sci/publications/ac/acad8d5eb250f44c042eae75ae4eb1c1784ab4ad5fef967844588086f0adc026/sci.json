@@ -1,0 +1,50 @@
+{
+ "title": "Between 7-8B language models, held-out fit of fact keys rises with depth on both sides and does not locate matching layers; of three depths, keys carry best at 0.4; Qwen's early keys are poor donors",
+ "abstract": "We ask where in depth the fact representations of separately trained language models correspond, using five 7-8B base models of four families (Qwen2.5, Qwen3, Llama-3.1, OLMo-2, gemma). A fact key is a subject's hidden state at its last token. Labels come from pre-registered tests, most calibrated on planted data. Across a 9 x 9 grid of donor and recipient depths (0.1-0.6 of the layers), held-out rotation fit between models rises with depth on both sides for nearly every pair: of the peaks of interior rows and columns, 77% and 70% sit on the grid's edge (post hoc, 3% on the diagonal), so the argmax of held-out fit does not locate corresponding layers. In mean shares only Llama-3.1-8B peaks inside the grid, and in the two recipients scanned, mutual nearest-neighbour similarity peaks 4-6 layers earlier than fit. In function, a rotated key patched into another model keeps a share of the recipient's own key's effect on the answer (retention). Of three depths, 0.4 carries best: 0.624 at 0.2, 0.862 at 0.4, 0.778 at 0.6, while the rotated key's cosine with the own key keeps rising (not corrected for anisotropy). The early shortfall is mostly the Qwen models' as donors: their 0.2 keys keep 0.329, against 0.810 among Llama, OLMo and gemma (post hoc). A Qwen key taken at 0.3 of its depth keeps 0.764, but the control (other families at 0.3) was not captured; truncation, z-scoring and fitted linear maps from the 0.2 key do not close the gap. Why is not settled. A post hoc token-count slope in Qwen-donor retention at 0.2 did not replicate at 0.4 and largely goes away with the 0.3 key; at 0.6 the same contrast comes from the other families. A probe for erasure of the previous subject token was unclear: in all five models that token stays decodable through 0.6, at 53-65% of its 0.1 excess, and its classes are mostly the prefix words of multi-word names. On map shape, a rescaled ridge map beats the rotation in held-out fit on every pair at every size, as it does when one rotation is the true map; post hoc plants show that a second-order test cannot separate a rotation from a non-orthogonal map under realistic private noise at about 2,400 facts per fold. More fit is not more function: a ridge map that fits the other families' keys better than a rotation adds +0.016 retention, and on the Qwen pairs it fits better than the 0.3 key yet keeps 0.425 against 0.764. Limits: one token position, three depths for function, five models with one run each, first-token outcomes.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "shared representation",
+  "platonic representation hypothesis",
+  "representation transfer",
+  "activation patching",
+  "Procrustes",
+  "layer correspondence",
+  "depth",
+  "token erasure",
+  "cross-family",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:4ef7fc67c811d79f905d30766804509e994054a27ef1b728e699324e747975dd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The paper this one extends: one rotation carries 7-8B fact keys at 0.4 of depth (retention 0.862); its swap, maps, partners, folds and floors are reused unchanged."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap; its protocol (rotation fit on other facts, partner facts, first answer token) is the one every swap here uses."
+  },
+  {
+   "target": "sci:sha256:860627218a874923d467b761ed98d689e6b87260f487bbbcc65c560036b8c6fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our calibrated-CKA test at 7-8B; its 4794-fact key extraction at 0.4 depth is the reference every capture here is checked against."
+  }
+ ]
+}
