@@ -1,0 +1,32 @@
+{
+  "title": "Inserted frames have a larger local-to-distant cortical correlation contrast in two ReadyNeuro rest runs",
+  "abstract": "An fMRI archive can add estimated images between acquired images. In two prospectively held-out ReadyNeuro rest runs acquired every two seconds and stored every second, the local-minus-distant cortical correlation contrast was higher at inserted midpoints by 0.00978 and 0.02137 Fisher-z units. Both passed the frozen 0.005 threshold with positive conditional time-block intervals. Full raw-input reruns and author software checks passed. This is a small finite-array measurement result, not evidence that brain connections change every second or an estimate of archive-wide prevalence.",
+  "keywords": [
+    "ReadyNeuro",
+    "BOLD fMRI",
+    "temporal interpolation",
+    "spatial correlation",
+    "measurement",
+    "sampling phase"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:d1f042b7ff4e599224d78ba48c36cdb3069e6caa796339e81026f1febabc55ba"
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2011.06.078"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0196503"
+    }
+  ]
+}
