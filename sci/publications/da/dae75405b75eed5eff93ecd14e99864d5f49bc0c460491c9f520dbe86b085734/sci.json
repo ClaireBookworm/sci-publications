@@ -1,0 +1,22 @@
+{
+  "title": "Reading more of each trajectory reduced the boxes needed for a lifetime decision",
+  "abstract": "On 7,168 independent boxes of a soft repulsive fluid, occupancy divided by entry rate overestimated the 64-tick capped mean contact lifetime by 66.77% and agreed within 10% at 256 ticks. Whole-box tests valid under optional stopping reached both decisions in all 16 panels. Reading uncertain interior frames reduced short-cap openings from 12.81 to 9.44 boxes on average. Four long-cap observations reduced openings from 301.13 to 256.56 compared with two observations. Mean query-byte savings over the earlier sparse schedules were 8.43% and 8.88%, below the frozen 10% targets. Savings over chronological retrieval were 38.05% and 88.94%.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "trajectory analysis",
+    "contact lifetime",
+    "XTC",
+    "verification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e2d25c9664757659e1ba6d5964e55beaa8967e008afa477a5e8118674a455344"
+    }
+  ]
+}
