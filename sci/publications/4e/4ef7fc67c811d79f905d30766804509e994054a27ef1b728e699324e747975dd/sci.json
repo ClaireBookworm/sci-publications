@@ -1,0 +1,107 @@
+{
+ "title": "One rotation carries fact keys between 7-8B language models of different families, and about half of their effect from smaller models; what it misses belongs to particular entities",
+ "abstract": "We bring together pre-registered tests of when separately trained language models share a representation of facts. The test is a swap: a subject's hidden state at its last token (its key) is taken from one model, mapped into another by an orthogonal rotation fit on other subjects, and patched in. Retention is the share of the recipient's own key's effect on the answer that the rotated key keeps (1 = own key, 0 = random map). Between five 7-8B base models of four families, retention is 0.862 over 18 cross-family ordered pairs. It is as high between each model's top 64 or 16 principal directions (0.875, 0.903 of the projected own key; 0.878 at rank 16 net of the relation template, post hoc). From five 0.36-1.2B models it is about half: 0.506 [0.492, 0.520] against 0.866 for 7-8B donors into the same recipients. Llama-3.2-1B, pruned from Llama-3.1-8B, keeps 0.78, and OLMo-2-1B, trained without a teacher, 0.69. Every small donor keeps more for facts it recalls (post hoc for five). Registered out of sample on OLMo-2-1B, the split holds (+0.11 net of 7-8B donors), but among facts equally well known to other small models its own recall adds +0.048 [+0.014, +0.089]: for this donor, more of the split follows how easy a fact is. No map we tried beat one rotation (local maps, permutations, the residual's linear part, trained stitches), yet it is not sufficient. What it misses belongs to particular entities. Between Pythia-410M seeds, most of the residual is per entity and stable across prompts, and seeds rank entities' displacements alike. Among 7-8B models, a fact's misfit among the three models outside a pair predicts whether that pair loses it (AUC 0.587), but the small models mark those facts only as a trace (AUC 0.52-0.55). In Pythia-160M, a run is closer to its own end than to another run's at step 2000, by about a ninth of the end separation (post hoc). That part follows the initial weights rather than the data order, is not linearly present at step 0, and forms across the end of learning-rate warmup. Readings that did not hold: 'dark memories' are mostly perturbation, and same-facts hub transfer and a step-2000 'shared correspondence' are matched by pivots with no model content. Limits: one site and depth per model, first-token outcomes, six small donors in which size, training tokens and recall move together. The paper reports 24 registrations for the first time and supersedes our earlier synthesis.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "shared representation",
+  "platonic representation hypothesis",
+  "representation transfer",
+  "model stitching",
+  "activation patching",
+  "Procrustes",
+  "cross-family",
+  "scale",
+  "Pythia",
+  "PolyPythias",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:793d48a77df42158929f9271352152a84de31e4df8dc5bcd5b6b0dde7cf001c8",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Our earlier synthesis. Its reading of the small-model swaps as \"something like an index\" is replaced here."
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our replication of the Plato's Key swap; its swap protocol (rotation fit on other facts, partner facts, first answer token) is the one every swap here uses."
+  },
+  {
+   "target": "sci:sha256:860627218a874923d467b761ed98d689e6b87260f487bbbcc65c560036b8c6fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our calibrated-CKA test at 7-8B (registrations 16, 18, 19); its 4794-fact key extraction at 0.4 depth is the input of every 7-8B swap here, and its CKA levels are cited in section 2."
+  },
+  {
+   "target": "sci:sha256:74705976f64c74d8d8b49adce205f1e53854e89254c1c2089c753f2548a16d4e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our correction on Gröger et al.; cited for what our CKA level results do and do not test."
+  },
+  {
+   "target": "sci:sha256:d3f066d74e25f51a1333d96d443fe2fba3c3f67476fd6a73b45905ae982f9b22",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gemma-3-1B's outlier coordinates (registrations 15, 15b); cited in section 7."
+  },
+  {
+   "target": "sci:sha256:a24f7d0412792cc08d83509d2445cd1f352604ea64177c67077347e53a2936de",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Dark memories as perturbation (registrations 04-06); summarised in section 7."
+  },
+  {
+   "target": "sci:sha256:be084f755b90199bec1145e5b6c704ffe4792cc68233409515087cc888967507",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hubs and consensus maps (registrations 26-27b); summarised in section 7."
+  },
+  {
+   "target": "sci:sha256:e8dd4da7336927b43fdfebf6d79db48cffd6f9a195425b3b07d299429047498d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The per-fact account of what separately trained models do not share (registrations 31, 34, 38-44); its seed instability sigma_s and seed ladder are used in sections 3, 4 and 6."
+  },
+  {
+   "target": "sci:sha256:c6fac9e99a1502ebe9e3d1161deaac3bf49cf099f22582173832afe1a8a6931e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The timing of agreement across Pythia runs (registrations 50-56); summarised in sections 4 and 5."
+  },
+  {
+   "target": "sci:sha256:c583658f243df57d10d13d6d9b55a6f330fbb7b00b861962fb46394457db71cd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Entity keys across separately trained models (registrations 57-68); summarised in sections 3 and 5."
+  },
+  {
+   "target": "sci:sha256:0e60b4e2648894fd8138f1c89f594ef462b843f282c5e7d94914f0616934085c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "What Pythia-160M runs keep private from step 2000 (registrations 80-90); its step-2000 keys and results are summarised in section 5."
+  }
+ ]
+}
