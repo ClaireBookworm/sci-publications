@@ -1,0 +1,7 @@
+{
+  "title": "Clock correction recovered the shell ranking but missed the equilibrium tolerance in native OpenMM",
+  "abstract": "In native OpenMM 8.6.1 Reference a sealed forecast predicted a shell-ranking reversal for equal-update snapshots of a three-particle fluid. Independent equilibrium integration gave +0.0630 kBT. Raw counts gave −0.1010; weighting by the upcoming accepted step gave +0.1666, and regular physical-time observations gave +0.1735 on the same 48 paths. Both corrections missed the prespecified ±0.05 kBT tolerance. A constant 0.00625 ps LangevinMiddleIntegrator on 48 new launches gave +0.0613 and met the tolerance. An independent accepted-step clock was validated after a finite-target time inconsistency was observed on two Reference releases.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [{"target":"sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"},{"target":"sci:sha256:ac70cecbd9822b35ab0204be849fdb73ef3fc7fe4af766dcbf08202459d6c781"}],
+  "keywords": ["OpenMM","adaptive timesteps","physical validation","equilibrium populations","observation time"]
+}
