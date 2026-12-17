@@ -1,0 +1,28 @@
+{
+  "title": "Starting-coordinate checks detected a preparation error before its population effect was resolved",
+  "abstract": "On a held curved tether, sorting a transverse displacement's sign across quartiles of the starting x coordinate preserved the canonical marginals of x, residual and velocities. Opposing assignments gave 50.0804% and 49.5154% outside a boundary at time 3. Both terminal velocity moments passed for each source. Cartesian launch deciles and virials warned on both. The signed population difference was +0.02260 log odds [0.01953, 0.02566], leaving the practical threshold of 0.025 and one majority unresolved. In a prespecified broadened zero-mean control, a sample-based coarse paired reset predicted the observed 50.4410% majority at 0.229 [0.169, 0.311] of direct fine variance times CPU. Sorting only high versus low displacements despite identical quartile/sign counts changed log odds by +0.00830 [0.00618, 0.01043], excluding a practically important difference at this tolerance.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e6d5de59dbd9bae45b9396177ba81cfa2f1a7408e473f169b78a916a5b628620"
+    },
+    {
+      "target": "sci:sha256:2389a365c3abec8b303d5f006b2f42b5ab3f4324d73bca817b4a87cc348b4b3f"
+    },
+    {
+      "target": "sci:sha256:e0bb3b6ad55994454a4ce034eb479d05fe50dedd70ab42d826adab55ffe77fe2"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "multifidelity Monte Carlo",
+    "population bias",
+    "verification",
+    "uncertainty"
+  ]
+}
