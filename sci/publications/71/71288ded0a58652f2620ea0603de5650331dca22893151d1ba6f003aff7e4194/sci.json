@@ -1,0 +1,10 @@
+{
+  "title": "Minimax force approximation makes a return certificate cheaper in a quartic basin",
+  "abstract": "A two-sided Gaussian return certificate for discrete Langevin simulation extends affine early stopping to a finite anharmonic slab. A Chebyshev minimax affine force reduces the verified uniform quartic residual fourfold relative to the local tangent at the same radius. In a held deep contact the certificate preserves a scientific reversal at mean first-exit age .020 and reduces force visits 77.3% relative to the cheapest independently qualified uniform comparison. Both tangent certificates save less than 2% against their own full grids. The same rule declines to stop in a separately held shallow contact, where an entry-only shortcut falsely warns. Independent fine references, scalar and OpenMM checks, and an actual-stopping CPU replay establish the scope of the result.",
+  "keywords": ["first-exit time", "Langevin dynamics", "minimax force approximation", "anharmonic basin", "certified early stopping"],
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "citations": [
+    {"target": "sci:sha256:bc19a7358eb3463b936b37c0b69a8e2bb0f4e14dbc5c26096bda6d4bd228b95c"},
+    {"target": "sci:sha256:232d399d771388c8148b94bd660cab2dfa70d48d598a2739773ffb364d922b5b"}
+  ]
+}
