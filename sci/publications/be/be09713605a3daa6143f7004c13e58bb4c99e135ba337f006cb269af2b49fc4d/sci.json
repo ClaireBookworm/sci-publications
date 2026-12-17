@@ -1,0 +1,25 @@
+{
+  "title": "A Maxwellian velocity distribution can coincide with a reversed positional preference",
+  "abstract": "A velocity-direction check that detected a cubic-trap sampling error falsely cleared two correlated-launch Langevin oscillators. At a calculable observation time the full velocity law is Maxwellian while the position covariance still depends on the symmetric initial position\u2013velocity cross-covariance. Independent trajectories in a held oscillator gave early position log odds +0.10051 versus equilibrium \u22120.01942. The later window recovered the correct ranking. A launch-only response calculation discriminated equally strong symmetric and antisymmetric correlations. At matched acquisition and scoring CPU, direct positional pilots made the same decisions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:68ccfeca1a8a4b89f6fcfb52b2592c1213b84c46c3038883c84833d9567cea61"
+    },
+    {
+      "target": "sci:sha256:a7e12268b09f89d3743ff209c418c85a71b26b7b1df37d7cabea270d92604b5e"
+    }
+  ],
+  "keywords": [
+    "Langevin oscillator",
+    "position\u2013velocity correlation",
+    "orientational population",
+    "burn-in",
+    "physical validation"
+  ]
+}
