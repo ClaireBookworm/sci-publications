@@ -1,0 +1,27 @@
+{
+  "title": "Reactive paths omit 58% of directional arrivals on a public two-state toy force",
+  "abstract": "Among equilibrium launches selected by the last visited basin, positive initial velocity and observed first contact with an interface, 12365/21344 on a public two-state tutorial force returned to the starting basin. Such arrivals are absent even from a complete collection of reactive trajectories in both directions. An independent first-contact parabolic barrier forecast predicted 56.40% omitted against 57.93% in native dynamics and 57.60% in independent half-step dynamics. Averaging over a Maxwell velocity predicted 39.23%. A subsequent native-step secant control met the same five-percentage-point accuracy target. Each cohort contained 524288 independent launches.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "transition path sampling",
+    "first passage",
+    "Langevin dynamics",
+    "committor"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f45fbba3d5b9ee2a29f85ffaad5dab1e059e864512c4362c88b1a3249dc36da5"
+    },
+    {
+      "target": "sci:sha256:0c6f2aa63c755ec26b79305fb066b2dba12928a5915b4a736fdeb14ff52c1834"
+    },
+    {
+      "target": "sci:sha256:ca7ba61fa89ba4155a69b68b212782441539d065a12ffb5757d4b1793f390f28"
+    }
+  ]
+}
