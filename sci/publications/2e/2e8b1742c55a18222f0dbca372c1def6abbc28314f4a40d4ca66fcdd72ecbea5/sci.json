@@ -1,0 +1,25 @@
+{
+  "title": "A restart can reveal its velocity convention and still erase first contact",
+  "abstract": "On a held two-stiffness well, checkpoints rounded at 0.1 nm and 0.001 nm/ps identified the velocity convention correctly on 98.44% and 96.46% of sparse trajectories, yet contact probability retained 7.49- and 7.06-percentage-point worst-case errors even given the true writer. Reversing the precision allocation qualified at 2.5 points. Recording one original-side bit at the checkpoint reduced simultaneous outer half-widths to 2.44 and 1.91 points in an independent million-start comparison. Simply moving the quantizer edge to contact reduced mean bias but left the lagged outer half-width at 2.62 points. A rounding-aware sign test bounds wrong writer exclusions while retaining abstentions.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "restart velocity",
+    "rounding",
+    "first passage",
+    "partial identification",
+    "Langevin dynamics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e228fc0541f914cb320e55bac6cbf83b4ee77eb1f4f52d313b4b6ec712444cee"
+    },
+    {
+      "target": "sci:sha256:9f2faf124c56a8d6290d1404cce47c6247a4a85bb9c2f5e6d53e8ed5998779db"
+    }
+  ]
+}
