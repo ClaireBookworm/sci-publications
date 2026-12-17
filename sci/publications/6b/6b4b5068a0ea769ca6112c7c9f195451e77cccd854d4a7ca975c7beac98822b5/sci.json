@@ -1,0 +1,7 @@
+{
+  "title":"Two restart probabilities passed the physical tolerance while their difference failed it",
+  "abstract":"On a held anharmonic well, raw and correctly converted leapfrog restarts individually met a 2.5-point tolerance against physical first reported contact, yet differed by 3.98 percentage points on paired launches. A forecast using sixteen energies and sixteen physical-time phases failed its frozen magnitude-transfer test. A separate million-launch comparison confirmed that both total errors were sub-tolerance. Refining either energy or phase improved the exposed-well forecast; the equal-budget direct rival also failed to clear all comparisons.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["first passage","leapfrog","restart validation","phase sampling"],
+  "citations":[{"target":"sci:sha256:900b9e370525e5e14ca6bbe203d7ffb8bae78ebc8a2ddc8a9c62f2ceea74e497"}]
+}
