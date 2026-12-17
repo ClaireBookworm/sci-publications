@@ -1,0 +1,11 @@
+{
+  "title": "Four-picosecond equilibrium trajectories predicted a shell-ranking reversal on a held OpenMM trimer",
+  "abstract": "Independent equilibrium integration favored the inner shell of a held three-particle fluid by 0.05074 kBT. Native adaptive OpenMM 8.6.1 Reference favored the outer shell when the largest timestep was 0.0125 ps and the force-error tolerance was 0.0001. A four-picosecond equilibrium response calculation predicted a +0.07368 kBT error, above the allowed +0.05, and correctly forecast recovery with a 0.004 ps ceiling. In a separately frozen comparison at the original ceiling, loosening the controller tolerance to 0.0016 also restored the ranking as predicted. Native errors were +0.11441, +0.01714 and +0.01580 kBT. A ceiling-only rule failed the same-ceiling comparison. A retrospective rule based on the number of step changes tied all three threshold calls. Quantitative prediction within 0.05 kBT remained unresolved at the erroneous setting.",
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "citations": [
+    {"target": "sci:sha256:165ef3db3137f7edd50145e1415071f3d0ddfaf4fca4a3995e68221c58d9c7fa"},
+    {"target": "sci:sha256:04e6813eaa821da3751f0b9116dc64a3c3ac8cfb78f28fefe675b144607eb293"},
+    {"target": "sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"}
+  ],
+  "keywords": ["adaptive Langevin dynamics","OpenMM","equilibrium populations","linear response","numerical verification"]
+}
