@@ -1,0 +1,11 @@
+{
+  "title": "Retained history restores a contact lifetime warning lost by the exact equilibrium one-step kernel",
+  "abstract": "For two held harmonic Langevin contacts we compared exact full-phase motion with predictions from a finite history of retained position and velocity. On the strongly coupled contact, the equilibrium one-step retained kernel preserved the first transition and stationary retained covariance but gave restricted mean age 0.013746 instead of the independent Cartesian value 0.025547, falsely clearing a 0.020 warning. One retained lag also falsely cleared and four met the 0.002 practical tolerance. The exact Gaussian retained-history filter and two independent Gaussian rectangle references agreed with Cartesian results. A deterministic common-innovation bound certified longer windows on both forces without observing their lifetimes. These results establish boundary-event sensitivity to omitted phase memory at fixed harmonic physics.",
+  "keywords": ["Langevin dynamics","contact lifetime","Gaussian filtering","restricted mean survival","memory"],
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [
+    {"target":"sci:sha256:3996869831ffdb28b7bfe4f82a762a3c0fe878e5fe05c35d08c854220e4246ef"},
+    {"target":"sci:sha256:d346c7daebaf93afd7dba1abe96d4735f00ac1e2725e97ec376aafa9ba44f200"},
+    {"target":"sci:sha256:f9280a6bcc2de0da01f151b6146d717352c6f0e69c46ca31c32442c7f656df12"}
+  ]
+}
