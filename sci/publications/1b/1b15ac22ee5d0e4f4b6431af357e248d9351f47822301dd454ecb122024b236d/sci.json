@@ -1,0 +1,25 @@
+{
+  "title": "A sparse checkpoint audit recovered a population that two past windows misestimated",
+  "abstract": "Two earlier trajectory windows predicted inward outer-state populations of 47.06% and 46.74% on a held coupled oscillator. Their difference met a \u00b10.025 log-odds tolerance, yet independent half-step dynamics gave 44.00%. Reserving 1 in 32 full phase states by predicted distance to the boundary recovered 44.02% inward and 54.66% outward, within tolerance against two reference grids. Using historical forecasts with a random future residual correction reduced variance but cost 1.63 and 1.71 times a two-frame cross-fitted correction at matched precision with decoded coordinates. On another held force, selecting checkpoints using the current position, momentum and force produced 42.91% and 55.82% at 16 ticks against 42.90% and 55.76% by independent reference. Its variance-times-CPU was 0.494 and 0.424 of uniform sampling. Reusing the same 4624-byte checkpoint packet at 64 ticks left both majority decisions unresolved and lost the cost advantage. These results concern finite-time populations on specified coupled quartic reference dynamics.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:30a8d269c38c90f8f78c7a5a61e0ff5595503752df78d5abcff15cac260a1961"
+    },
+    {
+      "target": "sci:sha256:39e2bc6cd5a3d0e6779542564b23e1a35620a2107891e5ddc415ddf57d203b3e"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "state populations",
+    "stratified sampling",
+    "simulation checkpoints",
+    "prediction-powered inference"
+  ]
+}
