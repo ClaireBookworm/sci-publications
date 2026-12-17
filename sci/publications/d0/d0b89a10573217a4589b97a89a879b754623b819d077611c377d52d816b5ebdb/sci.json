@@ -1,0 +1,21 @@
+{
+  "title": "For a thin contact layer, the side of the entrance can tell more than another occupancy bit",
+  "abstract": "On a held smooth quartic oscillator, 61.97% of trajectories entered a thin layer before the deadline, while four regular reports found only 0.95% inside it. An extra random occupancy bit on each of 128 independent launches failed to warn in all 32 trials. A signed-side bit at the same time warned in every trial, as did using existing signed coordinates. The same random side check warned in only eight trials for the half-line, which has the same continuous first-contact probability. A preceding energy-based reporting-cadence pilot met a 2.5-point error tolerance on six held harmonic and asymmetric spring cases but lost the total-cost comparison to direct model-based verification.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "reporting frequency",
+    "contact probability",
+    "simulation verification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:aabab5a22e77c1acc73933f5462058a6493de3bdf9d0a2695790894c59540b18"
+    }
+  ]
+}
