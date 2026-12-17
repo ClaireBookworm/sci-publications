@@ -1,0 +1,22 @@
+{
+  "title": "A Gaussian thermal-noise audit detected a timestep error in a state population",
+  "abstract": "Increasing a stochastic timestep from h to 8h on a held coupled oscillator changed the 16-tick inward outer population from 45.30% by independent half-step simulation to 46.26%. The signed error of +0.03873 log odds exceeded the prespecified \u00b10.025 tolerance. A harmonic Gaussian control using the same thermal impulses as reserved nonlinear trajectories detected the failure in 24 of 24 campaigns, compared with seven of 24 ordinary paired audits at the same 8,192 paired-continuation budget and zero of 24 intermediate-step refinement audits. The corrected audit required 0.398 times ordinary paired CPU at matched inward precision including parent acquisition. An analytic-only approximation was cheaper and also flagged every inward case. Both 4h populations met tolerance. Established post-propagation kinetic and virial tests detected 8h as well. A separate paired Cartesian comparison resolved the held outward timestep error within tolerance, while development outward remained open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:95fdcdb2ee69c52c990ba1022fb5c7526dec0c240d9ec4db3a3e084d8457f439"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "timestep bias",
+    "state populations",
+    "control variates",
+    "physical validation"
+  ]
+}
