@@ -1,0 +1,22 @@
+{
+  "title": "Physical energy exchange can make a local Langevin check warn more strongly at smaller timesteps",
+  "abstract": "Physical energy exchange across a subsystem boundary gives a first-order energy change at each numerical step. Using it as a Metropolis rejection proxy can produce a finite false population bias as the timestep tends to zero. On a held harmonic network the local check predicted an outer majority of 58.73% at the finest step, against an exact finite-time population of 49.34%. An independently evaluated continuous-time boundary-power correlation predicted a 9.783-percentage-point apparent shift and agreed within one point. The coarsest step reversed the majority despite passing all registered kinetic checks. Subtracting boundary work recovered the population to the prespecified accuracy across all three linear grids. On a separately frozen curved tether, trapezoidal work underestimated coarse bias by 0.393 log odds and the center-displacement correction did not qualify for coarse quantitative agreement. Full-energy verification met the accuracy target at both curved grids and reduced variance times CPU on the fine grid only.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ff7262354eb3233779eca99a12d5fada0ea0dc9730e6e0f404f3e34d3ea49df4"
+    }
+  ],
+  "keywords": [
+    "Langevin integration",
+    "subsystem energy",
+    "boundary work",
+    "population bias",
+    "physical validation"
+  ]
+}
