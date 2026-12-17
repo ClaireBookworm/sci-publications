@@ -1,0 +1,21 @@
+{
+  "title": "A matched position bridge overcounted first contact even with sixteen reports",
+  "abstract": "A matched position-only bridge applied to correlated inertial radius reports gave 82.92% contact with two reports, against a physical reference of 61.43\u201363.23%. With sixteen reports the raw witness count qualified while bridge correction still exceeded tolerance. Summing the single-interval error failed because only the first contact counts. A whole-path excess estimator using a physical crossing-flux bound made 17 of 20 threshold decisions and abstained on three. At the smaller held target with 32 reports the independently powered comparison ruled out material error.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "inertial dynamics",
+    "molecular simulation",
+    "crossing flux"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:db0f579e6477927585d26eece92b7a4f2f5adb022923e31d77ce3864bf370820"
+    }
+  ]
+}
