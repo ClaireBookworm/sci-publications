@@ -1,0 +1,22 @@
+{
+  "title": "Making Langevin paths meet saved force calls but increased population-estimator variance",
+  "abstract": "An exact coupling of two Langevin trajectories stopped 11,168 continuations and saved 13.05% of force evaluations on a held bent channel. At time 15 the coarse step reversed the equilibrium sector ranking and the fine step preserved it. A matched experiment found that histories that met removed 0.000679 from the second moment of the fine-step population correction, while the remaining histories added 0.037049. The per-launch terminal variance rose by 0.036342 (95% interval 0.031209 to 0.041475). At a nominal 12 ms per deployment the coupling delivered 21 of 64 complete correctly priced decisions, versus 36 of 64 with shared noise and the same remaining-time distribution. The interval for the variance-times-CPU ratio was 0.510 to 1.849. The proposed inexpensive verification rule failed its held reliability target.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e8e190cb4b8456c2586c8f7c4e358fd8e4fe1b1de5234e0db029f4806f154d4e"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "population bias",
+    "exact coupling",
+    "variance reduction",
+    "finite-time verification"
+  ]
+}
