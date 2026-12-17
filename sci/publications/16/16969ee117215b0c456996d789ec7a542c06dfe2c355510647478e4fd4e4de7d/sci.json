@@ -1,0 +1,22 @@
+{
+  "title": "An audit could verify a local Langevin approximation and still leave the population ranking open",
+  "abstract": "A partial full-energy audit of a local Langevin approximation classified its fine-step discrepancy correctly in all 64 independent deployments on a held curved tether. Sixty stayed within the CPU price band, while only 14 resolved the population decision. Direct trajectories showed a coarse majority of 63.21% and a fine minority of 49.80% against equilibrium 49.33%. The best audited policy delivered eight complete correctly priced two-grid decisions, versus five for the prespecified direct-coarse, full-energy-fine rule. In a separate 72-panel experiment, lower bounds on the per-launch cost at equal precision ranged from 0.915 to 0.977 of full-only verification even allowing perfect correlation and free selection of a uniform audit fraction. This rules out the targeted 20% gain for this estimator class on the measured implementation.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e0bb3b6ad55994454a4ce034eb479d05fe50dedd70ab42d826adab55ffe77fe2"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "multifidelity Monte Carlo",
+    "population bias",
+    "verification",
+    "uncertainty"
+  ]
+}
