@@ -1,0 +1,70 @@
+{
+ "title": "Two shared codes: untrained networks share an item code, training builds a class code shared across recipes and architectures, and competence grows the class code with no resolved trend in sharing",
+ "abstract": "Agreement between two networks' class structures on shared images mixes two things: the structure of the particular images shown (an item code) and class structure that generalises across images (a class code). A cross-half estimator, which builds one network's class means from half of each class's images and the other's from the other half, removes the item code. Each network's split-half reliability bounds what a pair can share; the ratio is the share of reproducible class code two networks hold in common. On ImageNet-V2 within the basic groups of the BREEDS hierarchy, untrained ResNet-50s agree .918 and untrained ViT-B/16s .961 on the same images, more than 15 trained ResNet-50 recipes (.832). But an untrained ResNet-50 and an untrained ViT agree only .575, so this item code is architecture-specific. On disjoint images untrained agreement collapses (.075, .099) and trained pairs agree far more (+.461 for ResNet-50s, +.269 for ViT-B; pre-registered). Training makes the class code 5.5 to 7.5 times more reproducible. Of the reliability bound, near-identical ResNet-50 recipes share .949, different recipes .928, and ResNet-50 x ViT-B pairs .820 (.858 without MAE). Whether the lower cross-architecture share is specific to patches is unresolved (post hoc: at matched accuracy, patch-based ImageNet-1k classifiers share .90 and convolutional ones .91). Across 31 such classifiers (44-74% top-1 on these images), the reliability of the class code rises with accuracy (Spearman +.81, pre-registered), while the shared fraction (.85-.94) shows no resolved trend (+.17 [-.28, +.54]). A synthetic plant matched to the zoo's reliabilities, with sharing fixed, shows the estimator does not create a rise (null median -.09); the observed +.17 exceeds all 40 null replicates, so a modest real rise is possible (exploratory). Raw alignment rises with competence mainly because the bound rises (post hoc). Huh et al.'s mutual k-NN rises with accuracy (+.92); the overlap expected from neighbourhood class purity alone is as monotone (+.94; exploratory) and carries about 65% of the slope (post hoc), and the overlap beyond purity rises only modestly (exploratory). Same-items alignment scores, untrained baselines and alignment-competence curves should report the two codes separately and read raw alignment against each model's reliability bound. A small tool computes both codes, the bound, the share and the purity null. Tests were pre-registered; exploratory and post hoc results are marked.",
+ "categories": [
+  {"scheme": "arxiv", "code": "cs.LG"},
+  {"scheme": "arxiv", "code": "cs.CV"}
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational similarity",
+  "cross-validated RDM",
+  "noise ceiling",
+  "reliability",
+  "untrained networks",
+  "mutual nearest neighbours",
+  "ImageNet-V2",
+  "BREEDS",
+  "ViT",
+  "ResNet-50",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_codes.png",
+   "caption": "Figure. A: agreement of class structure (rank Pearson of within-unit class-mean dissimilarities, equal unit weights) for untrained (grey) and trained (blue) pairs, from the same 5 images per class or from disjoint halves (5 against 5, averaged over 20 splits on ImageNet and 200 on CIFAR-100). CIFAR-100 ResNet-18s within superclasses (exploratory) and ImageNet-V2 classes within BREEDS basic groups for 15 ResNet-50 recipes and 5 ViT-B models. B: share of the reliability bound (cross-half agreement over the geometric mean of the two networks' split-half reliabilities) by pair type, ImageNet level c, with unit-bootstrap intervals; rows marked * are exploratory per-ViT splits, the others registered; hollow markers are point values for untrained groups, whose bound is too small for an interval. C, D: for 31 ImageNet-1k classifiers (circles convolutional, triangles patch-based), the reliability of the class code (C) and the share of the bound with the 15 ResNet-50 recipes (D; registered reading: unresolved) against top-1 on these images, with Spearman and model-bootstrap intervals. E: mutual 10-NN with the ResNet-50s over all 8,850 images (filled) and the overlap expected from neighbourhood class purity alone (hollow; exploratory)."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": ["uses", "challenges"],
+   "reason": "The Platonic Representation Hypothesis; its mutual k-NN is used, and its alignment-competence trend is re-read on our image set: the class code's amount rises with accuracy while its shared fraction shows no resolved trend, and mutual k-NN tracks neighbourhood class purity."
+  },
+  {
+   "target": "https://doi.org/10.1016/j.neuroimage.2015.12.012",
+   "relations": ["uses"],
+   "reason": "Cross-validated dissimilarity estimates; the cross-half estimator follows their logic."
+  },
+  {
+   "target": "https://doi.org/10.1371/journal.pcbi.1003553",
+   "relations": ["uses"],
+   "reason": "Noise ceilings for representational similarity; the reliability bound plays that role here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2202.00095",
+   "relations": ["supports"],
+   "reason": "Input-space structure inflates CKA and RSA for random networks; here the untrained item code is shown to be architecture-specific, and disjoint images remove it by construction (their deconfounding was not run)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1902.10811",
+   "relations": ["uses"],
+   "reason": "ImageNet-V2 matched-frequency images."
+  },
+  {
+   "target": "https://arxiv.org/abs/2008.04859",
+   "relations": ["uses"],
+   "reason": "BREEDS class hierarchy used for the units."
+  },
+  {
+   "target": "https://arxiv.org/abs/2110.00476",
+   "relations": ["uses"],
+   "reason": "ResNet-50 training procedures A1-A3, part of the reference family (its other recipes are timm's own)."
+  },
+  {
+   "target": "sci:sha256:fd630271b23997529e35cdd9be11c4756b79e52303c30b0481e35f9a9dae00a6",
+   "relations": ["uses", "supports"],
+   "reason": "Our granularity note: its untrained same-items ceiling below the superclass level is identified here as the item code, which supports its low-rank pixel-map account of untrained features."
+  }
+ ]
+}
