@@ -1,0 +1,22 @@
+{
+  "title": "Different checks for coarse and fine Langevin steps resolved a population reversal",
+  "abstract": "A coarse Langevin step reversed the minority angular population on a held curved channel from 47.96% to 51.54%, while a smaller step gave 48.10%. At a fixed budget including estimation of the equilibrium population, exchange-conditioned direct paths resolved the coarse setting and a weighted Metropolis-rejection calculation resolved the fine setting. Their combination was selected on a different force and made all six scientific decisions on the held channel in 64 of 64 trials. Uniform weighting and uniform direct paths made 50 and 24 complete calls. In a fresh-calibration repeat all 64 joint calls met the decision and individual cost gates. A more finely resolved problem-specific quadrature tied the split after the original quadrature failed refinement.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:dd90b2279b4826bcfbccc8fe85ccecb87adb9989cd98064fec7572b31b55bc50"
+    }
+  ],
+  "keywords": [
+    "Langevin splitting",
+    "equilibrium populations",
+    "conditional Monte Carlo",
+    "Metropolis correction",
+    "numerical verification"
+  ]
+}
