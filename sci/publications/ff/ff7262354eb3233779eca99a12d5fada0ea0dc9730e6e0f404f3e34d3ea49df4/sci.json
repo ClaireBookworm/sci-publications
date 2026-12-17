@@ -1,0 +1,21 @@
+{
+  "title": "Rejection-weighted launch selection nearly halved the cost of a Langevin population estimate",
+  "abstract": "On a held two-dimensional channel, a coarse Langevin step reversed the equilibrium sector ranking while a fine step preserved it. Selecting a single continuation from 16 canonical launches in proportion to the numerical rejection probability reduced fine-population variance times CPU to 0.552 (adjusted 95% interval 0.493 to 0.619) of a single-launch check. Against uniformly selecting a positive-weight launch from the same size pool the ratio was 0.354 (0.322 to 0.389). Enumeration of 24,576 full pools measured a 0.01392 reduction in correction second moment at equal conditional means. With a 12 ms price target the weighted pool delivered 56 of 64 complete correctly priced fine decisions. The one-sided 95% lower confidence bound of 0.786 missed the prespecified reliability threshold of 0.80.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:78a8eb71b11f746fef6d6d9d9fdfdb1112dbdcb168520ca0820ae89c5b933169"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "importance resampling",
+    "finite-time population bias",
+    "molecular simulation validation"
+  ]
+}
