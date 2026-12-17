@@ -1,0 +1,22 @@
+{
+  "title": "Skipping one Langevin source step makes restart velocity identification statistical",
+  "abstract": "Two checkpoint velocity conventions require opposite imports on a harmonic restart with an 8.48-point first-contact contrast. Saving every second LangevinMiddle source step instead of consecutive frames makes both conditional position-velocity laws full rank. The optimal equal-prior reader erred in 7.65% of eight-launch batches, above a frozen 5% ceiling even with full precision. Stock OpenMM gave 7.38%. Thirty-two independent pairs cleared the ceiling on the held stride-two case. Longer strides required larger budgets or remained unresolved.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "restart velocity",
+    "first passage",
+    "report stride",
+    "conditional likelihood"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9f2faf124c56a8d6290d1404cce47c6247a4a85bb9c2f5e6d53e8ed5998779db"
+    }
+  ]
+}
