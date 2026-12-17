@@ -1,0 +1,7 @@
+{
+  "title":"Bath displacement predicts restart error, but a midpoint table wastes that information",
+  "abstract":"On a held coupled thermal well, adding bath displacement raises the estimated maximum removable variance of a paired restart error from 10.1% to 31.1%. A midpoint table using the displacement increases variance by 29.1%. In a separate conditional-resampling diagnostic, the best table on the same grid could remove 22.4%; the loss from representative cell values exceeded the loss from binning by 0.1268 [0.1145,0.1391] variance units. A bounded input-selection pilot chose the coarsest acceptable timestep correctly in all six campaigns across two wells and failed the frozen cost gate against direct and two-level pairing.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["conditional variance","molecular dynamics","restart validation","control variates"],
+  "citations":[{"target":"sci:sha256:3b65bece37aba2c0e20a4150d567d9937e5721a1a410c40870dcaadbc3f6c759"}]
+}
