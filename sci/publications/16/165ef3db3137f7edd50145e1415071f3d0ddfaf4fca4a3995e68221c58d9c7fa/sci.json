@@ -1,0 +1,11 @@
+{
+  "title": "Centering the force impulse restored equilibrium shell populations on two adaptive OpenMM trimers",
+  "abstract": "On two three-particle fluids, native OpenMM 8.6.1 Reference exceeded a frozen ±0.05 kBT tolerance for equilibrium shell log odds at regular physical times. The native variable Langevin update multiplied the force by the upcoming step duration. Applying the same force over half of each adjacent step instead reduced the error from +0.12115 to +0.00468 kBT at the original pair strength and from +0.09656 to +0.00272 kBT at the held strength. Each strength used 32 independent paired launches and independent equilibrium integration. The improvement exceeded +0.05 kBT throughout both paired 95% intervals. A displacement identity verified which force impulse acted in each implementation.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [
+    {"target":"sci:sha256:04e6813eaa821da3751f0b9116dc64a3c3ac8cfb78f28fefe675b144607eb293"},
+    {"target":"sci:sha256:79e316d872857f4115c6fe9777dd5d857c5412547b7203250ee781c216394d98"},
+    {"target":"sci:sha256:309b41ba8a2ff95301923629cd71b7a3c2b1ced3c222c94100711b2e614fdc48"}
+  ],
+  "keywords": ["Langevin dynamics","OpenMM","adaptive timestep","force impulse","equilibrium shell populations"]
+}
