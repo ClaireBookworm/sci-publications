@@ -1,0 +1,28 @@
+{
+  "title": "Repeatable OpenMM State reloads can change a recorded first-exit decision",
+  "abstract": "In 64 prepared four-site Lennard-Jones batches on OpenMM 8.6.1 CPU, duplicate portable State reloads with the original seed produced identical paths to each other. Among 63 batches that passed the specified numerical checks, 19 replayed first-exit means crossed the original 0.020 time threshold. Native binary checkpoints reproduced all tested original paths. Two source histories can save byte-identical State XML with the same seed and clock but yield different decisions because the random generator consumed different numbers of steps. This occurred in 22 of 63 qualified controlled comparisons. One original position frame after reload screened every loss of exact replay while overcalling material first-exit mean error. The result concerns realized paths at fixed physical settings.",
+  "keywords": [
+    "OpenMM",
+    "Langevin dynamics",
+    "checkpoint",
+    "first exit",
+    "reproducibility"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7567eebc3462f25996a8e4d1bd9388a32dc2c24c880fc49b441aaf833bac1c3e"
+    },
+    {
+      "target": "sci:sha256:4121affcab37033a3cd29179e25e00ddee98c4c6c545a5c8a8f004757e3143a5"
+    },
+    {
+      "target": "sci:sha256:7c95a5fb0bec8468a4126fa0ca7255918ef8b51862ae531df704e9036c27095b"
+    }
+  ]
+}
