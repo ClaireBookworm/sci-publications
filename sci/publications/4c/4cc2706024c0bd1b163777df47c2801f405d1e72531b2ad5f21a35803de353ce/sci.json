@@ -1,0 +1,31 @@
+{
+  "title": "Nyquist cutoff worsens Hann-window fALFF fidelity in three selected ReadyNeuro runs",
+  "abstract": "A common fMRI measure is the fraction of signal amplitude at low frequencies, called fALFF. ReadyNeuro stores some scans every second although the scanner sampled every two seconds. We compared a Hann-window full-spectrum fraction with one whose denominator stops at the original sampling limit. Against the same stored signal at acquisition-aligned times, the cutoff increased median paired relative error by 2.94 and 7.88 percentage points in discovery, and 7.29 points in one prospectively held-out study. Exact reruns and software controls passed. This is a measurement result for three selected runs and a defined spectral estimator. It does not show which version better measures neural activity or reconstructs the original floating-point data.",
+  "keywords": [
+    "ReadyNeuro",
+    "fALFF",
+    "temporal resampling",
+    "Nyquist",
+    "measurement"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0362fd0d5222168e3cb55b6cfbc4d53bb06dc07de118eb10a9c01551047af9f6"
+    },
+    {
+      "target": "sci:sha256:c2bbe3fc942843aa5cc5641fc41f7dca7e84b7bfc70e09129b0f4870c3d6f525"
+    },
+    {
+      "target": "doi:10.1016/j.jneumeth.2008.04.012"
+    },
+    {
+      "target": "doi:10.1002/hbm.70506"
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0182939"
+    },
+    {
+      "target": "https://github.com/SophontAI/ReadyNeuro/tree/997ce2cfdf57dd0f4ea521c423172ac5f95af87f"
+    }
+  ]
+}
