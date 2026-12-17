@@ -1,0 +1,28 @@
+{
+  "title": "Forking one OpenMM checkpoint made first-exit intervals overconfident",
+  "abstract": "Branches from one native OpenMM checkpoint can receive the same Langevin noise despite distinct configured thermostat seeds and initial velocities. In a prepared Lennard-Jones cluster, one shared stream inflated the variance of panel mean contact first exit 12.67-fold and 9.21-fold relative to 128 independent streams in two held preparations. In the first preparation 51 of 128 panels gave branch-independent confidence intervals wholly below a 0.020 threshold while an independent and refined reference lay above it. With independent streams there was one such false clearance. The other preparation produced 13 false warnings against zero with independent streams. A force- and drag-corrected first-kick check identified the effective stream groups in stock OpenMM CPU. A separate quantitative variance forecast from two branches per parent failed to transfer.",
+  "keywords": [
+    "molecular dynamics",
+    "random streams",
+    "checkpoint",
+    "first exit",
+    "sampling uncertainty"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:855a6b0e622becb974ca5634f3d9943cae1fe33980f00b3738714e14ead93574"
+    },
+    {
+      "target": "sci:sha256:dae75405b75eed5eff93ecd14e99864d5f49bc0c460491c9f520dbe86b085734"
+    },
+    {
+      "target": "sci:sha256:4121affcab37033a3cd29179e25e00ddee98c4c6c545a5c8a8f004757e3143a5"
+    }
+  ]
+}
