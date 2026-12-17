@@ -1,0 +1,28 @@
+{
+  "title": "Matching Langevin noise by time made contact timestep checks more precise",
+  "abstract": "At a fixed budget of 4,096 independent pairs, fine and coarse Langevin paths with noise coupled over the same physical intervals certified the 0.002 mean first-exit equivalence margin in all 32 held Lennard-Jones panels. Same-seed streams consumed at different rates certified 17 panels, and independent noise certified none. The exact damped Ornstein-Uhlenbeck composition and the normalized unweighted sum gave nearly the same result at the tested friction. An independent large reference and stock OpenMM checks supported the comparison at a fixed 0.002 observation clock and a separate 0.020 scientific decision threshold.",
+  "keywords": [
+    "Langevin dynamics",
+    "multilevel coupling",
+    "first exit",
+    "timestep verification",
+    "Lennard-Jones"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:644a390c648486ece56dc2ab480948bcfa341cbc82117e81a1d0e1a81d4c74ff"
+    },
+    {
+      "target": "sci:sha256:855a6b0e622becb974ca5634f3d9943cae1fe33980f00b3738714e14ead93574"
+    },
+    {
+      "target": "sci:sha256:7c95a5fb0bec8468a4126fa0ca7255918ef8b51862ae531df704e9036c27095b"
+    }
+  ]
+}
