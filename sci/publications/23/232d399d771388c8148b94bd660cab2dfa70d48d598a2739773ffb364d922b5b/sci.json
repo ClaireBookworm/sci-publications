@@ -1,0 +1,28 @@
+{
+  "title": "Matching long-time diffusion can leave a first-exit decision wrong at strong damping",
+  "abstract": "In a strongly damped three-dimensional harmonic contact, standard BAOAB gave a capped first-exit mean 0.01272 against an exact 0.02124 at a 0.020 decision threshold. Matching free long-time diffusion still left biased crossings and made a different held preparation falsely warn. The standard kinetic, harmonic configurational and conservative scaling checks passed. A lag-one displacement variance check flagged both coarse variants. An exact free position-and-velocity split and a finer BAOAB grid preserved both exact mean decisions at the same observation clock and agreed within the frozen 0.002 tolerance. An independent Gaussian transition and stock OpenMM phase checks verify the comparison.",
+  "keywords": [
+    "Langevin dynamics",
+    "first exit",
+    "diffusion",
+    "time step rescaling",
+    "harmonic contact"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:6be38ce756dc51c9bad98306aec51c9824c9929d3bfb60dc681f06b883a9ea48"
+    },
+    {
+      "target": "sci:sha256:644a390c648486ece56dc2ab480948bcfa341cbc82117e81a1d0e1a81d4c74ff"
+    },
+    {
+      "target": "sci:sha256:a6f785d837ffc3d8e3e60354bb51bb6a15e08b634827f600031acb6d10ff4f27"
+    }
+  ]
+}
