@@ -1,0 +1,22 @@
+{
+  "title": "A stochastic checkpoint audit exposed a majority reversal that timestep refinement missed",
+  "abstract": "On a held coupled oscillator, noiseless forecasts at coarse and native timesteps gave 42.54% and 42.53% outside a boundary, reversing the 51.31% stochastic reference majority. Retaining the thermostat noise at the original coarse step recovered 51.42% and met a \u00b10.025 log-odds tolerance on both clocks and preparations against two independent reference grids. A paired audit of 8,192 stochastic continuations warned of both large late population errors in all 24 independent pilot campaigns but flagged a smaller confirmed early error in only seven. The planned all-endpoint warning failed. Using within-class outcome variance and a frozen CPU calibration, the same pilots correctly forecast all four 20% cost-reduction decisions for checkpoint selection. These results distinguish a noiseless forecast approximation, same-model timestep error, and uncertainty about a scientific majority.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:80bbd2fd9f612cb5df0d2e8a62bc91a3907f03bcc90f20ad71ff8b095e2eabb7"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "thermostat noise",
+    "stratified sampling",
+    "checkpoint selection",
+    "population verification"
+  ]
+}
