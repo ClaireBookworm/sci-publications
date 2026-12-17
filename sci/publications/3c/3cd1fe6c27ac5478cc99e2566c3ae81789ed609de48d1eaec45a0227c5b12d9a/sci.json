@@ -1,0 +1,22 @@
+{
+  "title": "A population check kept its cost advantage when it had to buy equilibrium starts",
+  "abstract": "A full-energy check that selectively completes trajectories predicted the fine-step equilibrium population decision on a held nonlinear mixture tether. With independent canonical positions and one momentum per position, relative CPU at matched precision was 0.643 [0.616, 0.671] for component draws and 0.695 [0.668, 0.724] for inverse-CDF draws. Charging acquisition did not reverse the advantage for either source. Four fresh momentum draws per position further reduced sampling cost. Retaining the initial velocity increased intracluster correlation by 0.111 and 0.122. Even with the resulting deterministic proposal cached, retaining velocity cost 1.075 [1.022, 1.131] times refreshing it for rank-preserving draws; the component-draw comparison remained unresolved. Independent production measured an outer population of 55.498% at step 0.75 and 49.096% at step 0.1875 against equilibrium 48.783%.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:4f5a396066c483cd1aab59c8589deae672b46c64c3b18df092f13e79a1df7caa"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "multifidelity Monte Carlo",
+    "population bias",
+    "verification",
+    "uncertainty"
+  ]
+}
