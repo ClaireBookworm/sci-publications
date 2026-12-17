@@ -1,0 +1,21 @@
+{
+  "title": "A position bridge can match both reports exactly and double short-time contact",
+  "abstract": "For stationary inertial harmonic motion, a position-only Ornstein\u2013Uhlenbeck bridge can match the exact joint law of adjacent archived positions yet predict 35.29% spherical contact against 18.00\u201319.46% for the true physical trajectories. At fixed sphere size its short-lag contact probability approaches twice the true value. A crossing-flux and free-sphere check gave two correct warnings, one clearance and one abstention in a fresh friction regime. Independent trajectories resolved the borderline effect within 2.5 points. A third report detected memory but could not identify which targets suffered material contact error.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "Langevin dynamics",
+    "crossing flux",
+    "simulation verification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d5e91b83a5af40a42d52841e126571e58ed7b6b24ad2f69922ae31d56fdc4d96"
+    }
+  ]
+}
