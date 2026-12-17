@@ -1,0 +1,22 @@
+{
+  "title": "An exact trajectory propagator can miss a majority of first contacts between reports",
+  "abstract": "An exact propagator can give the wrong first-contact majority when contacts are counted only at saved times. In a held harmonic pair, final occupancy was 39.81% while a continuous first-passage reference enclosed 67.39\u201367.42%. A one-bin return bound identified the reversal and cleared a distant control. On a held spherical contact, the published first-passage probability was 67.63% versus final occupancy of 16.98%. The bound warned of material error but left the majority unresolved and cost more than exact verification. At 256 reports the spherical majority recovered while the missed probability still exceeded 2.5 percentage points.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "simulation verification",
+    "Brownian motion",
+    "contact probability",
+    "reporting frequency"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:92ee9b800b61de7146d33ab78fde20e769ff1b0804af0887ec9f25e469263c2e"
+    }
+  ]
+}
