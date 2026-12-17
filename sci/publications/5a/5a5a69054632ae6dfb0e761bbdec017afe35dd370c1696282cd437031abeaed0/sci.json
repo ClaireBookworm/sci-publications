@@ -1,0 +1,25 @@
+{
+  "title": "One sparse trajectory can identify a restart convention that changes first contact",
+  "abstract": "Two velocity conventions produce identical checkpoint fields but opposite 6.87-point errors in first-contact probability on a two-stiffness well. Saving every second LangevinMiddle step hides an intermediate position. Reconstructing that position under each proposed writer gives the conditional transition likelihood. A sequential test on a single connected trajectory chose the correct import on 98.11% of lagged and 97.52% of centered paths using about nine reported intervals on average. The probability of ever issuing a wrong choice is bounded by 5% given the initial record under the specified model. Stock OpenMM replicated the choice rates and distinguished two fixed starts with identical exported fields and opposite physical crossing verdicts.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "restart velocity",
+    "first passage",
+    "sequential likelihood",
+    "report stride"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9606dbfbacff6dc45e6fdcb3d026f45cb14f2a8e7da0c0f95b0d7ba8dc718f97"
+    },
+    {
+      "target": "sci:sha256:9f2faf124c56a8d6290d1404cce47c6247a4a85bb9c2f5e6d53e8ed5998779db"
+    }
+  ]
+}
