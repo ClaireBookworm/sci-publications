@@ -1,0 +1,25 @@
+{
+  "title": "Timing accounted for 20 of 21 extra population decisions from selective continuation",
+  "abstract": "A selective full-energy check of a Langevin population made 234 correct decisions in 256 fine-grid deployments under a 24 ms CPU allowance, compared with 213 for always finishing the full-energy correction. Completing all trajectories to their original quotas without a deadline yielded 256 and 255 correct decisions. Thus avoiding deadline losses accounted for 20 of 21 additional paid calls. The selective check cleared the registered 80% reliability floor. Its gain of 8.20 percentage points fell short of the required 12.5, with an upper one-sided 95% bound of 12.83. On fresh scheduling trials, increasing the full estimator\u2019s clock reserve removed all overruns but left 18 population rankings unresolved. Ordinary production measured 57.006% and 49.661% outer populations at coarse and fine steps against equilibrium 49.334%. Use step 0.1875 on this held tether. All comparisons concern the measured CPU and fine-grid verification workloads.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f95805fbcc464cbcc435ee264ff4c23d79187ad22e1f931ed81ef0624399cfbc"
+    },
+    {
+      "target": "sci:sha256:a2d9c8e17eada9b9443b9e4a6f3504a6d9bce697ce2e167e400daea2e046f8c3"
+    }
+  ],
+  "keywords": [
+    "Langevin simulation",
+    "multifidelity Monte Carlo",
+    "population bias",
+    "verification",
+    "uncertainty"
+  ]
+}
