@@ -1,0 +1,20 @@
+{
+  "title": "Earlier position predicts when displacement preserves directional contact in a held Langevin well",
+  "abstract": "With the same entrance slab, force and future clock, previous-displacement direction produced a +0.03-point contact error in a left-history group and a \u22124.18-point error in a right-history group. A frozen Gaussian forecast conditioned on the earlier observation predicted +0.03 and \u22124.05 points. Reweighting only the starting-position histogram falsely warned for the left group. Each reference used 524288 independent slab launches per cohort and exact Langevin transitions. The tested selector is one past position.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "directional first passage",
+    "trajectory selection"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a414ec3ad9612f74bf442fff3dae5ad6fb005a26aa7dadfe6ce84c7b0a452ef2"
+    }
+  ]
+}
