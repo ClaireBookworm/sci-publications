@@ -1,0 +1,24 @@
+{
+  "title": "Orbital return can reverse the effect of waiting between velocity redraws",
+  "abstract": "On a weakly anharmonic central tether, waiting 30 updates between velocity-direction redraws restored the equilibrium polar preference. Doubling the delay reversed it. A harmonic orbit predicted both rankings while a straight-line approximation missed the return. A thermostat intervention on a second tether shifted log odds by +0.01353 but left the full-bath ranking unresolved. On a held quadratic\u2013sextic tether an angular-correlation forecast with a 0.006 log-odds allowance made three supported decisions and three abstentions. It tied a fixed 0.010 buffer and gave up one correct unpadded call while avoiding one unsupported call.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3b15b0e9c9f5e17b55316c6f3de90b5eba9a5ce57157101c9010ec594473b405"
+    },
+    {
+      "target": "sci:sha256:8720d2089fda3c3bf56d5ac2f47b4c4e8cb9c15183170f8ea6e006d8e4d0f233"
+    }
+  ],
+  "keywords": [
+    "central force",
+    "thermostat",
+    "angular population",
+    "stochastic velocity rescaling"
+  ]
+}
