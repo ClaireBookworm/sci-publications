@@ -1,0 +1,22 @@
+{
+  "title": "A paired trajectory audit detected a false population majority on a new force",
+  "abstract": "On a prospectively held anharmonic oscillator, a Gaussian forecast placed 52.18% of the inward-prepared population outside a boundary at the coarse timestep and 51.58% at the native timestep. Independent Cartesian dynamics gave 48.19% and 47.73%. The same-model coarse versus half-step population error was +0.01849 [0.01403, 0.02294] log odds, inside the prespecified ±0.025 tolerance. A pilot of 8,192 paired trajectories detected the incorrect inward majority in 10 of 12 coarse and 11 of 12 native campaigns. It resolved the correct native outward majority, 50.81%, in only one campaign. In the preceding calibration experiment, separately estimating the Gaussian residual cost 4.68 times ordinary paired dynamics at matched outward timestep-difference precision and abstained in all twelve campaigns. Absolute population errors can cancel in timestep comparisons. Directly checking the majority exposed that failure on a new force, with limited resolution near an even split.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a6dce7529d0f3daaa7ad2f2cf001b8c55fad1c5503c1ae60aa1c78710848dcdc"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "state population",
+    "timestep convergence",
+    "control variates",
+    "numerical verification"
+  ]
+}
