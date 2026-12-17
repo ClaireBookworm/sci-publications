@@ -1,0 +1,11 @@
+{
+  "title": "An observed nonlinear kick preserves exact retained filtering while coarse splitting loses the contact warning",
+  "abstract": "A nonlinear velocity kick can preserve the conditional Gaussian representation of hidden phase when its observed impulse uniquely identifies the hidden displacement. On a held relative-quartic contact, the retained filter and full Cartesian simulator agree on the same coarse split and both falsely clear a 0.020 warning near 0.00994. Independent refined Cartesian compositions warn at 0.033289, and eight steps per report recover the warning. Erasing history at that refined step gives 0.010729 and falsely clears again. A harmonic forecast screened the refined history failures cheaply, but failed to attribute the coarse revealed case to splitting. A hidden-only quartic breaks the Gaussian premise, while exact-moment projection remained within the practical age tolerance on its held force.",
+  "keywords": ["Langevin dynamics","conditional Gaussian filter","first-exit lifetime","splitting error","hidden nonlinear force"],
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [
+    {"target":"sci:sha256:90481a14f1e865ad1100b70c37dc7c32e6113e7202975ee4daf98109c5141153"},
+    {"target":"sci:sha256:3996869831ffdb28b7bfe4f82a762a3c0fe878e5fe05c35d08c854220e4246ef"},
+    {"target":"sci:sha256:d346c7daebaf93afd7dba1abe96d4735f00ac1e2725e97ec376aafa9ba44f200"}
+  ]
+}
