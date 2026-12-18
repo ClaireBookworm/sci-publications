@@ -1,0 +1,50 @@
+{
+ "title": "Between 7-8B language models, a neighbour-mean map transfers fact keys far worse than one rotation at similar alignment",
+ "abstract": "Between five 7-8B language models, a map that predicts a fact's hidden state as the mean over its nearest neighbours transfers that state far worse than one global rotation, although both are about equally aligned with the target. This matters because rising agreement of local neighbourhoods across models has been read as convergence of local structure (Gröger et al. 2026), yet similarity scores cannot say which structure a model that reads the representation uses. We use the key swap of Plato's Key: a subject's hidden state at its last token (its key) is taken from one model, mapped into another, and patched in; retention is the share of the recipient's own key's effect on the first answer token's log-probability that the mapped key keeps (1 = own key, 0 = random map). Over 18 ordered cross-family pairs (pre-registered), the neighbour-mean map, which averages the recipient's keys for a fact's 32 nearest donor-space neighbours, has cosine 0.52 with the own key against the rotation's 0.56 (0.43 against 0.50 centred on the relation), but keeps 0.37 [0.36, 0.38] against 0.86 [0.85, 0.87], below the rotation in all 18 pairs. Shared answers do not explain the gap, rescaling to the rotation's norm recovers 0.07 of it, and adding the neighbourhood's residual structure to the rotation gains only +0.011. Holding the rotated key's part along the own key fixed and replacing only the direction of its orthogonal part, the neighbour map's direction costs 0.34 of retention (0.68 of the gap) and another row's residual about the same, while removing that part, which also halves the norm, costs only 0.03: most of the cost is that of carrying a wrong part. Flipping the sign of the rotation's own orthogonal part, at unchanged alignment, norm and per-direction energy, drops retention to 0.11 [0.10, 0.12], so the recipient reads it with its sign; halving it raises retention above the rotation's, to 0.93, in all 18 pairs, so it is too long relative to the part along the own key. At equal alignment, a retrieval margin among the 4794 stored keys does not predict these costs. Only one local map was swapped; a locally linear embedding comes closer at the key level and is untested, so this is a result about neighbour averaging, not local structure in general. Limits: one site and depth, first-token outcomes, five models with one run each.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "shared representation",
+  "platonic representation hypothesis",
+  "representation transfer",
+  "activation patching",
+  "Procrustes",
+  "local neighbourhoods",
+  "associative memory",
+  "crosstalk",
+  "cross-family",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:4ef7fc67c811d79f905d30766804509e994054a27ef1b728e699324e747975dd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our paper on one rotation between 7-8B models: its swap, rotation, partners, folds and floors (retention 0.862 over 18 cross-family pairs at 0.4 of depth) are reused unchanged, and every arm here is compared with it."
+  },
+  {
+   "target": "sci:sha256:860627218a874923d467b761ed98d689e6b87260f487bbbcc65c560036b8c6fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our calibrated-CKA test at 7-8B; its 4794-fact key extraction at 0.4 depth is the reference every job here re-checks."
+  },
+  {
+   "target": "sci:sha256:74705976f64c74d8d8b49adce205f1e53854e89254c1c2089c753f2548a16d4e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our correction on Groger et al.; it states what their calibrated global-versus-local claim is, which this paper does not test."
+  }
+ ]
+}
