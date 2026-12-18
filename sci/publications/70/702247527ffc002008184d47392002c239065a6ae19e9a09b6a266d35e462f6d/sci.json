@@ -1,0 +1,21 @@
+{
+  "title": "Selective launch integration resolves opposite rotor restart decisions at lower cost",
+  "abstract": "On a held rotor, two preparations with identical centered thermal marginals and a 1/16 speed\u2013distance band match probability have late restart effects of \u22123.83 and \u22120.61 percentage points, on opposite sides of a 2.5-point tolerance. Analytic stiffness bounds and integration restricted to ambiguous launch arms recover the direct paired decisions. Against verified direct velocity Verlet the selective approach used 32\u201333% and about 11% of operating CPU. Independent grids and integrators agreed on all tested events.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "molecular dynamics",
+    "restart",
+    "velocity Verlet"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:e654221d5023efea3f2ef314328bea7b3212babf10983cebe877ce509464e51f"
+    }
+  ]
+}
