@@ -1,0 +1,25 @@
+{
+  "title": "Selecting inward-moving launches changes which harmonic timestep meets a first-contact tolerance",
+  "abstract": "At a fixed harmonic force and source timestep, 90,361 launches reached the origin by 0.88 ps. Among all 523,721 exterior launches the equilibrium contact error was \u22121.84 [\u22122.16, \u22121.53] percentage points. Among the 261,908 already moving inward it was \u22123.70 [\u22124.18, \u22123.22]. The same 2.5-point tolerance therefore accepts the timestep for the first population and rejects it for the second. Both errors were predicted before acquiring 512 OpenMM checkpoints. The raw velocity variance passed the 2% baseline.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "equilibrium sampling",
+    "molecular dynamics",
+    "LangevinMiddle",
+    "child selection"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:702247527ffc002008184d47392002c239065a6ae19e9a09b6a266d35e462f6d"
+    },
+    {
+      "target": "sci:sha256:9f2faf124c56a8d6290d1404cce47c6247a4a85bb9c2f5e6d53e8ed5998779db"
+    }
+  ]
+}
