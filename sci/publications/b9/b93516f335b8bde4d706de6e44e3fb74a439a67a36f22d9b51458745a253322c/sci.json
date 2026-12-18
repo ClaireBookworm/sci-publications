@@ -1,0 +1,105 @@
+{
+ "title": "Choosing a layer to stitch is depth matching in ImageNet classifiers and Pythia, and most raw stitching recovery in Pythia is token identity",
+ "abstract": "Which layer of one network can feed a given layer of another, and do representational similarity scores find it? Plato's Key reported that layers chosen by mutual k-NN similarity transfer function poorly between language models (4.5%). We stitched layers with ridge affine maps in four pre-registered studies: ResNet-50s and ViT-B/16s on ImageNet-V2 at the same depth (72 cells), across ViT blocks (24 choice problems), across ResNet-50 and ViT (32), and between Pythia-70m, 160m and 410m on wikitext (36). In every setting the donor layer that transfers best is set by relative depth, plus a fixed offset when the networks differ: a ResNet-50 donor is one stage deeper in 10 of the 12 problems where a deeper stage exists, and a Pythia donor about one step deeper. Huh et al.'s mutual k-NN picks well only as far as it peaks near that diagonal (our interpretation). A depth rule with a constant offset, estimated leaving the problem or pair out, loses less than mutual k-NN in Pythia (by 1.5 recovery points; registered) and across architectures (by 5.3 top-1 points; a pre-specified descriptive contrast); the offsets come from the same few models. A cross-half class-code score picks the deepest layers and fails at early receivers. In Pythia no rule loses more than 3.6 recovery points on average, and the donor mutual k-NN picks restores .82 of the mean-ablation gap, so in this setting a wrong layer pick cannot explain a 4.5% transfer, although Plato's Key used a different measure. Raw stitching recovery in Pythia is mostly token identity: replacing a layer by its mean given the current token restores .85-.87 of the mean-ablation loss gap at the first layers and .46-.53 at the last. Measured above that floor, the best donor recovers .45 on average and .02 at the first receiver layer, where in 4 of 6 model pairs no donor beats the floor. In a post hoc check, a 100-fold smaller or larger ridge penalty does not lift it there; a limit of linear maps is not excluded. Mutual k-NN neighbourhoods of tokens are 20-44% same-token. A token-conditional floor belongs beside any language-model stitching or patching number.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CV"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "model stitching",
+  "representational similarity",
+  "mutual nearest neighbours",
+  "platonic representation hypothesis",
+  "layer correspondence",
+  "relative depth",
+  "vision transformer",
+  "ResNet-50",
+  "Pythia",
+  "language models",
+  "lexical baseline",
+  "token identity",
+  "activation patching",
+  "pre-registration"
+ ],
+ "display": [
+  {
+   "path": "files/fig_stitch.png",
+   "caption": "Figure. A: mean loss of each layer-choice rule (the function of the stitch from the best donor minus that from the chosen donor) for ViT -> ViT across blocks, ResNet-50 -> ViT and ViT -> ResNet-50 (top-1 accuracy points) and Pythia 70m/160m/410m (recovery points). The units differ, so bar lengths are not comparable across settings; on contextual recovery, Pythia's losses are mKNN 6.7, map R2 10.5 and relative depth 4.4. 'depth + offset': in vision the offset comes from the other ordered pairs of the same direction; in Pythia it is the modal offset of the other 35 problems (+1 in every case). E10 is reported in the text only. B: Pythia, by receiver relative depth: the share of the mean-ablation loss gap restored by token identity alone (grey, the lexical floor; mean over the three receivers) and by the best donor (blue; mean over the 6 ordered pairs); the numbers are the best donor's contextual recovery, (L_lex - L_stitch) / (L_lex - L_own), as means of per-pair values."
+  }
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mutual k-NN and its outlier clip, tested here as a selector of the donor layer that transfers by stitching; it picks well only as far as it peaks near relative depth, and a depth rule with an offset loses less than it across architectures and in Pythia."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.07682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Model stitching with an affine layer as the measure of functional compatibility between layers."
+  },
+  {
+   "target": "https://arxiv.org/abs/2110.14633",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Stitching as a functional similarity measure compared with representational similarity scores."
+  },
+  {
+   "target": "https://arxiv.org/abs/1411.5908",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Original stitching (equivalence) test between networks."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.01373",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pythia-70m, 160m and 410m: shared tokenizer, data and order, different depths."
+  },
+  {
+   "target": "https://arxiv.org/abs/1609.07843",
+   "relations": [
+    "uses"
+   ],
+   "reason": "wikitext-103 validation and test text for the language-model stitching."
+  },
+  {
+   "target": "https://arxiv.org/abs/1902.10811",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ImageNet-V2 matched-frequency images for fitting and testing the vision stitches."
+  },
+  {
+   "target": "https://arxiv.org/abs/2008.04859",
+   "relations": [
+    "uses"
+   ],
+   "reason": "BREEDS hierarchy: the 885 classes used and the basic groups for the class-code score."
+  },
+  {
+   "target": "https://arxiv.org/abs/2309.16042",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Their point that the corruption baseline changes activation-patching conclusions holds for stitching: a token-conditional floor instead of mean ablation turns an average raw recovery of .84 into a contextual recovery of .45, and .02 at the first layer."
+  }
+ ]
+}
