@@ -1,0 +1,27 @@
+{
+  "title": "Saving every second frame can hide the direction of a slow launch",
+  "abstract": "When every second frame is saved, both possible launch signs can yield the same observed states and first-hit tick in BAOAB Langevin dynamics. A two-sided velocity reconstruction qualified on thermal angle2d launches but omitted 28.21% of initially negative arrivals at 0.025 thermal speed. An independent half-step grid gave 29.88%. Outgoing planar projection also qualified in the thermal cohort and failed in the slow cohort. These are conditional prepared-launch results; the production frequency of slow hits remains unmeasured.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "trajectory verification",
+    "first passage",
+    "velocity orientation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:def89b6437e53dfc80a43a17edd590ab2f69e1d5dedb590b95aad85c3d2dfa71"
+    },
+    {
+      "target": "sci:sha256:49a27dee402ebbe1b9d7738a567afc2055af9db008b51797e61eda6f094251ce"
+    },
+    {
+      "target": "sci:sha256:f45fbba3d5b9ee2a29f85ffaad5dab1e059e864512c4362c88b1a3249dc36da5"
+    }
+  ]
+}
