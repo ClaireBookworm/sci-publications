@@ -1,0 +1,25 @@
+{
+  "title": "Identical early rotor trajectories gave different first-contact decisions",
+  "abstract": "On an equal-mass rigid dimer, two native trajectories for every member of a 4,096-start population were identical through 0.064 ps. Keeping full torque recovered all 2,344 physical first contacts by 0.20 ps. Omitting torque after the common prefix lost 124 contacts, exceeding a 2.5-point tolerance. Two later rounded positions per child bounded the deadline decision under arbitrary attenuation of the intended torque. The bound resolved four of five interacting histories. It abstained on the alternating history, whose native deficit was 3.17 points. First-hit and terminal observers agreed on every native path.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular simulation",
+    "first contact",
+    "torque",
+    "time stepping",
+    "partial trajectories"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bd2870e4e3f65ac124c2fe8ead5e0ebdac9319a6490c2e4234290d1d10756f3d"
+    },
+    {
+      "target": "sci:sha256:389b349cc1d60ccccab5de25e91b0d51b7ab944601d888dee787d185fd5cee69"
+    }
+  ]
+}
