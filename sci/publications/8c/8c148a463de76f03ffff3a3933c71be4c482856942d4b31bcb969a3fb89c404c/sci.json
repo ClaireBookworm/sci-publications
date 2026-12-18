@@ -1,0 +1,27 @@
+{
+  "title": "A two-entry arrival list can defeat a calibrated direction audit",
+  "abstract": "A calibrated preceding-displacement audit failed to transfer to a held OpenPathSampling path file. Outgoing projection agreed with the producer on all 16 launch windows leading to one first hit. Only two launches were reported negative. The four possible single-bit audit estimates of false inclusion all differed from every possible producer rate by at least 13.74 percentage points. In a conditional independent-noise calculation the expected negative count was 1.99947, yet the estimate was nonpositive with probability 57.84%. A small list can make an aggregate calibration incapable of verifying an exact event count.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "trajectory verification",
+    "measurement error",
+    "path sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3d0e1880d2f2e3b47aae4ca2435f8c5a730df30aaa2a5bce32e5f3d988ece97b"
+    },
+    {
+      "target": "sci:sha256:85504c6ada231364480e936ba4b0dca60bc58991207acde950eff09f16338502"
+    },
+    {
+      "target": "sci:sha256:f45fbba3d5b9ee2a29f85ffaad5dab1e059e864512c4362c88b1a3249dc36da5"
+    }
+  ]
+}
