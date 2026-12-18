@@ -1,0 +1,22 @@
+{
+  "title": "A water contact-time error allowance failed on an independent ab initio trajectory",
+  "abstract": "An empirical allowance of 0.08362 ps for missed contact time at 25 fs, calibrated on 29 SPC/E water preparations, underestimated the excess by 0.04526 and 0.14726 ps in two windows of an independent CP2K trajectory. Brief exits followed by re-entry accounted for 91% and 96% of each excess. Five of six issued or deferred 50, 100 and 200 fs comparisons yielded a correct decision, with one abstention. The simple plug-in falsely cleared the abstention. A nested 200/50 fs lower bound warned in all 200 pooled writer phases of each window. The two windows share one physical path and the independent reference resolves its 1 fs deposited coordinates.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "water",
+    "molecular dynamics",
+    "contact time",
+    "trajectory sampling",
+    "first passage"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ffdac73f14cbeffdc6819a78e22bd07cb79c1694ac4d7429cfd24d1d6aba998a"
+    }
+  ]
+}

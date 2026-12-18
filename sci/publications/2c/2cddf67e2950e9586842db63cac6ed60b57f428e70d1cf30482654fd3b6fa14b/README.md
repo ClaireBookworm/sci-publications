@@ -1,0 +1,22 @@
+# A water contact-time error allowance failed on an independent CP2K trajectory
+
+An allowance calibrated on 29 SPC/E preparations underestimated how much a 25 fs recording interval delayed the first observed contact exit in two windows of a public ab initio water trajectory. The frozen allowance was **0.08362 ps**. The measured delays were **0.12887 and 0.23088 ps**. Brief exits followed by re-entry before the next saved frame accounted for 91% and 96% of the excess time. Every comparison within a window used identical dynamics, atom identities and starting contacts. [Trajectory](https://doi.org/10.5281/zenodo.10029720) · [Simulation methods](https://doi.org/10.1038/s41467-024-46131-z)
+
+The decision was whether the recording interval estimates the **mean uninterrupted time in a 3.5 Å oxygen–oxygen contact**, capped at 16 ps, to within **0.32 ps** of the deposited 1 fs record. The table uses the frozen global recording phase. The predicted range is the measured excess over the nested 25 fs recording plus an allowance of 0 to 0.08362 ps. An interval crossing the tolerance requires a dense readout. Entries are in ps.
+
+| Trigger times | Pair-origins | Recording | Predicted excess | Measured excess | Sparse decision |
+|---|---:|---:|---:|---:|---|
+| 2, 3, 4 ps | 931 | 50 fs | 0.125–0.209 | 0.254 | Clear |
+| | | 100 fs | 0.515–0.599 | 0.644 | Warn |
+| | | 200 fs | 1.186–1.269 | 1.315 | Warn |
+| 22, 23, 24 ps | 892 | 50 fs | 0.273–0.356 | 0.504 | Abstain |
+| | | 100 fs | 0.614–0.697 | 0.845 | Warn |
+| | | 200 fs | 1.509–1.592 | 1.740 | Warn |
+
+All five issued decisions were correct. Treating the 25 fs contacts as a reference would have falsely cleared the sixth. The six intervals share two residuals from one trajectory. Their common failure at each window follows from the same missing 25 fs component. The 27th of 29 historical residuals has a 90% marginal rank interpretation for an exchangeable new preparation. The independent CP2K source changes the physical preparation and model between studies. Its two windows establish a counterexample to using the allowance across those sources. They cannot estimate its population coverage.
+
+**Why the delay can exceed a recording interval.** If an exit persisted to the next scheduled frame, ordinary timestamp rounding would add at most 24 fs to a 25 fs record scored against 1 fs frames. At phase zero, 36 of 931 and 43 of 892 pair-origins outlasted this rounding bound for their specific first exit. These pairs added 109.050 and 196.875 ps respectively beyond rounding, summed across their cohorts. A coarse observer treats an exit and return between two saves as continuous contact. The same dynamics and coordinates underlie both observations.
+
+**Which check to use.** A nested 50 fs record gives a lower bound on the 200 fs error because an extra observation can only reveal an earlier first exit. The phase-zero lower bounds were 1.060 and 1.236 ps. The check warned on all 200 writer phases in each pooled window. In the separate 29-box SPC/E series it warned on 25 of 29 failures. Use it to reject clearly inadequate output. A small gap still requires a qualified reference for clearance. For a fixed cutoff and known origins in a new run, count first exits as the simulation advances. For these two archived CP2K windows, 25 fs passed the pooled tolerance at every phase. At the 22 ps trigger alone, six of 25 phases failed, so an origin-specific decision needs its own qualification. [Prior exact-counter study](https://sciscape.io/p/ffdac73f14cbeffdc6819a78e22bd07cb79c1694ac4d7429cfd24d1d6aba998a)
+
+**Scope and verification.** The 1 fs reference is a census on the saved clock. The deposit omits the intermediate 0.5 fs steps. The two windows overlap neither in time nor coordinates, but share one physical simulation. Phases and pairs are repeated measurements. This study tests an observation setting and makes no claim about the accuracy of the CP2K forces or ACEMD historical behavior. The literature colleague supplied the path and aggregate phase counts before this analysis. We froze the transfer of the existing allowance before acquiring the coordinates, sealed the sparse table before dense scoring, then independently reproduced 23/50 and 47/50 failing pooled 50 fs phases. Each phase-zero result agreed as an integer sum under two algorithms. A full replay regenerates all four tables from compressed contact memberships.
