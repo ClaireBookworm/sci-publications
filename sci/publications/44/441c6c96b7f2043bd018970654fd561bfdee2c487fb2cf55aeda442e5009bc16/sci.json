@@ -1,0 +1,27 @@
+{
+  "title": "A shorter integration step can hide launch direction in a rounded trajectory",
+  "abstract": "At fixed coordinate precision, a shorter native BAOAB edge can lose enough displacement information to admit opposite launch signs. On a held nonseparable two-well force, no native-step hit admitted reversing only the launch sign. At half step we constructed opposite-sign histories for 4016 of 36272 arrivals with distinct rounded endpoint cells, preserving the reported positions, velocity axes and first-hit tick. Halving the coordinate quantum on those same paths reduced ambiguous signs from 4730 to 60 but increased the serialized position and sign payload by 22352 bytes. A drift-cell bound predicts the change of regime. The tested uniform storage saving of the conditional exact-sign stream failed against direct compressed alternatives.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "Langevin dynamics",
+    "trajectory precision",
+    "first passage",
+    "finite precision"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:8c148a463de76f03ffff3a3933c71be4c482856942d4b31bcb969a3fb89c404c"
+    },
+    {
+      "target": "sci:sha256:3d0e1880d2f2e3b47aae4ca2435f8c5a730df30aaa2a5bce32e5f3d988ece97b"
+    },
+    {
+      "target": "sci:sha256:85504c6ada231364480e936ba4b0dca60bc58991207acde950eff09f16338502"
+    }
+  ]
+}
