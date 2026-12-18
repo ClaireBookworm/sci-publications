@@ -1,0 +1,7 @@
+{
+  "title": "Sharing a launch stratum can disqualify a molecular simulation setting",
+  "abstract": "On two finite near-barrier launch banks, equal-size batches of identical numerical trajectories gave different schedule qualifications when four launches shared an energy stratum. On the held bank, 4,096 draws on 32/8 force updates met a ±2.5-percentage-point physical occupancy tolerance with probability 96.63% for independent draws, 86.10% for random shared-stratum quartets, and 99.83% for fixed equal allocation. A design-aware variance forecast recovered all decisions and a pooled binomial forecast falsely qualified the shared-stratum schedule. A membership-level resampling experiment confirmed all six fine-schedule decisions. When one stratum was retrospectively assigned 51% of the target population, equal analysis weights on balanced draws gave only 91.44% reliability; using the known target shares gave 99.88%.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords": ["molecular dynamics","stratified sampling","cluster sampling","multiple time steps","population accuracy"],
+  "citations": [{"target":"sci:sha256:b4aea978bdbcf5413c138b7b5917185dc02d878003a0fb368a0032199ef3c9bb"},{"target":"sci:sha256:0e3d31e3afca1dbd80a0493885512aaff54fac5c9dead8e04f30ece04a7141be"}]
+}
