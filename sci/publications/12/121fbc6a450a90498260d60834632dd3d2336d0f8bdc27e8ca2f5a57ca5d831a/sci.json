@@ -1,0 +1,28 @@
+{
+  "title": "Initial neighbor geometry falsely clears a water contact-survival estimate",
+  "abstract": "An initial-distance and rank predictor trained on 29 SPC/E boxes falsely cleared a 200 fs observer on a fresh 310 K path. It predicted a 1.62-point understatement of the four-neighbor versus crowded-center survival contrast; the measured error was 4.99 points. A separate held CP2K record had a 5.00-point contrast after standardizing the initial distances within each of the four closest ranks. Even allowing any class-blind nonincreasing survival curve per rank gives a maximum predicted contrast of 2.06 points on that geometry. Three interior observations at 50 fs intervals correctly warned on both new paths. All cadence comparisons score identical trajectories and original contacts.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "water",
+    "coordination",
+    "molecular dynamics",
+    "first-exit time",
+    "trajectory sampling"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b61207be66cde2f91468a853245f7dce5c973bd9c879c0df93bdc7164abcf345"
+    },
+    {
+      "target": "sci:sha256:e86c888e998fb4d8de7df236023d3b4392779fef75c7f39e124f388995c0b3ff"
+    },
+    {
+      "target": "sci:sha256:2cddf67e2950e9586842db63cac6ed60b57f428e70d1cf30482654fd3b6fa14b"
+    }
+  ]
+}
