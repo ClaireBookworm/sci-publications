@@ -1,0 +1,25 @@
+{
+  "title": "Coordinate rounding moved two water molecules into the wrong coordination class",
+  "abstract": "A 1 pm water trajectory moved two five-neighbor centers into the four-neighbor class at a held start, lowering their 200 fs coordination-survival contrast by 3.90 percentage points even when all missed between-frame exits were supplied. Across two 64-water SPC/E paths, between-frame corrections alone exceeded a two-point error tolerance at ten and seven of 153 starts. Adding native endpoint membership flips gave exact decisions at all 306 starts. A 483-byte supplement on each path reduced complete archive size by 5.00% and 5.52% against the smaller exact rival, and missed the 20% CPU-saving target. A tenfold finer coordinate writer still produced a material error on each path.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "water coordination",
+    "contact survival",
+    "coordinate rounding",
+    "XTC"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3c825ecd20363b14d41f7d8c0d37e571290041f820200ae1904afa7ea3332233"
+    },
+    {
+      "target": "sci:sha256:585de77bc6d06721eb2291bbc6899ad3fbae619c0f463eba815b961cc5237eac"
+    }
+  ]
+}
