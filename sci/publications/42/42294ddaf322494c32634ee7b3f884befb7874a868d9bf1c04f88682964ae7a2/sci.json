@@ -1,0 +1,22 @@
+{
+  "title": "Doubling the slow force-update rate corrected a coupled oscillator\u2019s timed occupancy",
+  "abstract": "On a stationary coupled oscillator, doubling only the slow force-update rate narrowed a 10.68 ps occupancy range from 116\u2013140 to 126\u2013130 against an exact count of 128 among 256 synchronized launches. Doubling only the fast rate left the range at 116\u2013140. The ranges are sharp for bounded transverse displacements at the given initial velocities. Opposing cross terms cancel in continuous dynamics but produce transverse-to-longitudinal displacement in the split update. Four one-step native probes predicted all 5,120 measured endpoint signs. In a separate local cost comparison, the measured map classified both tested settings in 0.457 median CPU seconds against 0.922 for direct native propagation of the two decision-critical ranks. Composing trusted equations took 0.138 seconds.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "multiple time steps",
+    "phase error",
+    "timed occupancy",
+    "force updates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ceef4976dba7a74ab419fcdc82ec14c198435b6334cf96acb6cd5cf8827d01d8"
+    }
+  ]
+}
