@@ -1,0 +1,7 @@
+{
+  "title": "A weighted force check misses a ten-point error in early contact survival",
+  "abstract": "A reversible three-step slow-force update inflated first-exit survival by 10.21 to 10.23 percentage points on a held harmonic oscillator. The signed 12-step force test modeled on the public ACEMD check stayed below 0.050 percent at every window alignment, within a 0.1 percent control gate. The weights cancel the leading error from concentrated force kicks when the window spans complete refresh periods. An exact physical reference, deterministic phase integration, and OpenMM Reference controls separate this failure from sampling noise. Refreshing every one or two steps met a two-point survival margin on both tested systems. Unaveraged force errors exposed the three-step kick error and also warned on the scientifically equivalent two-step schedule.",
+  "keywords": ["multiple time steps", "applied force", "first exit", "numerical validation", "molecular dynamics"],
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [{"target":"sci:sha256:0e3d31e3afca1dbd80a0493885512aaff54fac5c9dead8e04f30ece04a7141be"}]
+}
