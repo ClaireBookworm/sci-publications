@@ -1,0 +1,22 @@
+{
+  "title": "Launch energy rules out a material first-cycle separation error in a public pair simulation",
+  "abstract": "For a public Lennard\u2013Jones pair recipe initialized at rest, a Langevin energy bound limits the probability of reaching the 1.0 nm boundary by 0.200 ps to 1.04 \u00d7 10\u207b\u2077. Two native OpenMM grids independently exclude a 2.5-percentage-point missed-return error at this preparation. In a prespecified near-threshold control, terminal observation undercounted first passage by 12.45 and 12.06 points on the same grids. The inference is prospective and conditional on launch energy.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "Lennard-Jones pair",
+    "Langevin dynamics",
+    "weighted ensemble",
+    "simulation verification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:1522dc9ae2bd95b1c904d6a72e3c835a8eba124427c1f0393044c2920b1e6f6d"
+    }
+  ]
+}
