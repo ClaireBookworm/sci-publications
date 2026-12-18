@@ -1,0 +1,24 @@
+{
+  "title": "A harmonic screen classified 90% of early-barrier trajectories while one direct draw per cell met the accuracy target",
+  "abstract": "A discrete force-displacement bound classified 90.02% of paths in a held Langevin well before evaluating the nonlinear force. All 262,144 fresh labels agreed with full replay after refining the ambiguous paths. Selective one-draw replay passed the original runtime comparison against two direct draws per cell. A fresh precision audit qualified one direct draw at the same 2.5-percentage-point tolerance against the fine-grid mean. Selective costs were 95\u201396% of direct and missed the registered 20% savings threshold. Matching within-cell sampling precision and qualifying an absolute endpoint tolerance produced different operating comparisons.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "selective refinement",
+    "Langevin dynamics",
+    "first arrival",
+    "uncertainty quantification"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:1522dc9ae2bd95b1c904d6a72e3c835a8eba124427c1f0393044c2920b1e6f6d"
+    },
+    {
+      "target": "sci:sha256:886ff50fec1c04d78bdfd817d291d4412e2a44ab2242813dfc8666fae735d95c"
+    }
+  ]
+}
