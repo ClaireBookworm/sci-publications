@@ -1,0 +1,24 @@
+{
+  "title": "Two observation times certified late barrier arrival on a new nonlinear well",
+  "abstract": "A thermal particle can cross a barrier and return before a final report. On a held nonlinear two-coordinate well, 98.80% crossed on the monitored clock but only 50.66% were across at the deadline. Before simulation, a harmonic surrogate with a pathwise bound on its force mismatch certified 96.93\u2013100% using two times frozen on a different force. A single common report had failed on the preceding coupled well. Two marginal probabilities already supplied a weaker sufficient lower bound. In an initial stochastic shooting experiment, randomly continuing one eighth of each skipped launch cell recovered all-proposal arrival rates within 2.5 percentage points. From scratch, a small direct comparison was cheaper. The registered 20% runtime advantage for the joint two-report bound failed against a tolerance-matched direct check.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "Langevin dynamics",
+    "trajectory sampling",
+    "barrier crossing"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0e63e8bc2a886fc887b93a4d11f5e069181c5f34384f06cae4c9d66e19da6566"
+    },
+    {
+      "target": "sci:sha256:1cf41f4f21f5e23ff545dede3821e320c9b6796b2549f3a60d01010827b9ac29"
+    }
+  ]
+}
