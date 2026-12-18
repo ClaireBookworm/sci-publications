@@ -1,0 +1,7 @@
+{
+  "title": "A constrained restart can reproduce a trajectory that reaches contact too soon",
+  "abstract": "On a planar interacting rotor, constrained Verlet restarts with stored and tangent-projected velocity agreed on every contact flag and overcounted contact by 4.78 percentage points at a 0.20 ps deadline. A free-rotor angular clock predicted the failure against a tolerance of 2.5 points. A subsequent full-circle integration found the forecast overstated the population bias by 0.741 points. A refined receiver using the retimed tangent velocity qualified. Inferring velocity from the source angular displacement retained the bias.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords": ["first passage","constrained Verlet","timestep","rotor","checkpoint"],
+  "citations": [{"target":"sci:sha256:ea46192c79d7dd98885d56e43ba90bf3ff048381d06adfe2bf8e84ed25705ba2"}]
+}
