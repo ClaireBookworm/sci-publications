@@ -1,0 +1,7 @@
+{
+  "title": "A lost thermostat draw changed 21% of individual spring returns",
+  "abstract": "A LAMMPS GJ restart after an odd draw count changed 21.31% of individual return flags on a held harmonic spring. A Gaussian calculation predicted 21.28%. The signed shift in the return probability was only +0.60 percentage points, within the prespecified tolerance of 2.5 points. The September 2026 Update 2 writer and reader restored every observed next-step state. Warm odd- and even-draw controls distinguish exact trajectory replay from agreement of the aggregate return count.",
+  "categories": [{"scheme": "arxiv", "code": "physics.comp-ph"}],
+  "keywords": ["Langevin dynamics", "checkpoint", "Gaussian noise", "first passage", "LAMMPS"],
+  "citations": [{"target": "sci:sha256:e228fc0541f914cb320e55bac6cbf83b4ee77eb1f4f52d313b4b6ec712444cee"}, {"target": "sci:sha256:5a6db4ef7e6dc2d4af3ed75bd5db42e573441f5711a594a4b333b8022281864b"}]
+}
