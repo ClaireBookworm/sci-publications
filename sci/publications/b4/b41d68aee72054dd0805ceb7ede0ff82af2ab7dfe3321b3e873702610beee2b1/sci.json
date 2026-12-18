@@ -1,0 +1,7 @@
+{
+  "title":"Selecting spring starting positions exposed a return-rate error hidden in the full population",
+  "abstract":"An exactly replayed spring simulation underestimated returns by 2.21 percentage points across all positive starts, inside the 2.5-point tolerance. A calculation made before the held run predicted a 4.08-point error in an interior position range. The measured error was 3.93 points. Two half steps reduced it to 0.96 points. For the specified thermal source the calculation also bounds the finer step's error by 0.914 points for every weighting of positive starting positions.",
+  "categories":[{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["Langevin dynamics","timestep","conditional probability","selection","verification"],
+  "citations":[{"target":"sci:sha256:e4cc2f34ddda574ebd79556dfd83eb4b41091ad66b2ee266b4e9920abbcf4fd7"},{"target":"sci:sha256:ace918efb07aef5158f3e602d9a744382a02d01834066e69f413f4593aa66fd1"}]
+}
