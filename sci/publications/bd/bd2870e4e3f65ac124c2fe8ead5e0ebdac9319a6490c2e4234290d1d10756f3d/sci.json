@@ -1,0 +1,25 @@
+{
+  "title": "A 33-frame torque check predicted 256 missing first contacts on a held rigid dimer",
+  "abstract": "At 0.001 nm coordinate precision, 33 consecutive frames from 16 sentinel starts identified which of two constant Verlet integration masks omitted an internal couple. On a held rotor the missing-force recurrence then predicted 256 fewer first contacts among 4,096 launches by 0.20 ps. Native OpenMM matched the prediction on every launch. A triplet at this precision admitted both masks. An independent XTC round trip confirmed that even 17 frames left both admissible. A weighted angular impulse bounds the effect of shared coordinate errors before testing the two masks.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "physical validation",
+    "rigid constraints",
+    "torque",
+    "first passage",
+    "XTC"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5a6db4ef7e6dc2d4af3ed75bd5db42e573441f5711a594a4b333b8022281864b"
+    },
+    {
+      "target": "sci:sha256:9b5a174f7b2a29f6774648d674a299cbb826e9b453c8f9db8ef4b01c0c40b7e8"
+    }
+  ]
+}
