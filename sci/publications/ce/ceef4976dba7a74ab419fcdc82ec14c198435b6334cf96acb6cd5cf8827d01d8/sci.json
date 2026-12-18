@@ -1,0 +1,25 @@
+{
+  "title": "Small energy excursions can conceal a wrong timed occupancy in two oscillator benchmarks",
+  "abstract": "On a synchronized roster of 256 launches, a stable multiple-time-step schedule produced 139 negative positions at 10.68 ps against 128 from exact harmonic dynamics, despite a maximum physical-energy excursion below 0.123%. The schedule accumulated a phase lead of 0.09056 rad. Halving both internal force intervals gave 131, inside a prespecified tolerance of 2.5 percentage points. On a held quartic oscillator the coarse and fine schedules gave 227 and 222 against an independent continuous reference of 220. The coarse excess of seven launches exceeded the six allowed. Transferring the harmonic signed bias predicted the tolerance decision, while both prespecified nonlinear phase corrections falsely accepted the coarse schedule. These are complete finite launch populations in OpenMM 8.6.1 Reference.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "multiple time steps",
+    "phase error",
+    "physical validation",
+    "occupancy"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c7e83848c0c60cb59621565962cd1a1031a67a15f9469c2c0a33bfd32d181ada"
+    },
+    {
+      "target": "sci:sha256:d0b89a10573217a4589b97a89a879b754623b819d077611c377d52d816b5ebdb"
+    }
+  ]
+}
