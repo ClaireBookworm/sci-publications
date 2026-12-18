@@ -1,0 +1,22 @@
+{
+  "title": "Matching individual launches can overstate the accuracy of a simulated population",
+  "abstract": "A force schedule that agreed with continuous dynamics on matching starts in 192 of 192 random batches estimated the underlying near-barrier population within 2.5 percentage points in only 112. On a held potential the exact binomial ceiling for any numerical rate with 256 independent binary observations was 62.26%, below the required 95% reliability. A pilot using 4,096 matched physical and simulated labels qualified 32/8 fast/slow updates and rejected 8/8 for production batches of 4,096. A native-count-only pilot at the same launch count left both decisions open. Independent confirmation on 65,536 launches per schedule gave reliability intervals of 97.78\u201398.88% and 57.63\u201372.46%, respectively.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "multiple time steps",
+    "occupancy",
+    "sampling error",
+    "paired validation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0e3d31e3afca1dbd80a0493885512aaff54fac5c9dead8e04f30ece04a7141be"
+    }
+  ]
+}
