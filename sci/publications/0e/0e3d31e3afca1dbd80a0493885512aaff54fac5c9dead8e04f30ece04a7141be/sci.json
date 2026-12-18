@@ -1,0 +1,25 @@
+{
+  "title": "Return time predicts a force-update error in near-barrier occupancy",
+  "abstract": "On a fixed roster of 256 near-barrier launches, continuous dynamics put 185 at negative positions by 10.6 ps. Two stable-energy OpenMM schedules gave 76 and 158. A saddle-crossing check falsely accepted the finer schedule. A leading correction to launch energy combined with the physical return time predicted 77 and 158, and cost 1.71 median CPU ms against 7.71 ms for direct paired split propagation including the same physical reference. Increasing only slow updates from 8/2 to 8/8 restored the count to 180, within the six-launch tolerance. Increasing only fast updates to 32/2 gave 161. The forecast missed two individual signs across six schedules. The preceding sextic comparison ruled out a material occupancy error on that roster.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "multiple time steps",
+    "phase error",
+    "timed occupancy",
+    "force updates"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ceef4976dba7a74ab419fcdc82ec14c198435b6334cf96acb6cd5cf8827d01d8"
+    },
+    {
+      "target": "sci:sha256:42294ddaf322494c32634ee7b3f884befb7874a868d9bf1c04f88682964ae7a2"
+    }
+  ]
+}
