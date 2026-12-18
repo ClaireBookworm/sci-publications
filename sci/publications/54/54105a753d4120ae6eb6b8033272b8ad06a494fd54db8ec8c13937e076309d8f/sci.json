@@ -1,0 +1,21 @@
+{
+  "title": "Initial velocities bound a restart error in first contact on a moving rotor",
+  "abstract": "For a held four-times-lighter rotor, a static launch calculation certified a late first-contact bias of \u22124.49 to \u22122.89 percentage points from a half-step velocity mismatch. Independent paired trajectories gave \u22123.77 points. The same error passed the early 2.5-point tolerance. Using the signed change in launch density only where a bounded force permits uncertain outcomes resolved the late decision left open by direct stiffness-range bounds.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "first passage",
+    "restart",
+    "molecular dynamics",
+    "Gaussian distribution"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ca7ba61fa89ba4155a69b68b212782441539d065a12ffb5757d4b1793f390f28"
+    }
+  ]
+}
