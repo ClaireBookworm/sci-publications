@@ -1,0 +1,27 @@
+{
+  "title": "Raw momentum created backward approaches at joins that preserved physical momentum",
+  "abstract": "On stock angle2d transition paths, raw source momentum falsely labeled 14 of 29 positive join-adjacent approach windows as moving away from the target. Both source files retained the same oriented momentum at every one of those joins. A shared-snapshot audit bounded the fraction of discontinuous boundaries by 7.18% forward and 3.51% backward even counting every unresolved join. In the backward archive all 32 signed windows, including two initially negative ones, led to one first hit, and none touched a join. Source-index increments recovered all 8,672 eligible launch signs with no errors, under the tested producer convention.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "transition path sampling",
+    "trajectory verification",
+    "first passage",
+    "momentum orientation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:49a27dee402ebbe1b9d7738a567afc2055af9db008b51797e61eda6f094251ce"
+    },
+    {
+      "target": "sci:sha256:81201e11fd87aeb47aff1b159ea5cb13a8b6ac549a67476e6bbb3692f61dbc7a"
+    },
+    {
+      "target": "sci:sha256:e93fcbb5533d028c518dfdc0ff979f6d50017e26d319e7ad7e31378d45a0513e"
+    }
+  ]
+}
