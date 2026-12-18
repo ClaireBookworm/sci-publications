@@ -1,0 +1,25 @@
+{
+  "title": "A fitted water contact radius recovers pooled means while missing trigger-specific survival",
+  "abstract": "A static exit radius fitted to 29 water simulations recovered the pooled mean contact time on independent 298 and 330 K preparations recorded every 200 fs. It also passed pooled early and terminal survival on both. Yet no static radius recovered the fraction of original contacts still uninterrupted at 200 fs to within two percentage points at all three triggers on either trajectory. A separate ab initio water deposit confirmed this incompatibility with a 0.5 fs reference. The conclusion applies to these finite trajectories and the specified tolerances.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "water",
+    "molecular dynamics",
+    "first passage",
+    "trajectory sampling",
+    "contact survival"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2cddf67e2950e9586842db63cac6ed60b57f428e70d1cf30482654fd3b6fa14b"
+    },
+    {
+      "target": "sci:sha256:3d90145fe28670a36f7bcdf1797a96cc5ce1a30d2c037b71e577630673e80207"
+    }
+  ]
+}
