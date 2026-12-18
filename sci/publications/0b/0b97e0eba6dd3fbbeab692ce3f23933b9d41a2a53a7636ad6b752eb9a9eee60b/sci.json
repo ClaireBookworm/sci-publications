@@ -1,0 +1,7 @@
+{
+  "title": "Identical launch marginals hide a nine-point survival error",
+  "abstract": "Two launch populations for a held Lennard–Jones trimer have identical tagged-pair phases and identical individual distributions of neighbor distance and speed. Only the association between distance and speed changes. At a fixed three-step force refresh, a preregistered precision replication gives a late first-exit survival error of minus 9.84 to minus 7.61 percentage points for one joint population and minus 0.99 to plus 1.32 for the other. The second meets the two-point tolerance. Changing the force clock to an every-step refresh at a 0.02 base step meets tolerance for both. A shared joint-cell audit warns on the failing population using one-third of the paired launches required by three separate target audits, and leaves the near-equivalent population open. Matched physical references and independent OpenMM stage checks verify the comparison.",
+  "keywords": ["first-exit survival","joint enrollment","multiple time stepping","Lennard-Jones dynamics","simulation verification"],
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "citations": [{"target":"sci:sha256:ac678d0c6fc158a8f4e8dd02f95293f21ed5a8eb57bb5e68374bae6db67f1dfb"}]
+}
