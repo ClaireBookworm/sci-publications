@@ -1,0 +1,28 @@
+{
+  "title": "One oxygen position changes a contact-time warning inside a byte-identical XTC archive",
+  "abstract": "A single oxygen displacement of 0.01198 angstrom at 4.65 ps changed a 200-minus-50 fs capped mean contact-time gap from 0.32873 to 0.29575 ps, crossing the chosen 0.32 ps warning threshold. Both sparse coordinate sequences encoded to an identical 1 pm XTC file with identical exact anchors. One oxygen pair belonged to three overlapping trigger cohorts, delaying all three detected exits by 5.30 ps. This 64-water trajectory was selected for the smallest positive native warning among 29 preparations. A separate 1 fs census measured the actual 200 fs error as 0.43841 ps. Using a 0.1 pm grid raised a shared-frame lower bound to 0.32376 ps. The witness isolates ambiguity in the saved observations at fixed dynamics and enrollment.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "keywords": [
+    "molecular dynamics",
+    "water",
+    "XTC compression",
+    "first-exit time",
+    "trajectory analysis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2cddf67e2950e9586842db63cac6ed60b57f428e70d1cf30482654fd3b6fa14b"
+    },
+    {
+      "target": "sci:sha256:9b5a174f7b2a29f6774648d674a299cbb826e9b453c8f9db8ef4b01c0c40b7e8"
+    },
+    {
+      "target": "sci:sha256:ffdac73f14cbeffdc6819a78e22bd07cb79c1694ac4d7429cfd24d1d6aba998a"
+    }
+  ]
+}

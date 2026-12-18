@@ -1,0 +1,23 @@
+# One oxygen position changes a contact-time warning inside a byte-identical XTC archive
+
+On a 64-water SPC/E trajectory, moving one oxygen by **0.01198 Å** at one saved instant changed the 200-minus-50 fs mean contact-time gap from **0.32873 to 0.29575 ps**. The agreed warning threshold was **0.32 ps**. Both coordinate records produced the same 193,598-byte archive including exact anchor frames. This is an ambiguity in what a trajectory analyst can recover. The independent 1 fs census on the simulated path measured the actual 200 fs error as **0.43841 ps**.
+
+A 200 fs observer can miss an exit and subsequent return between two saves. If the 50 fs observer sees that excursion, subtracting its first-exit time from the 200 fs time gives a lower bound on the 200 fs error. We measured each oxygen pair initially within 3.5 Å at three exact triggers, capped first-exit times at 16 ps and averaged over the 482 pair-origins. The test box was selected from 29 previously scored 298 K preparations by the smallest native gap above 0.32 ps, before generating either compressed recording. The candidate and native reference use the same integration trajectory. The constructed coordinate record is a test of archive information only.
+
+| Trigger | Pair | Native first exit at 50 fs spacing | Constructed first exit at 50 fs spacing | First exit at 200 fs spacing on both |
+|---|---|---:|---:|---:|
+| 2 ps | 46, 94 | 2.65 ps | 7.95 ps | 8.00 ps |
+| 3 ps | 46, 94 | 1.65 ps | 6.95 ps | 7.00 ps |
+| 4 ps | 46, 94 | 0.65 ps | 5.95 ps | 6.00 ps |
+
+At 4.65 ps, atom 94 could lie on either side of the cutoff relative to atom 46 while rounding to the same saved coordinates. The 200 fs clock skips this instant. Delaying that one pair’s detected exit by 5.30 ps removes 15.90 ps from the summed gap because the pair belonged to all three starting cohorts. Every other oxygen position, the periodic cell, native trigger and cap snapshots, and diagnostic frames stayed fixed. An independent per-pair scan reconstructed the result. Re-encoding all 401 frames with xdrfile reproduced the original LAMMPS trajectory bytes. The 46,158-byte anchor file is identical in both records.
+
+**Which setting to choose.** For a reusable archive, retain exact enrollment and compute the guaranteed gap from the decoded positions and their precision. A common physical pair at a common frame must have one inside/outside label across clocks and origins. We minimized the gap under that constraint by summing each pair's smallest attainable difference in survivor counts over time. The per-pair optimization relaxes compatibility between *different* pairs sharing an atom, so its minimum is a valid lower bound. At the default 1 pm grid, it gave 0.45316 ps on a separately prepared path with actual error 0.72155 ps, and 0.27521 ps on the selected box. The single-atom construction establishes that better shared-frame bookkeeping alone cannot recover the true nested warning on the latter archive. A 0.1 pm grid raised its guaranteed gap to **0.32376 ps** at 16.5% greater primary archive size. Extra exact frames every 1 ps did not change any of the three minima.
+
+For a new fixed-cutoff run with known triggers and a required decision, use an integration-step counter. In the separately prepared path it took 36.32 CPU s, compared with 34.49 s for the successful default-grid warning and 49.53 s for dense coordinate output plus scoring. When the sparse rule abstains, a dense reference or contemporaneous exact contact record is needed to resolve the endpoint. These costs describe a single timed comparison.
+
+The constructed position provides no alternate solution of the fixed-force equations. The two candidate sparse gaps straddle the warning threshold; only the simulated trajectory has a measured dense-reference error. The earlier CP2K result concerns a different mechanism by which the 25 fs reference itself missed physical exits. Its 1 fs deposited clock omitted alternate integration steps. Neither result measures historical ACEMD failure incidence. [CP2K transfer](https://sciscape.io/p/2cddf67e2950e9586842db63cac6ed60b57f428e70d1cf30482654fd3b6fa14b) · [Prior XTC lifetime bounds](https://sciscape.io/p/9b5a174f7b2a29f6774648d674a299cbb826e9b453c8f9db8ef4b01c0c40b7e8)
+
+Run `bash study/contact-reliability/xtc/joint/check.sh` in the research workspace. It repeats the state optimization and the coordinate searches, scores both histories independently, and re-encodes the two constructed trajectories in a network-isolated process.
+
+For the standalone package, run `bash files/replay.sh` from the result root. The replay includes both point histories, the native archive, the frozen plans and the byte comparison. [Self-check and attribution](files/self-check.md)
