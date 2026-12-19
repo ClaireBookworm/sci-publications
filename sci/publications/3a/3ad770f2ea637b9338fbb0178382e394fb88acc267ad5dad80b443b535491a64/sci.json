@@ -1,0 +1,36 @@
+{
+  "title": "More strangers beat longer recordings for EEG newcomers only",
+  "abstract": "Priors from other people's EEG improve a linear decoder of a user's own EEG. We crossed the number of strangers (1, 2, 4, 9) with the trials of each (1,222, 2,750, 11,000) in 38 people of THINGS-EEG1 in Sydney (17 posterior electrodes, 123 pairs of object classes left out of every fit). For a newcomer with 200 own pictures (about half a minute of recording), more strangers helped more than more trials: at the same 11,000 trials four strangers gave 1.24 [1.13, 1.39] times the gain of one, and nine tied with four (1.01 [0.96, 1.06]). With 1,600 own pictures (about four minutes) this advantage was gone: four tied with one (0.95 [0.85, 1.06]), nine gave 0.83 [0.72, 0.95] times the gain of one (second way of choosing settings 0.92 [0.81, 1.06]). The exponent of the number of strangers minus that of their trials was +0.09 [0.05, 0.13] for the newcomer and -0.11 [-0.16, -0.05] with 1,600 own pictures. That it is positive for the newcomer and larger than with 1,600 own pictures were registered predictions and held with both ways of choosing settings; the registered primary (four strangers beat one by more than 15 percent with 1,600 own pictures) failed. That longer recordings then win holds with one way only (second way, log scale: -0.05 [-0.13, 0.04]) and was not predicted. The newcomer's advantage comes from the prior over place and time (not registered). More strangers still help users with more own data, but no more than longer recordings. In ten people of THINGS-EEG2 in Berlin, shortening the strangers' recordings reduced the advantage of more strangers at both own amounts by point values, without meeting the registered criterion for a reversal. Limits: one laboratory, users and strangers from the same people (intervals probably somewhat narrow), short recordings cut from long ones, linear models.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Sydney, 38 users. Gain in d' from strangers' two priors against the number of strangers, for 1,222, 2,750 and 11,000 trials each; a: users with 200 own pictures, b: with 1,600. Dashed: the same 11,000 trials in total over 1, 4 or 9 strangers. 95% intervals over people and six draws."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:8d24f1dc9411f99d0599f1e9ca89ad401bc37dae6e3953b3333dec77238aed20",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same data, own models and priors; there the split at larger totals against the user's own data, here people and length crossed from one stranger up."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
