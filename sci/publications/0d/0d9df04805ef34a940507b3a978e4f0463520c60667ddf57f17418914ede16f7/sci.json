@@ -1,0 +1,121 @@
+{
+  "title": "Borrowed fMRI decoders saturate sooner than own decoders under test averaging",
+  "abstract": "Context: a new person can decode fMRI with their own decoder or with others' decoders through label-free maps; benchmarks often average repeated test presentations. Does averaging change which wins? Method: LeBel stories (5 listeners, 5 hearings of one story), BOLD Moments videos (10 people, 102 videos x 10 repeats) and Generic Object Decoding (GOD; 5 people, 50 images x 35 repeats; zero-shot category targets). Own decoders were compared with borrowed ones (a single mapped donor in BOLD Moments and GOD; a 3-donor crowd in LeBel; contrastive MLPs) over k averaged repetitions, fitting d' = A*sqrt(k/(k+k0)), the noise-ceiling form. Eight pre-registered studies. Results: the borrowed decoder saturates sooner than the person's own: its k0 was smaller in every person (median own v borrowed 4.45 v 0.77 in LeBel, 6.95 v 1.57 in BOLD Moments, 4.40 v 2.85 in GOD), and borrowed minus own fell with log k in 5/5 (LeBel, re-tested from our earlier paper), 10/10 and 5/5 people (registered). With one repetition the single donor led in BOLD Moments (+0.28 d', 10/10) and was level in GOD (+0.04, 3/5, interval includes 0); the crowds led in both (post hoc: +0.65 and +0.20). With averaging the own decoder caught up with the single donor or led, while the 9-donor BOLD Moments crowd narrowed its lead but stayed ahead (+0.65 to +0.41, 10/10). In GOD, fits on k <= 10 predicted all 15 curves at k = 35 within 0.075 d'. Registered predictions that map size, own-data depth and voxels' shared share would change k0 mostly failed; read as controls: a 2x larger map raised the borrowed curve at every k (+0.09 in BOLD Moments, 10/10) without raising k0; more own data raised the asymptote, not k0; low-shared voxels did not steepen the slope (0/5). Ridge shrinkage partly explains it: a self-map at the donors' penalty closed about half of the log-k0 gap (median 46%; 6/10 met the registered criterion) but little of the 0.28 d' single-trial gap (0.03 on average; 0.25 remains). Own k0 ranked with Spearman-Brown single-repeat reliability (0.75 registered, BOLD Moments, n = 10; 0.76 LeBel, n = 8, and 0.90 GOD, n = 5, unregistered); scale matched only in BOLD Moments; the pooled test failed. Meaning: repeat-averaged benchmarks favour own over borrowed decoders relative to single trials; report the curve (A, k0). Limits: the borrowed route also uses recipient map data; few k values outside GOD; 5-10 people per dataset; mostly one MLP seed; registered borrowed/own k0 < 1/2 failed in GOD (about 0.5).",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Mean d-prime against the number of averaged test repetitions k (log axis) for the person's own decoder and borrowed (mapped donor) decoders. (a) LeBel stories, 5 listeners: own (3.1 h, 3 seeds) and a crowd of 3 donors through 5-story (solid) or 10-story (dashed) maps. (b) BOLD Moments, 10 people: own, mean single donor with 500-video (solid) or 250-video (dashed) maps, 9-donor crowd. (c) Generic Object Decoding, 5 people: own, single donor, 4-donor crowd; dotted lines are fits on k <= 10 extended to 35. (d) Saturation constant k0 per person, own (x) against borrowed (y); the line marks equality."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ccf3fd04708e28b57819a0e51d0619e47c9f56ff690c0cdb8e4a352d1c4ed8ec",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "The LeBel repeat curve; extended here to two more datasets, matched ensembles and controls."
+    },
+    {
+      "target": "sci:sha256:3a8e676a03d8020dee2b745fdcae0a1db6163d15a56c2f08bfafdcefd1fe368f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments transfer pipeline (decoders on half A, maps on half B)."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Cross-participant decoders beat own ones at small data on single-trial tests; here the advantage shrinks with averaging."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Aligned reference decoders beat own ones at small data; repetitions help."
+    },
+    {
+      "target": "https://arxiv.org/abs/2407.12056",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Across-subject ensembles help small-data subjects."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Test repetitions help with diminishing returns (subject-specific models)."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Cross-subject mapping denoises single trials; our self-map control tests the shrinkage part."
+    },
+    {
+      "target": "https://neurips.cc/virtual/2026/157337",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Decoders pooled from other individuals degrade more slowly than one's own (drift axis)."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel dataset."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Generic Object Decoding dataset."
+    },
+    {
+      "target": "doi:10.1038/s41593-021-00962-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Trial-averaged noise-ceiling form (NSD), the origin of the fitted curve's form."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.00020",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CLIP text encoder for GOD category targets."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
