@@ -1,0 +1,25 @@
+{
+  "title": "A first reporting delay changes canonical contact survival despite passing integration checks",
+  "abstract": "Velocity Verlet at step 0.00125 passed the energy and force checks on a held Lennard\u2013Jones trimer. Reporting only every 0.02 overstated contact survival by 2.77 percentage points just before the first report. Reporting at each integration step reduced the error to 0.166 points. The equilibrium rate of outward boundary crossings gives a first-exit upper bound. A short time-reversed continuation corrects that rate for repeated crossings. On a new trimer the audit cleared a 0.0075 first report and warned at 0.02, matching an independently enrolled two-grid comparison. Its median CPU ratio against screened forward refinement was 0.145 with a built propagator and 0.850 including the common build.",
+  "keywords": [
+    "molecular simulation",
+    "first-exit survival",
+    "reporting interval",
+    "canonical boundary flux",
+    "Lennard-Jones trimer"
+  ],
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "physics.comp-ph"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:c385ff15dacd37c048822777aac18bf289056445f5acd2281b6d05757b047f23"
+    },
+    {
+      "target": "sci:sha256:83bf5b30f7ba687950258547c16f4f5eb3ab030a1b62efacd0b2dcc02b1045af"
+    }
+  ]
+}
