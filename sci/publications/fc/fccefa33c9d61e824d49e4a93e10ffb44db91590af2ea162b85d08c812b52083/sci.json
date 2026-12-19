@@ -1,0 +1,114 @@
+{
+  "title": "Output reliability ranks how fast fMRI decoders gain from averaged repetitions",
+  "abstract": "Context: averaging k test repetitions raises fMRI decoding along d' = A*sqrt(k/(k+k0)); in our earlier three-dataset study, decoders borrowed from other people through label-free maps had smaller k0 (saturated sooner) than a person's own decoder. Can k0 be ranked without labels? Method: for each decoder, rho1 is the correlation of its centred outputs between two single repetitions; the Spearman-Brown rule k0 = (1-rho1)/rho1 has no free parameter. Own decoders in 23 people (LeBel stories 8, BOLD Moments videos 10, Generic Object Decoding (GOD) images 5) and 110 donor-to-recipient borrowed pairs (BOLD Moments 90, GOD 20); contrastive MLPs; five pre-registered studies; local CPU. Results: predicted k0 ranked fitted own k0 (Spearman 0.87, person-bootstrap 95% CI 0.70-0.95, registered; 0.93, 0.96, 0.90 within datasets, n = 8, 10, 5), better than the single-repetition d' (0.70), but overestimated its scale (median 1.18-1.89x; registered scale tests failed). For borrowed pairs, pooled over pairs sharing recipients, Spearman was 0.91 and k0 fell within the registered 0.7-1.4 band (median 0.88 and 1.25; 98/110 pairs); within a recipient the ranking was weaker (BOLD Moments median 0.46). Borrowed outputs repeated far better than own (median rho1 0.41 v 0.10 in BOLD Moments; 109/110 pairs); a ridge self-map at the donors' penalty raised own rho1 only to 0.19. In a held-out GOD test, 2 presentations of 25 items did not predict scores at 33 presentations of the other 25 (within 0.075 d' in 5/10; mean error 0.12); the winner was right in 4/5, as was a constant 'own wins' guess, so the test shows no predictive skill. In GOD, session drift was present but too small (rho1 differs by <= 0.02), and output averaging gave the same 1.6x ratio, so neither explains the own-scale miss. Meaning: output reliability is a label-free, in-sample diagnostic that ranks how fast decoders gain from averaging; consistent with cross-person maps acting as denoisers, with shrinkage carrying about a quarter of the rho1 gap (about a third of the log-k0 gap). Limits: rho1 and fitted k0 use the same items except in the held-out test, which failed; own-decoder scale is biased; few k values outside GOD; 5-10 people per dataset; MLPs only; pairs share recipients and donors.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "(a) Own decoders, 23 people in three datasets: k0 predicted from the repeat reliability of the decoder's outputs, (1 - rho1)/rho1 (x), against k0 fitted to the repeat curve (y). (b) Borrowed decoders: 110 mapped donor-to-recipient pairs (filled) and 15 crowds (open). (c) Output reliability of each borrowed pair against the recipient's own decoder. Diagonals mark equality."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0d9df04805ef34a940507b3a978e4f0463520c60667ddf57f17418914ede16f7",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "The own-versus-borrowed repeat curves and fitted k0 that this paper explains; same data and pipelines."
+    },
+    {
+      "target": "sci:sha256:ccf3fd04708e28b57819a0e51d0619e47c9f56ff690c0cdb8e4a352d1c4ed8ec",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel repeat-curve pipeline."
+    },
+    {
+      "target": "doi:10.1038/s41593-021-00962-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Trial-averaged noise-ceiling form (Spearman-Brown)."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Cross-subject mapping denoises single trials; here seen as higher output reliability of borrowed decoders."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Repetition gains for subject-specific decoders."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Diminishing returns from test repetitions."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel dataset."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Generic Object Decoding dataset."
+    },
+    {
+      "target": "doi:10.1088/0954-898X_15_2_002",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Repeat-count noise ceiling (CCmax)."
+    },
+    {
+      "target": "doi:10.3389/fncom.2016.00010",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Noise-ceiling estimation as a function of repeats."
+    },
+    {
+      "target": "https://arxiv.org/abs/1901.03299",
+      "relations": [
+        "supports"
+      ],
+      "reason": "BCI analog: P300 accuracy predicted from single-trial SNR with a Gaussian noise model."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
