@@ -1,0 +1,86 @@
+{
+  "title": "Averaging test hearings tips borrowed-versus-own fMRI decoding toward the listener's own decoder",
+  "abstract": "Context: a new listener can decode with their own fMRI decoder trained on a few hours of data, or borrow decoders from deeply scanned donors through label-free maps. Which wins, and does it depend on how the test is measured? Method: LeBel stories (OpenNeuro ds003020). Five new listeners (3.1 h of own data each) and three donors (11 h each), with leak-free 61-minute maps and label-free voxel selection. A crowd of 3 donors x 3 seeds was compared with the listener's own decoder (3 seeds), for contrastive MLP and linear contrastive decoders (language target). On the one story each listener heard five times, test responses were averaged over k = 1 to 5 hearings (all subsets). The repeat-curve test was pre-registered; other comparisons are labelled post hoc. Local CPU. Results: Crowd minus own fell as more hearings were averaged in 5 of 5 listeners for both decoders (pre-registered for MLPs; linear curves registered as reported, not tested): -0.079 d-prime per hearing for MLPs (95% interval -0.110 to -0.048) (own 0.70 v crowd 0.69 at one hearing; 1.21 v 0.88 at five) and -0.034 for linear decoders (-0.043 to -0.025; crowd ahead at one hearing on average, in 4 of 5 listeners, own ahead from two or three). On five stories heard once, with seeds matched, the crowd was ahead in 3 of 5 listeners for MLPs (+0.076, 95% interval -0.099 to +0.250) and 5 of 5 for linear decoders (+0.088, +0.001 to +0.174); against a single own seed the MLP crowd had been ahead in 5 of 5. The first hearing of the repeated story (assumed order) decoded better than later hearings for both crowd and own decoders (4 of 5 listeners), consistent with familiarity, attention or session effects. Meaning: in this dataset, with a few hours of own data, own and borrowed decoders are roughly level on single presentations, but averaging test repetitions favours the own decoder, so benchmarks that average repeats overstate its advantage for single-presentation use. Limits: one repeated story (hearing count and content confounded; first-hearing effect); 5 listeners and 3 donors; the crowd averages more networks; language only; no second dataset yet.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "LeBel, wheretheressmoke, five new listeners: language d-prime against the number of averaged hearings k (mean over all subsets of the five hearings), for the listener's own decoder (3.1 h, 3 seeds) and a crowd of 3 donors x 3 seeds (11 h) through 61-minute label-free maps. (a) contrastive MLP; (b) linear contrastive; (c) crowd minus own per listener."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ff4081ee6059de41e0a6f5a2448f70e82a0bffb6dc0dd658dc8ee85e1841ce13",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Same LeBel split, maps and decoders; refines its own-versus-donor comparison with matched seeds and repeat averaging."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.01.024",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Borrowed decoders beat own ones at small own data; scored on single trials."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Aligned reference decoders beat own ones at small data; single runs score about half the averaged runs."
+    },
+    {
+      "target": "https://arxiv.org/abs/2407.12056",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Across-subject ensembles help small-data subjects."
+    },
+    {
+      "target": "https://arxiv.org/abs/2505.21304",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Decoding on LeBel scales with each person's data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Test repetitions help decoding with diminishing returns; single-trial focus."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel dataset."
+    },
+    {
+      "target": "doi:10.1038/s41593-023-01304-9",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Decoded language from averaged repeats of the same story."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
