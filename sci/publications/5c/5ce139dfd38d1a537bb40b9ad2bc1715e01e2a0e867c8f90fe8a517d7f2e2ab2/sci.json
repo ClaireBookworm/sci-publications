@@ -1,0 +1,43 @@
+{
+  "title": "EEG and MEG recorded together make nearly independent decoding errors",
+  "abstract": "When EEG and MEG record the same trials, decoders trained on each device err on largely different trials. Within a person, the within-class correlation of the two decoders' cross-validated decision values was .19 [.16, .22] for faces vs scrambled faces (ds000117, 16 people) and .25 [.21, .28] for a sound oddball (ds006629, 18 people), the two discovery sets. In a registered test it was .14 [.11, .17] and .13 [.11, .15] (two vowel contrasts, ds008861, 28 people); a third registered set (ds004483, tones) had no within-person signal and is uninformative (.08). The valid within-device controls gave much higher values (EEG halves .41-.86, MEG halves without tSSS .72-.94). For decoders trained on other people the correlation was similar or somewhat lower (.20, .17, .09, .03, -.03). Individual head models with measured background activity predict .04 for the face areas, below every within-person value. With these correlations the Gaussian fusion formula predicts what adding EEG to MEG gains within a person (+20% to +44% of d'^2 in the four sets with signal); stacked fusion of the two decoders gained +8% to +30% (42-92% of the formula), an untuned joint decoder on concatenated sensors -21% to +16%. In the two discovery sets a joint decoder with tuned device weight and penalty matched stacked fusion in a separate exploratory run (+27% vs +29%, +13% vs +11%). For new people (discovery sets, exploratory), adding EEG gave +57% (faces) and +17% (oddball), close to the formula. Linear probes on frozen Universal Brain Model codes of the face data kept the errors independent (.15) and gained +51% with stacked fusion against +21% for an untuned joint probe (exploratory). A planted-noise check shows the measure is attenuated at weak signal (planted .6 read as .15-.19 at the registered sets' strength, .46-.50 at face-level strength), so the registered sets confirm independent decoder errors rather than independent brain signals. So for linear decoders of evoked responses, simultaneous EEG and MEG are not redundant, and a joint decoder that fails to gain from both is limited by how it weights the devices. An earlier registered reading (redundant within a person only) came from the untuned joint decoder; a head-model simulation and one of five registered predictions failed. Limits: linear decoders, evoked responses, weak registered contrasts.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "a: within-class correlation of cross-validated decision values on the same trials within a person: EEG vs MEG, two EEG halves, two MEG halves (hollow: void after tSSS); dashed: head-model prediction for the face areas. b: within-person gain over MEG alone in d'^2 in the four sets with signal (ds004483 omitted): untuned joint decoder, stacked fusion, fusion formula. 95% intervals over people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:9e13526ae47cf61be2aa3b8222962bd59984616afe99a37460259d6b17b16267",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MEG's advantage over EEG is personal; explains why adding EEG gains more for new people in faces."
+    },
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Frozen UBM gives EEG and MEG separate codes; here, what the two devices share at the level of decoding errors."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
