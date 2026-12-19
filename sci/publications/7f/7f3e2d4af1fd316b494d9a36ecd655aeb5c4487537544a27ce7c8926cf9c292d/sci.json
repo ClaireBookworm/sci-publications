@@ -1,0 +1,136 @@
+{
+  "title": "Cross-subject denoising makes fMRI decoders saturate sooner",
+  "abstract": "Context: a person's own fMRI decoder can read their responses denoised through other brains (mapped into each donor and back with ridge maps, averaged over donors). Cross-subject denoising is known to help single trials; what happens as test repetitions are averaged? Method: LeBel stories (5 listeners, 5 hearings), BOLD Moments videos (10 people, 102 x 10), Generic Object Decoding (GOD; 5, 50 x 35) and THINGS-fMRI (3, 100 x 12; registered before any of its data were read). Contrastive MLP decoders trained on raw responses; d' over k averaged repetitions fitted with d' = A*sqrt(k/(k+k0)); five pre-registered studies plus a data-handling amendment (local date-stamped hashes); local CPU. Results: denoising cut the own decoder's saturation constant k0 in every person (23/23; medians 4.45 to 0.29, 6.95 to 1.04, 3.59 to 1.88, 7.76 to 1.42). At one repetition it helped in the three vision datasets (+0.36, +0.07, +0.19 d'; 10/10, 5/5, 3/3) but lowered d' at every k in LeBel (-0.34 at one hearing, 0/5; cause not identified). At the largest measured k it was level with own in BOLD Moments (-0.02 at k = 10, 5/10 ahead; the lower fitted ceiling is an extrapolation), borderline in GOD (-0.09 at k = 35, 3/5 below) and below own in THINGS-fMRI (-0.30 at k = 12, 3/3) and LeBel. Registered hopes that it would match the crowd's single-trial lead without its ceiling failed (H294 0/10, 2/5; H295 5/10, 2/5); registered predictions held out of sample in THINGS-fMRI (3/3), where borrowed decoders also saturated sooner. A k-dependent blend of own and crowd outputs, with a transductive label-free weight, beat the better decoder at one repetition in 18/18 people but not at every k (6/10, 3/5, 1/3), and a plain 50/50 ensemble did as well or better in GOD and THINGS-fMRI. Meaning: on the repetition axis, cross-subject denoising behaves as a fixed shrinkage would: it can buy single-trial accuracy but makes the curve saturate early, so the plain own decoder catches up as repetitions are averaged. Limits: one ridge construction with the decoder not retrained on denoised inputs (train/test mismatch not excluded; shrinkage and cross-brain information not separated); 3-10 people per dataset; mostly one seed; few k values outside GOD.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Mean d-prime against the number of averaged test repetitions (log axis) for the person's own decoder, the same decoder on cross-subject-denoised input, the mean single mapped donor and the crowd: (a) LeBel stories, 5 listeners; (b) BOLD Moments, 10 people; (c) GOD, 5 people, 4-seed ensembles; (d) THINGS-fMRI, 3 people, registered before its data were read. (e) Fitted k0 per person, own input (x) against denoised input (y); the line marks equality."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0d9df04805ef34a940507b3a978e4f0463520c60667ddf57f17418914ede16f7",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Borrowed decoders saturate sooner; same pipelines; here cross-subject denoising gives the own decoder the same early saturation."
+    },
+    {
+      "target": "sci:sha256:fccefa33c9d61e824d49e4a93e10ffb44db91590af2ea162b85d08c812b52083",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Output reliability and k0; denoised outputs repeat better and saturate sooner."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Cross-subject denoising raises single-trial decoding; here the single-trial gain is reproduced and a cost under averaging is added."
+    },
+    {
+      "target": "doi:10.7554/eLife.56601",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Hyperalignment: shared information in idiosyncratic topographies."
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501089/",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Individual fine-grained tuning is reliable and distinctive."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Generic Object Decoding dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.00020",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CLIP text encoder for targets."
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5071107/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GRIP group-regularized individual prediction; motivates the blend weight."
+    },
+    {
+      "target": "https://arxiv.org/abs/2407.12056",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Across-subject ensembles for small-data decoding."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.00627",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Ridge alignment into another subject's decoder."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Alignment gains shrink in high-data regimes (training axis)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Diminishing returns from test-repetition and cross-subject averaging."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
