@@ -1,0 +1,102 @@
+{
+ "title": "Trained Pythias share a token-level context code beyond past-token baselines; at middle layers it is mostly neither simple text descriptions nor a sibling's next-token distribution (Hellinger/JS)",
+ "abstract": "Do separately trained language models share how they represent a token's contexts, beyond what the token and its preceding tokens give, and what is that shared code? On six trained Pythias (70m, 160m, 410m; two seeds each) and their step-0 checkpoints, we compare within-token structure: for 300 token types, how a type's 40 wikitext contexts relate in each model's residual stream. Five tests and one amendment were registered before their values were computed. Trained pairs agree more than untrained pairs (rank correlation .75 vs .48 at middle layers), and .77 of trained agreement lies beyond five past-token baselines. About half of cross-model token mutual k-NN survives removing the current token (.53 at the first layer). Post hoc, position-weighted token-count bags computable from the token ids leave untrained pairs .02 beyond twelve baselines, while trained pairs keep .53. At middle layers a Pythia-1.4b sibling's next-token distribution, compared with Hellinger and Jensen-Shannon distances, accounts for .37 [.35, .40] of what the sibling's own state accounts for (registered: mostly not); compared as centred log-probabilities, .57 (descriptive). Simple descriptions of the past text (n-grams, sentence position, topic, repetition) plus the sibling's static embedding of the last tokens account for .26 [.22, .29]; with the distribution (Hellinger/JS), .39-.52 at every depth, while the sibling's state carries .74. The static part is mostly within reach of in-domain counts: causal bigram PPMI plus spelling plus frequency from 118M wikitext-103 tokens leaves .26 [.24, .28] unreached. The same from the Pile leaves .28 (unresolved), where a code made of Pile counts reads .03-.04. Choosing stitch donor layers among the three seed-0 Pythias, the shared code beats mutual k-NN but loses to a table of receiver depth (registered; intervals over 36 problems; over the six ordered pairs only the tracking comparison resolves): from larger to smaller models it points shallower while the best donor is deeper. A planned training-time test was dropped at design: its plants could not discriminate. In these Pythias, token-level agreement needs a token-identity floor and a position-weighted bag floor; above them it measures a learned context code that next-token probabilities, compared as distributions, account for only in part, and that does not by itself pick stitch donor layers.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  }
+ ],
+ "keywords": [
+  "platonic representation hypothesis",
+  "representational convergence",
+  "representational similarity",
+  "mutual nearest neighbours",
+  "language models",
+  "Pythia",
+  "PolyPythias",
+  "untrained networks",
+  "contextual representations",
+  "token identity",
+  "next-token prediction",
+  "PPMI",
+  "model stitching",
+  "pre-registration"
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2405.07987",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mutual k-NN and its outlier clip, applied here to token states of language models; about half of cross-model token mutual k-NN in Pythia survives removing the current token, and above token-identity and position-weighted bag floors trained models share a context code that untrained ones lack."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.01373",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pythia-70m, 160m and 410m (final and step-0 checkpoints) as the panel, and Pythia-1.4b and 2.8b as references; shared tokenizer and training data."
+  },
+  {
+   "target": "https://arxiv.org/abs/2503.09543",
+   "relations": [
+    "uses"
+   ],
+   "reason": "PolyPythias seed-1 runs of each size (final and step-0), for seed pairs and the sibling normalisation of the donor rule."
+  },
+  {
+   "target": "https://arxiv.org/abs/1609.07843",
+   "relations": [
+    "uses"
+   ],
+   "reason": "wikitext-103 validation and test text for the token contexts; wikitext-103 train for the count models."
+  },
+  {
+   "target": "https://arxiv.org/abs/2101.00027",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Count models built from 118.7M tokens of the Pile (the registered Pile rung and disjoint-slice plant worlds)."
+  },
+  {
+   "target": "https://arxiv.org/abs/1607.04606",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Character n-grams of token strings as the spelling component of the count side."
+  },
+  {
+   "target": "https://arxiv.org/abs/1909.03368",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Control-task logic for the chance level of the content families (random structures with as many regressors)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2108.01661",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Their criterion that a similarity measure should track function motivates testing the shared context code as a stitch donor rule; here it tracks recovery better than mutual k-NN but a receiver-depth table chooses donors better."
+  },
+  {
+   "target": "https://arxiv.org/abs/2106.07682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Model stitching with a learned linear map as the functional test of layer correspondence."
+  },
+  {
+   "target": "sci:sha256:2cb7719ede64c480e910f9ebc086c50655c30172ad299c057183ea9429e31138",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our note on monkey IT; its untrained ResNet-50 seeds, which agree on the same image views more than trained recipes do, are the vision contrast to untrained Pythias, whose shared context structure matches position-weighted token overlap (post hoc)."
+  }
+ ]
+}
