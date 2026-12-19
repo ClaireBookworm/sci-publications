@@ -1,0 +1,43 @@
+{
+  "title": "Head physics cannot replace paired data for ongoing EEG–MEG activity",
+  "abstract": "Multi-device brain models link EEG and MEG through data from people recorded on both. We asked whether a head model can replace them. As a positive control, on MNE's sample subject (validated head) dipoles fitted to MEG predicted the auditory EEG topography at r = 0.96 and 0.95. For the same person's ongoing activity (exploratory, one person), physics predicted EEG from MEG at 0-62% of the level that a map measured from paired data reached, depending on band and source prior. After the dataset's heart and eye projectors this was 37-49% in every band from 1 to 30 Hz (13-24% of the explained variance, r^2). No source prior raised it above about half (coherent parcels fitted to each device: at most 16%), and skull conductivity from 1/80 to 1/15 of brain kept it at 33-52%. Evoked decoders on the validated head (exploratory) did better for some arms: for auditory vs visual, min-norm kept 66% of the measured map's gain (one to four sources 33-69%); for left vs right visual, two-source physics beat the measured map (AUC 0.81 vs 0.67) while min-norm was below chance. In 16 people of OpenNeuro ds000117, three registered tests turned the MEG contrast faces vs scrambled faces into an EEG decoder through each person's head model. Min-norm physics kept 37% of the measured map's gain (AUC - 0.5: 0.070 vs 0.192) and beat a shuffled-geometry null (0.010, p = 0.019); we had predicted >= 85%. Two-source fits kept 14-25%; after we corrected a whitening flaw they no longer beat shuffled geometry (p = 0.11), and the correction did not raise the gain. An earlier template-head bridge [1] kept 76% on this contrast after tuning with labels; its settings, applied to our individual heads and EEG decoder, kept none (-0.013). A person's own head did no better than another person's. Rival explanations for the face result remain: inaccurate ds000117 head models (evoked prediction r = 0.27, equal with another person's head), Maxwell repositioning, and uncorrected eye activity.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "A: MNE sample, validated head model: EEG topography predicted from MEG dipoles at the response peak (r; fit = share of whitened MEG field explained). B: same person, ongoing activity after heart and eye projection: held-out prediction of EEG from MEG by a measured map (blue) and by head physics with independent sources (orange); percentages give physics as a share of the measured map. C: ds000117, 16 people, faces vs scrambled: EEG decoder gain when the predicted EEG pattern comes from EEG labels, the measured map, min-norm physics and its shuffled-geometry null, two-source physics (P-B4-2), or the settings tuned in [1] (P-B4-3); dots are people, bars 95% bootstrap intervals."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:04c8ad07be38b7ffa173d9b97a597ef7eb1ecb324754ca777da5daddfc6e5fe0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its tuned head-model bridge (76% on faces) is the strongest rival; its tuned settings are applied to our individual heads and EEG decoder, and its shipped scores are re-analysed against shuffled-source maps."
+    },
+    {
+      "target": "sci:sha256:5ce139dfd38d1a537bb40b9ad2bc1715e01e2a0e867c8f90fe8a517d7f2e2ab2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its 16 individual ds000117 head models are used for the registered face tests."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
