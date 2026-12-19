@@ -1,0 +1,61 @@
+{
+  "title": "A frozen brain foundation model adds less for new people on MEG than EEG",
+  "abstract": "Frozen brain foundation models are added to classical EEG and MEG decoders. Within person, UBM's frozen gain was already reported to be near zero on NOD-MEG, against +0.015 on NOD-EEG (sci:sha256:8dab9ef6). The Universal Brain Model (UBM) paper decodes NOD-EEG and NOD-MEG for held-out participants after fine-tuning, but not as a gain over a tuned classical decoder in the same people. NOD records the same 19 people with EEG and MEG (30 MEG people in all), and neither dataset is in UBM's pretraining corpus. We trained an image decoder on 12 other people (250 trials each), held out the test person's image classes, and scored ridge readouts to DINOv2 image embeddings by pairwise identification. The design and 15 amendments were hashed in advance. MEG score files already existed when amendments 5-15 were written. The authors report not reading them, which the package cannot prove, and the EEG side of the paired test was already published. On MEG, projected UBM-base embeddings added +0.0055 [95% CI 0.0032, 0.0077] to a tuned classical decoder (25 of 30 people), against +0.0008 [-0.0000, 0.0018] for random weights. By the registered rules the gain carries over to MEG, but beyond a baseline that includes head alignment whitened UBM added only +0.0016 [0.0003, 0.0029]. Across people, MEG does gain, but in the same 19 people the gain was smaller on MEG: +0.0064 against +0.0121 in accuracy (difference +0.0056 [0.0021, 0.0089]), and +0.0072 against +0.0230 in the registered deciding metric, added d'^2 with whitened tokens (difference +0.0158 [0.0067, 0.0254]). The difference held on all metrics, for three MEG classical baselines and without 7 possibly pretraining-linked people. In an exploratory comparison, MEG's classical decoder scored lower than EEG's for new people (0.601 against 0.625; MEG higher in 2 of 19), so headroom does not explain the smaller gain. UBM's projected tokens add less non-redundant information on MEG. Candidate causes are scarce MEG pretraining (1.6k against 42.3k hours in the paper's full corpus), 273 channels where pretraining sampled at most 64, and person-specific sensor positions: giving everyone the same average positions raised UBM alone by 0.0068 (30 of 30) and, exploratorily, shrank the device gap by about a third in added d'^2.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "MEG",
+    "EEG",
+    "cross-subject decoding",
+    "device comparison",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) UBM-base's added score (projected pretrained tokens over the classical set cls2, raw-sum fusion) against the classical score, per new person: NOD-EEG (19 people, circles), NOD-MEG for the same 19 people (squares; grey lines join a person's two devices) and the 11 MEG-only people (light squares). 12 x 250 training trials from other people; test classes held out. (b) Mean added score on the 19 people with both devices, pretrained (filled) and random-weight (hollow) UBM-base; person-bootstrap 95% CIs."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d9aab79479699dd7a0cab7f7474e713ebb23b40c66d7b08deda00fbaec809ad5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU27: same cross-person design, seeds and readout; its NOD-EEG ALLrun scores are the EEG side of the paired comparison."
+    },
+    {
+      "target": "sci:sha256:e0010a61a2b3d492284b00fb5120e5b720c4a6a928111e019a1dc7fcc090e45c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU32: the EEG new-person gain at a true cold start; this paper asks whether that gain carries over to MEG."
+    },
+    {
+      "target": "sci:sha256:8dab9ef6e0b058c7c4e40653633dbeb65ec9af3760f2f8e66a96a84241d2cbc5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The tuned classical set with a whitened waveform, used on both devices here; and the published within-person contrast (UBM adds +0.001 on NOD-MEG, +0.015 on NOD-EEG) that this paper extends to new people."
+    },
+    {
+      "target": "sci:sha256:55ebb6b134e46b4e2d8c76dc91cc827b87c944df3c4d29c2be44d14134ecf6ea",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Its claim that the frozen gain over hand-made features holds for EEG pictures but is near zero for MEG pictures: across people, MEG gains, but less than EEG."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
