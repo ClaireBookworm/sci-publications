@@ -1,0 +1,135 @@
+{
+  "title": "Cross-subject fMRI denoising trades ceiling for single trials only in video",
+  "abstract": "Context: averaging test repetitions has diminishing returns for fMRI decoding. Cross-subject denoising feeds a person's own decoder their responses mapped through other people's brains and back. This close-out of a line of studies (four earlier papers) measures how denoising changes the repetition curve d' = A*sqrt(k/(k+k0)). Method: LeBel stories (5 listeners), BOLD Moments videos (10 people), Generic Object Decoding (GOD; 5) and THINGS-fMRI (3; public OpenNeuro data). Each decoder is trained on its own input type with a matched recipe (contrastive MLPs; LeBel 3-seed ensembles, 12 epochs; BOLD Moments 5-seed averages, 40 epochs; GOD and THINGS-fMRI seed 0, their default 20 epochs); nine pre-registered studies; local CPU. Results: denoising lowers k0 in every person (23/23; registered), almost mechanically, because outputs become more repeatable. It raises single-trial accuracy in all three vision datasets (+0.25, +0.09, +0.32 d'; 10/10, 5/5, 3/3). Among the vision datasets, a ceiling cost appears only in the video dataset, BOLD Moments, under every recipe tested (-0.07 to -0.17 at 10 repetitions across six recipes, seed 0; -0.09, 95% interval -0.17 to -0.01, 7/10, over 5 seeds: marginal). In the image datasets the largest-k sign depends on the recipe and leans toward a gain (GOD +0.00 to +0.04; THINGS-fMRI -0.02 to +0.24; n = 5 and 3, single seed). In LeBel story listening denoising hurts at every k (-0.13 at one hearing, -0.36 at five; 0/5): a failure, not a trade. The primary registered predictions failed: the cost does not grow with donor count (flat within seed noise from 1 to 9 donors), does not track the reliable variance the donor round trip cannot reproduce (Spearman +0.14 across 23 people, dataset-centred; one secondary rule passed by magnitude with the opposite sign), and own reliability does not predict the crossover of own and frozen-denoised curves (Spearman -0.70 leaving one dataset out). Meaning: in these two image datasets denoising raised single-trial accuracy and cost nothing at the largest measured k; in the one video dataset a marginal ceiling cost remains; whether this follows modality is untested. Limits: modality, units, test-set size, voxels and targets covary across the four datasets; one ridge construction; single seeds and few people outside BOLD Moments; THINGS-fMRI concept recurrence untested.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Per person, denoised minus own decoder (each trained on its own input type with the same recipe): (a) at one test repetition, (b) at the largest number of averaged repetitions. LeBel 3-seed ensembles; BOLD Moments 5-seed averages; GOD and THINGS-fMRI seed 0. Bars are means."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0d9df04805ef34a940507b3a978e4f0463520c60667ddf57f17418914ede16f7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Borrowed decoders saturate sooner (LP25)."
+    },
+    {
+      "target": "sci:sha256:fccefa33c9d61e824d49e4a93e10ffb44db91590af2ea162b85d08c812b52083",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Output reliability ranks k0 (LP26)."
+    },
+    {
+      "target": "sci:sha256:7f3e2d4af1fd316b494d9a36ecd655aeb5c4487537544a27ce7c8926cf9c292d",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Earlier saturation under denoising (LP27); its frozen-decoder losses are qualified here."
+    },
+    {
+      "target": "sci:sha256:22083ed64edf233ddbde66feeb2ebf5e1ac17229a82a90d5cb866cf21a4d3471",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Correction to LP27 (LP28): matched recipes and seeds."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Diminishing returns from test repetitions."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising (same construction)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Alignment helps new subjects at low data."
+    },
+    {
+      "target": "doi:10.7554/eLife.56601",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Hyperalignment: shared information in idiosyncratic topographies."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.03098",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Training-run variance."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel dataset."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501089/",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Individual fine-grained tuning is reliable and distinctive."
+    },
+    {
+      "target": "doi:10.1016/j.cub.2025.12.039",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Individual-specific movie responses; candidate mechanism for a video-only cost."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
