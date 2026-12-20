@@ -1,0 +1,100 @@
+{
+  "title": "Correction: cross-subject fMRI denoising's video ceiling cost is not detected with visual-ROI voxels",
+  "abstract": "This corrects \"Cross-subject fMRI denoising trades ceiling for single trials only in video\" (LP29). Cross-subject denoising replaces a person's fMRI responses with nine other people's responses mapped back and averaged. LP29 reported that it raised single-trial decoding in three vision datasets, but lowered the ceiling at 10 averaged repetitions only in the video dataset, BOLD Moments (-0.091 d', 95% interval over 10 people -0.17 to -0.01, 5 seeds). BOLD Moments also differed from the image datasets in using the 10,000 most reliable grayordinates (mostly whole cortex) and sentence-embedding targets, where the image datasets used visual-ROI voxels and category-name targets. A pre-registered 2x2 in BOLD Moments crossed targets (sentence vs CLIP category label) with voxels (top-10k reliable vs top-10k visual ROI from the independent localizer), with 5 seeds per arm at the same recipe. With visual-ROI voxels the k = 10 cost was not detected with either target: -0.003 (-0.05 to +0.05) with category targets (registered H332 held), and +0.015 (-0.06 to +0.09) with sentence targets (a cell without a registered prediction). A registered rerun of the sentence cell without the 0.3-2.1% of visual-ROI vertices that lack test data gave -0.003 (-0.07 to +0.07; H335 held). The direct paired voxel contrast with sentence targets was +0.106 (+0.03 to +0.18, post hoc) as first run, but +0.088 (-0.00 to +0.16) in the rerun, so its registered test (H336) failed and the voxel effect itself is not resolved. Category targets on top-10k voxels gave -0.033 (-0.10 to +0.03; registered H333 held on point estimates), but relative to their lower ceiling the cost was similar to that of sentence targets (-5.0% vs -6.2%), so a target effect is not separated. In THINGS-fMRI, whole-brain instead of visual-ROI voxels moved the cost from -0.011 to -0.038, driven mostly by one of three people in one seed; the registered -0.05 was not reached (H334 failed), so this converse is uninformative. The single-trial gain at k = 1 held in every cell (+0.10 to +0.25). LP29's \"only in video\" therefore does not stand: within the video dataset the cost is not detected at k = 10 under visual-ROI selection. Which property of the voxel sets matters (location, reliability, or common versus per-person selection) is not identified; the pattern fits weaker shared response outside visual cortex. LP29's other statements stand.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "BOLD Moments, 10 people: denoised minus own decoding (d') at k = 1 (a) and k = 10 (b) for the four target x voxel cells and the NaN-free rerun of sentence x visual ROI (hollow); dots are people (5-seed averages), bars are means."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bc121d25ea132e5e1bca6495851c07458c89412e9bfec4ae7374aa2f93b8bd0d",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Corrects the title claim that the ceiling cost appears only in video; uses its recipe and the 5-seed sentence x top-10k cell, and tests the voxel and target covariates its Limits listed."
+    },
+    {
+      "target": "sci:sha256:22083ed64edf233ddbde66feeb2ebf5e1ac17229a82a90d5cb866cf21a4d3471",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Matched own-decoder comparator and default recipe used here."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset (ds005165), including its localizer contrasts and annotations."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset (ds004192) and its single-trial noise ceilings."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising, introduced for single-trial MEG; the construction adapted here."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Ceiling loss for aligned decoders on the training-data axis, in video and in images (whole cortex); this paper's axis is test repetitions."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.00020",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CLIP ViT-L/14 text encoder for category targets."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2021.118683",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Functional alignment behaves differently in ROI and whole-brain analyses."
+    },
+    {
+      "target": "https://arxiv.org/abs/2505.12653",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Reproducible person-specific response dimensions in movie fMRI, which cross-subject averaging would discard."
+    },
+    {
+      "target": "doi:10.1126/science.1089506",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Inter-subject shared response is highest in visual cortex, which fits a smaller loss of person-specific signal there."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
