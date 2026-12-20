@@ -1,0 +1,128 @@
+{
+  "title": "Where own fMRI decoders overtake cross-subject denoising is not predicted by label-free measures",
+  "abstract": "Cross-subject denoising replaces a person's fMRI responses with other people's responses mapped into that person's space and averaged. In vision data it helps decoding from single trials, but the advantage shrinks as test repetitions are averaged, until the person's own decoder overtakes it at a crossover k*. We asked whether k* can be predicted without labels, across five datasets (decoder retrained on denoised inputs vs own decoder, each study's default recipe). In spoken stories (LeBel) the own decoder led from k = 1. k* was 1.9 in Wen 2017 video, 7.3 in BOLD Moments video clips and 11.6 in THINGS-fMRI images, and about 35 or more in GOD images (+0.000 at k = 35). k* is not a stable dataset property: THINGS-fMRI shows no crossover at 40 or 80 epochs, and BOLD Moments' k* ranges from 5.8 to 9.1 across training seeds. Three pre-registered label-free predictors failed. The own decoder's single-trial reliability did not predict k* (Spearman -0.70 on the earlier frozen-comparison k*; +0.06 on this paper's retrained k*, post hoc). The share of reliable signal the donor round trip misses did not predict the cost (+0.14, predicted <= -0.6), nor did that share compared between voxel sets. On an unseen public video dataset (Wen et al. 2017; 3 people, 2 donors, 10 test repetitions), the registered sign pattern held with whole-brain voxels: +0.023 +/- 0.025 d' at k = 1, within training-seed noise, and -0.059 +/- 0.031 at k = 10. Neither rule taken from BOLD Moments transferred. The crossover came at 1.9 (seed-bootstrap 95% interval 0-8.7), not between 5 and 10. Visual-cortex voxels did not avoid the cost (-0.100), though mostly from one of three people (the other two: -0.040, within seed noise), and the two voxel sets overlap 55%. So LP30's BOLD Moments non-detection with visual-ROI voxels did not replicate in Wen 2017, and LP30's scoped claim stands. The Wen test cannot separate dataset from donor count or TR alignment. Post hoc, k* tracked the single-trial gain at k = 1 (Spearman 0.77 over 26 people; 0.56 in vision data only; 0.95 within BOLD Moments). This needs labels and is partly built in; it is offered as the next registered test, not as a finding. Limits: 3-10 people per dataset, 2 donors in two datasets, recipes and seeds that differ between studies, and k* interpolated within each dataset's measured range.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Denoised minus own decoding (d') against averaged test repetitions k in five datasets; gray lines are people, the blue line is the mean, and in the Wen 2017 panel orange squares are the visual-mask voxel set."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0d9df04805ef34a940507b3a978e4f0463520c60667ddf57f17418914ede16f7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Introduced the repetition-axis comparison of borrowed and own decoders that this synthesis extends."
+    },
+    {
+      "target": "sci:sha256:fccefa33c9d61e824d49e4a93e10ffb44db91590af2ea162b85d08c812b52083",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Its output-reliability law does not predict where denoising is overtaken (registered N79)."
+    },
+    {
+      "target": "sci:sha256:7f3e2d4af1fd316b494d9a36ecd655aeb5c4487537544a27ce7c8926cf9c292d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier evidence that denoised decoders saturate sooner."
+    },
+    {
+      "target": "sci:sha256:22083ed64edf233ddbde66feeb2ebf5e1ac17229a82a90d5cb866cf21a4d3471",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The retrained, matched-recipe comparison used for every dataset."
+    },
+    {
+      "target": "sci:sha256:bc121d25ea132e5e1bca6495851c07458c89412e9bfec4ae7374aa2f93b8bd0d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Per-dataset gains and costs (GOD, THINGS-fMRI, LeBel) and the failed mechanism tests."
+    },
+    {
+      "target": "sci:sha256:92fe7146c7d1ffdbd4f38a5af7f532d869f03757adce3279dc5d53ce575379b7",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Its BOLD Moments visual-ROI non-detection does not transfer to an unseen video dataset; its scoped claim stands."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx268",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wen et al. video fMRI dataset (public CC0), the unseen test set."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset and its localizer, used for the visual mask."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02437-z",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LeBel spoken-story dataset."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising construction (MEG)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Aligned decoders fall behind single-subject ones with more data, a ceiling loss on the training axis."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.00020",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CLIP ViT-L/14 image encoder for targets."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
