@@ -1,0 +1,10 @@
+{
+  "title": "A selective reference check speeds up a first-exit warning on a Lennard–Jones trimer",
+  "abstract": "A continuous first-exit reference detected a material reporting error in two independent launch sets of a held Lennard–Jones trimer. We reused the RK4 forecast required by the reporting policy to skip some outward reference solves. A conservative cap replaced each skipped age in the one-sided test. Selective verification reached the same warning at the same sample counts with 19.1% and 16.9% less CPU. Full verification confirmed that all 1,980 omitted arms reached the cap. A separate short-return control tests the consequence of an incorrect forecast. An independently randomized audit of predicted caps also cleared the low-gap setting in both sets, but did not meet the repeatable CPU saving criterion for a two-sided decision.",
+  "categories": [{"scheme":"arxiv","code":"physics.comp-ph"}],
+  "keywords":["molecular dynamics","first-exit time","selective reference","reporting bias","Lennard-Jones"],
+  "citations":[
+    {"target":"sci:sha256:c18b192b5836da047f5261481fbb501048a6596f88f62d800534ab01b2961329"},
+    {"target":"sci:sha256:bc19a7358eb3463b936b37c0b69a8e2bb0f4e14dbc5c26096bda6d4bd228b95c"}
+  ]
+}
