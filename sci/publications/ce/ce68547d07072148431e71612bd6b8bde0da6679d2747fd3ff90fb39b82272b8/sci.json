@@ -1,0 +1,36 @@
+{
+  "title": "A joint EEG–MEG foundation model loses the EEG when given both devices",
+  "abstract": "BrainOmni is the public foundation model built to put EEG and MEG into one latent space; its pretraining included one simultaneous EEG+MEG dataset, which its code feeds as joint samples, and its authors report that EEG+MEG input helps after task fine-tuning. We fed its frozen tokenizer simultaneous EEG and MEG from two laboratories (OpenNeuro ds000117, 15 people; ds004012, 29 people, a lab absent from its pretraining) and asked it to reconstruct held-out channels. From half of the EEG it filled in the other half at r = 0.80 and 0.63. Adding all 306 MEG channels to the same input dropped EEG fill-in to 0.14 and 0.13, lower in 44 of 44 people, while adding EEG to half the MEG cost MEG 0.04. In registered tests the loss grew with the number (and share) of other-device channels (equal count 0.57 / 0.45; 70 or 61 MEG channels 0.33 / 0.32; 102 magnetometers 0.29 / 0.20); at equal counts both devices lost in every person. Post hoc, adding more MEG channels instead raised MEG fill-in. Moving one device's sensor frame silenced that device even alone (MEG 0.008 / 0.014), and an offset sweep (ds000117) faded the moved device monotonically without ever combining the two; a physically co-registered frame did not help (0.21 / 0.18) but itself cost MEG 0.2. In every frame and offset tested, joint input never beat the better single device by more than 0.02. Zero-shot EEG-to-MEG translation was weak (net r 0.028 / 0.051; registered threshold 0.03 failed in ds004012), although a linear adapter fitted on other people's latents recovered 0.94 / 0.90 of a sensor-space map, so the latent keeps what the devices share but aligns it only weakly and does not combine it (random-weight control not yet run). Our bold prediction that zero-shot translation keeps under 5% of the adapter failed (16% / 24%). Limits: one model, its frozen tokenizer rather than a task-fine-tuned classifier, 0.5-40 Hz input.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Fill-in r of held-out channels by BrainOmni's frozen tokenizer against the share of input channels that come from the other device. Blue: half the EEG plus 0, an equal number, 70 or 61, 102 (magnetometers) or 306 MEG channels. Orange: 35 MEG channels alone and with 35 or 30 EEG channels (solid); half the MEG (153 channels) alone and with all EEG (dashed). Thin lines: people; thick: medians. Left ds000117 (15 people), right ds004012 (29 people)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Showed that a frozen device-agnostic model (UBM) gives simultaneous EEG and MEG separate codes; here a model pretrained jointly on simultaneous data is tested and its joint input dilutes the EEG."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
