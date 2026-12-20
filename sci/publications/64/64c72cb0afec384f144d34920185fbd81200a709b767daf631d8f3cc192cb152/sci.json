@@ -1,0 +1,100 @@
+{
+  "title": "Cross-subject denoising stays ahead of own fMRI decoders over ten repetitions in NOD",
+  "abstract": "In cross-subject denoising, a person's fMRI response pattern is passed through ridge maps to each other person's space and back, and the round trips are averaged. Our earlier synthesis (LP31) found in five datasets that the advantage of a decoder retrained on such inputs shrank as test repetitions were averaged, and that in four the person's own decoder overtook it at a crossover k*. We registered two follow-up tests. First, the trade in an unseen dataset with many donors, the Natural Object Dataset (NOD; 9 people, 8 donors). Contrastive MLP decoders were trained on ImageNet single trials with category-name targets, maps were fitted on category means, and the test used 120 COCO images shown 10 times. The predicted cost at k = 10 did not appear (H345 failed). With whole-brain voxels the denoised decoder's lead was +0.031 d' at k = 1 (between-person SE 0.014; 8/9 people ahead) and +0.081 at k = 10 (SE 0.015; 95% CI +0.045 to +0.116; 9/9 ahead). With visual-mask voxels it was +0.069 at k = 10, though 3/9 people's own decoders had overtaken. Own decoders were weak (d' 0.11 to 0.31), and the denoised/own ratio fell slightly (1.30 to 1.26). Second, a two-repetition pilot rule found by exploring LP31's curves: fit d'(k) = A*sqrt(k/(k+k0)) to each arm through k = 1 and 2, then intersect. On 123 held-out curves from known datasets it predicted k* within 2x in 29/37 and the class in 77/106, against 13/40 and 70/106 for a log-linear extrapolation (different denominators). Its rank correlation of 0.57 failed the registered 0.6. On NOD its fit was valid for 10/18 curves, where it, the log-linear rule and a constant 'no crossover' guess got the class right in 7, 7 and 6. In absolute d', NOD does not fit LP31's framing that the advantage shrinks with k, nor its post hoc candidate that k* tracks the single-trial gain. Relative to own d', NOD's gain (0.30) is like BOLD Moments' (0.38), and within NOD k* tracked the gain (Spearman 0.51; post hoc; 9 people, two voxel sets pooled). LP31's title is unaffected. Limits: one unseen dataset with weak signal; maps fitted on category means, so a shrinkage explanation without other people's information is not excluded; different target kinds for training and test; and a registered donor-count check dropped after its data were removed in a disk cleanup.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "NOD, 9 people: denoised minus own decoding (d') against averaged COCO test repetitions k, for whole-brain (a) and visual-mask (b) vertices; gray lines are people, colored lines are means with seed SE bars."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:db57dd66e4669739c602b808f0cfda96fee1ec97e203e185d016289c3b0d38d0",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Qualifies, on the absolute d' scale, its 'advantage shrinks with k' framing and its post hoc gain-k* candidate; its title stands."
+    },
+    {
+      "target": "sci:sha256:bc121d25ea132e5e1bca6495851c07458c89412e9bfec4ae7374aa2f93b8bd0d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Retrained-denoised comparison and recipe."
+    },
+    {
+      "target": "sci:sha256:fccefa33c9d61e824d49e4a93e10ffb44db91590af2ea162b85d08c812b52083",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The saturating curve d'(k) = A*sqrt(k/(k+k0)) used by the pilot rule."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset (OpenNeuro ds004496), the unseen test set."
+    },
+    {
+      "target": "https://arxiv.org/abs/1405.0312",
+      "relations": [
+        "uses"
+      ],
+      "reason": "COCO captions used as test targets."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Diminishing, roughly log-linear returns from test averaging, the baseline extrapolation."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising construction."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.00020",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CLIP ViT-L/14 text encoder for targets."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Alignment-based transfer helps most when a person's own data are limited."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.05034",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Functional alignment for cross-subject decoding from limited fMRI data."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
