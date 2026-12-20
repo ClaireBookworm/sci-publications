@@ -1,0 +1,69 @@
+{
+  "title": "Correction: LP27's ceiling cost depends on the own-decoder comparator",
+  "abstract": "Correction to 'Cross-subject denoising makes fMRI decoders saturate sooner' (LP27). The single-trial gain and the earlier saturation stand; LP27's ceiling-cost statements each rested on one training run of one own decoder read with a frozen decoder and do not hold as stated. BOLD Moments: LP27 reported the own decoder fed denoised input ends level with the same decoder fed raw input at k = 10 averaged repetitions (-0.02 d', 95% interval over people -0.10 to +0.07). Two own decoders trained with the same recipe already differ by +0.08 at k = 10 (a spread between decoder instances; the run-to-run spread of LP27's paired frozen contrast was not measured), and across training runs and recipes the denoised - own difference at k = 10 ranges from -0.02 to -0.17, so one run cannot resolve it. With 5 seeds per arm, each decoder trained on its own input type with the same default recipe (registered), the denoised decoder ends -0.09 at k = 10 (-0.17 to -0.01; 7/10 behind) and +0.25 at k = 1 (10/10). GOD and THINGS-fMRI: LP27's ceiling losses (-0.09, -0.30) are correct for its frozen-decoder procedure; in an additional matched-recipe analysis (one seed, registered, pattern first seen earlier) there is no consistent cost (GOD +0.00 to +0.04 at k = 35 with seed-0 rather than ensemble decoders; THINGS-fMRI -0.02 to +0.24 at k = 12 depending on epochs; n = 5 and 3, descriptive). Earlier saturation holds (registered: smaller k0 in 18/18; post hoc: 106/108 person-cells), and the single-trial gain is positive everywhere. Registered positive control and tuning predictions failed (H314, H315, H317). The cause of the run-to-run difference between the saved (earlier Modal run on an A10G) and CPU-retrained decoders was not identified.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7f3e2d4af1fd316b494d9a36ecd655aeb5c4487537544a27ce7c8926cf9c292d",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Corrects the BOLD Moments comparator statement at k = 10."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising (same construction)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Diminishing returns from test-repetition averaging."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2103.03098",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Training-run variance in machine learning, including hardware and library-version effects."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
