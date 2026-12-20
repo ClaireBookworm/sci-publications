@@ -1,0 +1,43 @@
+{
+  "title": "A foundation model's latents beat spline interpolation for EEG-to-MEG maps across labs",
+  "abstract": "Predicting a person's MEG from their simultaneous EEG without recording them on both devices requires a map learned from other people who were. Within one laboratory a plain sensor-space ridge from strangers is hard to beat, including by the latents of BrainOmni, a foundation model jointly pretrained on EEG and MEG. Across laboratories the EEG cap changes and the ridge needs interpolation. We fitted both maps on 16 people of OpenNeuro ds000117 (70-electrode cap) and applied them unchanged to 29 people of ds004012 (61-electrode cap, rest, another lab). A linear adapter between BrainOmni's frozen EEG-only and MEG-only latents, which encode sensor positions rather than a fixed layout, predicted held-out MEG at net r 0.164 [0.151, 0.175]; a sensor ridge after spherical-spline interpolation reached 0.136 [0.120, 0.142]. The adapter was higher in 27 of 29 people (paired difference +0.029 [0.013, 0.037]; registered prediction; one-sided sign test p = 8e-7). Interpolating the training people onto each target's cap instead gave a weaker ridge (0.128; exploratory). Within one laboratory the order reverses (ds004012 strangers: ridge 0.227, adapter 0.204; ds000117: 0.203 vs 0.185). The foundation model's advantage over a spline-interpolated sensor-space linear map appears across laboratories, where cap, task and site change together; which of these drives it was not separated. Limits: one model and one pair of labs with the same MEG system, so of the two sensor layouts only the EEG one differs; the two sets also differ in task and site; the gain is about a fifth of the interpolated ridge.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Left: for each of 29 ds004012 people, EEG-to-MEG net r of maps fitted only on ds000117 people: a linear adapter between BrainOmni's frozen latents (y) against a sensor ridge after spline interpolation of the target's 61 electrodes onto ds000117's 70-electrode cap (x); grey line: equality. Right: the same two routes fitted within ds004012 (strangers of the same lab and cap; registered P-B5-1) and across labs (registered P-B5-2c); dots are people, bars medians."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Established that ridge maps fitted on other people's simultaneous EEG-MEG carry information between the devices; here such maps are the baseline that the foundation-model latent adapter is compared with across labs."
+    },
+    {
+      "target": "sci:sha256:ce68547d07072148431e71612bd6b8bde0da6679d2747fd3ff90fb39b82272b8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The earlier paper of this line on BrainOmni's frozen tokenizer; its zero-shot EEG-to-MEG value (0.051) and within-lab adapter/ridge comparison (P-B5-1) are the reference here."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
