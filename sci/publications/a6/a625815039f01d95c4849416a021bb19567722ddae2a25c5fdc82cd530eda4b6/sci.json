@@ -1,0 +1,40 @@
+{
+  "title": "Calling a frozen brain model in smaller channel groups raises its MEG gain",
+  "abstract": "Frozen brain foundation models are usually called once on a whole sensor array. On NOD-MEG (30 people, 273 CTF channels, not in the model's corpus) we added frozen Universal Brain Model (UBM-base) embeddings to a tuned classical image decoder for new people (held-out people and image halves, DINOv2 targets) and changed only how the model was called. Passing the channels in five fixed random groups of about 55, one call each, raised UBM's added score by +0.0019 [95% CI 0.0012, 0.0026] (26 of 30 people), a third more than one 273-channel call (+0.0055); the registered bold prediction (gain >= 0.010) failed (0.0073). The change grew as calls shrank: +0.0008 for two calls of 137 channels and +0.0027 [0.0017, 0.0038] for nine calls of about 30, as a one-constant log-dose law fitted to the first two points predicted. A second random grouping replicated the effect (+0.0016); random weights, which add almost nothing, showed no change. Splitting EEG's 62 channels left the registered (unwhitened) gain unchanged (0.0000 [-0.0006, 0.0006]) but raised the whitened gain (+0.0018 [0.0007, 0.0028]), so the effect is not shown to be specific to arrays beyond the model's 64-channel pretraining range. Registered readings of a knee at 64 channels and of a token budget failed. Interpolating the field onto 64 virtual sensors improved the classical decoder instead and reached a similar final accuracy (difference 0.0000 [-0.0027, 0.0026], unresolved). In exploratory comparisons with both devices split, the EEG-MEG gap reported for this model in the same people fell from +0.0158 to +0.0100 [-0.0016, 0.0213] in added d'^2 (whitened tokens), and from +0.0056 to +0.0035 [-0.0001, 0.0070] in accuracy. For UBM-base on NOD-MEG, calling the encoder on channel groups is a cheap improvement; other models and arrays are untested, and whether it works by limiting attention dilution or channel mixing is open.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "MEG",
+    "channel count",
+    "frozen encoder",
+    "cross-subject decoding",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) Change in UBM-base's added score over the classical set for new NOD-MEG people (n = 30) against channels per encoder call (one call of 273; 2 x 137; 5 x 55; 9 x ~30), with a second grouping seed, random weights (hollow circle) and EEG split 62 -> 2 x 31 (square, n = 19); dotted line: UBM's 64-channel pretraining maximum. (b) Fused accuracy minus one 273-channel call for five in-range calls, 64 interpolated virtual sensors and 62 real sensors. Person-bootstrap 95% CIs."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:b6df9373281a074c1cc224f4615d4f1a1d75cde003ef2870eee6741e5d128f89",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU38: same people, design and scores (one 273-channel call); this note shows that how UBM is called changes its MEG gain and part of LU38's device gap."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
