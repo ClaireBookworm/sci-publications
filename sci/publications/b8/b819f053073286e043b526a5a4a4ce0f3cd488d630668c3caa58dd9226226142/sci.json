@@ -1,0 +1,138 @@
+{
+ "title": "Do similarity scores between two models' representations reflect structure they share, or do outliers, simple word features and analysis choices drive them?",
+ "abstract": "Do similarity scores between models' representations measure structure the models share, or are they driven by outliers, simple word features and analysis choices? Between 7 to 8 billion parameter language models, similarity corrected against shuffled facts stays significant in all nine pairs, but in vision-language comparisons a bag of caption words reaches 65% of the best language model's score.",
+ "keywords": [
+  "Platonic Representation Hypothesis",
+  "representational similarity",
+  "CKA",
+  "mutual nearest neighbours",
+  "calibration",
+  "vision-language alignment",
+  "research campaign"
+ ],
+ "categories": [
+  {
+   "scheme": "sciscape",
+   "code": "campaign"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:6f29e1fd451a90e55edee25d5bb4f301b06f1c9783f5d0e9b0b9d4a03da7c95c",
+   "reason": "Parent campaign"
+  },
+  {
+   "target": "sci:sha256:860627218a874923d467b761ed98d689e6b87260f487bbbcc65c560036b8c6fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Calibrated CKA between 7-8B fact keys survives a relation-preserving null; its Gröger et al. passages are superseded by 74705976."
+  },
+  {
+   "target": "sci:sha256:d3f066d74e25f51a1333d96d443fe2fba3c3f67476fd6a73b45905ae982f9b22",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Outlier coordinate in Gemma-3-1B and Gröger et al.'s preprocessing; its Gröger et al. passages are superseded by 74705976."
+  },
+  {
+   "target": "sci:sha256:74705976f64c74d8d8b49adce205f1e53854e89254c1c2089c753f2548a16d4e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Correction of how our calibration papers described Gröger et al."
+  },
+  {
+   "target": "sci:sha256:0ce856cb128a562dc6a1399418cc14c750b53e34bd2334ff82ac39f50229289f",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Reimplemented scale trend of calibrated CKA against vision and language references."
+  },
+  {
+   "target": "sci:sha256:ee6b100298dc3b5316f726c724aee8e93c5aaab727d83b17721e3ebf0ce8f8e2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Debiased CKA and the scale trend; supersedes 0ce856cb's post hoc reading."
+  },
+  {
+   "target": "sci:sha256:eabb6eddc293c4efaa37112496e71455553343dc1eb8dd766b223b2cff1858f0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "A bag of caption words matches small language models on the PRH benchmark."
+  },
+  {
+   "target": "sci:sha256:465585555a9d5f7b304df78a7ec0be9e365e5973410882612cc65839daa43147",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Word order that keeps meaning changes vision-language alignment."
+  },
+  {
+   "target": "sci:sha256:2fc6b905f2348115273f21ef0a8aedf0b6e5fed9d096076cd20c447f44fbb59e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Correction to 46558555's BLOOMZ start-of-input reading."
+  },
+  {
+   "target": "sci:sha256:d4d053764850b5004d305a1a87ae322a43f78614deaf4451e132da90938b4e54",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Nine look-alike items decide the Aristotelian distance test."
+  },
+  {
+   "target": "sci:sha256:5b27b3e430b22a70eae349a075fc29d8a5ff7f015aaa0b6ff66ca20935c1f942",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Local scale shared by CLIP and MAE but not label-trained models, at late layers."
+  },
+  {
+   "target": "sci:sha256:ef8118d67c2b2b386dc0f6bb9c8c1dac24a366391f15849971f26ef0dbf8ba56",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The local-scale verdict changes with depth; corrects 5b27b3e4's depth reading."
+  },
+  {
+   "target": "sci:sha256:a001ab887520a195c33ab2f3e0660bd52759daf0b2651730ad74492025cc8d07",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The readout token changes local-scale agreement; withdraws the MAE-only headline of 98a2b7c0."
+  },
+  {
+   "target": "sci:sha256:5fedfb9b3940ad1b86710c408fcbf4613416e77594d77f86c704dc681c7bbd61",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Label-trained ViTs agree less on local density than shared neighbours predict."
+  },
+  {
+   "target": "sci:sha256:dfbd0463dd150927c5e466a334b94a0a88141b7a66ce93b4d9cda3565a8a93cc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pooled ResNets share local density on WIT-1024 but not Flickr30k."
+  },
+  {
+   "target": "sci:sha256:f1588fd4aa33f529065880db612cd58f8096ba0b2c39a6d353151990a8455b27",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Objective ordering on WIT-1024 is not seen on COCO."
+  }
+ ]
+}
