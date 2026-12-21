@@ -1,0 +1,50 @@
+{
+  "title": "A linear adapter on frozen latents beats whole-device fine-tuning for EEG-to-MEG",
+  "abstract": "BrainOmni, the public foundation model for EEG and MEG, was pretrained by hiding random channels, and its frozen tokenizer translates almost nothing from EEG to the simultaneous MEG. Supervised EEG-to-MEG translation is known; we asked whether changing only the pretext fixes this model in new people, against linear rivals. Continuing to train its spatial layers on 8 people's simultaneous recordings (OpenNeuro ds000117) while hiding whole devices let it translate EEG into the MEG of 15 new people at net r 0.139 (median; two folds), against 0.009 when the same training kept BrainOmni's random-channel mask and 0.032 with shuffled EEG-MEG pairs (lower in 15 of 15). Within-device reconstruction was unchanged; the dilution of EEG under joint input disappeared with any continued training on simultaneous data, including the random-channel mask. Device layers trained from random weights reached 0.080 at the same 1,500 steps but had not converged. A linear adapter between the untouched model's EEG and MEG latents, fitted on exactly the 400 windows per person the fine-tune saw (post hoc; registered all-window value 0.185), did better (0.178, higher in 15 of 15), and a sensor-space ridge did best (0.202). In another laboratory (ds004012, 29 people, different cap) the fine-tuned model reached 0.108, below the frozen-latent adapter (0.160, 28 of 29) and a spline-interpolated ridge (0.134). For faces versus scrambled faces, the registered read-out with each target's own real-MEG decoder gave AUC 0.595 for the fine-tuned translation (frozen 0.503, ridge 0.669); with other people's MEG decoders it was 0.585, above frozen in 14 of 15 people and below the ridge in 11 of 15. Several registered predictions failed, including the bold one that whole-device training would reach 70% of the ridge (ratio of medians 0.686). Limits: one model, spatial layers only, CPU-scale training with one seed per fold.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Held-out ds000117 people (15; two folds of 8 training people). Left: zero-shot EEG-to-MEG net r of BrainOmni frozen and after continued training of its spatial layers with BrainOmni's random-channel mask, whole-device masking on shuffled pairs, whole-device masking from random device layers, and whole-device masking (blue); right of the dashed line, a linear adapter on the frozen latents and a sensor-space ridge, fitted on the same people's ~880 windows each (on the fine-tune's 400 windows: 0.178 and 0.202; values in the text). Right: faces vs scrambled AUC when a decoder trained on the training people's real MEG reads each route's translation of the target's EEG; dotted line: the same decoder on the target's real MEG. Dots: people; bars: medians."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ce68547d07072148431e71612bd6b8bde0da6679d2747fd3ff90fb39b82272b8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Showed the frozen BrainOmni tokenizer does not translate and dilutes EEG under joint input; this paper tests whether a whole-device pretext fixes it."
+    },
+    {
+      "target": "sci:sha256:8f2190ff067bb2b6557842ad292df8542c06d7e0cd2a858a8bbd4212177c8871",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its cross-lab frozen-latent adapter and spline-ridge results on the same ds004012 test windows are the cross-lab comparators here (0.164, 0.136)."
+    },
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Introduced strangers' ridge maps between simultaneous EEG and MEG, the sensor-space linear rival used here (reference [5])."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
