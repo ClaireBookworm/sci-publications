@@ -1,0 +1,61 @@
+{
+ "title": "When one language model's internal representation of a fact is mapped into another model, how much of its effect remains against controls that use nothing from the first model?",
+ "abstract": "Does a fact's hidden state, rotated from one language model into another, change the second model's answer because of what the first model knows? Between 7 to 8 billion parameter models one rotation keeps 0.862 of the effect, against 0.369 for a map that averages nearby neighbours; but in models of about 1 billion parameters or fewer, random noise of the same size recovers about three quarters as many facts the model knows but fails to state.",
+ "keywords": [
+  "Plato's Key",
+  "activation patching",
+  "model stitching",
+  "control baselines",
+  "dark memories",
+  "language models",
+  "research campaign"
+ ],
+ "categories": [
+  {
+   "scheme": "sciscape",
+   "code": "campaign"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:6f29e1fd451a90e55edee25d5bb4f301b06f1c9783f5d0e9b0b9d4a03da7c95c",
+   "reason": "Parent campaign"
+  },
+  {
+   "target": "sci:sha256:e5d85c6f83dc9845cf02b65dc4c75d6275097b3c02b64634e2565257db63773b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our rebuild of the Plato's Key swap in 0.5-1B models: transfer rates, controls and the swap's definition."
+  },
+  {
+   "target": "sci:sha256:a24f7d0412792cc08d83509d2445cd1f352604ea64177c67077347e53a2936de",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Donor-free baselines; norm-matched noise recovers 0.73 of the swap's dark memories, correcting e5d85c6f's donor-specific reading."
+  },
+  {
+   "target": "sci:sha256:4ef7fc67c811d79f905d30766804509e994054a27ef1b728e699324e747975dd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Retention measure and the 7-8B cross-family result (0.862); smaller donors keep about half as much."
+  },
+  {
+   "target": "sci:sha256:73b1da1daaf26d316840587f807c118217ed341a903389a44d70276e77bf2049",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Neighbour-mean map against one rotation at similar alignment, and how the recipient reads the off-axis part."
+  }
+ ]
+}
