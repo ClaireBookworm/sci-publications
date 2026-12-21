@@ -1,0 +1,107 @@
+{
+  "title": "The cross-repetition self-map gain seen in BOLD Moments does not reproduce in Wen 2017",
+  "abstract": "In BOLD Moments, a ridge map fitted from a person's training repetition 1 to their repetitions 2-3 gave fMRI decoders a large single-trial gain (+0.236 d'), matching cross-subject denoising (LP33). We registered a test of the same kind of map in the only other dataset here with repeated training items: Wen et al. 2017, continuous natural movies, 18 training segments shown twice, 3 people, 5 decoder seeds. The map ran from repetition 1 to repetition 2, with the penalty chosen by cross-validation over 1e2 to 1e7. LP33's gain did not reproduce. The self-map gave +0.004 d' over the own decoder at one presentation (per person +0.000, -0.037 and +0.049; t(2) 95% interval -0.10 to +0.11), which excludes a BOLD Moments-sized gain but not one the size of Wen's own donor route. The comparison with donors is uninformative in Wen: the two-donor route also gave almost nothing (+0.023, t(2) -0.03 to +0.07), and the self-minus-donor difference (-0.019, t(2) -0.09 to +0.05) equals the gap called a match in BOLD Moments. At 10 averaged presentations the self-map cost accuracy in all 3 people (-0.075, t(2) -0.14 to -0.01), as did the donors (-0.059). Both registered predictions failed. We also refitted LP33's map with penalties up to 1e7. Cross-validation again chose 1e5 for all 10 people, with scores 7-18% lower on either side in every person, so the decoder results are identical by construction. The registered prediction of a larger optimum failed, and post hoc the optimum is interior. An exploratory comparison across datasets, whose same-person targets differ (repetition means, single repetitions, or different exemplars), gives self-map gains of +0.236 (BOLD Moments), +0.015 (Natural Object Dataset) and +0.004 (Wen). The large BOLD Moments gain is therefore not general. Limits: 3 people in Wen with wide intervals, single 2-s samples from continuous movies, one repetition pair for the map, a possible mismatch between the map's single-repetition fit and averaged inputs, and one decoder recipe.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Gain over the own decoder against averaged test repetitions for the donor route and the same-person independent-target map in BOLD Moments and NOD (person-bootstrap 95% CIs) and Wen 2017 (range over 3 people)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:6f5770033f88a7e6511dd039e1c1403e343ed05c591ed64b3340eb93ce9c252d",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Its large cross-repetition self-map gain does not reproduce in Wen 2017; its penalty optimum is interior."
+    },
+    {
+      "target": "sci:sha256:0707325b7570474b715ae0e5f7c946ba421e2e39db81a9a3e74e8589aa507ffe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD cross-exemplar comparison."
+    },
+    {
+      "target": "sci:sha256:db57dd66e4669739c602b808f0cfda96fee1ec97e203e185d016289c3b0d38d0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wen 2017 pipeline and donor-route results."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx268",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wen et al. video fMRI dataset (public CC0)."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Noise principle behind the independent-target map."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2504.17698",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Repetition-to-repetition MRI denoising."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1163",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Average repetition-based denoising."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising construction."
+    },
+    {
+      "target": "doi:10.7554/eLife.77599",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GLMsingle: repetition-based single-trial fMRI response estimation (BOLD Moments' betas)."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
