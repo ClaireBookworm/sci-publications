@@ -1,0 +1,139 @@
+{
+  "title": "A cross-repetition self-map matches the single-trial gain from cross-subject fMRI denoising",
+  "abstract": "Cross-subject denoising passes a person's fMRI response pattern through ridge maps into each other person's space and back, and averages the round trips. Decoders retrained on such inputs decode single trials better than the person's own decoder (+0.25 d' in BOLD Moments). We asked whether the gain needs other people's data, comes from projection or shrinkage onto the person's own patterns, or comes from fitting maps against a target whose noise is independent of the input. In BOLD Moments (10 people, 5 seeds), a registered same-person map from training repetition 1 to the mean of repetitions 2-3 recovered 93% of the donor gain at single trials: +0.236 d' (95% CI +0.19 to +0.29, 10/10 people) against +0.254, paired difference -0.018 (-0.08 to +0.05). It also avoided the donors' ceiling cost, beating them by +0.117 (+0.04 to +0.20) at 10 averaged repetitions (reported, not a registered prediction). The recovered share's interval was 0.71 to 1.21, which is not an equivalence test. In contrast, ridge self-maps from a person's patterns on a held-out half of the training items onto the same patterns did not reproduce the gain in four datasets (BOLD Moments, GOD, THINGS-fMRI and the Natural Object Dataset; 27 people) at any of four penalties. The cross-validated self-map, whose objective always picks the smallest penalty, is essentially an unshrunk projection. The best cases recovered 38% (THINGS-fMRI at alpha = 1e4; GOD at the cross-validated penalty), and every paired donor-minus-self contrast at single trials excludes zero. Four registered predictions on same-pattern maps held, each at or beyond its threshold. In BOLD Moments, the active ingredient is therefore a map target with independent noise, as in Noise2Noise denoising: other people provide one, and so do a person's own repeated presentations. Shrinkage onto one's own patterns does not. The gains sit on top of the datasets' own single-trial denoising (GLMsingle in BOLD Moments). Limits: the cross-repetition result is from one dataset (the only one with repeated training items) and matches at the group mean (per-person r = +0.13); its map also differs from the same-pattern maps in using single-repetition inputs; its penalty sat at the grid top; and other same-subject denoisers (PCA, bagging, stimulus-feature kernels) were not tested.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "BOLD Moments: gain over the own decoder against averaged test repetitions for maps with a noise-independent target (donors; the person's own other repetitions) and same-pattern self-maps at three penalties; person-bootstrap 95% CIs."
+    },
+    {
+      "path": "files/figures/figure2.png",
+      "caption": "Same-pattern self-maps versus the donor route in four datasets, at single trials and at the largest number of averaged repetitions; bars are means, markers are people."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0d9df04805ef34a940507b3a978e4f0463520c60667ddf57f17418914ede16f7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier donor-penalty self-map control for borrowed decoders in BOLD Moments (0.03 of 0.28 d' single-trial gap)."
+    },
+    {
+      "target": "sci:sha256:fccefa33c9d61e824d49e4a93e10ffb44db91590af2ea162b85d08c812b52083",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Self-map share of the output-reliability gap."
+    },
+    {
+      "target": "sci:sha256:22083ed64edf233ddbde66feeb2ebf5e1ac17229a82a90d5cb866cf21a4d3471",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Matched-recipe retrained comparison."
+    },
+    {
+      "target": "sci:sha256:bc121d25ea132e5e1bca6495851c07458c89412e9bfec4ae7374aa2f93b8bd0d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD and THINGS-fMRI pipelines."
+    },
+    {
+      "target": "sci:sha256:db57dd66e4669739c602b808f0cfda96fee1ec97e203e185d016289c3b0d38d0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Datasets and comparison."
+    },
+    {
+      "target": "sci:sha256:64c72cb0afec384f144d34920185fbd81200a709b767daf631d8f3cc192cb152",
+      "relations": [
+        "supports",
+        "uses"
+      ],
+      "reason": "Rejects the same-pattern shrinkage explanation named as its main limitation; NOD pipeline."
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0222914",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Noise is correlated within but not between people, the property a noise-independent target supplies."
+    },
+    {
+      "target": "doi:10.7554/eLife.77599",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GLMsingle single-trial betas in BOLD Moments; the gains are on top of them."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising construction."
+    },
+    {
+      "target": "https://arxiv.org/abs/2504.17698",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Repetition-as-target denoising in structural MRI."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset, including per-repetition training betas."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Noise2Noise: denoising against an independent noisy copy, the principle the cross-repetition map instantiates."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
