@@ -1,0 +1,50 @@
+{
+  "title": "Adding MEG costs Meta's Universal Brain Model some information about other EEG channels",
+  "abstract": "A joint EEG-MEG foundation model can lose EEG when MEG shares its input: BrainOmni's frozen tokenizer reconstructs held-out EEG channels far worse next to MEG, while Meta's Universal Brain Model (UBM) keeps each EEG token's own signal. Here we ran a held-out-channel test of the same kind on UBM (small, frozen), which was pretrained on each device separately and never on joint sequences. On 18 people recorded with EEG and MEG at once (OpenNeuro ds004483), we fed UBM half of the EEG channels, alone or with all MEG in the same sequence, and asked a ridge fitted on the other people to predict the held-out EEG half from the input half's tokens (64 principal components per token). This linearly decodable information fell when MEG joined: median r 0.780 alone and 0.746 joint (median paired difference -0.030, 95% bootstrap CI [-0.034, -0.027]; lower in 18 of 18 people; one-sided sign test p = 4e-6), a fall of 3.9% of the median alone value, meeting our registered prediction of a loss; the registered bold prediction of a loss of at least 25% failed. In exploratory checks the fall persisted, though smaller with more components: 128 components (-0.029, 18 of 18), 256 components (-0.019, 17 of 18); and with person-specific read-outs (-0.035, 18 of 18). Part of the registered fall therefore reflects the PCA reduction; no full-token read-out was run. UBM as released therefore gives up a little linearly decodable information about other EEG channels when MEG shares the sequence, while (in the companion paper, with all 60 EEG channels) each token keeps its own channel. This agrees in direction with UBM's own report that, on a near-ceiling motor task, joint MEG+EEG decoding loses 2.9 points against the better device alone. Limits: one model size and dataset, frozen weights, one EEG split, no control separating MEG content from added or out-of-distribution tokens.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Universal Brain Model (small, frozen), 18 people of ds004483. Left: the held-out EEG half reconstructed (ridge fitted on the other people) from the tokens of the input EEG half, with the EEG half alone and with all MEG in the same sequence. Right, for comparison: each EEG token's own 0.5-s signal read out from its token, alone and joint (from the companion paper, with all 60 EEG channels in the input). Lines are people, bars medians; the median paired change and the number of people who went down are shown."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ce68547d07072148431e71612bd6b8bde0da6679d2747fd3ff90fb39b82272b8",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Reported that BrainOmni loses held-out EEG channels under joint input; this paper finds a smaller loss of the same kind in a second model (UBM)."
+    },
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier work on UBM's separate EEG and MEG codes; here both devices share one forward pass."
+    },
+    {
+      "target": "sci:sha256:9954e64a1649326d313c5e20bacb577940d203bf2ed75882929b68f2846d15a7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Companion paper (own-channel read-out on the same data); this paper adds the held-out-channel test its reviewers asked for and reuses its own-channel results in Fig. 1."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
