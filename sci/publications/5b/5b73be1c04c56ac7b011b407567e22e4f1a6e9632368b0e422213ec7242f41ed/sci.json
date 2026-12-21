@@ -1,0 +1,101 @@
+{
+  "title": "With all labels, a same-person map gives the full cross-subject denoising gain",
+  "abstract": "With all labels, cross-subject fMRI denoising still improves single-trial decoding (LP37): maps from the person to each donor and back, fitted on all training items, add +0.31 d' in BOLD Moments and +0.065 in NOD over an own decoder trained on all items. With half the labels, a same-person map whose target has independent noise matched the donors in BOLD Moments but reached only about half their gain in NOD. We registered whether, with all labels, the cross-subject maps can be replaced by such a same-person map. In BOLD Moments (10 people) the map ran from training repetition 1 to the mean of repetitions 2-3. In NOD (9 people) it ran from the category means of sessions 1-2 to those of sessions 3-4 (different images of the same categories). Both were fitted on all training items, with the decoder, recipe, seeds and validation split as for the cross-subject route. The same-person map gave the same single-trial gain over the all-labels own decoder: +0.336 d' (t interval +0.30 to +0.37) against +0.305 in BOLD Moments, 110%, and +0.063 (+0.04 to +0.08) against +0.065 in NOD, 98%. Both registered predictions (at least 50%) held. The paired differences were +0.031 (-0.03 to +0.09) and -0.001 (-0.03 to +0.03), and the share intervals 0.94-1.32 and 0.69-1.34 (person bootstrap); this is not an equivalence test. In NOD the two routes stayed within 0.007 of each other at every number of averaged repetitions. In BOLD Moments the same-person map was ahead at 10 repetitions (+0.088, +0.001 to +0.175; exploratory and marginal). With all labels, the single-trial gain of cross-subject denoising therefore does not need other people's data in these datasets. A map onto the same person's own independent repetitions or exemplars gives it, consistent with the Noise2Noise principle. Limits: two datasets (the only two of four with a same-person independent target; in Wen 2017 such a map gave no gain with half the labels), self-maps that differ between datasets (repeated videos vs other exemplars), maps and decoders sharing training items, and one decoder recipe and map penalty.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Gain over an own decoder on all labels against averaged test repetitions, for denoising through other people's maps and through a same-person independent-target map, in BOLD Moments and NOD; t(n-1) 95% person intervals."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-label cross-subject route and its single-trial gain, which a same-person map reproduces here."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The all-labels own decoder used as the baseline."
+    },
+    {
+      "target": "sci:sha256:0707325b7570474b715ae0e5f7c946ba421e2e39db81a9a3e74e8589aa507ffe",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "With half the labels the NOD same-person map reached about half the donor gain; the full-item design (all labels and maps on all 1,000 categories) closes the gap, with labels and map-fitting items not separated."
+    },
+    {
+      "target": "sci:sha256:6f5770033f88a7e6511dd039e1c1403e343ed05c591ed64b3340eb93ce9c252d",
+      "relations": [
+        "supports",
+        "uses"
+      ],
+      "reason": "Extends its BOLD Moments cross-repetition result to full labels and to NOD."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Noise2Noise: denoising against an independent noisy copy."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising construction."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset, including per-repetition training betas."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "sci:sha256:48469f2d82fb3b6275017b01addb1e2cc98e0d89ce2b32a054e2c76284d2c978",
+      "relations": [
+        "uses"
+      ],
+      "reason": "In Wen 2017 the cross-repetition self-map gave no gain with half the labels."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1163",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Average maps each repetition to the repetition average, as the BOLD Moments self-map does."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
