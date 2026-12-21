@@ -1,0 +1,68 @@
+{
+ "title": "When another model's rotated fact representation changes a language model's answer, does it bring in new knowledge or point to something the model already knows?",
+ "abstract": "When a hidden state moved from another model changes a language model's answer, does it carry the answer in, or point to an entity the model already knows? So far it mostly points: edited answers crossed in 8 of 96 swaps, and a push toward real subjects with that answer works about as well, though a post hoc result leaves room for some content to cross (models of about 1 billion parameters or fewer).",
+ "keywords": [
+  "Plato's Key",
+  "knowledge editing",
+  "MEMIT",
+  "activation patching",
+  "factual recall",
+  "language models",
+  "research campaign"
+ ],
+ "categories": [
+  {
+   "scheme": "sciscape",
+   "code": "campaign"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:6f29e1fd451a90e55edee25d5bb4f301b06f1c9783f5d0e9b0b9d4a03da7c95c",
+   "reason": "Parent campaign"
+  },
+  {
+   "target": "sci:sha256:793d48a77df42158929f9271352152a84de31e4df8dc5bcd5b6b0dde7cf001c8",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swapped keys move the recipient toward subjects it already knows; an edited place shifts toward the place with its new capital. Its index reading is superseded."
+  },
+  {
+   "target": "sci:sha256:4fe2cc59fd39884814e0810408771a846df21565bedf2a00e050e01fd363fbb0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MEMIT-edited answers cross a rotation, matched by a push toward real subjects."
+  },
+  {
+   "target": "sci:sha256:91224df67bfacf9369cb16d574788099ef09fcaa1064c4ca98fc6b808ea7ab73",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Held-out replication narrowing 4fe2cc59 to 'about as well'; edit-trained maps point worse."
+  },
+  {
+   "target": "sci:sha256:9c80e8ed9517190a85196a8214433fefb9949183bf0de03fcf8591ff6cff58df",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Edits to answers no subject has cross with about half the fact-specific gain."
+  },
+  {
+   "target": "sci:sha256:c0d99712bca1e38ab426d1a5a2010db394c9a53ea24c25a77eb3eda97d3f4905",
+   "relations": [
+    "uses"
+   ],
+   "reason": "A swapped capital edit moves a made-up place's other attributes toward the real place."
+  }
+ ]
+}
