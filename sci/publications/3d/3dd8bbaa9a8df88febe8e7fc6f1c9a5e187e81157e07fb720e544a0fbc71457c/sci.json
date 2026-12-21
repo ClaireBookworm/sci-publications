@@ -1,0 +1,50 @@
+{
+  "title": "On matched data, BrainOmni loses far more held-out EEG than UBM when MEG joins",
+  "abstract": "Joint EEG-MEG foundation models are meant to combine devices, but adding MEG to the input can cost them EEG. Earlier papers of this line measured this in two models on different data and with different read-outs. Here both models got the same test. On 18 people recorded with EEG and MEG at once (OpenNeuro ds004483, absent from both models' pretraining lists), with the same windows and the same fixed halves of the 60 EEG channels, we fed each frozen model one EEG half, alone or with all 306 MEG channels, and asked a ridge fitted on the other people to predict the held-out EEG half from the model's representation. For Meta's Universal Brain Model (UBM) the prediction fell from median r 0.780 to 0.746 (-3.9%). For BrainOmni it fell from 0.703 to 0.293 (-57%) with the registered 256-component read-out, from 0.723 to 0.476 (-33%) with all 4096 latent dimensions (a sensitivity analysis), and its own decoder's reconstruction fell from 0.720 to 0.089 (-86%). BrainOmni's relative loss was 8.5 times UBM's with the full read-out (95% bootstrap over people 7.5-9.7) and 14.7 times with the registered one (13.1-17.3), and larger in 18 of 18 people under every read-out (one-sided sign test p = 4e-6). All three registered predictions were met, but they were registered after both earlier results were known; the registered sensitivity prediction (ratio of at least 10) was not met for the two wider read-outs (8.5) and was met for a 256-component basis fitted on the alone condition (14.6). BrainOmni pools all input channels of both devices into 16 shared latent slots and saw joint samples in pretraining (BrainOmni App. H and code); UBM keeps one token per channel and mixes them in a transformer whose pretraining treats each device separately (UBM App. B.5). Which difference causes the gap is not tested. The test measures whether frozen representations keep EEG detail, not task benefit: both model papers' own joint-input decoding results go the other way. Limits: two models, one dataset, frozen weights; the size of the gap depends on the read-out.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Same 18 people (ds004483), windows and EEG halves. Left: reconstruction of the held-out EEG half (r) from one EEG half alone (left of each pair) and with all 306 MEG channels added (right): BrainOmni through a ridge fitted on the other people on 256 principal components of its frozen latent (registered, orange) or on all 4096 dimensions (sensitivity, ochre), BrainOmni's own decoder (grey), and UBM through a ridge on its frozen EEG tokens (blue). Lines are people, bars medians. Right: change when MEG joins as a percentage of the alone value, per person; bars are medians."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ce68547d07072148431e71612bd6b8bde0da6679d2747fd3ff90fb39b82272b8",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Found BrainOmni's joint-input EEG loss on other datasets; replicated here on a third dataset and compared with UBM on matched data."
+    },
+    {
+      "target": "sci:sha256:71931f074bd2b28b47fc659a814ea9ba79e411c482720b3c2cfc0894d6f1f732",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Companion UBM study on the same data; its UBM read-out and per-person results are the UBM side of this comparison."
+    },
+    {
+      "target": "sci:sha256:9954e64a1649326d313c5e20bacb577940d203bf2ed75882929b68f2846d15a7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Companion UBM study on the same data; its windows and preprocessing are reused."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
