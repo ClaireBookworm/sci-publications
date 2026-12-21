@@ -1,0 +1,110 @@
+{
+ "title": "When during training do separately trained networks come to share their internal geometry, and how do initial weights, data order and training objective change what they share?",
+ "abstract": "When during training do separately trained networks come to represent things alike, and what sets the part each keeps to itself? In small Pythia language models, runs reach their final agreement on entities by training step 1000, and their private part depends mostly on initial weights rather than data order; whether sharing grows with accuracy is open.",
+ "keywords": [
+  "representational convergence",
+  "training dynamics",
+  "Pythia",
+  "random seeds",
+  "initialisation",
+  "training objectives",
+  "research campaign"
+ ],
+ "categories": [
+  {
+   "scheme": "sciscape",
+   "code": "campaign"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:6f29e1fd451a90e55edee25d5bb4f301b06f1c9783f5d0e9b0b9d4a03da7c95c",
+   "reason": "Parent campaign"
+  },
+  {
+   "target": "sci:sha256:f7949f2d903841d80cea5c0c99d188aca95c319465f131a5d84f2e8c0bd4eb01",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pythia runs reach final agreement on entity keys by step 1000 (corrected version; supersedes c6fac9e9)."
+  },
+  {
+   "target": "sci:sha256:0e60b4e2648894fd8138f1c89f594ef462b843f282c5e7d94914f0616934085c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "What runs keep private depends mostly on initial weights."
+  },
+  {
+   "target": "sci:sha256:c583658f243df57d10d13d6d9b55a6f330fbb7b00b861962fb46394457db71cd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The position-0 trap and what shared initial weights leave."
+  },
+  {
+   "target": "sci:sha256:11c1fdd031275fa0749a58a10f1d1e882cec5cf1fd154600041cc3bfbd79add7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Trained Pythias share a token-level context code."
+  },
+  {
+   "target": "sci:sha256:45560b34ca99d667e419562bf80d8ed3e83a607b4ccfc7a39d0151345a8ff8d2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Untrained item code and trained class code in vision networks."
+  },
+  {
+   "target": "sci:sha256:fd630271b23997529e35cdd9be11c4756b79e52303c30b0481e35f9a9dae00a6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Within-class agreement beyond pixels; vision-language agreement by grain."
+  },
+  {
+   "target": "sci:sha256:62cae8f8dc6c593a87e20d142274d9c2f2cec5413ac2f5f69329acbd2e1a5892",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Training loss changes same-class neighbour sharing at equal accuracy, version 2 (supersedes 0e88f2bc)."
+  },
+  {
+   "target": "sci:sha256:40b6ab853c38db23dfd7386e8073a6a0070701bcde47683aecf6f1a570679c65",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Timing of label smoothing relative to the learning-rate drop; untrained floor."
+  },
+  {
+   "target": "sci:sha256:d1ce383daf4fed034c2c6cd6399839ce8478a74d7d3be8ce8107e3c410755273",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Adversarially robust networks converge across attack norms."
+  },
+  {
+   "target": "sci:sha256:27c456e2c9a5f440662c6d7d7d2e4303cb51e17b518fe0a94ff554d0cb08b3e6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Noise-invariance training and the adversarial shared code."
+  },
+  {
+   "target": "sci:sha256:2cb7719ede64c480e910f9ebc086c50655c30172ad299c057183ea9429e31138",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Within-category convergence and agreement with monkey IT."
+  }
+ ]
+}
