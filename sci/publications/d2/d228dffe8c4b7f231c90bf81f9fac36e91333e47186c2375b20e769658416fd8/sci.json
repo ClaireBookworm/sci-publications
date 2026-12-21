@@ -1,0 +1,120 @@
+{
+  "title": "Training on all labelled items beats cross-subject fMRI denoising once repetitions are averaged",
+  "abstract": "In our cross-subject fMRI denoising studies, the person's own decoder was trained on half of the training items. The denoising route used the same labels plus the other half's responses, without labels, to fit cross-subject maps. When the other half's labels exist, the practical alternative is an own decoder trained on all labelled items, which uses equal data from the target person. We registered this comparison in four datasets (BOLD Moments, GOD, THINGS-fMRI and the Natural Object Dataset; 27 people; 5 seeds; each dataset's original pipeline). Only the half-label denoising route was tested. All labels helped everywhere: +0.07 to +0.24 d' over the half-trained own decoder at single trials. Against the denoising route at single trials, own-all was not distinguishable in BOLD Moments (-0.014, t interval -0.09 to +0.06) or GOD (+0.015, -0.07 to +0.10), neither being an equivalence test. It was ahead in NOD (+0.041, +0.01 to +0.07) and behind in THINGS-fMRI (-0.193, -0.36 to -0.03; 3 people). The registered prediction that own-all would be at least as good in three of four datasets failed (2/4). At each dataset's largest number of averaged repetitions (not a registered prediction), own-all beat the denoising route everywhere, with every person ahead: +0.52 in BOLD Moments, +0.17 in GOD, +0.22 in THINGS-fMRI and +0.12 in NOD. Much of this is inherited: in the first three datasets the denoising advantage had already vanished at those repetitions against the half-trained own decoder (our earlier crossover result), and the label gain supplies 78-96% of the margin. New are NOD, where denoising still led the half-trained decoder, and the repetition counts at which own-all first leads with its interval above zero (5 in BOLD Moments and GOD, 12 in THINGS-fMRI, 1 in NOD). The half-label denoising route therefore does not beat an all-labels own decoder, except at single trials in THINGS-fMRI. By log-linear interpolation it is worth 0.7 to 1.0 times all labels at single trials (1.0 slightly extrapolated; an extrapolated 3 times in THINGS-fMRI). Whether denoising adds anything when its decoder also uses all labels is untested. Limits: 3 to 10 people per dataset, about twice the optimiser steps for own-all at fixed epochs, one recipe per dataset, and a single-trial exception resting on 3 people.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Gain over the own decoder trained on half the items, for cross-subject denoising (half labelled plus half unlabelled) and for an own decoder on all labelled items, at single trials (a) and at the largest number of averaged repetitions (b), in four datasets."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:0707325b7570474b715ae0e5f7c946ba421e2e39db81a9a3e74e8589aa507ffe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Denoising-route results and datasets; adds the equal-data comparison."
+    },
+    {
+      "target": "sci:sha256:6f5770033f88a7e6511dd039e1c1403e343ed05c591ed64b3340eb93ce9c252d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-repetition self-map in BOLD Moments."
+    },
+    {
+      "target": "sci:sha256:db57dd66e4669739c602b808f0cfda96fee1ec97e203e185d016289c3b0d38d0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its crossover result accounts for much of the high-k margin here (own-half-A already level with or ahead of the donor route)."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising construction."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Alignment helps most when a person's own labelled data are limited."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "sci:sha256:48469f2d82fb3b6275017b01addb1e2cc98e0d89ce2b32a054e2c76284d2c978",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The cross-repetition self-map gain did not reproduce in Wen 2017."
+    },
+    {
+      "target": "sci:sha256:542a4834820b11cb44948f613f1bb965352367371b6f8fbf76b58ce713a759dd",
+      "relations": [
+        "supports"
+      ],
+      "reason": "EEG: half a person's own data plus strangers' priors decoded as well as the full own recording in one of two datasets (not registered)."
+    },
+    {
+      "target": "sci:sha256:64c72cb0afec384f144d34920185fbd81200a709b767daf631d8f3cc192cb152",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD: denoising stayed ahead of the half-trained own decoder over ten repetitions."
+    },
+    {
+      "target": "sci:sha256:a003e639fdea143a9f86d8038e37b4d737bee8f1398174b45a9743779325e104",
+      "relations": [
+        "supports"
+      ],
+      "reason": "EEG: strangers' priors still added on top of all own pictures (+0.041 d' registered in Sydney; +0.008 in Berlin)."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
