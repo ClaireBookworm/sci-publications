@@ -1,0 +1,157 @@
+{
+  "title": "Correction: same-person maps match cross-subject denoising only in BOLD Moments and NOD",
+  "abstract": "This corrects LP38 (With all labels, a same-person map gives the full cross-subject denoising gain), which tested BOLD Moments and NOD: there, a same-person map with a noise-independent target, fitted on all training items, gave the same single-trial gain as cross-subject denoising. Its title states this without that scope. In the series' other two full-label datasets, GOD and THINGS-fMRI, we registered a test (N97) of a same-person map from category means of one half of each category's exemplars to the other half (150 categories, 5 people; 720 concepts, 3 people), with the decoder trained on all mapped items and compared with the all-labels own decoder and the cross-subject route (maps on all items; THINGS-fMRI: a random half, 4,320 items). The same-person map gave +0.047 d' in GOD against +0.140 (share 0.34, paired Fieller interval -0.35 to 0.76; difference -0.093, t interval -0.15 to -0.04) and +0.207 against +0.349 in THINGS-fMRI (share 0.59, Fieller 0.44 to 0.77; difference -0.142, -0.23 to -0.05). The registered share of at least 50% failed in GOD and held in THINGS-fMRI as a point estimate only. A second registered test (N98) refitted the cross-subject maps on the same-person map's fitting set; H368 and H372 held, H369, H370 and H371 failed. In GOD the matched cross-subject maps gained no more than the same-person map (+0.041 vs +0.047; difference -0.07 to +0.08), and restricting them removed their advantage (matched minus all-items -0.100, -0.17 to -0.03): at the point estimate, the GOD shortfall is explained by the fitting set (its size and category-mean form), not by the target person (a per-dataset reading; the registered joint rule failed). In THINGS-fMRI the matched cross-subject maps kept 93% of their gain and the same-person map still fell short (-0.116, -0.23 to -0.01; 3 people), and one donor kept 97% of that gain (N99), so it is not an averaging effect. In BOLD Moments, 150 fitting items cut the same-person gain to 0.24 and the cross-subject gain to 0.37 of their all-items values (H371, same-person at least 80% of matched cross-subject, failed at 0.71). Corrected statement: with all labels, a same-person independent-target map gives the full cross-subject single-trial gain in BOLD Moments and NOD, about 60% in THINGS-fMRI and about a third in GOD. LP38's numbers and registered results stand. Limits: 3 people in THINGS-fMRI, unresolved GOD matched gains, and one decoder recipe per dataset.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Gain over an own decoder on all labels for cross-subject maps and same-person independent-target maps in four datasets, at single trials (a) and the largest number of averaged repetitions (b)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5b73be1c04c56ac7b011b407567e22e4f1a6e9632368b0e422213ec7242f41ed",
+      "relations": [
+        "supersedes",
+        "challenges",
+        "uses"
+      ],
+      "reason": "Corrects its unscoped title: the same-person map gives the full gain only in BOLD Moments and NOD, not in GOD or THINGS-fMRI."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject route with all items."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-labels own decoder."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.00627",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Cross-subject ridge alignment degrades with fewer shared stimuli; consistent with the fitting-set effect in N98."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Noise principle."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "sci:sha256:48469f2d82fb3b6275017b01addb1e2cc98e0d89ce2b32a054e2c76284d2c978",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wen 2017 same-person map null with half the labels; bounds the scope of 'only'."
+    },
+    {
+      "target": "sci:sha256:0707325b7570474b715ae0e5f7c946ba421e2e39db81a9a3e74e8589aa507ffe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Single-donor sufficiency in BOLD Moments and NOD; N99 extends it to a matched THINGS-fMRI fitting set."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising of single trials (MEG)."
+    },
+    {
+      "target": "doi:10.1162/IMAG.a.1163",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Average: repetition-average targets for self-supervised denoising."
+    },
+    {
+      "target": "doi:10.1038/s41592-021-01285-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DeepInterpolation: self-supervised fMRI denoising on the GOD data, without a decoding test."
+    },
+    {
+      "target": "https://arxiv.org/abs/2305.19079",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Noisy-target training needs more samples; consistent with the fitting-set effect."
+    },
+    {
+      "target": "https://arxiv.org/abs/2210.11445",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bagged ridge risk; rival averaging reading tested in N99."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.00592",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Variance reduction from averaging regressions; rival averaging reading tested in N99."
+    },
+    {
+      "target": "https://arxiv.org/abs/2407.12056",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Across-subject ensembles for fMRI decoding; rival averaging reading tested in N99."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
