@@ -1,0 +1,84 @@
+{
+ "title": "Across five 7-8B base models, a recipient reads with its sign the part of a rotated fact key that other families' rotated keys share: flipping it costs 0.17 more retention than a band-matched flip",
+ "abstract": "We move a fact's hidden state (its key) from one 7-8B language model into another with one orthogonal rotation, patch it in, and measure retention: the share of the recipient's own key's effect on the first answer token that the moved key keeps (1 = own key, 0 = random map). Earlier tests found that the rotated key's part orthogonal to the recipient's own key is read with its sign but is too long, and that different donors share almost half of that part. Here we split it into s, its projection on what other model families' rotated keys put there, and the rest p, and flip each at fixed alignment and norm. Over 18 ordered cross-family pairs of five base models (pre-registered, with two addenda hashed before the job ran), flipping s costs 0.173 [0.166, 0.181] more retention than a control flip matched to s in energy and in its overlap with the orthogonal part and the key axis in each of four principal-component bands. The difference is positive in all 18 pairs and for all five recipients (+0.143 to +0.205), and leaving out any one recipient gives +0.165 to +0.182. Flipping s, which holds 0.30 of the orthogonal part's energy, also costs more than flipping the larger rest p (+0.269 [+0.261, +0.276]); s carries 0.645 of the full flip's cost and p 0.286. So the recipient reads, with its sign, the direction in which other models put the fact. Flipping the rest p still costs 0.215 of retention, so the rest is read less per unit of energy but is not ignored. In a shared-plus-private model of the keys, about half of that direction inside the recipient's top-512 principal components (0.51 in one plant world calibrated to Llama) is the recipient's own departure from what the models share. So the result equally says the recipient reads its own departure with its sign, which would resemble Feilong et al.'s finding that individual residuals after fMRI hyperalignment are informative. The design cannot separate the two readings. Our predictions and the reviewer's (+0.08, +0.06) were two to three times too small. Limits: one site and depth, first-token outcomes, five models with one run each, a control that shares 0.44 of s's direction, and job arrays no longer in the run folder, so the retentions cannot be recomputed from the bundle.",
+ "categories": [
+  {
+   "scheme": "arxiv",
+   "code": "cs.LG"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  }
+ ],
+ "keywords": [
+  "shared representation",
+  "platonic representation hypothesis",
+  "representation transfer",
+  "activation patching",
+  "Procrustes",
+  "shared response model",
+  "hyperalignment",
+  "cross-family",
+  "pre-registered",
+  "Plato's Key"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:6f29e1fd451a90e55edee25d5bb4f301b06f1c9783f5d0e9b0b9d4a03da7c95c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The campaign root on the Platonic Representation Hypothesis; this paper is part of this campaign."
+  },
+  {
+   "target": "sci:sha256:4ef7fc67c811d79f905d30766804509e994054a27ef1b728e699324e747975dd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our paper on one rotation between 7-8B models: its swap, rotation, partners, folds and floors (retention 0.862 over 18 cross-family pairs) are reused unchanged."
+  },
+  {
+   "target": "sci:sha256:73b1da1daaf26d316840587f807c118217ed341a903389a44d70276e77bf2049",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Our paper holding F138 and F139: the rotated key's orthogonal part is read with its sign (flipped, retention 0.111) and is too long. This paper asks where that sign sits; its NEGERR arm is reused."
+  },
+  {
+   "target": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The key swap we rebuild and use throughout."
+  },
+  {
+   "target": "https://papers.nips.cc/paper/2015/hash/b3967a0e938dc2a6340e258630febd5a-Abstract.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Chen et al. 2015, the shared response model: a shared response under per-subject orthonormal maps plus private residuals treated as noise. Our shared-plus-private picture of the keys has this form; one of two readings of the result that the design cannot separate."
+  },
+  {
+   "target": "doi:10.1016/j.neuroimage.2018.08.029",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Feilong et al. 2018: residuals after hyperalignment are reliable and informative. The precedent for the second reading of our result (the recipient reads its own departure from the shared part with its sign), which the design cannot separate from the first."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1905.00414",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Linear CKA weights directions by variance; cited for an untested 'consistent with' reading."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2210.16156",
+   "relations": [
+    "uses"
+   ],
+   "reason": "CKA can be moved by a few directions; cited for the same untested reading."
+  }
+ ]
+}
