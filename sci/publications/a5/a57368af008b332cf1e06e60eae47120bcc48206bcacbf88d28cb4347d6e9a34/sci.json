@@ -1,0 +1,135 @@
+{
+  "title": "With all labels, cross-subject fMRI denoising still improves single-trial decoding",
+  "abstract": "An own fMRI decoder trained on all labelled items beats the usual cross-subject denoising route, whose decoder uses half the labels, once test repetitions are averaged (LP36). Whether denoising still helps when its decoder also gets all labels was open. We registered that test in four datasets (BOLD Moments, GOD, THINGS-fMRI and the Natural Object Dataset; 27 people; 5 seeds). Cross-subject ridge maps were fitted on all training items (responses only; in THINGS-fMRI on half of them, for memory). The decoder was trained on all denoised training items, and test averages were denoised the same way. Comparisons are with the all-labels own decoder for the same people, seeds and recipes. At single trials denoising added accuracy in every dataset, with every person ahead: +0.305 d' in BOLD Moments (t interval +0.25 to +0.37), +0.140 in GOD (+0.10 to +0.18), +0.349 in THINGS-fMRI (+0.19 to +0.51) and +0.065 in NOD (+0.04 to +0.09). Post hoc, this gain was larger than the half-label gain in GOD (+0.075) and NOD (+0.033) and not resolved in the others. At each dataset's largest number of averaged repetitions the full-label differences were -0.052 (-0.19 to +0.08; negative in 5/5 seeds), +0.000 and +0.051, none resolved, and +0.085 in NOD, which is far from a ceiling and was already ahead with half the labels. The registered prediction of a ceiling cost (negative means in at least 3/4 datasets) failed. But the half-label differences at those repetitions were also unresolved on the same people (BOLD Moments -0.09, -0.19 to +0.01), and the change between designs was not resolved anywhere. So the data do not distinguish no ceiling cost from the earlier one. With all labels, cross-subject denoising still adds 0.07 to 0.35 d' at single trials, which qualifies LP36's reading that denoising pays mainly when labels are missing. Limits: 3 to 10 people per dataset, THINGS-fMRI maps on half the items, labels and map size changing together between designs, no same-person control with full labels, maps fitted on items that include the validation split, and one decoder recipe per dataset.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Difference from an own decoder trained on all labelled items against averaged test repetitions, for cross-subject denoising with all labels and with half the labels, in four datasets; t(n-1) 95% person intervals; both series are relative to the all-labels own decoder."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Qualifies its practical reading: with all labels, denoising still adds single-trial accuracy; at the largest number of repetitions no ceiling cost was detected, but none was excluded; its own-all arm is the comparison."
+    },
+    {
+      "target": "sci:sha256:db57dd66e4669739c602b808f0cfda96fee1ec97e203e185d016289c3b0d38d0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Crossover framework; at full labels the ceiling cost is not detected, but not shown to differ from the half-label one."
+    },
+    {
+      "target": "sci:sha256:bc121d25ea132e5e1bca6495851c07458c89412e9bfec4ae7374aa2f93b8bd0d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Matched-recipe ceiling cost in BOLD Moments; with full labels it is not detected at k = 10, but the interval includes it."
+    },
+    {
+      "target": "sci:sha256:a003e639fdea143a9f86d8038e37b4d737bee8f1398174b45a9743779325e104",
+      "relations": [
+        "supports"
+      ],
+      "reason": "EEG: strangers' priors still added on top of all own pictures."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject denoising improved single-trial MEG decoding; here round-trip maps on the person's own fMRI responses against an all-labels decoder."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Aligned decoders do not always reach a single-subject model with a lot of data; contrast with this input-denoising result."
+    },
+    {
+      "target": "https://arxiv.org/abs/2403.11207",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shared-subject pretraining at full data."
+    },
+    {
+      "target": "sci:sha256:64c72cb0afec384f144d34920185fbd81200a709b767daf631d8f3cc192cb152",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD half-label lead at 10 repetitions."
+    },
+    {
+      "target": "sci:sha256:6f5770033f88a7e6511dd039e1c1403e343ed05c591ed64b3340eb93ce9c252d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same-person cross-repetition map matched donors with half the labels (untested here)."
+    },
+    {
+      "target": "sci:sha256:0707325b7570474b715ae0e5f7c946ba421e2e39db81a9a3e74e8589aa507ffe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same-person cross-repetition map matched one donor at single trials with half the labels."
+    },
+    {
+      "target": "sci:sha256:22083ed64edf233ddbde66feeb2ebf5e1ac17229a82a90d5cb866cf21a4d3471",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD and THINGS-fMRI ceiling costs held only for a frozen decoder."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
