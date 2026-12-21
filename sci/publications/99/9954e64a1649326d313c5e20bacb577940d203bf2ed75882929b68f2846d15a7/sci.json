@@ -1,0 +1,43 @@
+{
+  "title": "Meta's Universal Brain Model keeps each EEG channel's signal when MEG joins",
+  "abstract": "Fed simultaneous EEG and MEG together, the frozen tokenizer of BrainOmni, a joint EEG-MEG foundation model, reconstructs held-out EEG channels worse, more so as more MEG channels are added. We asked a narrower question of a second, independently built multi-device encoder, Meta's Universal Brain Model (UBM): does each EEG token still carry its own channel's signal when MEG shares the sequence? On 18 people recorded with EEG and MEG at once (OpenNeuro ds004483, absent from both models' pretraining lists), a linear read-out of each EEG token's own 0.5-s signal, fitted on other people, was unchanged: median r 0.891 alone and 0.893 joint (median paired difference +0.0019, 95% bootstrap CI [-0.0009, +0.0025]; lower in 6 of 18 people), although the EEG tokens changed considerably (descriptive: cosine 0.58, linear CKA 0.83). Our registered prediction that UBM would lose EEG information under joint input failed. UBM's own paper reports that its only EEG+MEG pair loses 2.9 points of decoding accuracy with joint input relative to the better device alone (both near ceiling), frozen and fine-tuned, and that UBM never saw joint sequences in pretraining; and a residual transformer with one token per channel may keep each token's own signal by construction. This test therefore shows that joint input does not erase per-channel content in UBM; it cannot say whether UBM, like BrainOmni, loses information about other channels. Exploratory: the MEG read-out rose slightly (0.838 to 0.844, 18 of 18). Limits: own-channel read-out only (UBM ships no decoder), no sensitivity control, one model size and one dataset.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "Universal Brain Model (small, frozen), 18 people of ds004483. Left: per person, the read-out (r) of each token's own 0.5-s input signal by a ridge fitted on the other people, with the device alone and with both devices in one sequence; EEG (blue) and MEG (orange); bars are medians. Right: mean cosine between each person's tokens with the device alone and with the other device added."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ce68547d07072148431e71612bd6b8bde0da6679d2747fd3ff90fb39b82272b8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Reported that BrainOmni's frozen tokenizer loses held-out EEG channels under joint input; this paper asks the narrower own-channel question of a second model."
+    },
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Showed that UBM gives simultaneous EEG and MEG separate codes in separate passes; here both devices share one pass."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
