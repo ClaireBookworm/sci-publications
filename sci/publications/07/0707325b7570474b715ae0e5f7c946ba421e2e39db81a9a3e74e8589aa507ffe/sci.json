@@ -1,0 +1,100 @@
+{
+  "title": "One other person gives most of the single-trial gain from cross-subject fMRI denoising",
+  "abstract": "Cross-subject denoising passes a person's fMRI response pattern through ridge maps into each donor's space and back, and averages the round trips. Decoders retrained on such inputs decode single trials better than the person's own decoder. We asked how the gain depends on the number of donors in two datasets: BOLD Moments (10 people; 1, 2, 4 or 9 donors, 3 random draws, decoder seed 0) and the Natural Object Dataset (NOD; 9 people; 1, 2, 4 or 8 donors, seeds 0-2). The registered predictions were at 10 averaged repetitions; the single-trial results are descriptive. In BOLD Moments, averaged over random donors, one donor gave 82% of the nine-donor single-trial gain (+0.220 vs +0.267 d'; share CI 0.75 to 0.89), and pooling added a small resolved +0.047 (CI +0.029 to +0.065; 10/10 people). In NOD there was no detectable donor-count effect at single trials (eight minus one donor +0.002, CI -0.013 to +0.016), but the share was not resolved (0.93, CI 0.14 to 1.79). At 10 repetitions one donor gave +0.070 against +0.067 for eight (share 1.04, CI 0.58 to 1.86), so the registered prediction that donor count matters failed. In BOLD Moments the ceiling cost at 10 repetitions was slightly smaller with more donors (-0.21 with one, -0.17 with nine). Single donors vary: in NOD 8 of 27 single-donor draws gave no single-trial gain. A same-person map fitted from repetition 1 to repetitions 2-3 was indistinguishable from one donor at single trials in BOLD Moments (+0.234 vs +0.220; paired -0.014, CI -0.07 to +0.06; not an equivalence test). It had a smaller ceiling cost at 10 repetitions (reported, not registered; seed 0). In NOD the analogous cross-exemplar map fell short of eight donors by -0.010 (CI -0.028 to +0.009) and -0.023 (CI -0.065 to +0.017) at 1 and 10 repetitions on these seeds, resolved only at 2-7 repetitions over five seeds; registered H356 (one donor within 0.02 of the self-map) failed narrowly. Most of the single-trial gain therefore comes from one other person's responses to shared stimuli, and pooling many donors adds little. This qualifies our earlier cross-repetition finding: the same-person map matched donors in BOLD Moments but not fully in NOD. Limits: two datasets, one decoder seed (the most extreme at 10 repetitions) for the BOLD Moments donor counts, weak single-trial signal in NOD, random donor draws, penalties at the grid top in NOD, and a NOD self-map fitted on half the data.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Gain over the own decoder against the number of donors at single trials and at 10 averaged repetitions, with the same-person self-map as reference bands, in BOLD Moments (a) and NOD (b)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:6f5770033f88a7e6511dd039e1c1403e343ed05c591ed64b3340eb93ce9c252d",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Its cross-repetition match holds in BOLD Moments; the NOD cross-exemplar analogue reaches only half to two-thirds."
+    },
+    {
+      "target": "sci:sha256:64c72cb0afec384f144d34920185fbd81200a709b767daf631d8f3cc192cb152",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NOD pipeline and donor-route results; covers its dropped donor-count check."
+    },
+    {
+      "target": "sci:sha256:bc121d25ea132e5e1bca6495851c07458c89412e9bfec4ae7374aa2f93b8bd0d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Reports the registered BOLD Moments donor-count test (N80) reused here."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Noise principle behind the same-person independent-target map."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising; in MEG the all-source average beat every single source (Sec. 3.2, Fig. 3)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Single-reference alignment works for new-subject decoding (App. A.6)."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.05034",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Single-reference functional alignment for cross-subject decoding from limited data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Little decoding gain from adding subjects."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
