@@ -1,0 +1,94 @@
+{
+  "title": "THINGS-fMRI's matched-set donor lead vanishes with two exemplars per mean",
+  "abstract": "Cross-subject fMRI denoising maps a person's pattern to other people's and back before decoding. When donor maps were refitted on exactly the fitting set of a same-person map with a noise-independent target (category means of one half of each category's exemplars mapped to the other half), the donors stayed ahead at single trials in THINGS-fMRI (+0.116 d', t interval +0.01 to +0.23; 3 people; LP39) but not in NOD (9 people; LP40) or GOD. Each fitting mean averages 6 exemplars per half in THINGS-fMRI, 4 in GOD and 2 in NOD. In THINGS-fMRI we registered two tests with 2 exemplars per mean: from 4 of each concept's 12 exemplars (720 means), and as pair means from all 12 (2,160 means), fitting both routes on the same means and training the decoder on all 8,640 mapped items. At single trials the donor lead vanished in both: -0.022 (-0.15 to +0.11) and -0.008 (-0.12 to +0.11); the change from 6 per mean was -0.139 (-0.26 to -0.02) and -0.124 (-0.144 to -0.104). With all images the donor route gained more (+0.070, +0.034 to +0.105) but did not regain the lead, so at single trials averaging per mean (with the number of means not held fixed), not the number of images behind the maps, sets it. From 6 to 2 per mean with 4 images per concept, the single-trial donor gain fell (-0.142, -0.15 to -0.13) while the same-person gain was not detectably changed (-0.004, -0.12 to +0.11). All five registered predictions held, one (same-person part of H380) by point estimate only. Exploratory, at averaged repetitions the 6-per-half lead was not resolved, and the same-person map lost more with 2 per mean (k = 12: +0.195 to +0.036, all 3 people). Exemplar halves share no session. Limits: 3 people, single trials, two levels tested (2 and 6), and two readings of the mechanism (shared category patterns or compounded input-noise attenuation) not separated.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "THINGS-fMRI single-trial gains over the own decoder for the same-person map and other people's maps, both fitted on the same means of 6 exemplars, 2 exemplars from 4 images per concept, or 2 exemplars from all images; thin lines are people, thick lines means."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:daafde506d426be4c245b8e93d1e3d430ff5adc41e34aeca7adc817fc789b92c",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "NOD shows no matched-set donor lead; this paper identifies a design property consistent with that difference."
+    },
+    {
+      "target": "sci:sha256:23f7fbf6f22734b8723a99a2584494265090e72d8c61f3e44eaef1a5ccd628d7",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Its THINGS-fMRI matched-set person effect holds with 6 exemplars per mean and vanishes with 2 at single trials."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-items cross-subject route (N95)."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-labels own decoder (N94)."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2016.04.012",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Typical exemplars sit closer to the category central tendency."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Noise principle."
+    },
+    {
+      "target": "doi:10.1101/2023.10.04.560678",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pseudo-trial trade-off between averaging and sample count."
+    },
+    {
+      "target": "doi:10.1162/jocn_a_01068",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Trial averaging trade-off in multivariate decoding (cited in the N102 preregistration)."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
