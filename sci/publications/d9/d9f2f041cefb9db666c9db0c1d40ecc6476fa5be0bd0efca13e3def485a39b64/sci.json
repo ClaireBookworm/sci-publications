@@ -1,0 +1,121 @@
+{
+  "title": "Cross-subject fMRI denoising is not specific to category-selective visual cortex",
+  "abstract": "Cross-subject fMRI denoising maps a person's pattern to other people and back with ridge maps before decoding, and improves single-trial decoding. We registered a test of where in visual cortex the gain arises: low-level retinotopic signal in early cortex, or category structure shared across people in category-selective cortex. In THINGS-fMRI (3 people) and GOD (5 people), we trained own decoders and cross-subject-denoised decoders (all labels; maps to each donor's same region) on equal-sized random voxel sets from early visual cortex (V1-V3), an intermediate group (THINGS-fMRI only) and category-selective cortex (LOC, FFA, PPA and, in THINGS-fMRI, EBA, OFA, STS, RSC and TOS). At single trials, early cortex alone gained +0.162 d' (+0.12 to +0.20) in THINGS-fMRI and +0.077 (+0.02 to +0.14) in GOD. Category-selective cortex gained about the same in THINGS-fMRI (+0.187; difference +0.025, -0.12 to +0.17) and more in GOD (+0.152; difference +0.076, +0.006 to +0.145), where its own decoder was twice as strong. Relative to each region's own decoder, category-selective cortex gained no more at the point estimate: 1.37 vs 1.51 in THINGS-fMRI (difference -0.14, -0.62 to +0.35) and 1.28 vs 1.29 in GOD (-0.008, -0.20 to +0.18); the datasets differ in which metric stays constant. The two absolute-gain predictions held (THINGS-fMRI at the point estimate only) and the two relative-gain predictions failed. The denoising gain is therefore not specific to category-selective cortex. This argues against the gain arising mainly from category structure shared in high-level cortex, and is consistent with (but does not isolate) an independent-noise target. At full averaging (k = 12 in THINGS-fMRI, k = 35 in GOD) the point estimates turned negative in every group, none resolved (exploratory). Limits: 3 and 5 people, different ROI definitions, one random voxel draw per group, a category-level text target, and one decoder recipe.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Single-trial cross-subject denoising gain by visual-cortex ROI group, absolute (a) and relative to the own decoder (b), in THINGS-fMRI and GOD."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cdf57d7b5304647d182db7af170c0efd4ee57bf038d52fa12bb43abcbcfd233d",
+      "relations": [
+        "supports",
+        "uses"
+      ],
+      "reason": "Consolidated reading (independent-noise target); the regional result fits it."
+    },
+    {
+      "target": "sci:sha256:36640352a66632f995d9900b730c1b780223fadb5af5349df27707dc2a0e9fcd",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "One of its two mechanism readings (shared category patterns) is not supported by the regional pattern."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-labels cross-subject route."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-labels own decoder."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2011.08.026",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hyperalignment gains in ventral temporal cortex."
+    },
+    {
+      "target": "https://arxiv.org/abs/2507.13941",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shared representational geometry strongest in early visual cortex."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.24993",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ROI-wise decoding across the visual hierarchy."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset and ROI masks."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Direct precedent: cross-subject predictive denoising (MEG)."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhw068",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Whole-cortex hyperalignment gains, including early visual cortex."
+    },
+    {
+      "target": "doi:10.3389/fnins.2018.00437",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Between- vs within-subject models across cortex."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2021.118683",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ROI-based functional-alignment benchmark for inter-subject decoding."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
