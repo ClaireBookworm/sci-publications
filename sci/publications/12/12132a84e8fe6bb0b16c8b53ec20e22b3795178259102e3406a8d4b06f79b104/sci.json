@@ -1,0 +1,50 @@
+{
+  "title": "Even 34 noise channels in UBM's call cost its EEG tokens accuracy",
+  "abstract": "Meta's Universal Brain Model (UBM) encodes every channel of a call in one shared sequence. We asked how the information in its EEG tokens depends on how many other channels share the call. On ds000117 (16 people, runs 1-3, about 440 trials each, faces vs scrambled), with UBM-small frozen and within-person ridge probes on EEG tokens only, EEG encoded alone (about 70 channels) gave AUC .884; adding 34, 102 or 306 Gaussian noise channels, typed as MEG sensors and placed at MEG positions spread over the helmet, to the same call gave .874, .855 and .841, costs of .008 (95% CI .004-.015; 16/16 people), .021 (16/16) and .041 (15/16). Channels beyond 102 cost less each than the earlier ones (marginal cost 2.0e-4 then 0.6e-4 AUC per channel, lower in 14/16; exploratory); the median-curve log-log slope is .74 (95% CI .47-1.12, exploratory). The real 306-channel MEG cost about as much as 306 noise channels in our previous paper. All three registered predictions held (monotone cost; 34 channels cost less than half of 306; 34 channels already cost). Every block of noise channels we added, even 34, cost the EEG tokens accuracy, in calls already above UBM's 64-channel pretraining range; encode devices separately. Untested: real channels below 306, EEG-typed extra channels, and calls within the 64-channel range. Limits: one dataset and contrast, UBM-small, frozen weights, linear probes, one noise type and scale, three doses.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig6.png",
+      "caption": "ds000117, 16 people, runs 1-3, faces vs scrambled, UBM-small frozen, within-person ridge on EEG tokens only. (a) AUC for EEG encoded alone (plotted at the left) and with 34, 102 or 306 Gaussian noise channels in the same call (log axis); grey lines are people, violet the median; orange diamond: median with the real 306-channel MEG (previous paper, same trials). (b) AUC lost relative to EEG alone, per person and median."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:78ff232483169a914fc4f9ddc5b6ae1b68f217f1fb9d8ebe98a757983f12f4b1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Showed that 306 noise channels cost UBM's EEG tokens as much as the simultaneous MEG; this paper adds the dose (34 and 102 channels) on the same trials."
+    },
+    {
+      "target": "sci:sha256:2f6eb9dfc325df0ba94bc5b047af34ff8e9902afe5ce3c060473fb687c1ae933",
+      "relations": [
+        "supports"
+      ],
+      "reason": "The joint EEG-MEG pass loses most of the combination gain; the per-channel cost found here is consistent with it."
+    },
+    {
+      "target": "sci:sha256:a625815039f01d95c4849416a021bb19567722ddae2a25c5fdc82cd530eda4b6",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Calling UBM on smaller channel groups raises its MEG gain, consistent with a cost that grows with call size."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
