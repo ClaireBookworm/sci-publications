@@ -1,0 +1,50 @@
+{
+  "title": "Noise channels cost UBM's EEG tokens as much as simultaneous MEG does",
+  "abstract": "When Meta's Universal Brain Model (UBM) encodes EEG and MEG in one forward pass, its EEG tokens lose task information; UBM's own paper also reports a 2.9-point loss for one MEG + EEG pass, without a content control. We asked whether the loss depends on the MEG content. On ds000117 (16 people, runs 1-3, about 440 trials each, faces vs scrambled), with UBM-small frozen and within-person ridge probes on EEG tokens only, face decoding was .884 AUC for EEG encoded alone, .832 in one pass with the simultaneous MEG, .841 with Gaussian noise in place of MEG, and .815 with MEG from another trial. Paired against EEG alone, the real joint pass cost -.035 (16/16 people lower) and the noise pass -.041 (15/16); noise vs real MEG +.0005 (mean +.002, 95% CI -.005 to +.009; equivalent within +-.01, TOST p = .021). Wrong-trial MEG cost -.023 more than the real joint pass (15/16) and -.027 more than noise (16/16). Label-free predictability of the EEG tokens from the same trial's MEG-alone tokens rose from R^2 .18 (alone) to .29 with noise and .33 with real MEG, and stayed at .17 with another trial's MEG: most of the rise reported in our previous paper is a change the call itself makes to the EEG tokens, not imported MEG signal, while misaligned content does enter them. All three registered predictions held. Adding the simultaneous MEG to the call buys the EEG tokens nothing over adding noise, and misaligned content makes it worse; the remedy is separate encoding. Limits: one dataset and contrast, UBM-small, frozen weights, linear probes, one noise scale; whether the cost scales with the number of extra channels or with the unfamiliar sequence composition is untested.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig5.png",
+      "caption": "ds000117, 16 people, runs 1-3, faces vs scrambled, UBM-small frozen. (a) Within-person ridge AUC from EEG tokens encoded alone, in one pass with the simultaneous MEG, with Gaussian noise in place of MEG, and with MEG from another trial (7 trials later in the same run); lines are people, bars medians. (b) Variance-weighted R^2 of the same EEG tokens predicted from the same trial's MEG-alone tokens (channel means, ridge fitted on the other 15 people)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2f6eb9dfc325df0ba94bc5b047af34ff8e9902afe5ce3c060473fb687c1ae933",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Found that UBM's joint EEG-MEG pass loses most of the combination gain and named call size and signal mixing as untested rivals; this paper tests them on the same tokens and trials."
+    },
+    {
+      "target": "sci:sha256:ce68547d07072148431e71612bd6b8bde0da6679d2747fd3ff90fb39b82272b8",
+      "relations": [
+        "supports"
+      ],
+      "reason": "BrainOmni also loses EEG information under joint input."
+    },
+    {
+      "target": "sci:sha256:a625815039f01d95c4849416a021bb19567722ddae2a25c5fdc82cd530eda4b6",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Calling UBM on smaller channel groups raises its MEG gain, consistent with a cost of the call itself."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
