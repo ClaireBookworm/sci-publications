@@ -1,0 +1,165 @@
+{
+  "title": "Cross-subject fMRI denoising helps single trials by supplying an independent-noise target",
+  "abstract": "This consolidates ten registered studies (LP33-LP42) of cross-subject fMRI denoising, in which a person's pattern is mapped to another person and back with ridge maps before decoding. One table is computed from their stored per-person outputs, with no new runs, across four public datasets (BOLD Moments, NOD, GOD and THINGS-fMRI; 3 to 10 people). With all labels, denoising improves single-trial decoding by +0.06 to +0.35 d' over an own decoder; at each dataset's largest number of averaged repetitions the gain is unresolved in three of four datasets (NOD keeps +0.085). Ridge maps onto the same patterns (same noise as the input) did not reproduce the gain in any dataset at any of four penalties (LP33), so shrinkage alone does not explain it. A single same-person map onto a noise-independent target at least matches the cross-subject gain (no more than about 0.03 d' worse) where it has enough fitting data (BOLD Moments repetitions, NOD other-session exemplars; LP38), and gives less from exemplar halves (GOD 0.34, THINGS-fMRI 0.59; LP39). On exactly matched fitting data, other people's maps do not beat the same-person map at the point estimate in GOD (-0.007, -0.08 to +0.07; LP39's joint rule failed) or NOD (-0.015, -0.04 to +0.01; LP40). In THINGS-fMRI they do (+0.116, 3 people) only with six-exemplar means (LP41). A same-person round trip reproduces +0.095 of that at the point estimate (unresolved, -0.03 to +0.22), leaving an other-person extra of +0.021 (95% CI +0.000 to +0.042; 3 people; LP42). One donor gives most of the gain where this is resolved: BOLD Moments 82% (LP34) and THINGS-fMRI 97% (3 people; LP39); NOD's share is unresolved. So at single trials other people's data mainly supply a target with independent noise, which one's own repeated measurements can also supply; they are the practical route for single-trial decoding when training items were shown once. Limits: four visual datasets with few people, one decoder family and ridge maps; shrinkage explains up to 38% (LP33), and chaining and shared-category readings are not separated.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Single-trial gain over an own decoder for four denoising routes in four datasets: other people with maps on all items, same person with one map, other people on the one map's fitting set, and a same-person round trip on that set."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:6f5770033f88a7e6511dd039e1c1403e343ed05c591ed64b3340eb93ce9c252d",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP33 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:0707325b7570474b715ae0e5f7c946ba421e2e39db81a9a3e74e8589aa507ffe",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP34 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:48469f2d82fb3b6275017b01addb1e2cc98e0d89ce2b32a054e2c76284d2c978",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP35 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP36 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP37 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:5b73be1c04c56ac7b011b407567e22e4f1a6e9632368b0e422213ec7242f41ed",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP38 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:23f7fbf6f22734b8723a99a2584494265090e72d8c61f3e44eaef1a5ccd628d7",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP39 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:daafde506d426be4c245b8e93d1e3d430ff5adc41e34aeca7adc817fc789b92c",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP40 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:36640352a66632f995d9900b730c1b780223fadb5af5349df27707dc2a0e9fcd",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP41 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "sci:sha256:eb89de3ef3ffd888308d72ab3d77e5680028014a2b62096af4538c10a396871c",
+      "relations": [
+        "reviews",
+        "uses"
+      ],
+      "reason": "LP42 is one of the ten consolidated studies; its stored outputs feed the table."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising of single trials (MEG)."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Noise principle."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/s41592-021-01285-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DeepInterpolation: independent-noise self-supervised denoising of neural data including fMRI."
+    },
+    {
+      "target": "https://arxiv.org/abs/1901.11365",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Self: self-supervised blind denoising."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
