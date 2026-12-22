@@ -1,0 +1,128 @@
+{
+  "title": "Cross-subject fMRI denoising pays more, not less, as each person sees more training items",
+  "abstract": "Cross-subject fMRI denoising maps a person's pattern to other people and back with ridge maps fitted on items everyone saw, then decodes the denoised pattern. We registered a test of how its single-trial gain depends on the number of training items, with every person's items reduced together and maps fitted on the shrunken shared set, in BOLD Moments (10 people), GOD (5) and THINGS-fMRI (3), using nested subsets of 1/8, 1/4 and 1/2 of the items against full-data runs. Version 2 fixes a bug both reviewers found: the decoder code dropped partial batches, so three of the smallest v1 cells (BOLD Moments 125 items, GOD 150 and 300) were untrained; they were rerun with batches no larger than the training set, and a registered matched-steps arm trained every size for the full-data number of optimizer steps. At single trials the gain grew with shared items in all three datasets: BOLD Moments +0.080 d' (125 items) to +0.305 (1,000), GOD +0.033 (150) to +0.140 (1,200), THINGS-fMRI -0.025 (1,080) to +0.349 (8,640). With matched steps the gain with all items exceeded the gain at a quarter of the items in all three (+0.123, +0.075, +0.225, all resolved), so the trend is not a step-count artefact. Both original registered predictions (a larger gain at 1/8 than with all items, and a 1/8 denoised decoder matching an own decoder on twice the items) failed when rescored on trained cells. Relative gains were roughly constant in BOLD Moments and GOD and rose only in THINGS-fMRI; at averaged repetitions the dependence differed (BOLD Moments: falling). An audit of the same bug across all published papers in the series (table and script included) found no untrained published arm; phase-1 reruns (LP33-LP44) at adequate steps left most claims unchanged and changed two (a correction follows); reruns of older papers are in progress. Limits: 3 to 10 people, one subset per size, one decoder family, and two untested readings of why the gain grows.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Single-trial retrieval d' against training items per person for own and cross-subject-denoised decoders in BOLD Moments, GOD and THINGS-fMRI; lines are means, bands t 95% intervals."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cdf57d7b5304647d182db7af170c0efd4ee57bf038d52fa12bb43abcbcfd233d",
+      "relations": [
+        "supports",
+        "uses"
+      ],
+      "reason": "Consolidated reading (independent-noise target needing enough fitting data); extended along training size."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Full-data cross-subject arm (N95)."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Full-data own decoder (N94)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.15322",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Scaling of decoding with per-person data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.06467",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Alignment for a data-poor new person with data-rich references; a different regime from the shrinking shared set tested here."
+    },
+    {
+      "target": "https://arxiv.org/abs/2407.12056",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject ensembles for limited per-person data."
+    },
+    {
+      "target": "https://arxiv.org/abs/2403.11207",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shared-subject pretraining with 1 hour of new-person data."
+    },
+    {
+      "target": "doi:10.1038/s41467-024-50310-3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "BOLD Moments dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2023.120007",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Inter-individual converter accuracy rises with converter training samples."
+    },
+    {
+      "target": "doi:10.1038/s43588-025-00826-5",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Converter accuracy rises with training samples (300-6,000)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.00627",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Ridge cross-subject maps are weaker with fewer shared images."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising of single trials (MEG)."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
