@@ -1,0 +1,64 @@
+{
+  "title": "UBM's joint EEG–MEG pass loses most of the gain that separate encoding gives",
+  "abstract": "Meta's Universal Brain Model (UBM) can read simultaneous EEG and MEG in one forward pass. On ds000117 (16 people, faces vs scrambled faces, about 880 trials each), with UBM-small frozen and within-person ridge probes, encoding each device separately and reading both token sets with one probe beat MEG alone by +.015 AUC (15/16 people), and a stack of the two single-device probes by +.017 (16/16; AUC .974 vs .956), realising 95% of the gain allowed by the Gaussian late-fusion bound. The same one probe on the joint-pass tokens gained nothing over MEG (+.001, p = .71) and was below the separate-pass probe in every person (-.012 AUC, 16/16); stacking the joint-pass tokens' per-device probes kept about a third of the gain (+.008 AUC over MEG, 13/16, p = .003; d'^2 +0.57 vs +1.59). In the joint pass, EEG tokens became more predictable from MEG-alone tokens (label-free leave-one-person-out ridge, R^2 .21 to .36, 16/16) and decoded faces worse (.912 to .882 AUC, 16/16). The devices' decoders erred more alike after the joint pass (error correlation .29 to .34), a rise of the same size as with permuted labels (.18 to .26), so it reflects shared task-unrelated variance. All seven predictions of P-B6-3 and two of the three of P-B6-7 held; the third, a trial-shuffled control for the mixing index, was mis-designed and failed (a shuffle-corrected index still rises in every person, exploratory). The same index is positive, smaller, for EEG + fNIRS (Shin 2017, 29/29 people). This is the task-level form of the small EEG loss under joint input reported earlier, and it agrees with UBM's own report of a 2.9-point loss for MEG + EEG motor decoding with one joint pass, which UBM attributes to ceiling; separate encoding gains here at a similar MEG ceiling. Recommendation: encode EEG and MEG separately and combine the read-outs. Untested rivals for the mechanism: the joint call's size, and joint sequences being outside UBM's pretraining distribution. Limits: one dataset and strong evoked contrast, UBM-small, frozen weights, linear read-outs, within person, a 1-s window with MEG pooled per sensor location.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig4.png",
+      "caption": "ds000117 simultaneous EEG + MEG, faces vs scrambled, 16 people, within-person ridge probes on frozen UBM-small tokens (-0.2 to 0.8 s). (a) Per-person AUC gain over MEG alone for one probe on separately encoded EEG and MEG tokens (green), the same probe on tokens from one joint pass (orange) and a stack of the separate EEG and MEG probes (blue); bars are medians. (b) Face decoding from EEG tokens only, encoded alone or in the joint pass with MEG; lines are people, bars medians."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:71931f074bd2b28b47fc659a814ea9ba79e411c482720b3c2cfc0894d6f1f732",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Found that UBM loses a little held-out EEG information when MEG joins its input; here the loss appears at the task level and cancels the combination gain."
+    },
+    {
+      "target": "sci:sha256:9954e64a1649326d313c5e20bacb577940d203bf2ed75882929b68f2846d15a7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Showed UBM keeps each EEG channel's own signal under joint input; context for the token-level mixing measured here."
+    },
+    {
+      "target": "sci:sha256:bfc06af41fe79d0d48bd6b45ae6ba261a7ecc5ffb9e41ae10f4fad8fc18b997b",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same read-outs and bound on EEG + fNIRS, where the joint-pass probe matched the separate-pass probe."
+    },
+    {
+      "target": "sci:sha256:5ce139dfd38d1a537bb40b9ad2bc1715e01e2a0e867c8f90fe8a517d7f2e2ab2",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Raw EEG and MEG decoders err nearly independently and stacking realises the fusion gain; the same holds for separately encoded UBM probes here."
+    },
+    {
+      "target": "sci:sha256:a625815039f01d95c4849416a021bb19567722ddae2a25c5fdc82cd530eda4b6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "UBM's gain depends on how many channels it is called with; named here as an untested rival (call size) for the joint-pass cost."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
