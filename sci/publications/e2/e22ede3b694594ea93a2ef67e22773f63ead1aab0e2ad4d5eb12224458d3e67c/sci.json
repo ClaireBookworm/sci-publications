@@ -1,0 +1,64 @@
+{
+  "title": "Padding a UBM EEG call with noise channels costs decoding",
+  "abstract": "We added Gaussian noise channels to the EEG calls of Meta's frozen Universal Brain Model (UBM) and measured within-person decoding from the real channels on two datasets and two model sizes. In ds000117 (16 people, faces vs scrambled), noise in the slots of the other half of the electrodes cost the real half -.027 AUC with UBM-small and -.014 with UBM-base (16/16 and 15/16 people lower). In ERP CORE N170 (40 people, faces vs cars), adding 30 off-cap noise channels to the 30 real ones cost -.007 (small) and -.002 (base), both p < .01; noise in the slots of half the electrodes cost -.004 with small (p = .044) and nothing detectable with base. Three of six registered predictions held (noise in the slots cost UBM-small in ERP CORE; splitting the 30 real channels into two calls changed AUC by less than .01; padding cost at both sizes); three failed (real neighbours did not help; real neighbours beat same-slot noise in ds000117 but not in ERP CORE; same-slot noise did not cost UBM-base in ERP CORE). Post hoc, splitting cost a small -.006 / -.004 in ERP CORE, and sharing a call with the other half's real electrodes cost -.006 in ds000117 with UBM-small (14/16, p = .001). A registered count-vs-share test (ds000117, MEG-typed noise) found that the cost is not set by the noise share alone, but the share rule failed only where the call exceeded UBM's 64-channel pretraining window; within 64 channels the cost did not grow detectably with noise count (post hoc). Exploratory: UBM-base paid less in three of six contrasts (uncorrected p < .05). Advice for users: do not fill a UBM call with placeholder or noise channels. Limits: two visual-evoked datasets, frozen weights, linear probes, white-noise channels only.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig8.png",
+      "caption": "Median paired change in within-person AUC of the channels of interest (95% person-bootstrap CI) for UBM-small (blue) and UBM-base (orange). Rows: Gaussian noise in the slots of the other half of the electrodes (ds000117, 32 + 32 channels, 16 people; ERP CORE N170, 15 + 15, 40 people); 30 noise channels added to all 30 ERP CORE channels; the 30 real ERP CORE channels split into two calls of 15 instead of one; the other half's real electrodes sharing the call (both datasets). Dashed line: no change."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2f6eb9dfc325df0ba94bc5b047af34ff8e9902afe5ce3c060473fb687c1ae933",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Joint EEG-MEG encoding loses most of the combination gain; consistent with the call-content rule tested here."
+    },
+    {
+      "target": "sci:sha256:78ff232483169a914fc4f9ddc5b6ae1b68f217f1fb9d8ebe98a757983f12f4b1",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Noise channels cost UBM's EEG tokens as much as MEG; replicated here on a second dataset and model size."
+    },
+    {
+      "target": "sci:sha256:12132a84e8fe6bb0b16c8b53ec20e22b3795178259102e3406a8d4b06f79b104",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Dose of noise channels on ds000117; extended here with a registered count-vs-share test."
+    },
+    {
+      "target": "sci:sha256:eb8f7967290d724cc1793695b754fdd47572530cf38422a6494a9dc9359879e5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Within-range noise cost on ds000117; same subset and pipeline, extended to real neighbours, a second dataset and UBM-base."
+    },
+    {
+      "target": "sci:sha256:a625815039f01d95c4849416a021bb19567722ddae2a25c5fdc82cd530eda4b6",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Splitting UBM calls raised its MEG gain beyond the 64-channel range and left a 62-channel EEG split unchanged; within range we find splitting real EEG changes decoding by less than .01."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
