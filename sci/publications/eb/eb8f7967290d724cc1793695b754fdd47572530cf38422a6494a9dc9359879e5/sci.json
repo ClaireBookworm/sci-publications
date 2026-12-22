@@ -1,0 +1,50 @@
+{
+  "title": "Noise channels cost UBM's EEG tokens even within its 64-channel pretraining range",
+  "abstract": "Adding noise channels to a call of Meta's Universal Brain Model (UBM) costs its EEG tokens accuracy, but every call tested before exceeded the 64 channels UBM was pretrained on, so the cost could have been an out-of-range effect. On ds000117 (16 people, runs 1-3, about 440 trials each, faces vs scrambled), with UBM-small frozen and within-person ridge probes on the tokens of 32 EEG channels, EEG alone gave AUC .865; adding 32 Gaussian noise channels to the same 64-channel call gave a median paired cost of .022 (95% CI .016-.029; 15/16 people, two-sided Wilcoxon p = .0002) when the noise was typed as MEG sensors and .027 (.019-.033; 16/16, p = .00003) when it was typed as EEG electrodes at the positions of other electrodes; the latter, a single-device 64-channel call, is the clean in-range test. The EEG-typed noise cost .006 more (p = .009), but noise type, position and call structure differ together between the two. All three registered predictions held. Gaussian noise channels, typed as either device, cost the tokens of the real EEG channels even within UBM's pretraining channel count; real extra channels were not tested. Exploratory: across this and our previous dose paper, the median cost rises with the noise share of the call (.008 at 33%, .021 at 59%, .041 at 81%, .022-.027 at 50%); the share or the number of real channels, rather than the noise count, may matter, and the two are confounded here. Limits: one dataset and contrast, UBM-small, frozen weights, linear probes, one noise type, one EEG subset, 1-s windows.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig7.png",
+      "caption": "ds000117, 16 people, runs 1-3, faces vs scrambled, UBM-small frozen, within-person ridge on the tokens of 32 EEG channels. (a) AUC for the 32 channels alone, with 32 Gaussian noise channels typed as MEG sensors, and with 32 typed as EEG electrodes (every call 64 channels or fewer); grey lines are people, bars medians. (b) Exploratory: median AUC cost against the share of noise channels in the call, combining the previous dose paper (70 EEG channels + 34/102/306 MEG-typed noise channels) with this paper (32 + 32)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:12132a84e8fe6bb0b16c8b53ec20e22b3795178259102e3406a8d4b06f79b104",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Its dose result was confounded with UBM's 64-channel pretraining range; this paper tests within the range on the same data and read-out."
+    },
+    {
+      "target": "sci:sha256:78ff232483169a914fc4f9ddc5b6ae1b68f217f1fb9d8ebe98a757983f12f4b1",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Noise channels cost UBM's EEG tokens as much as simultaneous MEG; the cost also appears within range."
+    },
+    {
+      "target": "sci:sha256:a625815039f01d95c4849416a021bb19567722ddae2a25c5fdc82cd530eda4b6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Related call-size effect on UBM's MEG gain; its EEG-split null is noted."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
