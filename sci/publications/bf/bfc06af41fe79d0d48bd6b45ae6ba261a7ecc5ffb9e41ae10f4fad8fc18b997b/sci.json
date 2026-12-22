@@ -1,0 +1,50 @@
+{
+  "title": "Stacking UBM's single-device probes beats its joint pass for EEG plus fNIRS across people",
+  "abstract": "Meta's Universal Brain Model (UBM) can read two simultaneously recorded devices in one forward pass; its paper found this beats the better device on only one of three datasets and proposed an alignment pretraining objective. With the model frozen, we compared one ridge probe on the joint pass, a stack of UBM's own two single-device probes, and the Gaussian bound on linear late fusion of those probes, computed from their d' and error correlation (rho). For EEG + fNIRS (Shin 2017, 29 people, leave-one-person-out, 1,680 training trials), the pair on which B.5's joint pass gained, the stack reached 1.47 times the better device in d'^2, realising 86% of the gain that the 1.54x bound allows over the better device (AUC .964 vs .908; d'^2 gain Wilcoxon p = .0001, 25/29 people), and beat the joint-pass ridge probe (1.25x; AUC .933; p = .005), which did not significantly beat the better device (p = .076) and so did not reproduce B.5's gain. One ridge probe on the separate passes did no better than on the joint pass (AUC .933), so the gap is mostly the stacking read-out; the joint pass's own cost is that a stack of joint-pass probes reached .946 (vs .964, p = .013). For iEEG + scalp EEG (OpenNeuro ds004752, 15 patients, set size 8 vs 4, within person), where UBM's joint pass had lost, the probes erred together (rho .41) and the bound was 1.02x (1.11x with the permutation-null share of rho removed): late fusion could not gain much and no read-out we tried did; by the registered rule this met both the redundant-data outcome and the encoder outcome (the stack of joint-pass probes was .014 AUC below the stack of separate-pass probes, p = .015). The bound is an upper limit, not a forecast: within person (EEG near ceiling) a 1.35x bound gave no gain, and across people with 48 training trials the stack realised only 9-17% of the bound's gain, with both devices weakly decodable (registered amendments A2, A3; 1 of 3 and 0 of 2 predictions held). Exploratory: the joint pass makes each device's tokens carry the other's signal and raises the decoders' error correlation (.03 to .23; .41 to .54), also with permuted labels. Limits: UBM-small, frozen weights, linear read-outs, two device pairs; B.5's attentive probe was not rerun.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) d'^2 of one ridge probe on UBM's joint-pass tokens (orange), of a stack of its two single-device probes (blue) and of the Gaussian bound on linear late fusion (grey diamond), relative to the better single device; medians over people with 95% bootstrap intervals. Rows: EEG + fNIRS across people with all 1,680 training trials; the same with 48 training trials (per-person mean over 3 random subsamples, registered amendment A3); iEEG + scalp EEG within person (14 of 15 patients; one has neither device above chance). (b) Within-class correlation of the two devices' decoder decision values from separate passes (blue) and from the joint pass (orange), real labels (filled, 95% CI) and permuted labels (open, mean of 3-5 permutations; not run for the 48-trial row). UBM-small, frozen."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5ce139dfd38d1a537bb40b9ad2bc1715e01e2a0e867c8f90fe8a517d7f2e2ab2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Applied the same Gaussian fusion bound to raw EEG and MEG sensors and showed stacking realises it; used here for a foundation model and two other device pairs."
+    },
+    {
+      "target": "sci:sha256:71931f074bd2b28b47fc659a814ea9ba79e411c482720b3c2cfc0894d6f1f732",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Found that adding MEG costs UBM a small amount of held-out EEG information; consistent with the device mixing in the joint pass reported here."
+    },
+    {
+      "target": "sci:sha256:fc70fc3905a851b44e3a83be29f5a03c97d9cde78de325ecbd3a8ff10e6199da",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Found small EEG-fNIRS trial agreement in the same public Shin data; consistent with the low decoder error correlation here."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
