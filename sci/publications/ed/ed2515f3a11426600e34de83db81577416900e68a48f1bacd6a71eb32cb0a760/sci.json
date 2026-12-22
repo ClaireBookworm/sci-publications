@@ -1,0 +1,36 @@
+{
+  "title": "Summed without training, UBM's EEG and fNIRS probes beat either device from 48 trials",
+  "abstract": "Two simultaneously recorded devices can pay off with very little labelled data if their frozen Universal Brain Model (UBM) probes are simply added. On Shin 2017 EEG + fNIRS (29 people, mental arithmetic vs rest), with UBM-small frozen and leave-one-person-out testing, we subsampled each training fold to 48, 96, 192, 384 or 768 trials from 28 other people (3 random subsamples; 2 at 768) and compared with all 1,680. An untrained equal-weight sum of the two device probes' decision values, each scaled by its SD over the other people (no test-person data), beat EEG alone, fNIRS alone and the device a user would choose from the other people's results at every size: +.044 AUC over the chosen device at 48 trials (Wilcoxon, Holm over six sizes p = .009, 22/29 people) and +.044 at 1,680. A trained two-weight LDA stack beat the chosen device from 96 trials (Holm p = .006) but not at 48 (p = .14) and was statistically level with the sum at every size; one ridge probe on UBM's joint pass also beat the chosen device at 48 (+.036, Holm p = .0009) but fell below the sum at 384 and 1,680 trials (Holm p = .035; 768: Holm .055). At 48 trials the stack's median gain matched the sum's but varied more across people, consistent with the cost of learning its weights; the devices themselves already pay. This corrects our first version, which measured gains against an oracle 'better device' chosen on each test person's own labels and concluded that the second device pays only after a few hundred trials. The registered dose curve (share of the Gaussian late-fusion bound's gain over that oracle realised by the stack, registered estimator: 17%, 26%, 59%, 82%, 86%, 86%) is reported as registered (3 of 4 predictions held). The sums and realisable comparators were added after review and are exploratory; scaling the sum by the test person's own unlabelled trials, or not scaling it, gives the same picture against the chosen device. UBM's own App. B.5 reports a significant joint-pass gain on this task; our joint-pass ridge probe also beats the chosen device at full size (+.026 AUC, Holm p = .017). Limits: one device pair and task, UBM-small, linear read-outs, subsamples mix trials across people.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig3.png",
+      "caption": "Shin 2017 EEG + fNIRS, mental arithmetic vs rest, 29 held-out people, UBM-small frozen; training folds subsampled to 48-768 trials from the 28 other people (3 subsamples; 2 at 768) or all 1,680. (a) Held-out-person AUC (seed mean) of the untrained sum of the two device probes, each scaled by its SD over the other people (violet), the trained LDA stack (blue), one ridge probe on the joint pass (orange), the device chosen on the other 28 people (grey squares; at 192 trials it falls below both devices because their medians are nearly tied) and the per-person oracle better device (dotted; chosen on the test labels, not realisable). (b) AUC gain over the device chosen on the other people. Medians over people with 95% bootstrap intervals."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:bfc06af41fe79d0d48bd6b45ae6ba261a7ecc5ffb9e41ae10f4fad8fc18b997b",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same data, model, read-outs and bound at full training size; this paper sweeps the training size, extending its amendment A3 (48 trials)."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
