@@ -1,0 +1,100 @@
+{
+  "title": "Other people's maps do not beat a same-person map on matched NOD data",
+  "abstract": "Cross-subject fMRI denoising maps a person's pattern to other people and back before decoding. LP39 refitted those maps on exactly the fitting set of a same-person map with a noise-independent target: in GOD the donor advantage disappeared, but in THINGS-fMRI the donors stayed ahead by +0.116 d' at single trials (3 people), which LP39 read as a same-person deficit on equal data. We registered a replication in the Natural Object Dataset (NOD; 9 people; OpenNeuro ds004496). Donor maps ran from each person's session 1-2 category means to each donor's session 3-4 means and back (1,000 categories, the same set as the same-person map), averaged over 8 donors or using one; the decoder was trained on all mapped items with the series' NOD recipe and compared with the same-person map, the all-items cross-subject route and an all-labels own decoder on the same people and seeds. On the matched set, the donors gained +0.049 d' (t interval +0.026 to +0.071) over the own decoder against +0.063 (+0.044 to +0.082) for the same-person map: difference -0.015 (-0.037 to +0.008), with the same-person map ahead in 8 of 9 people. The registered prediction of no person effect held; the predictions that the matched route keeps at least 80% of the all-items donor gain (0.75, Fieller 0.45 to 1.13) and that one donor keeps at least 80% of the eight-donor gain (0.799) narrowly failed. Because the donor maps chose the top of their penalty grid, a registered amendment reran them with the same-person map's wider grid: the penalty settled inside it and the result was unchanged (-0.015, -0.038 to +0.008). On a relative scale too, NOD excludes a THINGS-sized lead: donors reach at most about 1.14x the same-person gain (Fieller), against 1.56x in THINGS-fMRI. So the THINGS-fMRI person effect does not replicate in NOD: with equal fitting data, other people's maps do not beat a same-person map there. What makes THINGS-fMRI differ is not identified. Limits: one replication dataset, small gains (about 0.05 d') so wide share intervals, no equivalence test, and one decoder recipe.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Matched cross-subject minus same-person gain at single trials, per person with mean and t interval, in NOD (this paper), GOD and THINGS-fMRI (LP39)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:23f7fbf6f22734b8723a99a2584494265090e72d8c61f3e44eaef1a5ccd628d7",
+      "relations": [
+        "challenges",
+        "uses"
+      ],
+      "reason": "Its THINGS-fMRI matched-set person effect does not replicate in NOD; its GOD and THINGS-fMRI matched results are shown for comparison."
+    },
+    {
+      "target": "sci:sha256:5b73be1c04c56ac7b011b407567e22e4f1a6e9632368b0e422213ec7242f41ed",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same-person NOD map (N96) used as comparator."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-items cross-subject route (N95)."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-labels own decoder (N94)."
+    },
+    {
+      "target": "sci:sha256:0707325b7570474b715ae0e5f7c946ba421e2e39db81a9a3e74e8589aa507ffe",
+      "relations": [
+        "supports"
+      ],
+      "reason": "One donor gives most of the gain; consistent with the one-donor matched result here."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising of single trials (MEG)."
+    },
+    {
+      "target": "https://proceedings.nips.cc/paper_files/paper/2015/file/b3967a0e938dc2a6340e258630febd5a-Paper.pdf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shared response model."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "doi:10.3389/fnins.2018.00437",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hyperaligned between-subject encoding models exceed within-subject models."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.00627",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject ridge alignment for decoding with few shared images."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
