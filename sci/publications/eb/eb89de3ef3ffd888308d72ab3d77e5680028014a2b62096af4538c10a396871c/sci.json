@@ -1,0 +1,137 @@
+{
+  "title": "On matched data, cross-subject denoising behaves like a same-person round trip",
+  "abstract": "Cross-subject fMRI denoising maps a person's pattern to a donor and back with two ridge maps before decoding. On fitting data matched to a same-person map (one ridge map onto the person's own noise-independent category means), the donor route was ahead in THINGS-fMRI but not in GOD or NOD. The routes differ twice: the donor route passes through another person and chains two maps. We registered a same-person round trip, mapping one's own half-1 category means to one's own half-2 means and back, on exactly the same fitting means, in THINGS-fMRI (3 people), GOD (5) and NOD (9), with the decoder trained on all mapped items and compared with the one-map same-person map, the matched donor route and an all-labels own decoder on the same people and seeds. At single trials the matched donor route gained about what the round trip gained in all three datasets: donors minus round trip +0.021 d' (t interval +0.000 to +0.042) in THINGS-fMRI, +0.018 (-0.04 to +0.08) in GOD and -0.005 (-0.02 to +0.01) in NOD. Only THINGS-fMRI had a donor lead over the one-map same-person map (+0.116) to decompose. The other person's part was small but resolved (+0.021, also +0.026 at two repetitions, +0.011 to +0.040; 3 of 3 people), at most about a third of the lead. The round trip reproduced the rest at the point estimate (+0.095, -0.03 to +0.22; 3 of 3 people), unresolved. In GOD and NOD all three routes were about equal. Three of five registered predictions held. So on equal fitting data the other person adds a small, resolved extra (an upper bound, since part may be donor averaging); the rest of the THINGS-fMRI lead read earlier as 'other people add accuracy' is reproduced by a second map through one's own data (chaining or its extra shrinkage; not separated). Exploratory: at averaged repetitions the round trip costs more than the donors (about +0.05, unresolved). Limits: 3 to 9 people, no equivalence test, single trials only, donor averaging and different penalty grids, and one decoder recipe per dataset.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Matched cross-subject gain minus same-person gain at single trials in THINGS-fMRI, GOD and NOD, against a same-person round trip (two maps) and a one-map same-person map; per person with mean and t interval."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:36640352a66632f995d9900b730c1b780223fadb5af5349df27707dc2a0e9fcd",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Its THINGS-fMRI donor lead on matched data is mostly reproduced by a same-person round trip; at most about a third needs another person. Its title (a one-map comparison) stands."
+    },
+    {
+      "target": "sci:sha256:daafde506d426be4c245b8e93d1e3d430ff5adc41e34aeca7adc817fc789b92c",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "NOD matched donors; consistent with the round-trip result."
+    },
+    {
+      "target": "sci:sha256:23f7fbf6f22734b8723a99a2584494265090e72d8c61f3e44eaef1a5ccd628d7",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Its reading that other people add accuracy on equal data in THINGS-fMRI is qualified: the other person's resolved extra is small; its corrected statement stands."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-items cross-subject route (N95)."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-labels own decoder (N94)."
+    },
+    {
+      "target": "https://arxiv.org/abs/1803.04189",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Noise2Noise principle."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising of single trials (MEG)."
+    },
+    {
+      "target": "doi:10.1162/neco.1995.7.1.108",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Training with noise is equivalent to Tikhonov regularisation."
+    },
+    {
+      "target": "doi:10.7554/eLife.82580",
+      "relations": [
+        "uses"
+      ],
+      "reason": "THINGS-fMRI dataset."
+    },
+    {
+      "target": "doi:10.1038/ncomms15037",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GOD dataset."
+    },
+    {
+      "target": "doi:10.1038/s41597-023-02471-x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Natural Object Dataset."
+    },
+    {
+      "target": "doi:10.3389/fnins.2018.00437",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Between-subject encoding models exceeding within-subject ones."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.00627",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ridge functional alignment for cross-subject decoding."
+    },
+    {
+      "target": "doi:10.1016/j.neuroimage.2015.03.059",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Inter-subject neural code converter."
+    },
+    {
+      "target": "doi:10.1038/s43588-025-00826-5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Neural code conversion without shared stimuli."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
