@@ -1,0 +1,100 @@
+{
+  "title": "With all labels, cross-subject denoising gives a small single-TR gain in continuous-movie fMRI",
+  "abstract": "Cross-subject fMRI denoising maps a person's responses to other people and back with ridge maps before decoding; with all labels it improves single-trial decoding in four event-related visual datasets, and a same-person map onto independent repetitions gives the same gain where it has enough fitting data. Continuous-movie fMRI (Wen 2017) had been tested only with half the labels, where neither route helped. We registered the all-labels test in Wen 2017 (3 people; 18 eight-minute training segments seen twice; 5 test segments seen 10 times; CLIP image-embedding targets; whole-brain top-10k voxels). An own decoder on all segments was compared with cross-subject denoising (maps to the two other people and back) and a same-person cross-repetition map (presentation 1 to presentation 2), each decoder trained on its mapped inputs with the same recipe (1,240 optimizer steps). At single TRs denoising gained +0.085 d' (t interval -0.006 to +0.176), positive in 3 of 3 people (registered prediction held), against +0.023 with half the labels; the change from half to all labels, +0.062 (-0.01 to +0.13), is not resolved, and labels and the map-fit set changed together. The same-person map gained +0.032, 38% of the denoising gain (registered prediction of at least 50% failed); its difference from denoising (-0.053, -0.149 to +0.044) is not resolved. Both gains shrank with averaging and turned negative at the point estimate by 10 repetitions (not resolved). So the all-labels single-trial gain extends weakly to continuous movies, and that the same-person map falls short because each training segment was seen only twice is an untested hypothesis. Limits: 3 people, a borderline interval, two presentations per training segment, and one decoder recipe, no shrinkage control.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/figure1.png",
+      "caption": "Wen 2017 gain over the own decoder against averaged test repetitions for cross-subject denoising and a same-person cross-repetition map, with all labels (solid) and half the labels (dashed, LP35)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:cdf57d7b5304647d182db7af170c0efd4ee57bf038d52fa12bb43abcbcfd233d",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Consolidated account; this extends its breadth to continuous movies."
+    },
+    {
+      "target": "sci:sha256:5b73be1c04c56ac7b011b407567e22e4f1a6e9632368b0e422213ec7242f41ed",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Same-person map giving the full gain in BOLD Moments and NOD."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "supports"
+      ],
+      "reason": "All-labels single-trial gain; extended to a fifth dataset."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "All-labels own decoder comparator."
+    },
+    {
+      "target": "sci:sha256:48469f2d82fb3b6275017b01addb1e2cc98e0d89ce2b32a054e2c76284d2c978",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Half-label Wen 2017 result (N93) used for comparison."
+    },
+    {
+      "target": "doi:10.1093/cercor/bhx268",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wen 2017 dataset."
+    },
+    {
+      "target": "doi:10.3389/fncom.2021.737324",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cross-subject predictive denoising of single trials (MEG)."
+    },
+    {
+      "target": "sci:sha256:0ffdb938838a6b232a7a9cb665226ab72121aba513dba38bdbb094870d98ebce",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Series steps audit; this paper's decoders train for 1,240 steps, above its 200-step floor."
+    },
+    {
+      "target": "doi:10.1016/j.neuron.2011.08.026",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hyperalignment: established cross-subject shared-space method in movie fMRI."
+    },
+    {
+      "target": "https://papers.nips.cc/paper/2015/hash/b3967a0e938dc2a6340e258630febd5a-Abstract.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shared response model: established cross-subject shared-space denoising in fMRI."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
