@@ -1,0 +1,43 @@
+{
+  "title": "Per-person whitening improves a strangers' label-free EEG-MEG translator for new people",
+  "abstract": "Can a decoder trained on other people's MEG read a new person's EEG when that person gives no labels and no paired data? We fitted a label-free, sample-wise linear translator from EEG to MEG on other people's simultaneous recordings and carried the others' MEG decoders to each held-out person's EEG (leave-one-person-out). Whitening each person's EEG and MEG by that person's own covariance (Euclidean alignment) improved the translator in two labs: for ds000117 faces vs scrambled (16 people) median AUC rose from .672 without scaling to .703 (14/16 people, p = .002), and for a ds006629 tone oddball from a second lab (18 people) from .534 to .600 (17/18, p = .00002), about three quarters of direct transfer of the others' EEG labels (ratio of median AUC - .5: .76, .74). Against global per-channel scaling fitted on the training people, whitening gained +.023 (faces, p = .005) and +.061 (tones, 18/18). In ds000117, whose MEG was transformed to a common head position, global or per-person channel scaling gave at most small gains (.673, .677; per-person vs none +.015, p = .04 uncorrected); in ds006629 per-person scaling helped (.578) and whitening added +.031 (p = .012). Whitening did not detectably help a motor label (left vs right button; +.045, p = .10); only global scaling gave a small gain (+.027, p = .009, uncorrected). Translators fitted on shuffled pairs stayed at chance, whitening beat CCA in faces (+.049), and direct label transfer stayed better everywhere, so the translator is useful where labels exist on MEG alone. These comparisons are exploratory and post-review: the registered pipeline (3 of 5 predictions held) and a first revision used unscaled baselines that were inconsistent or numerically degenerate, which had inflated the role of per-person scaling; the whitening effect survived both corrections. Limits: two datasets differing in lab, head-position processing and translator training data; within-lab sensor-space translators; linear decoders.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig9c.png",
+      "caption": "AUC on each held-out person's EEG of a MEG decoder trained on the other people, read through a label-free EEG-to-MEG translator fitted on the other people's paired data, with no scaling (data in uV and fT; grey), global per-channel scaling from the training people (green), per-person channel scaling (blue) and per-person whitening (orange); lines are people, bars medians; every arm fitted and applied in the same space. Dashed: translator fitted on shuffled pairs; dotted: direct transfer of the others' EEG labels. Left: ds000117 faces vs scrambled (16 people); middle: ds006629 tone deviant vs standard (18 people, second lab and MEG system); right: ds000117 left vs right button (16 people, motor label; one person with swapped buttons sits far below chance)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:ac20d8681f2ec597c3bbcf6bc81529880f834a0045b108c91803c3e38aa0d30a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Established that frozen UBM codes do not transfer decoders between devices and that strangers' CCA/ridge maps restore part of the transfer; this paper adds per-person alignment to the strangers' map."
+    },
+    {
+      "target": "sci:sha256:2f6eb9dfc325df0ba94bc5b047af34ff8e9902afe5ce3c060473fb687c1ae933",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Separate encoding beats a joint pass for combining devices; here a separate, aligned linear map is the working shared code for transfer."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
