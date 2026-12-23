@@ -1,0 +1,161 @@
+{
+  "title": "Correction: adequately trained decoders change statements in LP28, LP29, LP31, LP36 and LP42",
+  "abstract": "The decoder code shared by this series drops the partial last batch, so decoders trained on few items received few optimizer steps (GOD at batch 512: 20 steps for 540 items, 40 for 1,080). A scripted audit of every decoder-training arm in the 37 published papers (751 entries) found no zero-step arm and 31 call-site combinations under 100 steps, almost all GOD. LP45 v2 first reported this audit and the reruns of LP33-LP44 (LP42's H388 and LP36's GOD numbers); this paper adds the reruns of LP25-LP31 and is the correction record for the whole series. Flagged arms carrying a title, abstract number or registered verdict, and the 120-140-step arms behind the titles of LP28-LP31, were rerun with their original scripts at a floor of 200 optimizer steps and re-scored by each paper's own analysis code (registered N108). In BOLD Moments, arms already above the floor reproduced exactly (160 of 160 values), so those changes come from the floor; the THINGS-fMRI rerun did not reproduce its unfloored cells (all 120 values differ, by up to 0.13), so THINGS-fMRI changes are not attributed to the floor. Five registered verdicts flip: LP28's H316, H319 and H327, LP29's H313 and LP42's H388. The BOLD Moments video ceiling cost behind LP28 and LP29 becomes unresolved (-0.064, -0.144 to +0.011, against -0.091, -0.174 to -0.009), so LP29's title, already corrected by LP30 on voxel grounds, loses its video cost; LP28's comparator-dependence title stands on GOD (frozen own decoder -0.130, retrained +0.072, both resolved). GOD numbers change in LP28, LP29, LP31 and LP36. LP25, LP26, LP27, LP33, LP37, LP39, LP43 and LP44 are unchanged by the criterion. LP30's BOLD Moments verdicts (H332, H333, H335, H336) are unchanged; its THINGS-fMRI converse is not re-established, and the 140-step whole-brain arm behind H334 could not be rerun, so H334 is untested at the floor. Arms at 100-199 steps outside the LP28-LP31 titles (143 entries, 27 papers) and two language arms were not rerun. Audit, reruns, comparison records and tools are included.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "320903"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:184c3404e5ea9e2fc10532f0e65bc45c2fb6530191b688171a034effa0dadeec",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Flagged arm (36 steps) not rerunnable here."
+    },
+    {
+      "target": "sci:sha256:ff4081ee6059de41e0a6f5a2448f70e82a0bffb6dc0dd658dc8ee85e1841ce13",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Flagged arm (36 steps) not rerunnable here."
+    },
+    {
+      "target": "sci:sha256:0d9df04805ef34a940507b3a978e4f0463520c60667ddf57f17418914ede16f7",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:fccefa33c9d61e824d49e4a93e10ffb44db91590af2ea162b85d08c812b52083",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:7f3e2d4af1fd316b494d9a36ecd655aeb5c4487537544a27ce7c8926cf9c292d",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:22083ed64edf233ddbde66feeb2ebf5e1ac17229a82a90d5cb866cf21a4d3471",
+      "relations": [
+        "supersedes",
+        "challenges"
+      ],
+      "reason": "Corrects the instance-spread number, H316/H319/H327 and the GOD/THINGS-fMRI ranges; its title stands on GOD."
+    },
+    {
+      "target": "sci:sha256:bc121d25ea132e5e1bca6495851c07458c89412e9bfec4ae7374aa2f93b8bd0d",
+      "relations": [
+        "supersedes",
+        "challenges"
+      ],
+      "reason": "Corrects GOD and THINGS-fMRI numbers, k0 counts, H313 and H327; its title's video ceiling cost is no longer resolved."
+    },
+    {
+      "target": "sci:sha256:db57dd66e4669739c602b808f0cfda96fee1ec97e203e185d016289c3b0d38d0",
+      "relations": [
+        "supersedes",
+        "challenges"
+      ],
+      "reason": "Corrects the GOD k = 35 value and the THINGS-fMRI k*."
+    },
+    {
+      "target": "sci:sha256:6f5770033f88a7e6511dd039e1c1403e343ed05c591ed64b3340eb93ce9c252d",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:d228dffe8c4b7f231c90bf81f9fac36e91333e47186c2375b20e769658416fd8",
+      "relations": [
+        "supersedes",
+        "challenges"
+      ],
+      "reason": "Corrects the GOD largest-k statements."
+    },
+    {
+      "target": "sci:sha256:a57368af008b332cf1e06e60eae47120bcc48206bcacbf88d28cb4347d6e9a34",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:23f7fbf6f22734b8723a99a2584494265090e72d8c61f3e44eaef1a5ccd628d7",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:eb89de3ef3ffd888308d72ab3d77e5680028014a2b62096af4538c10a396871c",
+      "relations": [
+        "supersedes",
+        "challenges"
+      ],
+      "reason": "Corrects registered H388 (GOD)."
+    },
+    {
+      "target": "sci:sha256:cdf57d7b5304647d182db7af170c0efd4ee57bf038d52fa12bb43abcbcfd233d",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:d9f2f041cefb9db666c9db0c1d40ecc6476fa5be0bd0efca13e3def485a39b64",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored at >= 200 optimizer steps; unchanged by the registered criterion."
+    },
+    {
+      "target": "sci:sha256:418d625996ab8fa6e7cadccb4afec0b604a0f4f54d9843246929b02d53032dad",
+      "relations": [
+        "uses"
+      ],
+      "reason": "First reported the steps audit and the phase-1 rerun outcomes; its own zero-step cells were corrected in its v2 (N106a)."
+    },
+    {
+      "target": "sci:sha256:92fe7146c7d1ffdbd4f38a5af7f532d869f03757adce3279dc5d53ce575379b7",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Re-scored with N81/N83/N83b at 200 steps: BOLD Moments verdicts unchanged; THINGS-fMRI converse not re-established; H334 untested."
+    },
+    {
+      "target": "https://arxiv.org/abs/1811.03600",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Step versus epoch budgets."
+    },
+    {
+      "target": "https://arxiv.org/abs/1905.04753",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Iterations as the training budget."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
