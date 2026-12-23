@@ -1,0 +1,77 @@
+{
+  "title": "Calling UBM in channel groups helped on one of two MEG arrays",
+  "abstract": "Frozen brain foundation models are usually called once on a whole sensor array. We added frozen Universal Brain Model (UBM-base) embeddings to a tuned classical image decoder for new people and changed only how the model was called. On NOD-MEG (30 people, 273 CTF channels, not in the model's corpus), smaller calls raised UBM's added score along a log-dose law (nine calls of about 30 channels: +0.0027 [95% CI 0.0017, 0.0038] in fused accuracy), but this was not shown to exceed interpolating the field onto 64 virtual sensors (+0.0008 [-0.0019, 0.0033], exploratory). The effect did not transfer: on ds000117 (Elekta, 306 channels, 16 people, listed in UBM's pretraining pool), five in-range calls changed the gain by +0.0003 [-0.0006, 0.0013], against a registered forecast of +0.0019, and by -0.0002 [-0.0014, 0.0010] after Maxwell filtering. On both EEG sets, splitting raised only whitened gains (NOD-EEG +0.0018, from LU43; ds000117 +0.0023). Padding NOD's short calls to 137 channels with decoy channels from other trials lowered UBM's gain below the unpadded short calls on both metrics, and below one full call on the registered unwhitened metric (real decoys -0.0045, phase-randomised -0.0039), extending earlier EEG noise-channel results to MEG. Inside one long call, matching each head's output variance to the short calls recovered 40% of the grouping gain and adding a x1.332 logit factor 46% (unwhitened; about 8% and 10% on whitened tokens, intervals including 0). Diagnostics on two people (not scored): attention entropy rose by the full log ratio of tokens and token rank changed by about 3%. Every reading was pre-registered; a table lists each with its verdict, including arms not run. For UBM-base, the grouping gain did not carry to a second array that is also listed in its pretraining pool, for reasons the design cannot separate (pretraining exposure, vendor and sensor types, task); call-size effects were small next to the choice of channel mapping.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "keywords": [
+    "brain foundation model",
+    "MEG",
+    "EEG",
+    "channel count",
+    "frozen encoder",
+    "attention dilution",
+    "pre-registration",
+    "negative result"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "(a) NOD-MEG (n = 30): change in UBM-base's added score over the classical set against one 273-channel call, for calls of fewer channels (blue), interventions inside one 273-channel call (orange) and D2's five calls padded to 137 channels with decoy channels (green). (b) ds000117 (Elekta, listed in UBM's pretraining pool): grouped calls minus one call on raw MEG (5 x ~61), Maxwell-filtered MEG (n = 15) and EEG (2 x 35); dotted line: the registered raw-MEG forecast from the NOD log-dose law. Person-bootstrap 95% CIs; unwhitened (registered) metric."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a625815039f01d95c4849416a021bb19567722ddae2a25c5fdc82cd530eda4b6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU43: the dose curve (D2, D2g2, D2g9, D2s12, D2r, D4, LS1) on the same people and scorer; this paper adds the padding, variance and temperature arms, diagnostics and the second-array test."
+    },
+    {
+      "target": "sci:sha256:b6df9373281a074c1cc224f4615d4f1a1d75cde003ef2870eee6741e5d128f89",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LU38: same NOD-MEG people, design, one-call scores (megx_u, megx_w) and classical set."
+    },
+    {
+      "target": "sci:sha256:78ff232483169a914fc4f9ddc5b6ae1b68f217f1fb9d8ebe98a757983f12f4b1",
+      "relations": [
+        "supports"
+      ],
+      "reason": "LU52: noise channels cost UBM's EEG tokens as much as simultaneous MEG does; our MEG padding arms (D2P, D2P0) extend this to MEG with real and phase-randomised decoys."
+    },
+    {
+      "target": "sci:sha256:12132a84e8fe6bb0b16c8b53ec20e22b3795178259102e3406a8d4b06f79b104",
+      "relations": [
+        "supports"
+      ],
+      "reason": "LU53: even 34 noise channels in a UBM call cost EEG tokens accuracy; the padding cost found here on MEG agrees."
+    },
+    {
+      "target": "sci:sha256:eb8f7967290d724cc1793695b754fdd47572530cf38422a6494a9dc9359879e5",
+      "relations": [
+        "supports"
+      ],
+      "reason": "LU54: noise channels cost UBM's EEG tokens within its 64-channel range; consistent with our padded 137-channel MEG calls costing against unpadded ones."
+    },
+    {
+      "target": "sci:sha256:e22ede3b694594ea93a2ef67e22773f63ead1aab0e2ad4d5eb12224458d3e67c",
+      "relations": [
+        "supports"
+      ],
+      "reason": "LU55: padding a UBM EEG call with noise channels costs decoding, and splitting 30 EEG channels into two calls changed AUC by less than .01; our MEG padding and EEG splitting results are compared with it."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
