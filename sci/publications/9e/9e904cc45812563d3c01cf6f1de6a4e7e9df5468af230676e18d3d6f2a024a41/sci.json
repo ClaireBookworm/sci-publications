@@ -1,0 +1,90 @@
+{
+  "title": "Nine audits of aging clocks trace most clock-specific labels to five recurring signals: calendar age, white-cell mix, methylation drift direction, clock-site variants and culture state",
+  "abstract": "Nine sciscape audits each tested one aging clock's specific label: GrimAge and PhenoAge, outcome-trained blood clocks in before-and-after studies, ComputAgeBench, Systems Age, DamAge and AdaptAge, the mitotic clocks, clock GWAS loci, reprogramming rejuvenation, and the Tyshkovskiy transcriptomic clocks in culture. Most of each label traces back to one or more of five generic signals. They are the chronological age entered into the formula, white-cell composition, the overall direction of methylation drift, genetic variants that set methylation at the clock's own CpG sites, and proliferation or culture state. Smoking-related methylation recurs in two audits as well. Examples include an age-input share of 78 to 84% for GrimAge, GrimAge2 and PhenoAge, white-cell shifts explaining 58 to 81% of joint clock change, 31 of 84 benchmark calls surviving correction, and a 0.05 SD organ-specific excess in Systems Age. Cell mix appears in four audits, and each other axis rests mainly on one or two. Each paper also reports signal its controls leave, such as a 0.36 SD residual after starting HIV treatment. All nine papers come from one publisher and were chosen from 17 in the campaign. Many of their pre-registered predictions failed, and several key results are post hoc, so the evidence is consistent but not independent. We propose testing any claim of clock specificity against these controls in sequence. By extrapolation from before-and-after residuals, we expect most intervention effects to fall below about 0.15 SD.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.GN"
+    },
+    {
+      "scheme": "sciscape",
+      "code": "summary"
+    }
+  ],
+  "keywords": [
+    "summary paper",
+    "synthesis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:08593272ada57c9c8ba379a06cf4d2d770ba319a51d5083bfc3340c5aa8b8565",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The campaign whose question and signal-source split this synthesis answers."
+    },
+    {
+      "target": "sci:sha256:aad8dee1a10da3563172bf6709bf44dc6e1941acfa256f16c7840662acfb0656",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that the chronological-age input accounts for 78-84% of the rise with age in GrimAge, GrimAge2 and PhenoAge."
+    },
+    {
+      "target": "sci:sha256:ba91fd673b18df7aa1c36c96a0fd2b17f6d6ca8a67c3cc865df713dbb402796a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that white-cell shifts explain 58-81% of joint change in outcome-trained clocks, with a residual usually under 0.15 SD except after HIV treatment."
+    },
+    {
+      "target": "sci:sha256:1bff7369cab8f303263fe23adef48ff147a9a7851ad5db6f1057fd059b6286c8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that only 31 of 84 ComputAgeBench accelerated-aging calls survive age, sex and cell-mix correction."
+    },
+    {
+      "target": "sci:sha256:c334b1b517119bcbef5ea87e1d6ebc98443520832f707677ef0885d6eb28be00",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that Systems Age organ scores rise together in disease with a 0.05 SD organ-specific excess, and that the atherosclerosis Heart signal runs largely through smoking methylation."
+    },
+    {
+      "target": "sci:sha256:5b448fbd2159367e9e424c5c6667aa389d0a106279d29c58ce2f6bae94973867",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that DamAge and AdaptAge separate methylation loss from gain because of sign caps in training."
+    },
+    {
+      "target": "sci:sha256:a113ce4f4ba775f618b069464da6c13df4c51095659269e831134479f3cbf4e2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that mitotic clocks tick in non-dividing cortical neurons at about 0.37 of the whole-blood rate."
+    },
+    {
+      "target": "sci:sha256:5c1530269d3c96c9c221fcd3936fb87f3f8ad34d0c61ae7ee13ed1437fd4a170",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that 17 of 46 epigenetic-clock GWAS loci act by setting methylation at the clock's own CpG sites, and most others are blood-count loci."
+    },
+    {
+      "target": "sci:sha256:ba847084d7303ec27a4c87d831fca22d3c8af8e13e8733981a5dbd4f97312655",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that transcriptomic rejuvenation after transient reprogramming disappears on cross-cohort-stable age genes, with culture proliferation as the proposed cause."
+    },
+    {
+      "target": "sci:sha256:6ffe1ac49ed1ca413cc0631d05e7aee04427d2bc882704f583d0ea20c6d281f6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows that transcriptomic clocks read dexamethasone, which shortens replicative lifespan, as 12-26 years younger in cultured fibroblasts."
+    }
+  ]
+}
