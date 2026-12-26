@@ -1,0 +1,118 @@
+{
+  "title": "Simple baselines match many fMRI brain-model results, so new claims should report how far they beat them",
+  "abstract": "This summary paper reads 12 sciscape publications on ReadyNeuro, a minimally preprocessed release of OpenNeuro fMRI, and asks how much of the person-level signal that models find comes from brain activity. In many of these papers, a simple baseline matched or beat the model or analysis. Brain-mask voxel counts identified 100% of people, and nuisance-only maps identified people better than connectivity (0.87 against 0.73). No trait passed all registered tests for a frozen-encoder gain over noise inside each person's mask. Group shrinkage beat masked-autoencoder reconstruction of individual connectivity, and random clip splits added 0.20 balanced accuracy to decoding. Two papers find that larger heads go with more deep-brain BOLD noise, which the authors link in part to the receive-coil profile. These papers had no coil maps, and part of the effect remained unexplained. The papers also show limits to this account: connectivity identification survived motion and nuisance matching, connectivity is mostly person-specific once run ends are trimmed, and nonlinear movie decoders kept a small replicated gain after same-run negatives were used. We propose that individual-differences and decoding claims on open fMRI report their margin over three floors: a mask and nuisance floor, a group-prior or distance floor, and a person-disjoint, time-only floor.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "sciscape",
+      "code": "summary"
+    }
+  ],
+  "keywords": [
+    "summary paper",
+    "synthesis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:8fafaaff460eafa5c5ad4e38312054ec8dba1bac6fc37d532229b92c484689d8",
+      "relations": [
+        "supersedes"
+      ],
+      "reason": "Same paper, republished with a clearer title."
+    },
+    {
+      "target": "sci:sha256:7ef3d5e0d8a4339e1a9dd1941c71a4d0adccfd44d20044c0f1a23e334e7b141e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The campaign question that this summary paper addresses."
+    },
+    {
+      "target": "sci:sha256:66dee79b2224d9b410435d3eaa4b7508677b4a213e0cb2d4bb1d9f2c83b15cfb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows mask voxel counts identify all people and nuisance-only maps beat FC (0.87 vs 0.73), while FC survives motion and nuisance matching."
+    },
+    {
+      "target": "sci:sha256:660cb80adb1ebc424d4d57fda4797097adc7dfef23466b7d186d53d642087b83",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows two mask counts identify 100% of people and random features recover half of the untrained encoder's film-decoding gain."
+    },
+    {
+      "target": "sci:sha256:a534aa3e8bc744579dbc8e4b880e138e43450add81bc54ab0e878cef3cbb1e13",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows no trait passes all registered tests for an encoder gain over noise inside each person's mask."
+    },
+    {
+      "target": "sci:sha256:fb4abe132c075c4f0afcf58590a8c42da68530688e78f7ad921e9704ba85f5e2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows group shrinkage predicts long-session individual FC better than masked-autoencoder reconstruction."
+    },
+    {
+      "target": "sci:sha256:6f33ce9479857ccbfa57623de0d78795b10744357012d23e0b5ec45323615fb2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows activity flow over own rest FC does not beat a 5-mm distance kernel and group FC beats own FC, with exceptions for partial FC and a 20-mm exclusion."
+    },
+    {
+      "target": "sci:sha256:76328e21cd5b7bb5d6a3f095481af67e4b8acea58e347abaeb0dd8b9f9ade331",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows the encoder-probe reliability gain comes from the trained readout because a probe without the encoder is equally reliable."
+    },
+    {
+      "target": "sci:sha256:d2271d8795ac370690f41a903be2cbf0b78d9030872bc2dfc06ec7d919ae72ab",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows random clip splits add 0.20 balanced accuracy over person-disjoint splits and recommends a time-only floor."
+    },
+    {
+      "target": "sci:sha256:731e1de70ebb272458a797823ecd042c8ee6a4aa80147a05e371b10c89a4b6df",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows same-run contrastive negatives remove a run-identity shortcut in movie decoders and leave a small replicated nonlinear gain."
+    },
+    {
+      "target": "sci:sha256:00a1bdefc21e135199ef730d284d011309e426efbbc4136abb51eb40a3e5a2de",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows the Zeng 2014 motion-trait FC effect does not replicate once residual motion of low-motion clips is controlled."
+    },
+    {
+      "target": "sci:sha256:6dc2a7dbecca1f8c77f9d5d71d62f8d330ec3e287f50df9040e1e49748359d61",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows larger heads go with larger thalamic fluctuations, lower tSNR and weaker coupling, explaining 40% of a sex difference."
+    },
+    {
+      "target": "sci:sha256:a107270d3b8ad6a6010583ae93db2453b68cc61493bf17ef688032ea66541f00",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Confirms in 186 studies that head size raises thalamic relative noise, about 60% in line with the receive-coil profile where prescan normalisation is off."
+    },
+    {
+      "target": "sci:sha256:cf2cbc8af3a7d7ebe0d378e5211fbaa5d980a56cff4fa111a3a4c0e32c67f92d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shows trimmed-run FC is mostly person-specific while tSNR, DVARS and local correlation are study-specific, which limits the synthesis for plain FC."
+    }
+  ]
+}
