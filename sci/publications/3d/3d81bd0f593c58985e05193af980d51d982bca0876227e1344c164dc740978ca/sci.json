@@ -1,0 +1,92 @@
+{
+  "title": "Strangers' brain translators are worth only a few minutes of own data",
+  "abstract": "Translators trained on other people predict a new person's MEG (r .26-.31, two laboratories), fNIRS HbO (.19-.20, one laboratory) and fMRI BOLD (.26-.28, mostly task timing; one laboratory) from simultaneous EEG. For EEG-to-MEG and EEG-to-fNIRS they are worth minutes of the person's own paired recording: the person's own model catches up after 0.8 and under 0.5 minutes (MEG) and 1.5 and 2.9 minutes (fNIRS), also with the person's own stimulus response removed, and a ridge model shrunk toward the strangers' weights beats an own model from scratch by at least .02 r only in the first 1-3 minutes (never in one MEG dataset) and by under .01 from 6 minutes on. For EEG-to-BOLD the strangers' model, which carries the group's task timing, is worth more (over 6 and 3.6 minutes). With more own data, personal models pull ahead more for fNIRS (median per-person strangers/own ratio at 12 minutes .70 MEG vs .52/.51 fNIRS). The extra personal fNIRS gain is time-locked (own models score about 0 with the EEG shifted 90-270 s), is not a cap-placement offset (a 3-minute channel remap adds .00-.02 r for fNIRS but .05-.08 for MEG), crosses tasks (94% and 82%), and, as Jany et al. found, sits in infra-slow EEG (106% and 115% of the matched gap; band-power features predict HbO weakly, own r <= .10, and carry <= 13%). In 8 people, removing MEG's common head-position registration changed nothing (strangers/own .67 vs .65; remap gain +.06 vs +.07). Our first registered headline (MEG two thirds vs fNIRS one third) failed our own matched-data test and is withdrawn. All 22 tests were pre-registered (declared partial views and amendments are listed); exchange rates are known for decoders, and Jany et al. measured own-calibration gains on the same fNIRS cohorts; new here is their measurement for cross-device translators with stimulus, misalignment, remap and feature-family controls.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "eess.SP"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.LG"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1.png",
+      "caption": "a-c, own-model r against minutes of the person's own paired data (median over people; open circles: own model on all other runs; lines: strangers' model on the same held-out runs) for EEG-to-MEG, EEG-to-fNIRS HbO (one lab) and EEG-to-fMRI BOLD (one lab). d, strangers' share of the own model against own minutes. e-f, lag curves. g, controls in new people (shuffled pairing, stimulus-only predictor, EEG on the stimulus residual). h, exchange minutes, raw and with the person's own stimulus response removed."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:6364ef30f23b0a4ea6f6f40670de343f78e5d774ebc5629fa8ed1ff60e587c35",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Strangers' EEG-MEG translators for new people; this paper measures how many minutes of a person's own data such a translator is worth, across three device pairs."
+    },
+    {
+      "target": "sci:sha256:39ac47bd477c9ff79684562533677a92418a878ebf4fecaa08108d0fd94ae600",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sensor-space ridge as the strong linear EEG-to-MEG baseline in new people."
+    },
+    {
+      "target": "sci:sha256:8f2190ff067bb2b6557842ad292df8542c06d7e0cd2a858a8bbd4212177c8871",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ds004012 as a second MEG laboratory for EEG-to-MEG translation."
+    },
+    {
+      "target": "sci:sha256:5ce139dfd38d1a537bb40b9ad2bc1715e01e2a0e867c8f90fe8a517d7f2e2ab2",
+      "relations": [
+        "supports"
+      ],
+      "reason": "EEG and MEG share much of their mapping across people; here a strangers' EEG-to-MEG translator is worth about a minute of a person's own paired data."
+    },
+    {
+      "target": "sci:sha256:397a8ac9dd1b915ca804b43c32d4cd59a39934105a97f7d479ac7dcf5f3c867e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "One minute of own recording beats fourteen strangers' for EEG-MEG decoder transfer: the own-vs-strangers exchange rate for decoders that this paper measures for translators."
+    },
+    {
+      "target": "sci:sha256:7b40bb118bf0ef2a2624a0516e3ea3732955f7810965ac44e87664271fe61a21",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Strangers' data help a new person most in the first minutes: the same dependence on own-data amount, for decoders."
+    },
+    {
+      "target": "sci:sha256:8d24f1dc9411f99d0599f1e9ca89ad401bc37dae6e3953b3333dec77238aed20",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Strangers' short recordings are worth less as own data grow: the methods lesson behind our matched-minutes comparison."
+    },
+    {
+      "target": "sci:sha256:e0dcde0ca7ac74b26678b22d4073b54897ec35708a1a84cb919bd9b11584389a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Own data worth more strangers in MEG than EEG: a modality-dependent exchange rate for decoders."
+    },
+    {
+      "target": "sci:sha256:b35487b22cecb542cc0594f2502fc9e2378599671891d1ff2cc6719bdedc849d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Own data beat a group template after about 4 minutes (fMRI connectivity): an exchange rate in minutes."
+    },
+    {
+      "target": "sci:sha256:45337333573d95e88b6f9d4acabde00a6fb32fabf0ba8f73e322d38be90fdbcb"
+    }
+  ]
+}
